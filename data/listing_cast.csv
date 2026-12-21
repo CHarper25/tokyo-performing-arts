@@ -339,19 +339,19 @@ KYO-2026-12-15-C04,KYO-2026-12-15,Listings,,PER-0104,高野和憲,,,,,Company / 
 KYO-2026-12-15-C05,KYO-2026-12-15,Listings,,PER-0158,大村定,,,,,Company / artists cell (no role given),
 KYO-2026-12-15-C06,KYO-2026-12-15,Listings,,PER-0083,佐々木多門,,,,,Company / artists cell (no role given),
 KYO-2026-12-15-C07,KYO-2026-12-15,Listings,,,金子健,,,,解説,Company / artists cell (no role given),No row in the Performers tabs yet
-KYO-2026-12-16-C01,KYO-2026-12-16,Listings,,PER-0089,野村万蔵,,,,,Company / artists cell (no role given),
-KYO-2026-12-16-C02,KYO-2026-12-16,Listings,,PER-0088,野村萬,,,,,Company / artists cell (no role given),
-KYO-2026-12-16-C03,KYO-2026-12-16,Listings,,PER-0090,野村万之丞,,,,,Company / artists cell (no role given),
-KYO-2026-12-16-C04,KYO-2026-12-16,Listings,,PER-0091,野村拳之介,,,,,Company / artists cell (no role given),
-KYO-2026-12-16-C05,KYO-2026-12-16,Listings,,PER-0092,野村眞之介,,,,,Company / artists cell (no role given),
-KYO-2026-12-16-C06,KYO-2026-12-16,Listings,,PER-0119,山本凜太郎,,,,,Company / artists cell (no role given),
-NOH-2026-12-34-C01,NOH-2026-12-34,Listings,,PER-0198,辻井八郎,,,金春流,,Company / artists cell (no role given),
+KYO-2026-12-16-C01,KYO-2026-12-16,Listings,,PER-0089,野村万蔵,ご挨拶,Speaker (greeting),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C02,KYO-2026-12-16,Listings,KYO-2026-12-16-P03,PER-0088,野村萬,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C03,KYO-2026-12-16,Listings,KYO-2026-12-16-P03,PER-0090,野村万之丞,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C04,KYO-2026-12-16,Listings,KYO-2026-12-16-P03,PER-0091,野村拳之介,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C05,KYO-2026-12-16,Listings,KYO-2026-12-16-P03,PER-0092,野村眞之介,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C06,KYO-2026-12-16,Listings,KYO-2026-12-16-P04,PER-0119,山本凜太郎,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+NOH-2026-12-34-C01,NOH-2026-12-34,Listings,NOH-2026-12-34-P05,PER-0198,辻井八郎,,Named for this piece (role label not printed),金春流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85038/,
 NOH-2026-12-34-C02,NOH-2026-12-34,Listings,,PER-0077,髙橋忍,,,金春流,,Company / artists cell (no role given),
-NOH-2026-12-34-C03,NOH-2026-12-34,Listings,,PER-0120,大藏彌太郎,,,大蔵流,,Company / artists cell (no role given),
+NOH-2026-12-34-C03,NOH-2026-12-34,Listings,NOH-2026-12-34-P04,PER-0120,大藏彌太郎,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85038/,
 NOH-2026-12-34-C04,NOH-2026-12-34,Listings,,,善竹忠亮,,,大蔵流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2026-12-34-C05,NOH-2026-12-34,Listings,,PER-0121,大藏基誠,,,大蔵流,,Company / artists cell (no role given),
 NOH-2026-12-34-C06,NOH-2026-12-34,Listings,,,善竹忠重,,,大蔵流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2026-12-34-C07,NOH-2026-12-34,Listings,,,井上嘉介,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
+NOH-2026-12-34-C07,NOH-2026-12-34,Listings,,,井上嘉介,謡講,Chant (utai-ko),,,https://www.ntj.jac.go.jp/schedule/nou/2026/85038/,
 NOH-2026-12-34-C08,NOH-2026-12-34,Listings,,,吉浪壽晃,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2026-12-35-C01,NOH-2026-12-35,Listings,,,大槻裕一,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2026-12-35-C02,NOH-2026-12-35,Listings,,PER-0101,野村裕基,,,,,Company / artists cell (no role given),
@@ -425,11 +425,11 @@ NOH-2027-01-19-C01,NOH-2027-01-19,Listings,,PER-0027,梅若紀長,,,,,Company / 
 NOH-2027-01-19-C02,NOH-2027-01-19,Listings,,PER-0028,梅若泰志,,,,,Company / artists cell (no role given),
 NOH-2027-01-19-C03,NOH-2027-01-19,Listings,,PER-0099,野村万作,,,,,Company / artists cell (no role given),
 NOH-2027-01-19-C04,NOH-2027-01-19,Listings,,PER-0029,梅若志長,,,,,Company / artists cell (no role given),
-KYO-2027-01-09-C01,KYO-2027-01-09,Listings,,PER-0099,野村万作,,,,,Company / artists cell (no role given),
-KYO-2027-01-09-C02,KYO-2027-01-09,Listings,,PER-0100,野村萬斎,,,,,Company / artists cell (no role given),
-KYO-2027-01-09-C03,KYO-2027-01-09,Listings,,PER-0101,野村裕基,,,,,Company / artists cell (no role given),
-KYO-2027-01-09-C04,KYO-2027-01-09,Listings,,PER-0103,石田幸雄,,,,,Company / artists cell (no role given),
-KYO-2027-01-09-C05,KYO-2027-01-09,Listings,,PER-0102,野村太一郎,,,,,Company / artists cell (no role given),
+KYO-2027-01-09-C01,KYO-2027-01-09,Listings,,PER-0099,野村万作,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,In: 小舞
+KYO-2027-01-09-C02,KYO-2027-01-09,Listings,KYO-2027-01-09-P04,PER-0100,野村萬斎,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C03,KYO-2027-01-09,Listings,KYO-2027-01-09-P04,PER-0101,野村裕基,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C04,KYO-2027-01-09,Listings,KYO-2027-01-09-P03,PER-0103,石田幸雄,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C05,KYO-2027-01-09,Listings,KYO-2027-01-09-P01,PER-0102,野村太一郎,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
 NOH-2027-01-06-C01,NOH-2027-01-06,Listings,NOH-2027-01-06-P01,PER-0126,茂山茂,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85041/,
 NOH-2027-01-06-C02,NOH-2027-01-06,Listings,NOH-2027-01-06-P02,PER-0031,梅若猶義,,Named for this piece (role label not printed),観世流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85041/,
 NOH-2027-01-07-C01,NOH-2027-01-07,Listings,NOH-2027-01-07-P01,PER-0100,野村萬斎,,Named for this piece (role label not printed),,,https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008116.html,
@@ -440,10 +440,10 @@ NOH-2027-01-13-C01,NOH-2027-01-13,Listings,,PER-0058,朝倉大輔,,,,,Company / 
 NOH-2027-01-13-C02,NOH-2027-01-13,Listings,,PER-0121,大藏基誠,,,,,Company / artists cell (no role given),
 NOH-2027-01-13-C03,NOH-2027-01-13,Listings,,PER-0059,辰巳和磨,,,,,Company / artists cell (no role given),
 NOH-2027-01-13-C04,NOH-2027-01-13,Listings,,PER-0060,葛野りさ,,,,,Company / artists cell (no role given),
-NOH-2027-01-14-C01,NOH-2027-01-14,Listings,,PER-0070,本田芳樹,,,,,Company / artists cell (no role given),
+NOH-2027-01-14-C01,NOH-2027-01-14,Listings,NOH-2027-01-14-P01,PER-0070,本田芳樹,シテ,Shite (lead role),,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-01-14-C02,NOH-2027-01-14,Listings,,PER-0099,野村万作,,,,,Company / artists cell (no role given),
-NOH-2027-01-14-C03,NOH-2027-01-14,Listings,,PER-0072,森瑞枝,,,,,Company / artists cell (no role given),
-NOH-2027-01-14-C04,NOH-2027-01-14,Listings,,PER-0073,櫻間右陣,,,,,Company / artists cell (no role given),
+NOH-2027-01-14-C03,NOH-2027-01-14,Listings,NOH-2027-01-14-P03,PER-0072,森瑞枝,シテ,Shite (lead role),,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-01-14-C04,NOH-2027-01-14,Listings,NOH-2027-01-14-P04,PER-0073,櫻間右陣,シテ,Shite (lead role),,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-01-20-C01,NOH-2027-01-20,Listings,NOH-2027-01-20-P01,PER-0061,木谷哲也,曽我十郎,,,宝生流,https://kenchoji.viestyle.co.jp/,
 NOH-2027-01-20-C02,NOH-2027-01-20,Listings,NOH-2027-01-20-P01,PER-0135,和久凜太郎,曽我五郎,,,宝生流,https://kenchoji.viestyle.co.jp/,
 NOH-2027-01-20-C03,NOH-2027-01-20,Listings,NOH-2027-01-20-P01,PER-0060,葛野りさ,母,,,宝生流,https://kenchoji.viestyle.co.jp/,
@@ -468,9 +468,9 @@ NOH-2027-01-08-C01,NOH-2027-01-08,Listings,NOH-2027-01-08-P01,PER-0063,小倉健
 NOH-2027-01-08-C02,NOH-2027-01-08,Listings,NOH-2027-01-08-P02,PER-0088,野村萬,,Named for this piece (role label not printed),和泉流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85042/,
 NOH-2027-01-08-C03,NOH-2027-01-08,Listings,NOH-2027-01-08-P03,PER-0004,金剛永謹,,Named for this piece (role label not printed),金剛流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85042/,
 NOH-2027-01-15-C01,NOH-2027-01-15,Listings,,PER-0003,金春憲和,,,,,Company / artists cell (no role given),
-NOH-2027-01-15-C02,NOH-2027-01-15,Listings,,PER-0074,中村昌弘,,,,,Company / artists cell (no role given),
+NOH-2027-01-15-C02,NOH-2027-01-15,Listings,NOH-2027-01-15-P02,PER-0074,中村昌弘,シテ,Shite (lead role),,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-01-15-C03,NOH-2027-01-15,Listings,,PER-0091,野村拳之介,,,,,Company / artists cell (no role given),
-NOH-2027-01-15-C04,NOH-2027-01-15,Listings,,PER-0075,安達裕香,,,,,Company / artists cell (no role given),
+NOH-2027-01-15-C04,NOH-2027-01-15,Listings,NOH-2027-01-15-P04,PER-0075,安達裕香,シテ,Shite (lead role),,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-01-16-C01,NOH-2027-01-16,Listings,NOH-2027-01-16-P01,PER-0033,松木千俊,,Named for this piece (role label not printed),,,https://kanze.net/pages/840/,
 NOH-2027-01-16-C02,NOH-2027-01-16,Listings,NOH-2027-01-16-P03,PER-0034,松木崇俊,,Named for this piece (role label not printed),,,https://kanze.net/pages/840/,
 NOH-2027-01-16-C03,NOH-2027-01-16,Listings,NOH-2027-01-16-P02,PER-0110,髙澤祐介,,Named for this piece (role label not printed),,,https://kanze.net/pages/840/,
@@ -482,12 +482,12 @@ NOH-2027-01-25-C05,NOH-2027-01-25,Listings,NOH-2027-01-25-P03,PER-0101,野村裕
 KYO-2027-01-02-C01,KYO-2027-01-02,Listings,KYO-2027-01-02-P01,PER-0115,佐藤友彦,,Named for this piece (role label not printed),和泉流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85043/,
 KYO-2027-01-02-C02,KYO-2027-01-02,Listings,KYO-2027-01-02-P02,PER-0118,山本則重,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85043/,
 KYO-2027-01-02-C03,KYO-2027-01-02,Listings,KYO-2027-01-02-P03,PER-0125,茂山七五三,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85043/,
-KYO-2027-01-10-C01,KYO-2027-01-10,Listings,,PER-0089,野村万蔵,,,和泉流,,Company / artists cell (no role given),
-KYO-2027-01-10-C02,KYO-2027-01-10,Listings,,PER-0090,野村万之丞,,,和泉流,,Company / artists cell (no role given),
-KYO-2027-01-10-C03,KYO-2027-01-10,Listings,,PER-0091,野村拳之介,,,和泉流,,Company / artists cell (no role given),
-KYO-2027-01-10-C04,KYO-2027-01-10,Listings,,PER-0092,野村眞之介,,,和泉流,,Company / artists cell (no role given),
-KYO-2027-01-10-C05,KYO-2027-01-10,Listings,,PER-0117,山本泰太郎,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-01-10-C06,KYO-2027-01-10,Listings,,PER-0119,山本凜太郎,,,大蔵流,,Company / artists cell (no role given),
+KYO-2027-01-10-C01,KYO-2027-01-10,Listings,KYO-2027-01-10-P01,PER-0089,野村万蔵,,Named for this piece (role label not printed),和泉流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
+KYO-2027-01-10-C02,KYO-2027-01-10,Listings,KYO-2027-01-10-P01,PER-0090,野村万之丞,,Named for this piece (role label not printed),和泉流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
+KYO-2027-01-10-C03,KYO-2027-01-10,Listings,KYO-2027-01-10-P01,PER-0091,野村拳之介,,Named for this piece (role label not printed),和泉流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
+KYO-2027-01-10-C04,KYO-2027-01-10,Listings,KYO-2027-01-10-P01,PER-0092,野村眞之介,,Named for this piece (role label not printed),和泉流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
+KYO-2027-01-10-C05,KYO-2027-01-10,Listings,KYO-2027-01-10-P02,PER-0117,山本泰太郎,,Named for this piece (role label not printed),大蔵流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
+KYO-2027-01-10-C06,KYO-2027-01-10,Listings,KYO-2027-01-10-P02,PER-0119,山本凜太郎,,Named for this piece (role label not printed),大蔵流,,https://yokohama-nohgakudou.org/schedule/3387234.html,
 NOH-2027-01-09-C01,NOH-2027-01-09,Listings,NOH-2027-01-09-P03,PER-0038,小島英明,,Named for this piece (role label not printed),,,https://www.naka-lab.jp/events/be372afa-5ebe-40ca-a713-5c7bbc453e54,
 NOH-2027-01-09-C02,NOH-2027-01-09,Listings,NOH-2027-01-09-P02,PER-0100,野村萬斎,,Named for this piece (role label not printed),,,https://www.naka-lab.jp/events/be372afa-5ebe-40ca-a713-5c7bbc453e54,
 NOH-2027-01-10-C01,NOH-2027-01-10,Listings,,PER-0032,中森貫太,,,,,https://www.nohbutai.com/perform/,In: 解説
@@ -615,85 +615,85 @@ NOH-2027-02-15-C02,NOH-2027-02-15,Listings,NOH-2027-02-15-P01,PER-0116,山本東
 NOH-2027-02-15-C03,NOH-2027-02-15,Listings,NOH-2027-02-15-P02,PER-0125,茂山七五三,,Named for this piece (role label not printed),大蔵流,,https://kanze.net/pages/843/,
 NOH-2027-02-15-C04,NOH-2027-02-15,Listings,NOH-2027-02-15-P03,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/843/,
 NOH-2027-02-15-C05,NOH-2027-02-15,Listings,,PER-0084,宝生常三,,,,,Company / artists cell (no role given),
-NOH-2027-03-01-C01,NOH-2027-03-01,Listings,,,茂山忠三郎,,,大蔵流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-01-C02,NOH-2027-03-01,Listings,,,金春安明,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-02-C01,NOH-2027-03-02,Listings,,,中野由佳子,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-02-C02,NOH-2027-03-02,Listings,,PER-0186,岩松由実,,,金春流,,Company / artists cell (no role given),
+NOH-2027-03-01-C01,NOH-2027-03-01,Listings,NOH-2027-03-01-P01,,茂山忠三郎,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85048/,
+NOH-2027-03-01-C02,NOH-2027-03-01,Listings,NOH-2027-03-01-P02,,金春安明,,Named for this piece (role label not printed),金春流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85048/,
+NOH-2027-03-02-C01,NOH-2027-03-02,Listings,NOH-2027-03-02-P01,,中野由佳子,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-03-02-C02,NOH-2027-03-02,Listings,NOH-2027-03-02-P02,PER-0186,岩松由実,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-03-03-C01,NOH-2027-03-03,Listings,,PER-0151,鶴田航己,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-03-03-C02,NOH-2027-03-03,Listings,,PER-0063,小倉健太郎,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-03-03-C03,NOH-2027-03-03,Listings,,,藪克徳,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-04-C01,NOH-2027-03-04,Listings,,,塩津圭介,,,喜多流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-04-C02,NOH-2027-03-04,Listings,,PER-0081,塩津哲生,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-04-C03,NOH-2027-03-04,Listings,,PER-0101,野村裕基,,,和泉流,,Company / artists cell (no role given),
-KYO-2027-03-01-C01,KYO-2027-03-01,Listings,,PER-0116,山本東次郎,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-01-C02,KYO-2027-03-01,Listings,,PER-0117,山本泰太郎,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-01-C03,KYO-2027-03-01,Listings,,,山本凛太郎,,,大蔵流,,Company / artists cell (no role given),No row in the Performers tabs yet
-KYO-2027-03-01-C04,KYO-2027-03-01,Listings,,PER-0144,山本則秀,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-01-C05,KYO-2027-03-01,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-05-C01,NOH-2027-03-05,Listings,,,角幸二郎,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-05-C02,NOH-2027-03-05,Listings,,PER-0166,武田宗和,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-05-C03,NOH-2027-03-05,Listings,,PER-0013,上田公威,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-06-C01,NOH-2027-03-06,Listings,,PER-0178,粟谷明生,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-06-C02,NOH-2027-03-06,Listings,,PER-0082,佐藤陽,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-06-C03,NOH-2027-03-06,Listings,,PER-0099,野村万作,,,和泉流,,Company / artists cell (no role given),
+NOH-2027-03-04-C01,NOH-2027-03-04,Listings,NOH-2027-03-04-P03,,塩津圭介,シテ,Shite (lead role),喜多流,,https://kita-noh.com/schedule/19885/,
+NOH-2027-03-04-C02,NOH-2027-03-04,Listings,NOH-2027-03-04-P01,PER-0081,塩津哲生,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19885/,
+NOH-2027-03-04-C03,NOH-2027-03-04,Listings,NOH-2027-03-04-P02,PER-0101,野村裕基,,Named for this piece (role label not printed),和泉流,,https://kita-noh.com/schedule/19885/,
+KYO-2027-03-01-C01,KYO-2027-03-01,Listings,KYO-2027-03-01-P02,PER-0116,山本東次郎,太郎冠者,Character or function as printed,大蔵流,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-01-C02,KYO-2027-03-01,Listings,KYO-2027-03-01-P01,PER-0117,山本泰太郎,大名,Character or function as printed,大蔵流,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-01-C03,KYO-2027-03-01,Listings,KYO-2027-03-01-P03,PER-0119,山本凛太郎,親鬼,Character or function as printed,大蔵流,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-01-C04,KYO-2027-03-01,Listings,KYO-2027-03-01-P02,PER-0144,山本則秀,主人,Character or function as printed,大蔵流,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-01-C05,KYO-2027-03-01,Listings,KYO-2027-03-01-P02,PER-0118,山本則重,伯父,Character or function as printed,大蔵流,,https://www.sayama-kaikan.jp/event/35186/,
+NOH-2027-03-05-C01,NOH-2027-03-05,Listings,NOH-2027-03-05-P01,,角幸二郎,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-03-05-C02,NOH-2027-03-05,Listings,NOH-2027-03-05-P02,PER-0166,武田宗和,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-03-05-C03,NOH-2027-03-05,Listings,NOH-2027-03-05-P03,PER-0013,上田公威,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-03-06-C01,NOH-2027-03-06,Listings,NOH-2027-03-06-P01,PER-0178,粟谷明生,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/20398/,
+NOH-2027-03-06-C02,NOH-2027-03-06,Listings,NOH-2027-03-06-P03,PER-0082,佐藤陽,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/20398/,
+NOH-2027-03-06-C03,NOH-2027-03-06,Listings,NOH-2027-03-06-P02,PER-0099,野村万作,,Named for this piece (role label not printed),和泉流,,https://kita-noh.com/schedule/20398/,
 NOH-2027-03-07-C01,NOH-2027-03-07,Listings,,PER-0053,佐野登,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-03-07-C02,NOH-2027-03-07,Listings,,,水上優,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-03-07-C03,NOH-2027-03-07,Listings,,,辰巳満次郎,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-07-C04,NOH-2027-03-07,Listings,,PER-0082,佐藤陽,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-07-C05,NOH-2027-03-07,Listings,,,内田成信,,,喜多流,,Company / artists cell (no role given),No row in the Performers tabs yet
+NOH-2027-03-07-C04,NOH-2027-03-07,Listings,NOH-2027-03-07-P01,PER-0082,佐藤陽,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/18922/,
+NOH-2027-03-07-C05,NOH-2027-03-07,Listings,NOH-2027-03-07-P03,,内田成信,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/18922/,
 NOH-2027-03-07-C06,NOH-2027-03-07,Listings,,PER-0120,大藏彌太郎,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-08-C01,NOH-2027-03-08,Listings,,PER-0032,中森貫太,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-08-C02,NOH-2027-03-08,Listings,,PER-0101,野村裕基,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-09-C01,NOH-2027-03-09,Listings,,PER-0025,梅若紀彰,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-09-C02,NOH-2027-03-09,Listings,,PER-0101,野村裕基,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-10-C01,NOH-2027-03-10,Listings,,PER-0006,観世銕之丞,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-10-C02,NOH-2027-03-10,Listings,,PER-0041,鵜澤久,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-10-C03,NOH-2027-03-10,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-02-C01,KYO-2027-03-02,Listings,,PER-0106,飯田豪,,,,,Company / artists cell (no role given),
-KYO-2027-03-02-C02,KYO-2027-03-02,Listings,,PER-0101,野村裕基,,,,,Company / artists cell (no role given),
-KYO-2027-03-02-C03,KYO-2027-03-02,Listings,,PER-0104,高野和憲,,,,,Company / artists cell (no role given),
-KYO-2027-03-02-C04,KYO-2027-03-02,Listings,,,野村遼太,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
-KYO-2027-03-02-C05,KYO-2027-03-02,Listings,,PER-0207,深田博治,,,,,Company / artists cell (no role given),
+NOH-2027-03-08-C01,NOH-2027-03-08,Listings,NOH-2027-03-08-P02,PER-0032,中森貫太,,Named for this piece (role label not printed),観世流,,https://www.nohbutai.com/perform/tokyo.htm,
+NOH-2027-03-08-C02,NOH-2027-03-08,Listings,NOH-2027-03-08-P01,PER-0101,野村裕基,,Named for this piece (role label not printed),和泉流,,https://www.nohbutai.com/perform/tokyo.htm,
+NOH-2027-03-09-C01,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0025,梅若紀彰,不知火,Character or function as printed,観世流,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C02,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,PER-0101,野村裕基,祇園の笛万呂／櫛稲田媛,Character or function as printed,和泉流,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-10-C01,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,PER-0006,観世銕之丞,シテ（俊寛）,Shite (lead role),観世流,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C02,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0041,鵜澤久,シテ（漁翁・弁才天）,Shite (lead role),観世流,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C03,NOH-2027-03-10,Listings,NOH-2027-03-10-P02,PER-0118,山本則重,シテ（夫）,Shite (lead role),大蔵流,,https://www.tessen.org/schedule/regular/2027reg03/,
+KYO-2027-03-02-C01,KYO-2027-03-02,Listings,KYO-2027-03-02-P03,PER-0106,飯田豪,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C02,KYO-2027-03-02,Listings,KYO-2027-03-02-P03,PER-0101,野村裕基,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C03,KYO-2027-03-02,Listings,KYO-2027-03-02-P01,PER-0104,高野和憲,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C04,KYO-2027-03-02,Listings,KYO-2027-03-02-P01,,野村遼太,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C05,KYO-2027-03-02,Listings,KYO-2027-03-02-P01,PER-0207,深田博治,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
 KYO-2027-03-02-C06,KYO-2027-03-02,Listings,,PER-0103,石田幸雄,,,,,Company / artists cell (no role given),
-KYO-2027-03-02-C07,KYO-2027-03-02,Listings,,PER-0105,内藤連,,,,解説,Company / artists cell (no role given),
-NOH-2027-03-11-C01,NOH-2027-03-11,Listings,,,善竹忠重,,,大蔵流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-11-C02,NOH-2027-03-11,Listings,,PER-0180,金森秀祥,,,宝生流,,Company / artists cell (no role given),
-NOH-2027-03-12-C01,NOH-2027-03-12,Listings,,,谷本健吾,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-12-C02,NOH-2027-03-12,Listings,,,川口晃平,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-12-C03,NOH-2027-03-12,Listings,,PER-0050,坂口貴信,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-12-C04,NOH-2027-03-12,Listings,,PER-0006,観世銕之丞,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-12-C05,NOH-2027-03-12,Listings,,PER-0025,梅若紀彰,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-12-C06,NOH-2027-03-12,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-03-C01,KYO-2027-03-03,Listings,,PER-0124,茂山千五郎,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-03-03-C02,KYO-2027-03-03,Listings,,PER-0128,茂山逸平,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-13-C01,NOH-2027-03-13,Listings,,PER-0184,遠藤喜久,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-13-C02,NOH-2027-03-13,Listings,,PER-0039,奥川恒治,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-14-C01,NOH-2027-03-14,Listings,,,井上貴覚,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-14-C02,NOH-2027-03-14,Listings,,PER-0077,髙橋忍,,,金春流,,Company / artists cell (no role given),
-NOH-2027-03-14-C03,NOH-2027-03-14,Listings,,,雨宮悠大,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-15-C01,NOH-2027-03-15,Listings,,PER-0113,松田髙義,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-15-C02,NOH-2027-03-15,Listings,,,弘田裕一,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
+KYO-2027-03-02-C07,KYO-2027-03-02,Listings,,PER-0105,内藤連,解説,Speaker (introduction),,解説,https://mansaku.co.jp/information/performance/,
+NOH-2027-03-11-C01,NOH-2027-03-11,Listings,NOH-2027-03-11-P01,,善竹忠重,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85049/,
+NOH-2027-03-11-C02,NOH-2027-03-11,Listings,NOH-2027-03-11-P02,PER-0180,金森秀祥,,Named for this piece (role label not printed),宝生流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85049/,
+NOH-2027-03-12-C01,NOH-2027-03-12,Listings,NOH-2027-03-12-P01,,谷本健吾,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/839/,
+NOH-2027-03-12-C02,NOH-2027-03-12,Listings,NOH-2027-03-12-P03,,川口晃平,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/839/,
+NOH-2027-03-12-C03,NOH-2027-03-12,Listings,,PER-0050,坂口貴信,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/839/,In: 仕舞 笠之段
+NOH-2027-03-12-C04,NOH-2027-03-12,Listings,,PER-0006,観世銕之丞,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/839/,In: 仕舞 鵜之段
+NOH-2027-03-12-C05,NOH-2027-03-12,Listings,,PER-0025,梅若紀彰,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/839/,In: 仕舞 玉之段
+NOH-2027-03-12-C06,NOH-2027-03-12,Listings,NOH-2027-03-12-P02,PER-0118,山本則重,,Named for this piece (role label not printed),大蔵流,,https://kanze.net/pages/839/,
+KYO-2027-03-03-C01,KYO-2027-03-03,Listings,,PER-0124,茂山千五郎,お話,Speaker (talk),大蔵流,,https://yokohama-nohgakudou.org/schedule/3175168.html,
+KYO-2027-03-03-C02,KYO-2027-03-03,Listings,KYO-2027-03-03-P01,PER-0128,茂山逸平,シテ（大名）,Shite (lead role),大蔵流,,https://yokohama-nohgakudou.org/schedule/3175168.html,
+NOH-2027-03-13-C01,NOH-2027-03-13,Listings,NOH-2027-03-13-P01,PER-0184,遠藤喜久,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13981,
+NOH-2027-03-13-C02,NOH-2027-03-13,Listings,NOH-2027-03-13-P02,PER-0039,奥川恒治,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13981,
+NOH-2027-03-14-C01,NOH-2027-03-14,Listings,NOH-2027-03-14-P01,,井上貴覚,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-03-14-C02,NOH-2027-03-14,Listings,NOH-2027-03-14-P02,PER-0077,髙橋忍,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-03-14-C03,NOH-2027-03-14,Listings,NOH-2027-03-14-P03,,雨宮悠大,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-03-15-C01,NOH-2027-03-15,Listings,NOH-2027-03-15-P01,PER-0113,松田髙義,,Named for this piece (role label not printed),和泉流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85050/,
+NOH-2027-03-15-C02,NOH-2027-03-15,Listings,NOH-2027-03-15-P02,,弘田裕一,,Named for this piece (role label not printed),観世流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85050/,
 NOH-2027-03-16-C01,NOH-2027-03-16,Listings,,,渡邂隆士,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-03-16-C02,NOH-2027-03-16,Listings,,,渡邂茂人,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-03-16-C03,NOH-2027-03-16,Listings,,,朝倉俊樹,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-17-C01,NOH-2027-03-17,Listings,,PER-0212,喜多祐能,,,,,Company / artists cell (no role given),
-NOH-2027-03-17-C02,NOH-2027-03-17,Listings,,PER-0143,友枝昭世,,,,,Company / artists cell (no role given),
-NOH-2027-03-17-C03,NOH-2027-03-17,Listings,,PER-0001,観世清和,,,,,Company / artists cell (no role given),
-NOH-2027-03-17-C04,NOH-2027-03-17,Listings,,PER-0002,宝生和英,,,,,Company / artists cell (no role given),
-NOH-2027-03-17-C05,NOH-2027-03-17,Listings,,PER-0004,金剛永謹,,,仕舞,,Company / artists cell (no role given),
-NOH-2027-03-17-C06,NOH-2027-03-17,Listings,,PER-0116,山本東次郎,,,,,Company / artists cell (no role given),
+NOH-2027-03-17-C01,NOH-2027-03-17,Listings,NOH-2027-03-17-P01,PER-0212,喜多祐能,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,
+NOH-2027-03-17-C02,NOH-2027-03-17,Listings,NOH-2027-03-17-P04,PER-0143,友枝昭世,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,
+NOH-2027-03-17-C03,NOH-2027-03-17,Listings,,PER-0001,観世清和,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 仕舞 老松
+NOH-2027-03-17-C04,NOH-2027-03-17,Listings,,PER-0002,宝生和英,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 仕舞 八島
+NOH-2027-03-17-C05,NOH-2027-03-17,Listings,,PER-0004,金剛永謹,,Named for this piece (role label not printed),仕舞,,https://kita-noh.com/schedule/20124/,In: 仕舞 東北
+NOH-2027-03-17-C06,NOH-2027-03-17,Listings,NOH-2027-03-17-P02,PER-0116,山本東次郎,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,
 NOH-2027-03-17-C07,NOH-2027-03-17,Listings,,PER-0101,野村裕基,,,,,Company / artists cell (no role given),
-NOH-2027-03-18-C01,NOH-2027-03-18,Listings,,PER-0163,狩野了一,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-18-C02,NOH-2027-03-18,Listings,,PER-0107,三宅右近,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-18-C03,NOH-2027-03-18,Listings,,PER-0108,三宅右矩,,,和泉流,,Company / artists cell (no role given),
+NOH-2027-03-18-C01,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0163,狩野了一,シテ（童子・竜神）,Shite (lead role),喜多流,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C02,NOH-2027-03-18,Listings,NOH-2027-03-18-P01,PER-0107,三宅右近,シテ（昆布売）,Shite (lead role),和泉流,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C03,NOH-2027-03-18,Listings,NOH-2027-03-18-P01,PER-0108,三宅右矩,アド（何某）,Ado (Kyogen second role),和泉流,,https://yokohama-nohgakudou.org/schedule/3175169.html,
 KYO-2027-03-04-C01,KYO-2027-03-04,Listings,,PER-0099,野村万作,,,,,Company / artists cell (no role given),
 KYO-2027-03-04-C02,KYO-2027-03-04,Listings,,PER-0100,野村萬斎,,,,,Company / artists cell (no role given),
 KYO-2027-03-04-C03,KYO-2027-03-04,Listings,,PER-0101,野村裕基,,,,,Company / artists cell (no role given),
 KYO-2027-03-04-C04,KYO-2027-03-04,Listings,,PER-0102,野村太一郎,,,,,Company / artists cell (no role given),
-NOH-2027-03-19-C01,NOH-2027-03-19,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-19-C02,NOH-2027-03-19,Listings,,PER-0144,山本則秀,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-19-C03,NOH-2027-03-19,Listings,,PER-0163,狩野了一,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-03-19-C04,NOH-2027-03-19,Listings,,PER-0183,大島輝久,,,喜多流,,Company / artists cell (no role given),
+NOH-2027-03-19-C01,NOH-2027-03-19,Listings,NOH-2027-03-19-P01,PER-0118,山本則重,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85051/,
+NOH-2027-03-19-C02,NOH-2027-03-19,Listings,NOH-2027-03-19-P01,PER-0144,山本則秀,,Named for this piece (role label not printed),大蔵流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85051/,
+NOH-2027-03-19-C03,NOH-2027-03-19,Listings,NOH-2027-03-19-P02,PER-0163,狩野了一,,Named for this piece (role label not printed),喜多流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85051/,
+NOH-2027-03-19-C04,NOH-2027-03-19,Listings,NOH-2027-03-19-P02,PER-0183,大島輝久,,Named for this piece (role label not printed),喜多流,,https://www.ntj.jac.go.jp/schedule/nou/2026/85051/,
 NOH-2027-03-20-C01,NOH-2027-03-20,Listings,,PER-0101,野村裕基,,,和泉流,,https://www.ceruleantower-noh.com/lineup/2026/202608.html,In: 和泉流狂言
 NOH-2027-03-21-C01,NOH-2027-03-21,Listings,,,川口晃平,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-03-21-C02,NOH-2027-03-21,Listings,,PER-0025,梅若紀彰,,,観世流,,Company / artists cell (no role given),
@@ -701,57 +701,57 @@ NOH-2027-03-21-C03,NOH-2027-03-21,Listings,,,津村禮次郎,,,観世流,,Compan
 NOH-2027-03-21-C04,NOH-2027-03-21,Listings,,PER-0134,梅若景英,,,観世流,,Company / artists cell (no role given),
 NOH-2027-03-21-C05,NOH-2027-03-21,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-03-21-C06,NOH-2027-03-21,Listings,,PER-0117,山本泰太郎,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-22-C01,NOH-2027-03-22,Listings,,,寺井千景,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-22-C02,NOH-2027-03-22,Listings,,PER-0033,松木千俊,,,観世流,,Company / artists cell (no role given),
-NOH-2027-03-22-C03,NOH-2027-03-22,Listings,,,田口亮二,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-22-C04,NOH-2027-03-22,Listings,,PER-0001,観世清和,,,観世流,,Company / artists cell (no role given),
+NOH-2027-03-22-C01,NOH-2027-03-22,Listings,NOH-2027-03-22-P01,,寺井千景,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/842/,
+NOH-2027-03-22-C02,NOH-2027-03-22,Listings,NOH-2027-03-22-P03,PER-0033,松木千俊,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/842/,
+NOH-2027-03-22-C03,NOH-2027-03-22,Listings,NOH-2027-03-22-P05,,田口亮二,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/842/,
+NOH-2027-03-22-C04,NOH-2027-03-22,Listings,NOH-2027-03-22-P04,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/842/,
 NOH-2027-03-22-C05,NOH-2027-03-22,Listings,,PER-0107,三宅右近,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-22-C06,NOH-2027-03-22,Listings,,PER-0109,三宅近成,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-03-23-C01,NOH-2027-03-23,Listings,,PER-0161,金子敬一郎,,,,,Company / artists cell (no role given),
-NOH-2027-03-23-C02,NOH-2027-03-23,Listings,,,長島茂,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-24-C01,NOH-2027-03-24,Listings,,,馬野正基,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-25-C01,NOH-2027-03-25,Listings,,PER-0071,本田光洋,,,金春流,,Company / artists cell (no role given),
-NOH-2027-03-25-C02,NOH-2027-03-25,Listings,,PER-0070,本田芳樹,,,金春流,,Company / artists cell (no role given),
-NOH-2027-03-25-C03,NOH-2027-03-25,Listings,,PER-0187,本田布由樹,,,金春流,,Company / artists cell (no role given),
-NOH-2027-03-26-C01,NOH-2027-03-26,Listings,,PER-0004,金剛永謹,,,金剛流,,Company / artists cell (no role given),
-NOH-2027-03-26-C02,NOH-2027-03-26,Listings,,,種田道一,,,金剛流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-03-26-C03,NOH-2027-03-26,Listings,,PER-0124,茂山千五郎,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-26-C04,NOH-2027-03-26,Listings,,PER-0126,茂山茂,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-03-26-C05,NOH-2027-03-26,Listings,,PER-0127,茂山千之丞,,,大蔵流,,Company / artists cell (no role given),
-KYO-2027-04-01-C01,KYO-2027-04-01,Listings,,PER-0099,野村万作,,,,,Company / artists cell (no role given),
-KYO-2027-04-01-C02,KYO-2027-04-01,Listings,,PER-0105,内藤連,,,,,Company / artists cell (no role given),
-KYO-2027-04-01-C03,KYO-2027-04-01,Listings,,,中村修一,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
-KYO-2027-04-01-C04,KYO-2027-04-01,Listings,,PER-0106,飯田豪,,,,,Company / artists cell (no role given),
-KYO-2027-04-01-C05,KYO-2027-04-01,Listings,,PER-0104,高野和憲,,,,,Company / artists cell (no role given),
-NOH-2027-04-01-C01,NOH-2027-04-01,Listings,,PER-0001,観世清和,,,観世流,,Company / artists cell (no role given),
-NOH-2027-04-01-C02,NOH-2027-04-01,Listings,,PER-0006,観世銕之丞,,,観世流,,Company / artists cell (no role given),
-NOH-2027-04-01-C03,NOH-2027-04-01,Listings,,PER-0009,観世三郎太,,,観世流,,Company / artists cell (no role given),
-NOH-2027-04-01-C04,NOH-2027-04-01,Listings,,,片山九郎右衛門,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-01-C05,NOH-2027-04-01,Listings,,PER-0099,野村万作,,,和泉流,,Company / artists cell (no role given),
+NOH-2027-03-22-C06,NOH-2027-03-22,Listings,NOH-2027-03-22-P02,PER-0109,三宅近成,,Named for this piece (role label not printed),和泉流,,https://kanze.net/pages/842/,
+NOH-2027-03-23-C01,NOH-2027-03-23,Listings,NOH-2027-03-23-P01,PER-0161,金子敬一郎,シテ,Shite (lead role),,,https://kita-noh.com/schedule/18757/,
+NOH-2027-03-23-C02,NOH-2027-03-23,Listings,NOH-2027-03-23-P02,,長島茂,シテ,Shite (lead role),,,https://kita-noh.com/schedule/18757/,
+NOH-2027-03-24-C01,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,馬野正基,シテ（花若ノ母・狂女）,Shite (lead role),観世流,,https://www.tessen.org/schedule/aoyama/2027ao03,
+NOH-2027-03-25-C01,NOH-2027-03-25,Listings,NOH-2027-03-25-P01,PER-0071,本田光洋,,Named for this piece (role label not printed),金春流,,https://hondanoh.com/2026/10/13/syuureikai/,
+NOH-2027-03-25-C02,NOH-2027-03-25,Listings,NOH-2027-03-25-P02,PER-0070,本田芳樹,,Named for this piece (role label not printed),金春流,,https://hondanoh.com/2026/10/13/syuureikai/,
+NOH-2027-03-25-C03,NOH-2027-03-25,Listings,NOH-2027-03-25-P02,PER-0187,本田布由樹,,Named for this piece (role label not printed),金春流,,https://hondanoh.com/2026/10/13/syuureikai/,
+NOH-2027-03-26-C01,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,PER-0004,金剛永謹,シテ（里の女／藤の精）,Shite (lead role),金剛流,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C02,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,種田道一,シテ（老人／平忠度）,Shite (lead role),金剛流,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C03,NOH-2027-03-26,Listings,NOH-2027-03-26-P01,PER-0124,茂山千五郎,お奏者,Character or function as printed,大蔵流,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C04,NOH-2027-03-26,Listings,NOH-2027-03-26-P01,PER-0126,茂山茂,佐渡の百姓,Character or function as printed,大蔵流,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C05,NOH-2027-03-26,Listings,NOH-2027-03-26-P01,PER-0127,茂山千之丞,越後の百姓,Character or function as printed,大蔵流,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+KYO-2027-04-01-C01,KYO-2027-04-01,Listings,,PER-0099,野村万作,お話,Speaker (talk),,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+KYO-2027-04-01-C02,KYO-2027-04-01,Listings,KYO-2027-04-01-P01,PER-0105,内藤連,果報者,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+KYO-2027-04-01-C03,KYO-2027-04-01,Listings,KYO-2027-04-01-P01,,中村修一,太郎冠者,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+KYO-2027-04-01-C04,KYO-2027-04-01,Listings,KYO-2027-04-01-P02,PER-0106,飯田豪,博奕打,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+KYO-2027-04-01-C05,KYO-2027-04-01,Listings,KYO-2027-04-01-P02,PER-0104,高野和憲,博奕打,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+NOH-2027-04-01-C01,NOH-2027-04-01,Listings,NOH-2027-04-01-P03,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,4月3日,https://kanze.net/pages/844/,
+NOH-2027-04-01-C02,NOH-2027-04-01,Listings,NOH-2027-04-01-P01,PER-0006,観世銕之丞,,Named for this piece (role label not printed),観世流,4月3日,https://kanze.net/pages/844/,
+NOH-2027-04-01-C03,NOH-2027-04-01,Listings,,PER-0009,観世三郎太,,Named for this piece (role label not printed),観世流,4月3日,https://kanze.net/pages/844/,In: 一調 杜若
+NOH-2027-04-01-C04,NOH-2027-04-01,Listings,,,片山九郎右衛門,,Named for this piece (role label not printed),観世流,4月3日,https://kanze.net/pages/844/,In: 仕舞 求塚
+NOH-2027-04-01-C05,NOH-2027-04-01,Listings,NOH-2027-04-01-P05,PER-0099,野村万作,,Named for this piece (role label not printed),和泉流,4月4日,https://kanze.net/pages/844/,
 NOH-2027-04-01-C06,NOH-2027-04-01,Listings,,PER-0107,三宅右近,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-04-02-C01,NOH-2027-04-02,Listings,,,金春飛翔,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-02-C02,NOH-2027-04-02,Listings,,PER-0076,山井綱雄,,,金春流,,Company / artists cell (no role given),
-NOH-2027-04-02-C03,NOH-2027-04-02,Listings,,PER-0003,金春憲和,,,金春流,,Company / artists cell (no role given),
+NOH-2027-04-02-C01,NOH-2027-04-02,Listings,NOH-2027-04-02-P01,,金春飛翔,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-04-02-C02,NOH-2027-04-02,Listings,NOH-2027-04-02-P02,PER-0076,山井綱雄,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-04-02-C03,NOH-2027-04-02,Listings,NOH-2027-04-02-P03,PER-0003,金春憲和,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-04-03-C01,NOH-2027-04-03,Listings,,PER-0208,田崎隆三,,,宝生流,5日,Company / artists cell (no role given),
 NOH-2027-04-03-C02,NOH-2027-04-03,Listings,,PER-0149,田崎甫,,,宝生流,5日,Company / artists cell (no role given),
 NOH-2027-04-03-C03,NOH-2027-04-03,Listings,,PER-0100,野村萬斎,,,,5日,Company / artists cell (no role given),
 NOH-2027-04-03-C04,NOH-2027-04-03,Listings,,PER-0002,宝生和英,,,宝生流,6日,Company / artists cell (no role given),
 NOH-2027-04-03-C05,NOH-2027-04-03,Listings,,PER-0099,野村万作,,,,6日,Company / artists cell (no role given),
 NOH-2027-04-03-C06,NOH-2027-04-03,Listings,,PER-0100,野村萬斎,,,,6日,Company / artists cell (no role given),
-NOH-2027-04-04-C01,NOH-2027-04-04,Listings,,PER-0156,小早川修,,,観世流,,Company / artists cell (no role given),
-NOH-2027-04-04-C02,NOH-2027-04-04,Listings,,PER-0042,鵜澤光,,,観世流,,Company / artists cell (no role given),
+NOH-2027-04-04-C01,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,PER-0156,小早川修,シテ（平敦盛）,Shite (lead role),観世流,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C02,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,PER-0042,鵜澤光,シテ（里女・楓ノ精）,Shite (lead role),観世流,,https://www.tessen.org/schedule/regular/2027reg04/,
 NOH-2027-04-05-C01,NOH-2027-04-05,Listings,,,武田章志,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-05-C02,NOH-2027-04-05,Listings,,PER-0016,武田宗典,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-05-C03,NOH-2027-04-05,Listings,,PER-0034,松木崇俊,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-05-C04,NOH-2027-04-05,Listings,,PER-0116,山本東次郎,,,大蔵流,,Company / artists cell (no role given),
-NOH-2027-04-06-C01,NOH-2027-04-06,Listings,,,中所宜夫,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-06-C02,NOH-2027-04-06,Listings,,,中森健之介,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
+NOH-2027-04-06-C01,NOH-2027-04-06,Listings,NOH-2027-04-06-P01,,中所宜夫,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13983,
+NOH-2027-04-06-C02,NOH-2027-04-06,Listings,NOH-2027-04-06-P02,,中森健之介,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13983,
 NOH-2027-04-07-C01,NOH-2027-04-07,Listings,,,水上優,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-07-C02,NOH-2027-04-07,Listings,,,武田孝史,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-07-C03,NOH-2027-04-07,Listings,,,金井賢郎,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-08-C01,NOH-2027-04-08,Listings,,,八田達弥,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-08-C02,NOH-2027-04-08,Listings,,PER-0029,梅若志長,,,観世流,,Company / artists cell (no role given),
-NOH-2027-04-08-C03,NOH-2027-04-08,Listings,,,中村裕,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
+NOH-2027-04-08-C01,NOH-2027-04-08,Listings,NOH-2027-04-08-P01,,八田達弥,シテ,Shite (lead role),観世流,,https://www.umewakakennohkai.com/schedule/20270411/,
+NOH-2027-04-08-C02,NOH-2027-04-08,Listings,NOH-2027-04-08-P03,PER-0029,梅若志長,シテ,Shite (lead role),観世流,,https://www.umewakakennohkai.com/schedule/20270411/,
+NOH-2027-04-08-C03,NOH-2027-04-08,Listings,NOH-2027-04-08-P02,,中村裕,,Named for this piece (role label not printed),観世流,,https://www.umewakakennohkai.com/schedule/20270411/,
 NOH-2027-04-09-C01,NOH-2027-04-09,Listings,,PER-0050,坂口貴信,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-09-C02,NOH-2027-04-09,Listings,,PER-0012,関根祥丸,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-09-C03,NOH-2027-04-09,Listings,,PER-0001,観世清和,,,観世流,,Company / artists cell (no role given),
@@ -759,32 +759,32 @@ NOH-2027-04-09-C04,NOH-2027-04-09,Listings,,PER-0100,野村萬斎,,,和泉流,,C
 NOH-2027-04-10-C01,NOH-2027-04-10,Listings,,,関直美,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-10-C02,NOH-2027-04-10,Listings,,,髙橋亘,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-10-C03,NOH-2027-04-10,Listings,,,金森良充,,,宝生流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-11-C01,NOH-2027-04-11,Listings,,,柏崎真由子,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-11-C02,NOH-2027-04-11,Listings,,,岩間啓一郎,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-12-C01,NOH-2027-04-12,Listings,,,山中一馬,,,金春流,,Company / artists cell (no role given),No row in the Performers tabs yet
-NOH-2027-04-12-C02,NOH-2027-04-12,Listings,,PER-0100,野村萬斎,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-04-13-C01,NOH-2027-04-13,Listings,,PER-0160,友枝雄人,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-04-14-C01,NOH-2027-04-14,Listings,,,観世淳夫,,,観世流,,Company / artists cell (no role given),No row in the Performers tabs yet
+NOH-2027-04-11-C01,NOH-2027-04-11,Listings,NOH-2027-04-11-P01,,柏崎真由子,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-04-11-C02,NOH-2027-04-11,Listings,NOH-2027-04-11-P02,,岩間啓一郎,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-04-12-C01,NOH-2027-04-12,Listings,NOH-2027-04-12-P02,,山中一馬,,Named for this piece (role label not printed),金春流,,https://clea-konosu.com/event/event-20270418/,
+NOH-2027-04-12-C02,NOH-2027-04-12,Listings,NOH-2027-04-12-P01,PER-0100,野村萬斎,,Named for this piece (role label not printed),和泉流,,https://clea-konosu.com/event/event-20270418/,
+NOH-2027-04-13-C01,NOH-2027-04-13,Listings,NOH-2027-04-13-P01,PER-0160,友枝雄人,シテ,Shite (lead role),喜多流,,https://tomoeda-kai.com/schedule-noh/7166/,
+NOH-2027-04-14-C01,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,観世淳夫,シテ（渡会何某）,Shite (lead role),観世流,,https://www.tessen.org/schedule/aoyama/2027ao04,
 NOH-2027-04-15-C01,NOH-2027-04-15,Listings,,PER-0007,観世喜正,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-15-C02,NOH-2027-04-15,Listings,,PER-0052,坂真太郎,,,観世流,,Company / artists cell (no role given),
 NOH-2027-04-16-C01,NOH-2027-04-16,Listings,,PER-0081,塩津哲生,,,,,Company / artists cell (no role given),
 NOH-2027-04-16-C02,NOH-2027-04-16,Listings,,,内田成信,,,,,Company / artists cell (no role given),No row in the Performers tabs yet
 NOH-2027-04-17-C01,NOH-2027-04-17,Listings,NOH-2027-04-17-P01,PER-0001,観世清和,シテ,Shite (lead role),観世流,,https://www.moaart.or.jp/event/2027nouharu/,
 NOH-2027-04-17-C02,NOH-2027-04-17,Listings,NOH-2027-04-17-P02,PER-0117,山本泰太郎,シテ,Shite (lead role),大蔵流,,https://www.moaart.or.jp/event/2027nouharu/,
-NOH-2027-05-01-C01,NOH-2027-05-01,Listings,,PER-0141,武田尚浩,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-01-C02,NOH-2027-05-01,Listings,,PER-0142,山階彌右衛門,,,観世流,,Company / artists cell (no role given),
+NOH-2027-05-01-C01,NOH-2027-05-01,Listings,NOH-2027-05-01-P01,PER-0141,武田尚浩,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-05-01-C02,NOH-2027-05-01,Listings,NOH-2027-05-01-P02,PER-0142,山階彌右衛門,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
 NOH-2027-05-02-C01,NOH-2027-05-02,Listings,NOH-2027-05-02-P02,PER-0073,櫻間右陣,,Named for this piece (role label not printed),金春流,,https://www.sakurama.com/shomyoji-takigi-noh,
 NOH-2027-05-02-C02,NOH-2027-05-02,Listings,NOH-2027-05-02-P01,PER-0100,野村萬斎,,Named for this piece (role label not printed),和泉流,,https://www.sakurama.com/shomyoji-takigi-noh,
-NOH-2027-05-03-C01,NOH-2027-05-03,Listings,,PER-0143,友枝昭世,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-03-C02,NOH-2027-05-03,Listings,,PER-0116,山本東次郎,,,大蔵流,,Company / artists cell (no role given),
+NOH-2027-05-03-C01,NOH-2027-05-03,Listings,NOH-2027-05-03-P02,PER-0143,友枝昭世,,Named for this piece (role label not printed),喜多流,,https://tomoeda-kai.com/schedule-noh/7255/,
+NOH-2027-05-03-C02,NOH-2027-05-03,Listings,NOH-2027-05-03-P01,PER-0116,山本東次郎,,Named for this piece (role label not printed),大蔵流,,https://tomoeda-kai.com/schedule-noh/7255/,
 NOH-2027-05-03-C03,NOH-2027-05-03,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-05-03-C04,NOH-2027-05-03,Listings,,PER-0144,山本則秀,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-05-03-C05,NOH-2027-05-03,Listings,,PER-0119,山本凜太郎,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-05-03-C06,NOH-2027-05-03,Listings,,PER-0145,宝生欣哉,,,,,Company / artists cell (no role given),
-NOH-2027-05-04-C01,NOH-2027-05-04,Listings,,PER-0036,鈴木啓吾,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-04-C02,NOH-2027-05-04,Listings,,PER-0146,遠藤和久,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-05-C01,NOH-2027-05-05,Listings,,PER-0147,大槻文蔵,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-05-C02,NOH-2027-05-05,Listings,,PER-0148,安藤貴康,,,観世流,,Company / artists cell (no role given),
+NOH-2027-05-04-C01,NOH-2027-05-04,Listings,NOH-2027-05-04-P01,PER-0036,鈴木啓吾,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13985,
+NOH-2027-05-04-C02,NOH-2027-05-04,Listings,NOH-2027-05-04-P02,PER-0146,遠藤和久,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13985,
+NOH-2027-05-05-C01,NOH-2027-05-05,Listings,NOH-2027-05-05-P01,PER-0147,大槻文蔵,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
+NOH-2027-05-05-C02,NOH-2027-05-05,Listings,NOH-2027-05-05-P02,PER-0148,安藤貴康,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
 NOH-2027-05-06-C01,NOH-2027-05-06,Listings,,PER-0149,田崎甫,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-05-06-C02,NOH-2027-05-06,Listings,,PER-0053,佐野登,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-05-06-C03,NOH-2027-05-06,Listings,,PER-0150,藤井秋雅,,,宝生流,,Company / artists cell (no role given),
@@ -794,61 +794,61 @@ NOH-2027-05-08-C01,NOH-2027-05-08,Listings,,PER-0153,谷友矩,,,,,Company / art
 NOH-2027-05-08-C02,NOH-2027-05-08,Listings,,PER-0154,金子龍晟,,,,,Company / artists cell (no role given),
 NOH-2027-05-09-C01,NOH-2027-05-09,Listings,,PER-0082,佐藤陽,,,,,Company / artists cell (no role given),
 NOH-2027-05-09-C02,NOH-2027-05-09,Listings,,PER-0155,友枝真也,,,,,Company / artists cell (no role given),
-NOH-2027-05-10-C01,NOH-2027-05-10,Listings,,PER-0156,小早川修,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-10-C02,NOH-2027-05-10,Listings,,PER-0118,山本則重,,,大蔵流,,Company / artists cell (no role given),
+NOH-2027-05-10-C01,NOH-2027-05-10,Listings,NOH-2027-05-10-P02,PER-0156,小早川修,,Named for this piece (role label not printed),観世流,,https://www.yoyoginoubutai.com/blog/stage.html,
+NOH-2027-05-10-C02,NOH-2027-05-10,Listings,NOH-2027-05-10-P01,PER-0118,山本則重,,Named for this piece (role label not printed),大蔵流,,https://www.yoyoginoubutai.com/blog/stage.html,
 NOH-2027-05-11-C01,NOH-2027-05-11,Listings,,PER-0012,関根祥丸,,,観世流,,Company / artists cell (no role given),
 NOH-2027-05-11-C02,NOH-2027-05-11,Listings,,PER-0001,観世清和,,,観世流,,Company / artists cell (no role given),
 NOH-2027-05-11-C03,NOH-2027-05-11,Listings,,PER-0009,観世三郎太,,,観世流,,Company / artists cell (no role given),
 NOH-2027-05-11-C04,NOH-2027-05-11,Listings,,PER-0205,福王和幸,,,,,Company / artists cell (no role given),
 NOH-2027-05-11-C05,NOH-2027-05-11,Listings,,PER-0118,山本則重,,,,,Company / artists cell (no role given),
-NOH-2027-05-13-C01,NOH-2027-05-13,Listings,,PER-0157,長山桂三,,,観世流,,Company / artists cell (no role given),
-NOH-2027-05-14-C01,NOH-2027-05-14,Listings,,PER-0158,大村定,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C02,NOH-2027-05-14,Listings,,PER-0159,大島衣恵,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C03,NOH-2027-05-14,Listings,,PER-0160,友枝雄人,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C04,NOH-2027-05-14,Listings,,PER-0155,友枝真也,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C05,NOH-2027-05-14,Listings,,PER-0161,金子敬一郎,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C06,NOH-2027-05-14,Listings,,PER-0163,狩野了一,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C07,NOH-2027-05-14,Listings,,PER-0162,狩野祐一,,,喜多流,,Company / artists cell (no role given),
-NOH-2027-05-14-C08,NOH-2027-05-14,Listings,,PER-0116,山本東次郎,,,大蔵流,,Company / artists cell (no role given),
+NOH-2027-05-13-C01,NOH-2027-05-13,Listings,NOH-2027-05-13-P01,PER-0157,長山桂三,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
+NOH-2027-05-14-C01,NOH-2027-05-14,Listings,NOH-2027-05-14-P01,PER-0158,大村定,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,
+NOH-2027-05-14-C02,NOH-2027-05-14,Listings,NOH-2027-05-14-P03,PER-0159,大島衣恵,シテ,Shite (lead role),喜多流,,https://kita-noh.com/schedule/19989/,
+NOH-2027-05-14-C03,NOH-2027-05-14,Listings,,PER-0160,友枝雄人,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,In: 独調 雲林院
+NOH-2027-05-14-C04,NOH-2027-05-14,Listings,,PER-0155,友枝真也,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,In: 独調 白楽天
+NOH-2027-05-14-C05,NOH-2027-05-14,Listings,,PER-0161,金子敬一郎,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,In: 一調 網ノ段
+NOH-2027-05-14-C06,NOH-2027-05-14,Listings,,PER-0163,狩野了一,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,In: 別習一調 勧進帳
+NOH-2027-05-14-C07,NOH-2027-05-14,Listings,,PER-0162,狩野祐一,,Named for this piece (role label not printed),喜多流,,https://kita-noh.com/schedule/19989/,In: 一調 八島
+NOH-2027-05-14-C08,NOH-2027-05-14,Listings,NOH-2027-05-14-P02,PER-0116,山本東次郎,,Named for this piece (role label not printed),大蔵流,,https://kita-noh.com/schedule/19989/,
 NOH-2027-05-14-C09,NOH-2027-05-14,Listings,,PER-0117,山本泰太郎,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-05-14-C10,NOH-2027-05-14,Listings,,PER-0119,山本凜太郎,,,大蔵流,,Company / artists cell (no role given),
 NOH-2027-05-14-C11,NOH-2027-05-14,Listings,,PER-0084,宝生常三,,,,,Company / artists cell (no role given),
 NOH-2027-05-14-C12,NOH-2027-05-14,Listings,,PER-0145,宝生欣哉,,,,,Company / artists cell (no role given),
-NOH-2027-06-01-C01,NOH-2027-06-01,Listings,,PER-0048,藤波重彦,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-01-C02,NOH-2027-06-01,Listings,,PER-0001,観世清和,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-02-C01,NOH-2027-06-02,Listings,,PER-0186,岩松由実,,,金春流,,Company / artists cell (no role given),
-NOH-2027-06-02-C02,NOH-2027-06-02,Listings,,PER-0185,櫻間金記,,,金春流,,Company / artists cell (no role given),
-NOH-2027-06-02-C03,NOH-2027-06-02,Listings,,PER-0187,本田布由樹,,,金春流,,Company / artists cell (no role given),
-NOH-2027-06-03-C01,NOH-2027-06-03,Listings,,PER-0164,清水寛二,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-03-C02,NOH-2027-06-03,Listings,,PER-0011,浅見慈一,,,観世流,,Company / artists cell (no role given),
+NOH-2027-06-01-C01,NOH-2027-06-01,Listings,NOH-2027-06-01-P01,PER-0048,藤波重彦,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-06-01-C02,NOH-2027-06-01,Listings,NOH-2027-06-01-P02,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-06-02-C01,NOH-2027-06-02,Listings,NOH-2027-06-02-P01,PER-0186,岩松由実,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-06-02-C02,NOH-2027-06-02,Listings,NOH-2027-06-02-P02,PER-0185,櫻間金記,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-06-02-C03,NOH-2027-06-02,Listings,NOH-2027-06-02-P03,PER-0187,本田布由樹,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-06-03-C01,NOH-2027-06-03,Listings,NOH-2027-06-03-P01,PER-0164,清水寛二,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
+NOH-2027-06-03-C02,NOH-2027-06-03,Listings,NOH-2027-06-03-P02,PER-0011,浅見慈一,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
 NOH-2027-06-04-C01,NOH-2027-06-04,Listings,,PER-0141,武田尚浩,,,観世流,,Company / artists cell (no role given),
 NOH-2027-06-04-C02,NOH-2027-06-04,Listings,,PER-0166,武田宗和,,,観世流,,Company / artists cell (no role given),
 NOH-2027-06-04-C03,NOH-2027-06-04,Listings,,PER-0165,郷三枝子,,,観世流,,Company / artists cell (no role given),
 NOH-2027-06-04-C04,NOH-2027-06-04,Listings,,PER-0089,野村万蔵,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-06-05-C01,NOH-2027-06-05,Listings,,PER-0037,佐久間二郎,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-05-C02,NOH-2027-06-05,Listings,,PER-0167,長山耕三,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-06-C01,NOH-2027-06-06,Listings,,PER-0168,古室知也,,,観世流,,Company / artists cell (no role given),
+NOH-2027-06-05-C01,NOH-2027-06-05,Listings,NOH-2027-06-05-P01,PER-0037,佐久間二郎,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13987,
+NOH-2027-06-05-C02,NOH-2027-06-05,Listings,NOH-2027-06-05-P02,PER-0167,長山耕三,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13987,
+NOH-2027-06-06-C01,NOH-2027-06-06,Listings,NOH-2027-06-06-P01,PER-0168,古室知也,シテ,Shite (lead role),観世流,,https://www.umewakakennohkai.com/schedule/20270613/,
 NOH-2027-06-06-C02,NOH-2027-06-06,Listings,,PER-0169,青木健一,,,観世流,,Company / artists cell (no role given),
 NOH-2027-06-06-C03,NOH-2027-06-06,Listings,,PER-0209,梅若万佐志,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-06-C04,NOH-2027-06-06,Listings,,PER-0170,遠田修,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-06-C05,NOH-2027-06-06,Listings,,PER-0171,青木一郎,,,観世流,,Company / artists cell (no role given),
+NOH-2027-06-06-C04,NOH-2027-06-06,Listings,NOH-2027-06-06-P02,PER-0170,遠田修,,Named for this piece (role label not printed),観世流,,https://www.umewakakennohkai.com/schedule/20270613/,
+NOH-2027-06-06-C05,NOH-2027-06-06,Listings,NOH-2027-06-06-P03,PER-0171,青木一郎,シテ,Shite (lead role),観世流,,https://www.umewakakennohkai.com/schedule/20270613/,
 NOH-2027-06-07-C01,NOH-2027-06-07,Listings,,PER-0172,佐野弘宜,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-06-07-C02,NOH-2027-06-07,Listings,,PER-0056,東川尚史,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-06-07-C03,NOH-2027-06-07,Listings,,PER-0173,大友順,,,宝生流,,Company / artists cell (no role given),
-NOH-2027-06-08-C01,NOH-2027-06-08,Listings,,PER-0174,大松洋一,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-08-C02,NOH-2027-06-08,Listings,,PER-0017,武田友志,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-08-C03,NOH-2027-06-08,Listings,,PER-0175,坂井音晴,,,観世流,,Company / artists cell (no role given),
-NOH-2027-06-09-C01,NOH-2027-06-09,Listings,,PER-0070,本田芳樹,,,金春流,,Company / artists cell (no role given),
-NOH-2027-06-09-C02,NOH-2027-06-09,Listings,,PER-0176,林美佐,,,金春流,,Company / artists cell (no role given),
-NOH-2027-06-10-C01,NOH-2027-06-10,Listings,,PER-0024,西村高夫,,,観世流,,Company / artists cell (no role given),
+NOH-2027-06-08-C01,NOH-2027-06-08,Listings,NOH-2027-06-08-P01,PER-0174,大松洋一,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
+NOH-2027-06-08-C02,NOH-2027-06-08,Listings,NOH-2027-06-08-P02,PER-0017,武田友志,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
+NOH-2027-06-08-C03,NOH-2027-06-08,Listings,NOH-2027-06-08-P03,PER-0175,坂井音晴,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
+NOH-2027-06-09-C01,NOH-2027-06-09,Listings,NOH-2027-06-09-P01,PER-0070,本田芳樹,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-06-09-C02,NOH-2027-06-09,Listings,NOH-2027-06-09-P02,PER-0176,林美佐,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-06-10-C01,NOH-2027-06-10,Listings,NOH-2027-06-10-P01,PER-0024,西村高夫,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
 NOH-2027-06-11-C01,NOH-2027-06-11,Listings,,PER-0177,佐藤寛泰,,,,,Company / artists cell (no role given),
 NOH-2027-06-11-C02,NOH-2027-06-11,Listings,,PER-0178,粟谷明生,,,,,Company / artists cell (no role given),
-NOH-2027-07-01-C01,NOH-2027-07-01,Listings,,PER-0052,坂真太郎,,,観世流,,Company / artists cell (no role given),
-NOH-2027-07-01-C02,NOH-2027-07-01,Listings,,PER-0179,新井麻衣子,,,観世流,,Company / artists cell (no role given),
+NOH-2027-07-01-C01,NOH-2027-07-01,Listings,NOH-2027-07-01-P01,PER-0052,坂真太郎,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13756,
+NOH-2027-07-01-C02,NOH-2027-07-01,Listings,NOH-2027-07-01-P02,PER-0179,新井麻衣子,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13756,
 NOH-2027-07-02-C01,NOH-2027-07-02,Listings,,PER-0078,金剛龍謹,,,金剛流,,Company / artists cell (no role given),
 NOH-2027-07-02-C02,NOH-2027-07-02,Listings,,PER-0002,宝生和英,,,宝生流,,Company / artists cell (no role given),
-NOH-2027-07-03-C01,NOH-2027-07-03,Listings,,PER-0076,山井綱雄,,,金春流,,Company / artists cell (no role given),
-NOH-2027-07-03-C02,NOH-2027-07-03,Listings,,PER-0077,髙橋忍,,,金春流,,Company / artists cell (no role given),
+NOH-2027-07-03-C01,NOH-2027-07-03,Listings,NOH-2027-07-03-P01,PER-0076,山井綱雄,,Named for this piece (role label not printed),金春流,,https://zasquare.wixsite.com/my-site-1,
+NOH-2027-07-03-C02,NOH-2027-07-03,Listings,NOH-2027-07-03-P02,PER-0077,髙橋忍,,Named for this piece (role label not printed),金春流,,https://zasquare.wixsite.com/my-site-1,
 NOH-2027-07-04-C01,NOH-2027-07-04,Listings,,PER-0180,金森秀祥,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-07-04-C02,NOH-2027-07-04,Listings,,PER-0181,野月聡,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-07-04-C03,NOH-2027-07-04,Listings,,PER-0182,前田尚廣,,,宝生流,,Company / artists cell (no role given),
@@ -871,7 +871,7 @@ NOH-2027-08-04-C03,NOH-2027-08-04,Listings,,PER-0099,野村万作,,,和泉流,,C
 NOH-2027-08-04-C04,NOH-2027-08-04,Listings,,PER-0207,深田博治,,,和泉流,,Company / artists cell (no role given),
 NOH-2027-08-04-C05,NOH-2027-08-04,Listings,,PER-0205,福王和幸,,,,,Company / artists cell (no role given),
 NOH-2027-08-05-C01,NOH-2027-08-05,Listings,,PER-0191,辰巳大二郎,,,宝生流,,Company / artists cell (no role given),
-NOH-2027-08-06-C01,NOH-2027-08-06,Listings,,PER-0211,谷本悠太朗,,,観世流,,Company / artists cell (no role given),
+NOH-2027-08-06-C01,NOH-2027-08-06,Listings,NOH-2027-08-06-P01,PER-0211,谷本悠太朗,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
 NOH-2027-08-07-C01,NOH-2027-08-07,Listings,,PER-0073,櫻間右陣,,,金春流,,Company / artists cell (no role given),
 NOH-2027-08-07-C02,NOH-2027-08-07,Listings,,PER-0100,野村萬斎,,,和泉流,,Company / artists cell (no role given),
 NOH-2027-08-07-C03,NOH-2027-08-07,Listings,,,須田誠舟,,,平曲,,Company / artists cell (no role given),No row in the Performers tabs yet
@@ -879,24 +879,24 @@ NOH-2027-08-08-C01,NOH-2027-08-08,Listings,,PER-0033,松木千俊,,,観世流,,C
 NOH-2027-08-08-C02,NOH-2027-08-08,Listings,,PER-0192,武田志房,,,観世流,,Company / artists cell (no role given),
 NOH-2027-08-08-C03,NOH-2027-08-08,Listings,,PER-0193,武田文志,,,観世流,,Company / artists cell (no role given),
 NOH-2027-08-08-C04,NOH-2027-08-08,Listings,,PER-0108,三宅右矩,,,和泉流,,Company / artists cell (no role given),
-NOH-2027-09-01-C01,NOH-2027-09-01,Listings,,PER-0007,観世喜正,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-01-C02,NOH-2027-09-01,Listings,,PER-0010,浅見重好,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-02-C01,NOH-2027-09-02,Listings,,PER-0194,浅井文義,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-02-C02,NOH-2027-09-02,Listings,,PER-0157,長山桂三,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-03-C01,NOH-2027-09-03,Listings,,PER-0146,遠藤和久,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-03-C02,NOH-2027-09-03,Listings,,PER-0195,桑田貴志,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-04-C01,NOH-2027-09-04,Listings,,PER-0196,金春穂高,,,金春流,,Company / artists cell (no role given),
-NOH-2027-09-04-C02,NOH-2027-09-04,Listings,,PER-0197,梅井みつ子,,,金春流,,Company / artists cell (no role given),
-NOH-2027-09-04-C03,NOH-2027-09-04,Listings,,PER-0198,辻井八郎,,,金春流,,Company / artists cell (no role given),
+NOH-2027-09-01-C01,NOH-2027-09-01,Listings,NOH-2027-09-01-P01,PER-0007,観世喜正,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-09-01-C02,NOH-2027-09-01,Listings,NOH-2027-09-01-P02,PER-0010,浅見重好,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/725/,
+NOH-2027-09-02-C01,NOH-2027-09-02,Listings,NOH-2027-09-02-P01,PER-0194,浅井文義,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
+NOH-2027-09-02-C02,NOH-2027-09-02,Listings,NOH-2027-09-02-P02,PER-0157,長山桂三,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
+NOH-2027-09-03-C01,NOH-2027-09-03,Listings,NOH-2027-09-03-P01,PER-0146,遠藤和久,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13756,
+NOH-2027-09-03-C02,NOH-2027-09-03,Listings,NOH-2027-09-03-P02,PER-0195,桑田貴志,,Named for this piece (role label not printed),観世流,,https://yarai-nohgakudo.com/archives/13756,
+NOH-2027-09-04-C01,NOH-2027-09-04,Listings,NOH-2027-09-04-P01,PER-0196,金春穂高,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-09-04-C02,NOH-2027-09-04,Listings,NOH-2027-09-04-P02,PER-0197,梅井みつ子,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
+NOH-2027-09-04-C03,NOH-2027-09-04,Listings,NOH-2027-09-04-P03,PER-0198,辻井八郎,シテ,Shite (lead role),金春流,,https://www.komparu-enmaikai.com/演能案内/,
 NOH-2027-09-05-C01,NOH-2027-09-05,Listings,,PER-0199,髙橋憲正,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-09-05-C02,NOH-2027-09-05,Listings,,PER-0200,亀井雄二,,,宝生流,,Company / artists cell (no role given),
 NOH-2027-09-05-C03,NOH-2027-09-05,Listings,,PER-0201,内田朝陽,,,宝生流,,Company / artists cell (no role given),
-NOH-2027-09-06-C01,NOH-2027-09-06,Listings,,PER-0014,下平克宏,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-06-C02,NOH-2027-09-06,Listings,,PER-0202,坂井音雅,,,観世流,,Company / artists cell (no role given),
-NOH-2027-09-06-C03,NOH-2027-09-06,Listings,,PER-0133,武田祥照,,,観世流,,Company / artists cell (no role given),
+NOH-2027-09-06-C01,NOH-2027-09-06,Listings,NOH-2027-09-06-P01,PER-0014,下平克宏,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
+NOH-2027-09-06-C02,NOH-2027-09-06,Listings,NOH-2027-09-06-P02,PER-0202,坂井音雅,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
+NOH-2027-09-06-C03,NOH-2027-09-06,Listings,NOH-2027-09-06-P03,PER-0133,武田祥照,,Named for this piece (role label not printed),観世流,,https://kanze.net/pages/836/,
 NOH-2027-09-07-C01,NOH-2027-09-07,Listings,,PER-0212,喜多祐能,,,,,Company / artists cell (no role given),
 NOH-2027-09-07-C02,NOH-2027-09-07,Listings,,PER-0203,高林昌司,,,,,Company / artists cell (no role given),
-NOH-2027-09-08-C01,NOH-2027-09-08,Listings,,PER-0041,鵜澤久,,,観世流,,Company / artists cell (no role given),
+NOH-2027-09-08-C01,NOH-2027-09-08,Listings,NOH-2027-09-08-P01,PER-0041,鵜澤久,,Named for this piece (role label not printed),観世流,,https://www.tessen.org/events2027,
 NOH-2027-09-09-C01,NOH-2027-09-09,Listings,,PER-0204,香川靖嗣,,,,,Company / artists cell (no role given),
 NOH-2027-09-09-C02,NOH-2027-09-09,Listings,,PER-0163,狩野了一,,,,,Company / artists cell (no role given),
 KAB-2026-12-01-C01,KAB-2026-12-01,Kabuki Listings,KAB-2026-12-01-P01,PER-KAB-0038,中村時蔵,出雲阿国,,,,Programme cell (roles published by the organiser),
@@ -1348,3 +1348,432 @@ NOH-2027-05-15-C03,NOH-2027-05-15,Listings,,,河村凜太郎,講師（大鼓方�
 NOH-2027-06-12-C01,NOH-2027-06-12,Listings,,,大槻裕一,講師（シテ方）,Speaker (shite actor),観世流,,Accounts tagged in the organiser's Instagram post https://www.instagram.com/p/Dgn3SQhox_P/,No row in the Performers tabs yet. Who appears on a given night is not stated.
 NOH-2027-06-12-C02,NOH-2027-06-12,Listings,,,成田奏,講師（小鼓方）,Speaker (kotsuzumi drummer),幸流,,Accounts tagged in the organiser's Instagram post https://www.instagram.com/p/Dgn3SQhox_P/,No row in the Performers tabs yet. Who appears on a given night is not stated.
 NOH-2027-06-12-C03,NOH-2027-06-12,Listings,,,河村凜太郎,講師（大鼓方）,Speaker (otsuzumi drummer),石井流,,Accounts tagged in the organiser's Instagram post https://www.instagram.com/p/Dgn3SQhox_P/,No row in the Performers tabs yet. Who appears on a given night is not stated.
+KAG-2027-01-02-C01,KAG-2027-01-02,Other Forms Listings,,,秋元神楽保存会,,Performing group,,,Organiser page (the listing's Source link),"Group, not an individual; no Performers tab for kagura"
+BUY-2027-03-02-C01,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P01,,花ノ本寿,名古屋山三,Dancer (named role),,,Organiser page (the listing's Source link),No Performers tab for nihon buyo yet
+BUY-2027-03-02-C02,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P01,,藤蔭静寿,出雲阿国,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C03,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P02,,藤間仁凰,,Dancer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C04,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P03,,若柳吉優,作・振付,Writer and choreographer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C05,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P03,,泉秀彩霞,,Dancer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C06,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P03,,坂東はつ花,,Dancer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C07,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P03,,藤間翔央,,Dancer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C08,BUY-2027-03-02,Other Forms Listings,BUY-2027-03-02-P03,,若柳薫子,,Dancer,,,Organiser page (the listing's Source link),
+BUY-2027-03-02-C09,BUY-2027-03-02,Other Forms Listings,,,若柳絵莉香,司会,Host,,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C01,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P01,,藤間直三,奴,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C02,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P02,,花柳昌太朗,白拍子花子,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C03,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P02,,花柳貴代人,白拍子桜子,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C04,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P03,,尾上紫,狂女,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C05,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P03,,若柳里次朗,舟長,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C06,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P04,,花柳基,喜撰法師,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C07,BUY-2027-03-03,Other Forms Listings,BUY-2027-03-03-P04,,中村梅,お梶,Dancer (named role),,,Organiser page (the listing's Source link),
+BUY-2027-03-03-C08,BUY-2027-03-03,Other Forms Listings,,,花柳まり草,ナビゲーター,Navigator (host),,,Organiser page (the listing's Source link),
+WRK-2026-11-01-C01,WRK-2026-11-01,Other Forms Listings,,,美緒野会,,Organiser and teaching group,生田流,,Source page,
+WRK-2026-12-01-C01,WRK-2026-12-01,Other Forms Listings,,,石倉光山,尺八,"Shakuhachi, instructor",都山流,,Organiser's instructors page,
+WRK-2026-12-01-C02,WRK-2026-12-01,Other Forms Listings,,,Kaori Ishimoto,箏,"Koto, instructor",,,Organiser's instructors page,Name given in romanised form only
+WRK-2026-12-02-C01,WRK-2026-12-02,Other Forms Listings,,,小山貢山,津軽三味線,"Tsugaru shamisen, instructor",小山流,,Source page,
+WRK-2027-01-01-C01,WRK-2027-01-01,Other Forms Listings,WRK-2027-01-01-P02,,田野村聡,作曲,Composer,,,JSPN lobby event page,Concert performers not announced
+WRK-2027-01-02-C01,WRK-2027-01-02,Other Forms Listings,,,高市雅風,講師,Instructor,,,Suginami City event page,Reading not confirmed
+WRK-2027-03-01-C01,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P02,,きょうこ,和妻,Wazuma performer and workshop instructor,,,Festival programme page,
+WRK-2027-03-01-C02,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P03,,清元協会,清元,Kiyomoto performers and shamisen workshop instructors,,,Festival programme page,"Association named, not individuals"
+WRK-2027-03-01-C03,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P04,,日本舞踊協会,日本舞踊,Dancers and workshop instructors,,,Festival programme page,"Association named, not individuals"
+WRK-2027-03-01-C04,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P05,,大藏彌太郎,狂言,Kyogen performer and workshop instructor,大蔵流,,Festival programme page,Not checked against the Performers tab
+WRK-2027-03-01-C05,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P06,,桂小文治,落語,Rakugo performer,,,Festival programme page,
+WRK-2027-03-01-C06,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P01,,雷門小助六,落語,Workshop instructor,,,Festival programme page,
+WRK-2027-03-01-C07,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P01,,三遊亭遊子,落語,Workshop instructor,,,Festival programme page,
+WRK-2027-03-01-C08,WRK-2027-03-01,Other Forms Listings,WRK-2027-03-01-P01,,髙木謙成,狂言,Workshop instructor,,,Festival programme page,
+NOH-2027-03-10-C04,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,PER-0148,安藤貴康,ツレ（平判官入道康頼）,Tsure (companion),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C05,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,,小早川泰輝,ツレ（丹波少将成経）,Tsure (companion),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C06,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,PER-0084,宝生常三,ワキ（赦免使）,Waki (secondary role),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C07,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,PER-0144,山本則秀,アイ（船頭）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C08,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,,一噌隆之,笛,Flute (fue),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C09,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,,大倉源次郎,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C10,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,,安福光雄,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C11,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,PER-0011,浅見慈一,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C12,NOH-2027-03-10,Listings,NOH-2027-03-10-P01,,観世淳夫,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C13,NOH-2027-03-10,Listings,NOH-2027-03-10-P02,PER-0119,山本凜太郎,アド（妻）,Ado (Kyogen second role),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C14,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0157,長山桂三,ツレ（蜑女・龍神）,Tsure (companion),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C15,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0085,舘田善博,ワキ（臣下）,Waki (secondary role),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C16,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0117,山本泰太郎,アイ（道者）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C17,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,寺本雅一,アイ（道者）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C18,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,加藤元,アイ（道者）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C19,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,若松隆,アイ（道者）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C20,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0119,山本凜太郎,アイ（鮒ノ精）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C21,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,栗林祐輔,笛,Flute (fue),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C22,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,鵜澤洋太郎,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C23,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,亀井広忠,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C24,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,,小寺眞佐人,太鼓,Stick drum (taiko),,,https://www.tessen.org/schedule/regular/2027reg03/,No row in the Performers tabs yet
+NOH-2027-03-10-C25,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0164,清水寛二,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-03-10-C26,NOH-2027-03-10,Listings,NOH-2027-03-10-P03,PER-0042,鵜澤光,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg03/,
+NOH-2027-04-04-C03,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,,安藤継之助,子方（敦盛ノ遺児）,Kokata (child role),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C04,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,,村瀬提,ワキ（男）,Waki (secondary role),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C05,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,,杉信太朗,笛,Flute (fue),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C06,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,,飯冨孔明,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C07,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,,柿原弘和,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C08,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,PER-0164,清水寛二,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C09,NOH-2027-04-04,Listings,NOH-2027-04-04-P01,PER-0148,安藤貴康,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C10,NOH-2027-04-04,Listings,NOH-2027-04-04-P03,PER-0108,三宅右矩,シテ（山伏）,Shite (lead role),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C11,NOH-2027-04-04,Listings,NOH-2027-04-04-P03,PER-0110,高澤祐介,アド（僧）,Ado (Kyogen second role),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C12,NOH-2027-04-04,Listings,NOH-2027-04-04-P03,,金田弘明,小アド（茶屋）,Ko-ado (Kyogen third role),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C13,NOH-2027-04-04,Listings,NOH-2027-04-04-P03,,土屋光生,小アド（犬）,Ko-ado (Kyogen third role),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C14,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,野口能弘,ワキ（旅僧）,Waki (secondary role),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C15,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,則久英志,ワキツレ（従僧）,Waki-tsure,,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C16,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,PER-0085,舘田善博,ワキツレ（従僧）,Waki-tsure,,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C17,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,金田弘明,アイ（里人）,Ai-kyogen (interlude),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C18,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,松田弘之,笛,Flute (fue),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C19,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,飯田清一,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C20,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,柿原孝則,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C21,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,,澤田晃良,太鼓,Stick drum (taiko),,,https://www.tessen.org/schedule/regular/2027reg04/,No row in the Performers tabs yet
+NOH-2027-04-04-C22,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,PER-0006,観世銕之丞,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-04-04-C23,NOH-2027-04-04,Listings,NOH-2027-04-04-P02,PER-0041,鵜澤久,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/regular/2027reg04/,
+NOH-2027-03-24-C02,NOH-2027-03-24,Listings,NOH-2027-03-24-P02,PER-0006,観世銕之丞,,Named for this piece (role label not printed),,,https://www.tessen.org/schedule/aoyama/2027ao03,
+NOH-2027-03-24-C03,NOH-2027-03-24,Listings,NOH-2027-03-24-P03,,観世淳夫,,Named for this piece (role label not printed),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C04,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,青木響平,子方（花若）,Kokata (child role),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C05,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,野口能弘,ワキ（小太郎）,Waki (secondary role),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C06,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,野口琢弘,ワキツレ（善光寺住僧）,Waki-tsure,,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C07,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,杉信太朗,笛,Flute (fue),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C08,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,飯田清一,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C09,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,,柿原光博,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/aoyama/2027ao03,No row in the Performers tabs yet
+NOH-2027-03-24-C10,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,PER-0164,清水寛二,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/aoyama/2027ao03,
+NOH-2027-03-24-C11,NOH-2027-03-24,Listings,NOH-2027-03-24-P01,PER-0169,青木健一,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/aoyama/2027ao03,
+NOH-2027-03-24-C12,NOH-2027-03-24,Listings,,PER-0041,鵜澤久,能楽小講座,Speaker (short talk),,,https://www.tessen.org/schedule/aoyama/2027ao03,
+NOH-2027-04-14-C02,NOH-2027-04-14,Listings,NOH-2027-04-14-P02,PER-0091,野村拳之介,シテ（使いの者）,Shite (lead role),,,https://www.tessen.org/schedule/aoyama/2027ao04,
+NOH-2027-04-14-C03,NOH-2027-04-14,Listings,NOH-2027-04-14-P02,PER-0097,河野佑紀,アド（山人）,Ado (Kyogen second role),,,https://www.tessen.org/schedule/aoyama/2027ao04,
+NOH-2027-04-14-C04,NOH-2027-04-14,Listings,NOH-2027-04-14-P02,PER-0096,石井康太,小アド（山伏）,Ko-ado (Kyogen third role),,,https://www.tessen.org/schedule/aoyama/2027ao04,
+NOH-2027-04-14-C05,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,PER-0148,安藤貴康,ツレ（男）,Tsure (companion),,,https://www.tessen.org/schedule/aoyama/2027ao04,
+NOH-2027-04-14-C06,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,安藤玄恵,子方（幸菊丸）,Kokata (child role),,,https://www.tessen.org/schedule/aoyama/2027ao04,No row in the Performers tabs yet
+NOH-2027-04-14-C07,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,熊本俊太郎,笛,Flute (fue),,,https://www.tessen.org/schedule/aoyama/2027ao04,No row in the Performers tabs yet
+NOH-2027-04-14-C08,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,飯冨孔明,小鼓,Small hand drum (kotsuzumi),,,https://www.tessen.org/schedule/aoyama/2027ao04,No row in the Performers tabs yet
+NOH-2027-04-14-C09,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,佃良勝,大鼓,Hip drum (otsuzumi),,,https://www.tessen.org/schedule/aoyama/2027ao04,No row in the Performers tabs yet
+NOH-2027-04-14-C10,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,PER-0006,観世銕之丞,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/aoyama/2027ao04,
+NOH-2027-04-14-C11,NOH-2027-04-14,Listings,NOH-2027-04-14-P01,,馬野正基,後見,Stage attendant (koken),,,https://www.tessen.org/schedule/aoyama/2027ao04,No row in the Performers tabs yet
+NOH-2027-05-05-C03,NOH-2027-05-05,Listings,NOH-2027-05-05-P03,PER-0120,大藏彌太郎,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,
+NOH-2027-06-03-C03,NOH-2027-06-03,Listings,NOH-2027-06-03-P03,PER-0099,野村万作,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,
+NOH-2027-09-02-C03,NOH-2027-09-02,Listings,NOH-2027-09-02-P03,PER-0088,野村萬,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,
+NOH-2027-05-13-C02,NOH-2027-05-13,Listings,NOH-2027-05-13-P02,PER-0101,野村裕基,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,
+NOH-2027-09-08-C02,NOH-2027-09-08,Listings,NOH-2027-09-08-P02,PER-0119,山本凜太郎,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,
+NOH-2027-08-06-C02,NOH-2027-08-06,Listings,NOH-2027-08-06-P02,,大藏康誠,,Named for this piece (role label not printed),,,https://www.tessen.org/events2027,No row in the Performers tabs yet
+NOH-2027-04-01-C07,NOH-2027-04-01,Listings,NOH-2027-04-01-P02,PER-0108,三宅右矩,,Named for this piece (role label not printed),,4月3日,https://kanze.net/pages/844/,
+NOH-2027-04-01-C08,NOH-2027-04-01,Listings,,,観世結子,,Named for this piece (role label not printed),,4月3日,https://kanze.net/pages/844/,In: 一調 杜若
+NOH-2027-04-01-C09,NOH-2027-04-01,Listings,,PER-0008,観世恭秀,,Named for this piece (role label not printed),,4月3日,https://kanze.net/pages/844/,In: 仕舞 西行桜
+NOH-2027-04-01-C10,NOH-2027-04-01,Listings,,,観世淳夫,,Named for this piece (role label not printed),,4月3日,https://kanze.net/pages/844/,In: 仕舞 山姥
+NOH-2027-04-01-C11,NOH-2027-04-01,Listings,NOH-2027-04-01-P04,PER-0001,観世清和,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,
+NOH-2027-04-01-C12,NOH-2027-04-01,Listings,,PER-0007,観世喜正,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,In: 仕舞 東方朔
+NOH-2027-04-01-C13,NOH-2027-04-01,Listings,,,観世和歌,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,In: 仕舞 東方朔
+NOH-2027-04-01-C14,NOH-2027-04-01,Listings,,,関根知孝,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,In: 仕舞 采女
+NOH-2027-04-01-C15,NOH-2027-04-01,Listings,,PER-0141,武田尚浩,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,In: 仕舞 善知鳥
+NOH-2027-04-01-C16,NOH-2027-04-01,Listings,NOH-2027-04-01-P06,PER-0009,観世三郎太,,Named for this piece (role label not printed),,4月4日,https://kanze.net/pages/844/,
+NOH-2027-03-06-C04,NOH-2027-03-06,Listings,,,金子あい,解説,Speaker (introduction),,,https://kita-noh.com/schedule/20398/,No row in the Performers tabs yet
+NOH-2027-03-06-C05,NOH-2027-03-06,Listings,NOH-2027-03-06-P03,PER-0162,狩野祐一,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20398/,
+NOH-2027-03-17-C08,NOH-2027-03-17,Listings,,PER-0081,塩津哲生,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 一調 網之段
+NOH-2027-03-17-C09,NOH-2027-03-17,Listings,,,曽和正博,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 一調 網之段
+NOH-2027-03-17-C10,NOH-2027-03-17,Listings,NOH-2027-03-17-P04,PER-0163,狩野了一,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,
+NOH-2027-03-17-C11,NOH-2027-03-17,Listings,,PER-0003,金春憲和,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 仕舞 蝉丸
+NOH-2027-03-17-C12,NOH-2027-03-17,Listings,,PER-0120,大藏彌太郎,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 小舞 猿婿
+NOH-2027-03-17-C13,NOH-2027-03-17,Listings,,PER-0204,香川靖嗣,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 半能 石橋
+NOH-2027-03-17-C14,NOH-2027-03-17,Listings,,PER-0212,喜多祐能,,Named for this piece (role label not printed),,,https://kita-noh.com/schedule/20124/,In: 半能 石橋
+NOH-2027-05-14-C13,NOH-2027-05-14,Listings,,,三浦裕子,解説,Speaker (introduction),,,https://kita-noh.com/schedule/19989/,No row in the Performers tabs yet
+NOH-2027-05-14-C14,NOH-2027-05-14,Listings,NOH-2027-05-14-P03,,大村華由,小鼓,Small hand drum (kotsuzumi),,,https://kita-noh.com/schedule/19989/,No row in the Performers tabs yet
+NOH-2027-03-12-C07,NOH-2027-03-12,Listings,,,坂口和貴,,Named for this piece (role label not printed),,,https://kanze.net/pages/839/,In: 仕舞 花月
+NOH-2027-03-08-C03,NOH-2027-03-08,Listings,,,葛西聖司,講演,Speaker (lecture),,,https://www.nohbutai.com/perform/tokyo.htm,No row in the Performers tabs yet
+KYO-2026-12-16-C07,KYO-2026-12-16,Listings,KYO-2026-12-16-P04,PER-0089,野村万蔵,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C08,KYO-2026-12-16,Listings,KYO-2026-12-16-P05,PER-0089,野村万蔵,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C09,KYO-2026-12-16,Listings,KYO-2026-12-16-P05,PER-0090,野村万之丞,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2026-12-16-C10,KYO-2026-12-16,Listings,KYO-2026-12-16-P05,PER-0119,山本凜太郎,,Named for this piece (role label not printed),,,https://yorozukyogen.jp/pg4608904.html,
+KYO-2027-01-09-C06,KYO-2027-01-09,Listings,KYO-2027-01-09-P01,,中村修一,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,No row in the Performers tabs yet
+KYO-2027-01-09-C07,KYO-2027-01-09,Listings,KYO-2027-01-09-P01,PER-0106,飯田豪,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C08,KYO-2027-01-09,Listings,,,竹山悠樹,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,In: 小舞
+KYO-2027-01-09-C09,KYO-2027-01-09,Listings,KYO-2027-01-09-P03,PER-0207,深田博治,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C10,KYO-2027-01-09,Listings,KYO-2027-01-09-P04,PER-0105,内藤連,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-01-09-C11,KYO-2027-01-09,Listings,KYO-2027-01-09-P04,PER-0104,高野和憲,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C08,KYO-2027-03-02,Listings,KYO-2027-03-02-P01,PER-0099,野村万作,,Named for this piece (role label not printed),,,https://mansaku.co.jp/information/performance/,
+KYO-2027-03-02-C09,KYO-2027-03-02,Listings,KYO-2027-03-02-P02,,一噌隆之,笛,Flute (fue),,,https://mansaku.co.jp/information/performance/,No row in the Performers tabs yet
+KYO-2027-03-02-C10,KYO-2027-03-02,Listings,KYO-2027-03-02-P02,,森澤勇司,小鼓,Small hand drum (kotsuzumi),,,https://mansaku.co.jp/information/performance/,No row in the Performers tabs yet
+KYO-2027-03-02-C11,KYO-2027-03-02,Listings,KYO-2027-03-02-P02,,柿原弘和,大鼓,Hip drum (otsuzumi),,,https://mansaku.co.jp/information/performance/,No row in the Performers tabs yet
+NOH-2027-03-09-C03,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,,中村修一,影身の草比古,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C04,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,PER-0105,内藤連,影身の虫比古,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C05,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,PER-0207,深田博治,精霊,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C06,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,PER-0104,高野和憲,精霊,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C07,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,,月崎晴夫,精霊,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C08,NOH-2027-03-09,Listings,NOH-2027-03-09-P01,PER-0100,野村萬斎,構成・演出,Director,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C09,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0185,櫻間金記,隠亡ノ尉,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C10,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,観世淳夫,常若,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C11,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0006,観世銕之丞,中国古代の楽祖,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C12,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,馬野正基,上天せし魂魄たち（コロス）,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C13,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,角当直隆,上天せし魂魄たち（コロス）,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C14,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,松山隆之,上天せし魂魄たち（コロス）,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C15,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,川口晃平,上天せし魂魄たち（コロス）,Character or function as printed,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C16,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0134,梅若景英,上天せし魂魄たち（コロス）,Character or function as printed,,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C17,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,竹市学,笛,Flute (fue),,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C18,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,原岡一之,大鼓,Hip drum (otsuzumi),,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C19,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,大倉源次郎,小鼓,Small hand drum (kotsuzumi),,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C20,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,,小寺真佐人,太鼓,Stick drum (taiko),,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-03-09-C21,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0164,清水寛二,後見,Stage attendant (koken),,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C22,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0148,安藤貴康,後見,Stage attendant (koken),,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C23,NOH-2027-03-09,Listings,NOH-2027-03-09-P02,PER-0042,鵜澤光,後見,Stage attendant (koken),,,https://atelierkashu.com/schedule.html,
+NOH-2027-03-09-C24,NOH-2027-03-09,Listings,,,笠井賢一,演出,Director,,,https://atelierkashu.com/schedule.html,No row in the Performers tabs yet
+NOH-2027-04-13-C02,NOH-2027-04-13,Listings,NOH-2027-04-13-P01,PER-0145,宝生欣哉,ワキ,Waki (secondary role),,,https://tomoeda-kai.com/schedule-noh/7166/,
+NOH-2027-04-13-C03,NOH-2027-04-13,Listings,NOH-2027-04-13-P01,,松田弘之,笛,Flute (fue),,,https://tomoeda-kai.com/schedule-noh/7166/,No row in the Performers tabs yet
+NOH-2027-04-13-C04,NOH-2027-04-13,Listings,NOH-2027-04-13-P01,,成田達志,小鼓,Small hand drum (kotsuzumi),,,https://tomoeda-kai.com/schedule-noh/7166/,No row in the Performers tabs yet
+NOH-2027-04-13-C05,NOH-2027-04-13,Listings,NOH-2027-04-13-P01,,亀井広忠,大鼓,Hip drum (otsuzumi),,,https://tomoeda-kai.com/schedule-noh/7166/,No row in the Performers tabs yet
+NOH-2027-05-03-C07,NOH-2027-05-03,Listings,,,馬場あき子,解説,Speaker (introduction),,,https://tomoeda-kai.com/schedule-noh/7255/,No row in the Performers tabs yet
+NOH-2027-03-25-C04,NOH-2027-03-25,Listings,NOH-2027-03-25-P02,PER-0075,安達裕香,,Named for this piece (role label not printed),,,https://hondanoh.com/2026/10/13/syuureikai/,
+KYO-2027-03-01-C06,KYO-2027-03-01,Listings,KYO-2027-03-01-P01,,加藤元,太郎冠者,Character or function as printed,,,https://www.sayama-kaikan.jp/event/35186/,No row in the Performers tabs yet
+KYO-2027-03-01-C07,KYO-2027-03-01,Listings,KYO-2027-03-01-P01,,山本凛太朗,入間の何某,Character or function as printed,,,https://www.sayama-kaikan.jp/event/35186/,Name as printed on the hall page; probably 山本凜太郎
+KYO-2027-03-01-C08,KYO-2027-03-01,Listings,KYO-2027-03-01-P03,,山本則孝,鎮西ゆかりの者,Character or function as printed,,,https://www.sayama-kaikan.jp/event/35186/,No row in the Performers tabs yet
+KYO-2027-03-01-C09,KYO-2027-03-01,Listings,KYO-2027-03-01-P03,PER-0117,山本泰太郎,姫鬼,Character or function as printed,,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-01-C10,KYO-2027-03-01,Listings,,PER-0116,山本東次郎,狂言のお話,Speaker (talk),,,https://www.sayama-kaikan.jp/event/35186/,
+KYO-2027-03-03-C03,KYO-2027-03-03,Listings,KYO-2027-03-03-P01,,鈴木実,アド（太郎冠者）,Ado (Kyogen second role),,,https://yokohama-nohgakudou.org/schedule/3175168.html,No row in the Performers tabs yet
+KYO-2027-03-03-C04,KYO-2027-03-03,Listings,KYO-2027-03-03-P01,PER-0126,茂山茂,アド（女）,Ado (Kyogen second role),,,https://yokohama-nohgakudou.org/schedule/3175168.html,
+KYO-2027-03-03-C05,KYO-2027-03-03,Listings,KYO-2027-03-03-P01,PER-0124,茂山千五郎,後見,Stage attendant (koken),,,https://yokohama-nohgakudou.org/schedule/3175168.html,
+KYO-2027-03-03-C06,KYO-2027-03-03,Listings,KYO-2027-03-03-P02,PER-0124,茂山千五郎,シテ（太郎冠者）,Shite (lead role),,,https://yokohama-nohgakudou.org/schedule/3175168.html,
+KYO-2027-03-03-C07,KYO-2027-03-03,Listings,KYO-2027-03-03-P02,,山下守之,アド（主人）,Ado (Kyogen second role),,,https://yokohama-nohgakudou.org/schedule/3175168.html,No row in the Performers tabs yet
+KYO-2027-03-03-C08,KYO-2027-03-03,Listings,KYO-2027-03-03-P02,,鈴木実,後見,Stage attendant (koken),,,https://yokohama-nohgakudou.org/schedule/3175168.html,No row in the Performers tabs yet
+NOH-2027-03-18-C04,NOH-2027-03-18,Listings,NOH-2027-03-18-P01,PER-0109,三宅近成,後見,Stage attendant (koken),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C05,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0205,福王和幸,ワキ（臣下）,Waki (secondary role),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C06,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,矢野昌平,ワキツレ（従者）,Waki-tsure,,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C07,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,村瀨提,ワキツレ（従者）,Waki-tsure,,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C08,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0110,高澤祐介,アイ（里人）,Ai-kyogen (interlude),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C09,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,藤田貴寛,笛,Flute (fue),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C10,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,田邊恭資,小鼓,Small hand drum (kotsuzumi),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C11,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,柿原弘和,大鼓,Hip drum (otsuzumi),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C12,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,大川典良,太鼓,Stick drum (taiko),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C13,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0081,塩津哲生,後見,Stage attendant (koken),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C14,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0212,喜多祐能,後見,Stage attendant (koken),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C15,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,出雲康雅,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C16,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,長島茂,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C17,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0161,金子敬一郎,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C18,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,内田成信,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C19,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0183,大島輝久,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C20,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,,塩津圭介,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,No row in the Performers tabs yet
+NOH-2027-03-18-C21,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0153,谷友矩,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-18-C22,NOH-2027-03-18,Listings,NOH-2027-03-18-P02,PER-0154,金子龍晟,地謡,Chorus (jiutai),,,https://yokohama-nohgakudou.org/schedule/3175169.html,
+NOH-2027-03-26-C06,NOH-2027-03-26,Listings,,,金子直樹,解説,Speaker (introduction),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C07,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,則久英志,ワキ（旅僧）,Waki (secondary role),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C08,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,綿貫多門,ワキツレ（従僧）,Waki-tsure,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C09,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,小林克都,ワキツレ（従僧）,Waki-tsure,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C10,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,島田洋海,アイ（里人）,Ai-kyogen (interlude),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C11,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,藤田次郎,笛,Flute (fue),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C12,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,田邊恭資,小鼓,Small hand drum (kotsuzumi),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C13,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,國川純,大鼓,Hip drum (otsuzumi),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C14,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,,小寺真佐人,大鼓,Hip drum (otsuzumi),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,Printed as 大鼓 on the theatre page; he is normally a taiko player
+NOH-2027-03-26-C15,NOH-2027-03-26,Listings,NOH-2027-03-26-P02,PER-0078,金剛龍謹,地頭,Chorus leader (jigashira),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C16,NOH-2027-03-26,Listings,NOH-2027-03-26-P03,PER-0124,茂山千五郎,男,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C17,NOH-2027-03-26,Listings,NOH-2027-03-26-P03,PER-0126,茂山茂,女房,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C18,NOH-2027-03-26,Listings,NOH-2027-03-26-P03,PER-0127,茂山千之丞,仲裁人,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,
+NOH-2027-03-26-C19,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,大日方寛,ワキ（旅僧）,Waki (secondary role),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C20,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,野口能弘,ワキツレ（従僧）,Waki-tsure,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C21,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,野口琢弘,ワキツレ（従僧）,Waki-tsure,,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C22,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,鈴木実,アイ（所の者）,Ai-kyogen (interlude),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C23,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,熊本俊太郎,笛,Flute (fue),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C24,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,森澤勇司,小鼓,Small hand drum (kotsuzumi),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C25,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,柿原弘和,大鼓,Hip drum (otsuzumi),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+NOH-2027-03-26-C26,NOH-2027-03-26,Listings,NOH-2027-03-26-P04,,廣田幸稔,地頭,Chorus leader (jigashira),,,https://www.ceruleantower-noh.com/lineup/2027/20270328.html,No row in the Performers tabs yet
+KYO-2027-04-01-C06,KYO-2027-04-01,Listings,KYO-2027-04-01-P01,,福田成生,すっぱ,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,No row in the Performers tabs yet
+KYO-2027-04-01-C07,KYO-2027-04-01,Listings,KYO-2027-04-01-P01,,岡聡史,後見,Stage attendant (koken),,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,No row in the Performers tabs yet
+KYO-2027-04-01-C08,KYO-2027-04-01,Listings,KYO-2027-04-01-P02,PER-0099,野村万作,有徳人,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,
+KYO-2027-04-01-C09,KYO-2027-04-01,Listings,KYO-2027-04-01-P02,,岡聡史,博奕打,Character or function as printed,,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,No row in the Performers tabs yet
+KYO-2027-04-01-C10,KYO-2027-04-01,Listings,KYO-2027-04-01-P02,,福田成生,後見,Stage attendant (koken),,,https://www.ceruleantower-noh.com/lineup/2027/20270403.html,No row in the Performers tabs yet
+FRE-2026-12-02-C01,FRE-2026-12-02,Other Forms Listings,FRE-2026-12-02-P01,,宮本恵,ヴァイオリン,Violin,,3 Mar 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-02-C02,FRE-2026-12-02,Other Forms Listings,FRE-2026-12-02-P01,,北口大輔,チェロ,Cello,,3 Mar 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-02-C03,FRE-2026-12-02,Other Forms Listings,FRE-2026-12-02-P01,,松岡あさひ,ピアノ,Piano,,3 Mar 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-02-C04,FRE-2026-12-02,Other Forms Listings,,,川崎市消防音楽隊 カラーガード隊《レッドウィングス》,,Ensemble,,2 Dec 2026,Organiser page (the Source link),
+FRE-2026-12-03-C01,FRE-2026-12-03,Other Forms Listings,,,Kissポート スイートベルズ,ハンドベル演奏,Ensemble,,17 Dec 2026,Organiser page (the Source link),
+FRE-2026-12-04-C01,FRE-2026-12-04,Other Forms Listings,,,田久保萌夏,ピアノソロ,Piano,,22 Jan 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-04-C02,FRE-2026-12-04,Other Forms Listings,,,大谷康子,ヴァイオリン,Violin,,22 Jan 2027,Organiser page (the Source link),
+FRE-2026-12-04-C03,FRE-2026-12-04,Other Forms Listings,,,小山さゆり,ピアノ,Piano,,22 Jan 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-04-C04,FRE-2026-12-04,Other Forms Listings,,,神山里梨,ヴァイオリン,Violin,,22 Jan 2027,Organiser page (the Source link),Reading not found
+FRE-2026-12-04-C05,FRE-2026-12-04,Other Forms Listings,,,mori＆momo,,Ensemble,,23 Jan 2027,Organiser page (the Source link),The page adds ほか (others).
+FRE-2026-12-04-C06,FRE-2026-12-04,Other Forms Listings,,,小野寺光,バス・バリトン,Bass-baritone,,26 Feb 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-04-C07,FRE-2026-12-04,Other Forms Listings,,,林直樹,ピアノ,Piano,,26 Feb 2027,Organiser page (the Source link),Reading not confirmed
+FRE-2026-12-04-C08,FRE-2026-12-04,Other Forms Listings,,,ラ・フェリーチェ,ソプラノ・クラリネット・ピアノ,Ensemble,,19 Dec 2026,Organiser page (the Source link),
+FRE-2027-01-01-C01,FRE-2027-01-01,Other Forms Listings,,,日本フィルハーモニー交響楽団メンバー,,Ensemble,,,Organiser page (the Source link),Individual players not named.
+TAI-2026-12-01-C01,TAI-2026-12-01,Other Forms Listings,,,太鼓芸能集団 鼓童,,Performing group,,,Organiser page (the listing's Source link),"Group, not an individual; no Performers tab for taiko"
+TAI-2026-12-02-C01,TAI-2026-12-02,Other Forms Listings,,,太鼓芸能集団 鼓童,,Performing group,,,Organiser page (the listing's Source link),"Group, not an individual; no Performers tab for taiko"
+TAI-2026-12-03-C01,TAI-2026-12-03,Other Forms Listings,,,和太鼓グループ彩 -sai-,,Performing group,,,Organiser page (the listing's Source link),"Group, not an individual; no Performers tab for taiko"
+TAI-2026-12-03-C02,TAI-2026-12-03,Other Forms Listings,,,和太鼓グループ彩 -sai- WiNGS,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2026-12-03-C03,TAI-2026-12-03,Other Forms Listings,,,桐蔭学園高校和太鼓部,ゲスト,Guest group,,,Organiser page (the listing's Source link),
+TAI-2026-12-04-C01,TAI-2026-12-04,Other Forms Listings,,,中村達也,,Drum kit,,,Organiser page (the listing's Source link),No Performers tab for taiko
+TAI-2026-12-04-C02,TAI-2026-12-04,Other Forms Listings,,,中込健太,,Taiko (Kodo member),,,Organiser page (the listing's Source link),
+TAI-2027-01-01-C01,TAI-2027-01-01,Other Forms Listings,,,DON！荒川～ズ,,Performing group,,,Organiser page (the listing's Source link),"原郷界山 (尺八), 喜羽美帆 (箏), 武田朋子 (篠笛・能管), 金刺敬大 (太鼓)"
+TAI-2027-01-01-C02,TAI-2027-01-01,Other Forms Listings,,,座・壱太郎,,Performing group,,,Organiser page (the listing's Source link),壱太郎 (和太鼓)
+TAI-2027-01-01-C03,TAI-2027-01-01,Other Forms Listings,,,あすなろ太鼓「若獅子隊」,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-01-01-C04,TAI-2027-01-01,Other Forms Listings,,,立川幸朝,ナビゲーター,"Navigator (host), rakugo performer",,,Organiser page (the listing's Source link),
+TAI-2027-01-02-C01,TAI-2027-01-02,Other Forms Listings,,,大江戸助六太鼓,太鼓,Performing group,,,Official ticketing page (the listing's Source link),Two members are named on the page but their Japanese spellings were not read
+TAI-2027-01-02-C02,TAI-2027-01-02,Other Forms Listings,,,立川談笑,落語,Rakugo performer,,,Official ticketing page (the listing's Source link),
+TAI-2027-01-03-C01,TAI-2027-01-03,Other Forms Listings,,,和太鼓グループ彩 -sai-,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-01-03-C02,TAI-2027-01-03,Other Forms Listings,,,和太鼓グループ彩 -sai- WiNGS,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-01-03-C03,TAI-2027-01-03,Other Forms Listings,,,逗子開成高等学校和太鼓部,共演,Guest group,,,Organiser page (the listing's Source link),
+TAI-2027-01-04-C01,TAI-2027-01-04,Other Forms Listings,,,和太鼓 総,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-02-02-C01,TAI-2027-02-02,Other Forms Listings,,,DRUM TAO,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-03-01-C01,TAI-2027-03-01,Other Forms Listings,,,和太鼓グループ彩 -sai-,,Performing group,,,Organiser page (the listing's Source link),Line-up to be announced
+TAI-2027-03-02-C01,TAI-2027-03-02,Other Forms Listings,,,DRUM TAO,,Performing group,,,Organiser page (the listing's Source link),
+TAI-2027-03-03-C01,TAI-2027-03-03,Other Forms Listings,,,太鼓芸能集団 鼓童,,Performing group,,,Organiser page (the listing's Source link),Performers not named
+TAI-2027-04-01-C01,TAI-2027-04-01,Other Forms Listings,,,和太鼓グループ彩 -sai- WiNGS,,Performing group,,,Organiser page (the listing's Source link),17 members named on the page
+TAI-2027-06-01-C01,TAI-2027-06-01,Other Forms Listings,,,太鼓芸能集団 鼓童,,Performing group,,,Organiser page (the listing's Source link),Planned cast of eleven named in the listing's Company cell
+TAI-2027-06-01-C02,TAI-2027-06-01,Other Forms Listings,,,野仲純平,演出,Director,,,Organiser page (the listing's Source link),
+NOH-2027-07-08-C01,NOH-2027-07-08,Listings,NOH-2027-07-08-P01,PER-0193,武田文志,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-07-08-C02,NOH-2027-07-08,Listings,NOH-2027-07-08-P02,PER-0008,観世恭秀,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-07-08-C03,NOH-2027-07-08,Listings,NOH-2027-07-08-P02,,岡久広,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-07-08-C04,NOH-2027-07-08,Listings,NOH-2027-07-08-P03,PER-0012,関根祥丸,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-08-09-C01,NOH-2027-08-09,Listings,NOH-2027-08-09-P01,PER-0016,武田宗典,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-08-09-C02,NOH-2027-08-09,Listings,NOH-2027-08-09-P02,,関根知孝,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-08-09-C03,NOH-2027-08-09,Listings,NOH-2027-08-09-P03,PER-0025,梅若紀彰,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-09-10-C01,NOH-2027-09-10,Listings,NOH-2027-09-10-P01,PER-0074,中村昌弘,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,
+NOH-2027-09-10-C02,NOH-2027-09-10,Listings,NOH-2027-09-10-P02,,村岡聖美,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-01-C01,NOH-2027-10-01,Listings,NOH-2027-10-01-P01,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-01-C02,NOH-2027-10-01,Listings,NOH-2027-10-01-P02,PER-0009,観世三郎太,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-02-C01,NOH-2027-10-02,Listings,NOH-2027-10-02-P01,PER-0142,山階彌右衛門,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-02-C02,NOH-2027-10-02,Listings,NOH-2027-10-02-P02,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-03-C01,NOH-2027-10-03,Listings,NOH-2027-10-03-P01,,金春飛翔,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-04-C01,NOH-2027-10-04,Listings,NOH-2027-10-04-P01,,谷本健吾,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-10-04-C02,NOH-2027-10-04,Listings,NOH-2027-10-04-P02,,善竹十郎,,Named for this piece (role label not printed),,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-10-04-C03,NOH-2027-10-04,Listings,NOH-2027-10-04-P03,,片山九郎右衛門,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-10-05-C01,NOH-2027-10-05,Listings,NOH-2027-10-05-P01,,弘田裕一,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-05-C02,NOH-2027-10-05,Listings,NOH-2027-10-05-P02,PER-0038,小島英明,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-06-C01,NOH-2027-10-06,Listings,NOH-2027-10-06-P01,,辰巳満次郎,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-06-C02,NOH-2027-10-06,Listings,NOH-2027-10-06-P02,,小倉伸二郎,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-06-C03,NOH-2027-10-06,Listings,NOH-2027-10-06-P03,PER-0002,宝生和英,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,
+NOH-2027-10-07-C01,NOH-2027-10-07,Listings,NOH-2027-10-07-P01,PER-0030,梅若紀佳,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-07-C02,NOH-2027-10-07,Listings,NOH-2027-10-07-P02,PER-0027,梅若紀長,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-08-C01,NOH-2027-10-08,Listings,NOH-2027-10-08-P01,PER-0066,澤田宏司,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,
+NOH-2027-10-08-C02,NOH-2027-10-08,Listings,NOH-2027-10-08-P02,,金野泰大,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-08-C03,NOH-2027-10-08,Listings,NOH-2027-10-08-P03,,山内崇生,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-09-C01,NOH-2027-10-09,Listings,NOH-2027-10-09-P01,PER-0011,浅見慈一,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-10-09-C02,NOH-2027-10-09,Listings,NOH-2027-10-09-P02,,小早川康充,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-10-C01,NOH-2027-10-10,Listings,NOH-2027-10-10-P01,PER-0042,鵜澤光,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),
+NOH-2027-10-11-C01,NOH-2027-10-11,Listings,NOH-2027-10-11-P01,,長島茂,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-10-11-C02,NOH-2027-10-11,Listings,NOH-2027-10-11-P02,,粟谷充雄,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-01-C01,NOH-2027-11-01,Listings,NOH-2027-11-01-P01,PER-0147,大槻文藏,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-11-01-C02,NOH-2027-11-01,Listings,NOH-2027-11-01-P02,PER-0047,藤波重孝,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-11-02-C01,NOH-2027-11-02,Listings,NOH-2027-11-02-P01,PER-0143,友枝昭世,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-11-02-C02,NOH-2027-11-02,Listings,NOH-2027-11-02-P02,PER-0088,野村萬,,Named for this piece (role label not printed),,,Fan-run schedule site,
+NOH-2027-11-02-C03,NOH-2027-11-02,Listings,NOH-2027-11-02-P03,PER-0155,友枝真也,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-11-03-C01,NOH-2027-11-03,Listings,NOH-2027-11-03-P01,PER-0001,観世清和,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),
+NOH-2027-11-03-C02,NOH-2027-11-03,Listings,NOH-2027-11-03-P02,PER-0100,野村萬斎,,Named for this piece (role label not printed),,,Organiser page (tessen.org/events2027),
+NOH-2027-11-03-C03,NOH-2027-11-03,Listings,NOH-2027-11-03-P03,,馬野正基,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-11-04-C01,NOH-2027-11-04,Listings,NOH-2027-11-04-P01,,小早川泰輝,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-05-C01,NOH-2027-11-05,Listings,NOH-2027-11-05-P01,,中所宜夫,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-05-C02,NOH-2027-11-05,Listings,NOH-2027-11-05-P02,,奥川恒成,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet (not the same person as PER-0039 奥川恒治)
+NOH-2027-11-06-C01,NOH-2027-11-06,Listings,NOH-2027-11-06-P01,,伊藤眞也,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-06-C02,NOH-2027-11-06,Listings,NOH-2027-11-06-P02,,山中一馬,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-06-C03,NOH-2027-11-06,Listings,NOH-2027-11-06-P03,PER-0074,中村昌弘,,Named for this piece (role label not printed),金春流,,Fan-run schedule site,
+YOS-2026-12-02-C01,YOS-2026-12-02,Other Forms Listings,,,古今亭今輔,昼トリ,Day headliner,,21-27 Dec 2026,Hall home page,
+YOS-2026-12-02-C02,YOS-2026-12-02,Other Forms Listings,,,桂枝太郎,夜トリ,Night headliner,,21-27 Dec 2026,Hall home page,
+YOS-2026-12-05-C01,YOS-2026-12-05,Other Forms Listings,,,金原亭馬生,落語,Rakugo,,,Source link,
+YOS-2026-12-05-C02,YOS-2026-12-05,Other Forms Listings,,,金原亭馬好,落語,Rakugo (last act),,,Source link,
+YOS-2026-12-05-C03,YOS-2026-12-05,Other Forms Listings,,,金原亭小馬生,落語,Rakugo,,,Source link,
+YOS-2026-12-05-C04,YOS-2026-12-05,Other Forms Listings,,,金原亭馬治,落語,Rakugo,,,Source link,
+YOS-2026-12-05-C05,YOS-2026-12-05,Other Forms Listings,,,桂三木助,落語,Rakugo,,,Source link,
+YOS-2026-12-05-C06,YOS-2026-12-05,Other Forms Listings,,,金原亭馬太郎,落語,Rakugo,,,Source link,
+YOS-2026-12-05-C07,YOS-2026-12-05,Other Forms Listings,,,金原亭馬吉,俗曲,Zokkyoku (popular song),,,Source link,
+YOS-2026-12-05-C08,YOS-2026-12-05,Other Forms Listings,,,金原亭小駒,開口一番,Opening act,,,Source link,
+YOS-2026-12-06-C01,YOS-2026-12-06,Other Forms Listings,,,古今亭文菊,昼の部主任,Day headliner,,,Source link,
+YOS-2026-12-06-C02,YOS-2026-12-06,Other Forms Listings,,,古今亭志ん輔,夜の部主任,Night headliner,,,Source link,
+YOS-2026-12-07-C01,YOS-2026-12-07,Other Forms Listings,,,古今亭志ん彌,昼の部主任,Day headliner,,,Source link,
+YOS-2026-12-07-C02,YOS-2026-12-07,Other Forms Listings,,,古今亭菊龍,夜の部主任,Night headliner,,,Source link,
+YOS-2026-12-08-C01,YOS-2026-12-08,Other Forms Listings,,,ナイツ,漫才,Manzai (last act of Part 3),,,Source link,
+YOS-2026-12-08-C02,YOS-2026-12-08,Other Forms Listings,,,おぼん・こぼん,漫才,Manzai (last act of Part 2),,,Source link,
+YOS-2026-12-08-C03,YOS-2026-12-08,Other Forms Listings,,,U字工事,漫才,Manzai (last act of Part 1),,,Source link,
+YOS-2027-01-01-C01,YOS-2027-01-01,Other Forms Listings,YOS-2027-01-01-P01,,林家正蔵,落語,Rakugo (last act of Part 1),,,Source link,Page does not print 主任
+YOS-2027-01-01-C02,YOS-2027-01-01,Other Forms Listings,YOS-2027-01-01-P02,,古今亭菊之丞,落語,Rakugo (last act of Part 2),,,rakugo.or.jp/2027-hatsu-2.html,Page does not print 主任
+YOS-2027-01-01-C03,YOS-2027-01-01,Other Forms Listings,YOS-2027-01-01-P03,,柳家権太楼,落語,Rakugo (last act of Part 3),,,rakugo.or.jp/2027-hatsu-3.html,Page does not print 主任
+YOS-2027-01-02-C01,YOS-2027-01-02,Other Forms Listings,YOS-2027-01-02-P01,,林家木久扇,主任,"Headliner, Part 1",,1 Jan page,Source link,
+YOS-2027-01-02-C02,YOS-2027-01-02,Other Forms Listings,YOS-2027-01-02-P02,,春風亭小朝,主任,"Headliner, Part 2",,1 Jan page,Source link,
+YOS-2027-01-02-C03,YOS-2027-01-02,Other Forms Listings,YOS-2027-01-02-P03,,林家正蔵,主任,"Headliner, Part 3",,1 Jan page,Source link,
+YOS-2027-01-02-C04,YOS-2027-01-02,Other Forms Listings,YOS-2027-01-02-P04,,柳家さん喬,主任,"Headliner, Part 4",,1 Jan page,Source link,
+YOS-2027-01-03-C01,YOS-2027-01-03,Other Forms Listings,YOS-2027-01-03-P01,,春風亭昇太,主任,"Headliner, Part 1",,,Source link,
+YOS-2027-01-03-C02,YOS-2027-01-03,Other Forms Listings,YOS-2027-01-03-P02,,神田松鯉,主任（講談）,"Headliner, Part 2 (kodan)",,,Source link,
+YOS-2027-01-03-C03,YOS-2027-01-03,Other Forms Listings,YOS-2027-01-03-P03,,桂竹丸,主任,"Headliner, Part 3",,,Source link,
+YOS-2027-01-04-C01,YOS-2027-01-04,Other Forms Listings,,,柳家小さん,落語,Rakugo (last act),,1 Jan,Source link,
+YOS-2027-01-04-C02,YOS-2027-01-04,Other Forms Listings,,,柳家権太楼,落語,Rakugo (last act),,5 Jan,nigiwaiza.yafjp.org/perform/archives/32550,
+YOS-2027-01-05-C01,YOS-2027-01-05,Other Forms Listings,,,三遊亭好楽,落語,Rakugo (last act),,,Source link,
+YOS-2027-01-05-C02,YOS-2027-01-05,Other Forms Listings,,,入船亭扇遊,落語,Rakugo,,,Source link,
+YOS-2027-01-05-C03,YOS-2027-01-05,Other Forms Listings,,,桃月庵白酒,落語,Rakugo,,,Source link,
+YOS-2027-01-05-C04,YOS-2027-01-05,Other Forms Listings,,,三遊亭萬橘,落語,Rakugo,,,Source link,
+YOS-2027-01-05-C05,YOS-2027-01-05,Other Forms Listings,,,東京ボーイズ,歌謡漫談,Musical comedy,,,Source link,
+YOS-2027-01-06-C01,YOS-2027-01-06,Other Forms Listings,YOS-2027-01-06-P01,,春風亭一之輔,主任,Day headliner,,,Source link,
+YOS-2027-01-06-C02,YOS-2027-01-06,Other Forms Listings,YOS-2027-01-06-P02,,柳家喬太郎,落語,"Rakugo (last act, night)",,,rakugo.or.jp/2027-1naka-yoru.html,Page does not print 主任
+YOS-2027-01-07-C01,YOS-2027-01-07,Other Forms Listings,YOS-2027-01-07-P01,,春風亭昇太,昼の部主任,Day headliner,,11 Jan page,Source link,
+YOS-2027-01-07-C02,YOS-2027-01-07,Other Forms Listings,YOS-2027-01-07-P02,,柳亭小痴楽,夜の部主任,Night headliner,,11 Jan page,Source link,
+YOS-2027-01-08-C01,YOS-2027-01-08,Other Forms Listings,YOS-2027-01-08-P01,,五街道雲助,主任,Day headliner,,,Source link,
+YOS-2027-01-08-C02,YOS-2027-01-08,Other Forms Listings,YOS-2027-01-08-P02,,柳家さん喬,主任,Night headliner,,,Source link,
+YOS-2027-01-09-C01,YOS-2027-01-09,Other Forms Listings,,,神田伊織,講談,Kodan,,,Source link,
+YOS-2027-01-09-C02,YOS-2027-01-09,Other Forms Listings,,,柳家福多楼,落語,Rakugo,,,Source link,
+YOS-2027-01-09-C03,YOS-2027-01-09,Other Forms Listings,,,桂福丸,上方落語,Kamigata rakugo,,,Source link,
+YOS-2027-01-09-C04,YOS-2027-01-09,Other Forms Listings,,,雷門五郎,落語,Rakugo,,,Source link,
+YOS-2027-01-09-C05,YOS-2027-01-09,Other Forms Listings,,,柳家権太楼,落語（ゲスト）,Rakugo (guest),,,Source link,
+YOS-2027-01-09-C06,YOS-2027-01-09,Other Forms Listings,,,鏡味味千代,曲芸,Juggling,,,Source link,
+YOS-2027-01-09-C07,YOS-2027-01-09,Other Forms Listings,,,玉川太福,浪曲,Rokyoku,,,Source link,曲師：玉川みね子
+YOS-2027-01-11-C01,YOS-2027-01-11,Other Forms Listings,,,神田松鯉,講談,Kodan,,"27, 28, 29 Jan",Source link,
+YOS-2027-01-11-C02,YOS-2027-01-11,Other Forms Listings,,,神田阿久鯉,講談,Kodan,,"25, 26 Jan",Source link,
+YOS-2027-01-11-C03,YOS-2027-01-11,Other Forms Listings,,,神田伯山,講談,Kodan,,days not clear on the page,Source link,
+YOS-2027-01-11-C04,YOS-2027-01-11,Other Forms Listings,,,神田鯉栄,講談,Kodan,,days not clear on the page,Source link,
+YOS-2027-01-11-C05,YOS-2027-01-11,Other Forms Listings,,,雷門五郎,落語,Rakugo,,,Source link,
+YOS-2027-01-11-C06,YOS-2027-01-11,Other Forms Listings,,,三遊亭遊馬,落語,Rakugo,,,Source link,
+YOS-2027-01-11-C07,YOS-2027-01-11,Other Forms Listings,,,丸一小助・小時,曲芸,Juggling,,,Source link,
+YOS-2027-01-11-C08,YOS-2027-01-11,Other Forms Listings,,,坂本頼光,活動写真弁士,Silent-film narrator,,,Source link,
+YOS-2027-02-01-C01,YOS-2027-02-01,Other Forms Listings,,,三遊亭小遊三,落語,Rakugo (last act),,5 Feb,Source link,
+YOS-2027-02-01-C02,YOS-2027-02-01,Other Forms Listings,,,ナイツ,漫才,Manzai,,5 Feb,Source link,
+YOS-2027-02-01-C03,YOS-2027-02-01,Other Forms Listings,,,林家木久扇,落語,Rakugo (last act),,6 Feb,Source link,
+YOS-2027-02-01-C04,YOS-2027-02-01,Other Forms Listings,,,マギー司郎,奇術,Magic,,6 Feb,Source link,
+YOS-2027-02-02-C01,YOS-2027-02-02,Other Forms Listings,,,桃月庵こはく,落語,Rakugo,,,Source link,
+YOS-2027-02-02-C02,YOS-2027-02-02,Other Forms Listings,,,桂竹千代,落語,Rakugo,,,Source link,
+YOS-2027-02-02-C03,YOS-2027-02-02,Other Forms Listings,,,桂二葉,落語,Rakugo,,,Source link,
+YOS-2027-02-02-C04,YOS-2027-02-02,Other Forms Listings,,,真山隼人,浪曲,Rokyoku,,,Source link,曲師：沢村さくら
+YOS-2027-02-02-C05,YOS-2027-02-02,Other Forms Listings,,,柳家小ゑん,落語（ゲスト）,Rakugo (guest),,,Source link,
+YOS-2027-02-02-C06,YOS-2027-02-02,Other Forms Listings,,,松廼家八好,幇間芸,Taikomochi art,,,Source link,
+YOS-2027-02-02-C07,YOS-2027-02-02,Other Forms Listings,,,春風亭昇也,落語,Rakugo,,,Source link,
+NOH-2027-11-07-C01,NOH-2027-11-07,Listings,NOH-2027-11-07-P01,PER-0009,観世三郎太,仕舞,Shimai dancer,観世流,,Fan-run schedule site,
+NOH-2027-11-07-C02,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,PER-0012,関根祥丸,,Named first for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-11-07-C03,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,PER-0205,福王和幸,,Named for this piece (role label not printed),,,Fan-run schedule site,
+NOH-2027-11-07-C04,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,PER-0102,野村太一郎,,Named for this piece (role label not printed),,,Fan-run schedule site,
+NOH-2027-11-07-C05,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,,竹市学,笛,Flute,,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-07-C06,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,,飯田清一,小鼓,Shoulder drum (kotsuzumi),,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-07-C07,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,,亀井広忠,大鼓,Hip drum (otsuzumi),,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-07-C08,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,,小寺真佐人,太鼓,Stick drum (taiko),,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-07-C09,NOH-2027-11-07,Listings,NOH-2027-11-07-P02,PER-0001,観世清和,地頭,Chorus leader,観世流,,Fan-run schedule site,
+NOH-2027-11-07-C10,NOH-2027-11-07,Listings,,,竹内晶子,解説,Speaker (pre-performance talk),,,Fan-run schedule site,Not a performer; no row in the Performers tabs
+NOH-2027-11-08-C01,NOH-2027-11-08,Listings,NOH-2027-11-08-P01,PER-0061,木谷哲也,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,
+NOH-2027-11-08-C02,NOH-2027-11-08,Listings,NOH-2027-11-08-P02,,佐野由於,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-08-C03,NOH-2027-11-08,Listings,NOH-2027-11-08-P03,PER-0208,田崎隆三,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,
+NOH-2027-11-09-C01,NOH-2027-11-09,Listings,NOH-2027-11-09-P01,,辰巳満次郎,シテ,Shite (lead),宝生流,,Organiser page (moaart.or.jp),No row in the Performers tabs yet
+NOH-2027-11-09-C02,NOH-2027-11-09,Listings,NOH-2027-11-09-P02,PER-0089,野村万蔵,シテ,Shite (lead),和泉流,,Organiser page (moaart.or.jp),
+NOH-2027-11-10-C01,NOH-2027-11-10,Listings,NOH-2027-11-10-P01,PER-0206,久田勘吉郎,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-11-10-C02,NOH-2027-11-10,Listings,NOH-2027-11-10-P02,PER-0015,野村昌司,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-11-10-C03,NOH-2027-11-10,Listings,NOH-2027-11-10-P03,,岡庭祥大,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-11-C01,NOH-2027-11-11,Listings,NOH-2027-11-11-P01,,和久荘太郎,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-12-C01,NOH-2027-11-12,Listings,NOH-2027-11-12-P01,PER-0204,香川靖嗣,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-11-13-C01,NOH-2027-11-13,Listings,NOH-2027-11-13-P01,PER-0121,大藏基誠,,Named for this piece (role label not printed),,,Organiser page (tessen.org/events2027),
+NOH-2027-11-13-C02,NOH-2027-11-13,Listings,NOH-2027-11-13-P02,PER-0006,観世銕之丞,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),
+NOH-2027-11-14-C01,NOH-2027-11-14,Listings,NOH-2027-11-14-P01,,粟谷浩之,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-11-14-C02,NOH-2027-11-14,Listings,NOH-2027-11-14-P02,PER-0158,大村定,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-11-14-C03,NOH-2027-11-14,Listings,NOH-2027-11-14-P03,PER-0161,金子敬一郎,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-12-01-C01,NOH-2027-12-01,Listings,NOH-2027-12-01-P01,PER-0043,清水義也,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-01-C02,NOH-2027-12-01,Listings,NOH-2027-12-01-P02,PER-0009,観世三郎太,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-02-C01,NOH-2027-12-02,Listings,NOH-2027-12-02-P01,,観世淳夫,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-12-02-C02,NOH-2027-12-02,Listings,NOH-2027-12-02-P02,PER-0089,野村万蔵,,Named for this piece (role label not printed),,,Organiser page (tessen.org/events2027),
+NOH-2027-12-02-C03,NOH-2027-12-02,Listings,NOH-2027-12-02-P03,,柴田稔,,Named for this piece (role label not printed),観世流,,Organiser page (tessen.org/events2027),No row in the Performers tabs yet
+NOH-2027-12-03-C01,NOH-2027-12-03,Listings,NOH-2027-12-03-P01,PER-0156,小早川修,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-03-C02,NOH-2027-12-03,Listings,NOH-2027-12-03-P02,PER-0100,野村萬斎,,Named for this piece (role label not printed),,,Fan-run schedule site,
+NOH-2027-12-03-C03,NOH-2027-12-03,Listings,NOH-2027-12-03-P03,,武田崇史,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-03-C04,NOH-2027-12-03,Listings,NOH-2027-12-03-P04,PER-0035,佐川勝貴,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-04-C01,NOH-2027-12-04,Listings,NOH-2027-12-04-P01,,中森健之介,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-04-C02,NOH-2027-12-04,Listings,NOH-2027-12-04-P02,,石井寛人,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-04-C03,NOH-2027-12-04,Listings,NOH-2027-12-04-P02,PER-0007,観世喜正,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-05-C01,NOH-2027-12-05,Listings,,PER-0204,香川靖嗣,,,喜多流,,Event title (no programme listed),
+NOH-2027-12-06-C01,NOH-2027-12-06,Listings,NOH-2027-12-06-P01,,小林晋也,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-06-C02,NOH-2027-12-06,Listings,NOH-2027-12-06-P02,,當山淳司,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-06-C03,NOH-2027-12-06,Listings,NOH-2027-12-06-P03,PER-0064,武田伊左,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,
+NOH-2027-12-07-C01,NOH-2027-12-07,Listings,NOH-2027-12-07-P01,,分林道治,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-08-C01,NOH-2027-12-08,Listings,NOH-2027-12-08-P01,PER-0028,梅若泰志,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-08-C02,NOH-2027-12-08,Listings,NOH-2027-12-08-P02,PER-0169,青木健一,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,
+NOH-2027-12-08-C03,NOH-2027-12-08,Listings,NOH-2027-12-08-P02,,青木響平,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-08-C04,NOH-2027-12-08,Listings,NOH-2027-12-08-P03,,長谷川晴彦,,Named first for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-08-C05,NOH-2027-12-08,Listings,NOH-2027-12-08-P03,PER-0030,梅若紀佳,前ツレ,"Tsure (companion), first half",観世流,,Fan-run schedule site,
+NOH-2027-12-08-C06,NOH-2027-12-08,Listings,NOH-2027-12-08-P03,PER-0139,梅若千音世,後ツレ,"Tsure (companion), second half",観世流,,Fan-run schedule site,
+NOH-2027-12-08-C07,NOH-2027-12-08,Listings,NOH-2027-12-08-P03,PER-0209,梅若万佐志,後ツレ,"Tsure (companion), second half",観世流,,Fan-run schedule site,
+NOH-2027-12-09-C01,NOH-2027-12-09,Listings,NOH-2027-12-09-P01,,塩津圭介,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-09-C02,NOH-2027-12-09,Listings,NOH-2027-12-09-P02,PER-0083,佐々木多門,,Named for this piece (role label not printed),喜多流,,Fan-run schedule site,
+NOH-2027-12-10-C01,NOH-2027-12-10,Listings,NOH-2027-12-10-P01,,土屋周子,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-10-C02,NOH-2027-12-10,Listings,NOH-2027-12-10-P02,,柏山聡子,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-10-C03,NOH-2027-12-10,Listings,NOH-2027-12-10-P03,,広島栄里子,,Named for this piece (role label not printed),宝生流,,Fan-run schedule site,No row in the Performers tabs yet
+NOH-2027-12-11-C01,NOH-2027-12-11,Listings,NOH-2027-12-11-P01,,味方玄,,Named for this piece (role label not printed),観世流,,Fan-run schedule site,No row in the Performers tabs yet

@@ -75,7 +75,18 @@ def presale_dates(text):
 FORM_KEYS = [("noh", "Noh"), ("kyogen", "Kyogen"), ("bunraku", "Bunraku"), ("gagaku", "Gagaku"),
              ("hogaku", "Hogaku"), ("butoh", "Butoh"), ("english", "English-language"), ("kabuki", "Kabuki")]
 
+# Art forms added later are matched on the name before any bracket, e.g. "Opera (concert performance)" -> opera.
+FORM_NAMES = {"Ballet": "ballet", "Nihon Buyo": "buyo", "Classical music": "classical", "Stand-up comedy": "comedy",
+              "Contemporary dance": "dance", "Drag and cabaret": "drag", "Folk performing arts and festivals": "folk",
+              "Free public-space performances": "free", "Improv comedy": "improv", "Jazz": "jazz", "Kagura": "kagura",
+              "Musical theatre": "musical", "Opera": "opera", "Behind the scenes": "backstage", "Puppet theatre": "puppet",
+              "Rakugo": "rakugo", "Taiko": "taiko", "Takarazuka Revue": "takarazuka", "Theatre": "theatre",
+              "University and conservatory concerts": "university", "Yose": "yose"}
+
 def form_keys(text):
+    base = text.split(" (")[0].strip()
+    if base in FORM_NAMES:
+        return [FORM_NAMES[base]]
     return [k for k, word in FORM_KEYS if word.lower() in text.lower()] or ["other"]
 
 # ---------- plays: Repertoire is the catalogue, the Plays tab adds synopses ----------
@@ -296,6 +307,7 @@ for l in listings_raw:
         "verified": vflag == "Yes" if vflag else "SECONDARY" not in notes.upper(),
         "partly": vflag == "Partly", "checkedAgainst": l.get("What it was checked against", ""),
         "minPrice": int(col_min) if col_min.isdigit() else (min(prices) if prices else None),
+        "maxPrice": int(l.get("Highest full price (¥)", "")) if l.get("Highest full price (¥)", "").isdigit() else None,
         "cast": [{k: c[k] for k in ("id", "name", "role", "roleEn", "school", "shows")} for c in cast if not c["item"]],
         "studentMin": min(student) if student else None, "hasStudent": has_student,
         "english": english, "groupOk": group_ok, "outdoor": outdoor, "sales": sales,
