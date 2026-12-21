@@ -76,7 +76,7 @@ FORM_KEYS = [("noh", "Noh"), ("kyogen", "Kyogen"), ("bunraku", "Bunraku"), ("gag
              ("hogaku", "Hogaku"), ("butoh", "Butoh"), ("english", "English-language"), ("kabuki", "Kabuki")]
 
 # Art forms added later are matched on the name before any bracket, e.g. "Opera (concert performance)" -> opera.
-FORM_NAMES = {"Ballet": "ballet", "Nihon Buyo": "buyo", "Classical music": "classical", "Stand-up comedy": "comedy",
+FORM_NAMES = {"Ballet": "ballet", "Nihon Buyo": "buyo", "Classical music": "classical", "Stand-up comedy": "comedy", "Live house": "livehouse",
               "Contemporary dance": "dance", "Drag and cabaret": "drag", "Folk performing arts and festivals": "folk",
               "Free public-space performances": "free", "Improv comedy": "improv", "Jazz": "jazz", "Kagura": "kagura",
               "Musical theatre": "musical", "Opera": "opera", "Behind the scenes": "backstage", "Puppet theatre": "puppet",
@@ -249,6 +249,14 @@ for p in tab("Listing Programme"):
         "cast": [{k: c[k] for k in ("id", "name", "role", "shows")} for c in cast_by_listing[p["Listing ID"]] if c["item"] == p["Item ID"]]})
 
 # ---------- listings ----------
+# Open-ended series write a date followed by a note in brackets, e.g. "2026-12-01 (open-ended series)".
+# The date is kept as the date; the note is kept separately so the row is not dropped.
+def lead_date(text):
+    m = re.match(r"\d{4}-\d{2}-\d{2}", text or "")
+    return m.group(0) if m else (text or "")
+def date_note(text):
+    m = re.match(r"\d{4}-\d{2}-\d{2}\s*\(?(.*?)\)?$", text or "", re.S)
+    return m.group(1).strip() if m else ""
 listings = []
 for l in listings_raw:
     notes = l.get("Source conflicts / open questions", "")
@@ -296,7 +304,8 @@ for l in listings_raw:
         "compJa": l["Company / artists (JA)"], "compEn": l["Company / artists (EN)"],
         "venue": venue_for(l), "venueJa": l["Venue (JA)"], "venueEn": l["Venue (EN)"],
         "city": l["City / ward"], "station": l["Nearest station"],
-        "start": l["Run start"], "end": l["Run end"] or l["Run start"], "times": l["Performance times"],
+        "start": lead_date(l["Run start"]), "end": lead_date(l["Run end"]) or lead_date(l["Run start"]),
+        "runNote": " ".join(x for x in (date_note(l["Run start"]), date_note(l["Run end"])) if x), "times": l["Performance times"],
         "runtime": l["Running time"], "prices": l["Ticket prices by seat class"], "student": student_text,
         "presale": presale, "general": l["General sale date"], "where": l["Where to book"],
         "bookUrl": l["Official booking link"] if l["Official booking link"].startswith("http") else "",

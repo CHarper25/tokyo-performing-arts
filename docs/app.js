@@ -4,13 +4,14 @@
 'use strict';
 
 // ---------- state ----------
-const S = { stu: { form: '', eng: false, all: false, max: '', limit: 40 }, lang: 'en', preview: false, form: '', area: '', band: '', lens: new Set(),
+const S = { stu: { form: '', eng: false, all: false, max: '', limit: 40 }, lang: 'en', look: 'print', preview: false, form: '', area: '', band: '', lens: new Set(),
   cal: { view: innerWidth < 720 ? 'list' : 'month', cursor: '', sales: true, sel: '' },
   plays: { q: '', form: '', theme: '', season: '', school: '', soon: false, dive: false, limit: 60 },
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
   follow: null, q: '' };
 let D = null;
-try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; } catch (e) {}
+try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; S.look = localStorage.getItem('tsg-look2') || 'print'; } catch (e) {}
+{ const q = new URLSearchParams(location.search).get('look'); if (q) S.look = q; }
 
 // ---------- small helpers ----------
 const T = (en, ja) => (S.lang === 'ja' ? ja : en);
@@ -43,11 +44,11 @@ const FORMS = {
   ballet: ['Ballet', 'バレエ'], dance: ['Contemporary dance', 'コンテンポラリーダンス'], buyo: ['Nihon Buyo', '日本舞踊'],
   theatre: ['Theatre (Japanese-language plays)', '演劇'], musical: ['Musical theatre', 'ミュージカル'], takarazuka: ['Takarazuka Revue', '宝塚歌劇'], puppet: ['Puppet theatre', '人形劇'],
   rakugo: ['Rakugo', '落語'], yose: ['Yose (variety hall)', '寄席'], comedy: ['Stand-up comedy (English)', 'スタンダップコメディ（英語）'], improv: ['Improv comedy', '即興コメディ'], drag: ['Drag and cabaret', 'ドラァグ・キャバレー'],
-  kagura: ['Kagura', '神楽'], folk: ['Folk performing arts and festivals', '民俗芸能・祭り'], taiko: ['Taiko', '和太鼓'],
+  kagura: ['Kagura', '神楽'], folk: ['Folk performing arts and festivals', '民俗芸能・祭り'], taiko: ['Taiko', '和太鼓'], livehouse: ['Live houses (indie music)', 'ライブハウス'],
   free: ['Free public-space performances', '無料の公共空間パフォーマンス'], backstage: ['Behind the scenes', '舞台裏'], other: ['Other', 'その他'] };
 const GLYPH = { noh: '能', kyogen: '狂', bunraku: '文', gagaku: '雅', hogaku: '邦', butoh: '舞', english: '英', kabuki: '歌', other: '他',
   opera: 'オ', classical: '楽', university: '学', jazz: 'ジ', ballet: 'バ', dance: '踊', buyo: '舞', theatre: '劇', musical: 'ミ', takarazuka: '宝', puppet: '人',
-  rakugo: '落', yose: '寄', comedy: '笑', improv: '即', drag: '粧', kagura: '神', folk: '祭', taiko: '鼓', free: '無', backstage: '裏' };
+  rakugo: '落', yose: '寄', comedy: '笑', improv: '即', drag: '粧', kagura: '神', folk: '祭', taiko: '鼓', livehouse: '音', free: '無', backstage: '裏' };
 const formName = k => T(FORMS[k][0], FORMS[k][1]);
 const formLabel = l => (S.lang === 'ja' ? l.forms.map(k => FORMS[k][1]).join('・') : l.formText);
 const AREAS = { central: ['Central Tokyo (23 wards)', '東京23区'], tama: ['Tama area', '多摩地域'], kanagawa: ['Kanagawa', '神奈川'],
@@ -111,11 +112,16 @@ const playTitle = p => (S.lang === 'ja' ? p.ja : p.en || p.romaji || p.ja);
 const personName = p => (S.lang === 'ja' ? p.ja : p.romaji || p.ja);
 
 // ---------- shared pieces ----------
+// Art forms with their own picture (bundled with the site). Others fall back to the coloured block with one character.
+// Credits and permission status for each file are in the README; check before public launch.
+const IMG_TBC = ['Image: source and permission to be confirmed before public launch.', '画像：出典と使用許諾は公開前に確認します。'];
+const FORM_IMG = {};
+const thumb = f => (FORM_IMG[f] ? `<div class="thumb photo" aria-hidden="true" style="background-image:url(${FORM_IMG[f].src});background-position:${FORM_IMG[f].pos}"></div>` : `<div class="thumb" aria-hidden="true">${GLYPH[f]}</div>`);
 function card(l) {
   const f = l.forms[0], v = D.venueBy[l.venue], s = nextSale(l, 14);
   const price = l.minPrice != null ? T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`) : T('price not announced', '料金未発表');
   return `<a class="card f-${f}" href="#listing-${l.id}">
-    <div class="thumb" aria-hidden="true">${GLYPH[f]}</div>
+    ${thumb(f)}
     <div class="body">
       <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span></div>
       <h3>${esc(title(l))}</h3>
@@ -220,7 +226,7 @@ V.calendar = () => {
       const ev = on(d), sl = salesOn(d);
       cells += `<button type="button" class="day${d === TODAY ? ' today' : ''}${d === c.sel ? ' sel' : ''}" data-act="day" data-d="${d}" aria-label="${esc(fmt(d))}: ${ev.length} ${T('listings', '件')}">
         <span class="num">${+d.slice(8)}</span>
-        ${ev.slice(0, 3).map(l => `<span class="pill f-${l.forms[0]}">${esc(title(l))}</span>`).join('')}
+        ${ev.slice().sort((x, y) => diffDays(x.start, x.end) - diffDays(y.start, y.end)).slice(0, 3).map(l => `<span class="pill f-${l.forms[0]}">${esc(title(l))}</span>`).join('')}
         ${ev.length > 3 ? `<span class="morepill">+${ev.length - 3}</span>` : ''}
         ${sl.length ? `<span class="salemark">◆ ${sl.length} ${T(sl.length > 1 ? 'sales' : 'sale', '発売')}</span>` : ''}</button>`;
     }
@@ -424,12 +430,13 @@ V.performer = id => {
 
 V['art-forms'] = () => `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Art forms guide', '芸能ガイド')])}<h1>${T('Art forms guide', '芸能ガイド')}</h1>
   <p class="lead">${T('A short introduction to each form, then straight into what is on.', '各芸能の短い紹介と、上演中・上演予定の公演です。')}</p>
-  <div class="tiles">${D.forms.map(f => { const n = pool().filter(l => upcoming(l) && l.forms.includes(f.key)).length; return `<a class="tile f-${f.key}" href="#art-${f.key}"><b>${esc(T(f.en, f.ja))}</b><span lang="ja">${esc(T(f.ja, f.en))}</span><span>${n ? n + T(' upcoming listings', '件の公演') : T('Listings paused', '掲載休止中')}</span></a>`; }).join('')}</div></div>`;
+  <div class="tiles">${D.forms.map(f => { const n = pool().filter(l => upcoming(l) && l.forms.includes(f.key)).length; return `<a class="tile f-${f.key}${FORM_IMG[f.key] ? ' hasimg' : ''}" href="#art-${f.key}">${FORM_IMG[f.key] ? `<img class="tileimg" src="${FORM_IMG[f.key].src}" alt="" style="object-position:${FORM_IMG[f.key].pos}">` : ''}<b>${esc(T(f.en, f.ja))}</b><span lang="ja">${esc(T(f.ja, f.en))}</span><span>${n ? n + T(' upcoming listings', '件の公演') : T('Listings paused', '掲載休止中')}</span></a>`; }).join('')}</div></div>`;
 V.art = key => {
   const f = D.forms.find(x => x.key === key); if (!f) return V.missing();
   const ls = pool().filter(l => upcoming(l) && l.forms.includes(key));
   const hasPlays = D.plays.some(p => p.form === key);
   return `<div class="sec f-${key}">${crumb([T('Art forms guide', '芸能ガイド'), 'art-forms'], [T(f.en, f.ja)])}<h1>${esc(T(f.en, f.ja))} <span lang="ja" style="color:var(--muted);font-size:1.1rem">${esc(T(f.ja, ''))}</span></h1>
+    ${FORM_IMG[key] ? `<figure class="formfig"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
     <p class="prose">${gloss(T(f.synEn, f.synJa), key)}</p>
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
@@ -503,14 +510,14 @@ V.listing = id => {
   const timeline = `<div class="timeline">${tl.map(x => { const past = x.d < TODAY, nx = !past && !nextDone && !x.show; if (nx) nextDone = true; return `<div class="${past ? 'past' : nx ? 'next' : x.show ? 'now' : ''}">${esc(x.t)}${past ? ' ✓' : nx ? ' · ' + inDays(diffDays(TODAY, x.d)) : ''}</div>`; }).join('')}</div>`;
   const people = l.people.map(pid => D.personBy[pid]).filter(Boolean);
   return `<div class="sec f-${f}">${crumb([T('Calendar', 'カレンダー'), 'calendar'], [l.id])}
-    <div class="hero"><div class="thumb" aria-hidden="true">${GLYPH[f]}</div><div class="hgroup">
+    <div class="hero">${thumb(f)}<div class="hgroup">
       <div class="meta"><span class="tag">${esc(formLabel(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified: not on the public site', '未確認：公開対象外')}</span>`}</div>
       <h1>${esc(title(l))}</h1>
       ${S.lang === 'en' ? `<div class="jatitle ja" lang="ja">${esc(l.ja)}</div>${l.en && !l.enOfficial ? `<div class="meta">${T('English title is our own translation, not an official one.', '')}</div>` : ''}` : ''}
       ${l.bookUrl ? `<div><a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a></div>` : ''}
     </div></div></div>
   <div class="detail"><div>
-    <div class="facts-box">${kv([[T('Dates', '日程'), fmtRange(l) + ' ' + l.start.slice(0, 4)], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
+    <div class="facts-box">${kv([[T('Dates', '日程'), fmtRange(l) + ' ' + l.start.slice(0, 4) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(l.city)}${l.station ? ' · ' + esc(l.station) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
       [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Language access', '言語サポート'), l.lang], [T('Group booking', '団体予約'), l.group],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
@@ -631,6 +638,8 @@ function parse() {
   const p = PREFIX.find(x => h.startsWith(x + '-'));
   return p ? [p, h.slice(p.length + 1)] : ['missing', ''];
 }
+// The four visual directions put to Cole on 21 Dec 2026. Each is a block of rules in style.css keyed on <html data-look>.
+const LOOKS = [['editorial', '1. Modern editorial magazine', '1. マガジン風'], ['print', '2. Traditional Japanese print', '2. 和の版画風'], ['city', '3. Bold city guide', '3. シティガイド風'], ['refined', '4. Calm green, refined', '4. グリーン（改良）'], ['classic', 'Current look, unchanged', '現在のデザイン']];
 function chrome(view) {
   const cur = GROUP[view] || view;
   $('nav').innerHTML = NAV.map(n => `<a href="#${n[0]}"${cur === n[0] ? ' aria-current="page"' : ''}><span class="ico" aria-hidden="true">${n[3]}</span>${T(n[1], n[2])}</a>`).join('');
@@ -638,6 +647,7 @@ function chrome(view) {
   $('brand-text').textContent = T('Tokyo Stage Guide', '東京舞台ガイド');
   $('q').placeholder = T('Search', '検索');
   document.documentElement.lang = S.lang;
+  document.documentElement.dataset.look = S.look; $('app').dataset.view = view;
   const ver = D.listings.filter(l => l.verified).length, un = D.listings.length - ver;
   $('proto').innerHTML = `<span><b>${T('Prototype', '試作版')}</b> · ${T(`${ver} verified listings shown`, `確認済み${ver}件を表示`)}</span>
     <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also preview ${un} unverified listings`, `未確認${un}件も表示`)}</label>
@@ -699,6 +709,7 @@ document.addEventListener('change', e => {
   const el = e.target, k = el.dataset.change; if (!k) return;
   const val = el.type === 'checkbox' ? el.checked : el.value;
   if (k === 'preview') { S.preview = val; try { localStorage.setItem('tsg-preview', val ? '1' : '0'); } catch (x) {} }
+  else if (k === 'look') { S.look = val; try { localStorage.setItem('tsg-look2', val); } catch (x) {} }
   else if (k === 'calSales') S.cal.sales = val;
   else if (k === 'peopleForm') { S.people = Object.assign(S.people, { form: val, role: '', school: '', limit: 60 }); render(true); return; }
   else setPath(k, val);

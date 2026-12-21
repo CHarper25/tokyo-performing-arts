@@ -1,0 +1,32 @@
+"""Copy the site from the private preview folder into docs/ and switch it to its public settings.
+
+Usage:  python3 scripts/sync_site.py <preview folder holding site/ and build/> .
+
+Public settings (the preview keeps its own):
+  1. Unverified listings are hidden unless the visitor ticks the box.
+  2. Art-form photos are left out until their sources and permissions are confirmed (img/ is not copied).
+  3. The "Look" design switch is removed; the site uses the chosen look.
+Each change must match the source exactly once, otherwise the script stops, so a change in
+the preview code can never silently skip a public setting.
+"""
+import re, shutil, sys, os
+
+src, repo = sys.argv[1], sys.argv[2]
+for name in ("style.css", "index.html", "data.json", "placeholder-noh-mask.svg"):
+    shutil.copy(os.path.join(src, "site", name), os.path.join(repo, "docs", name))
+shutil.copy(os.path.join(src, "build", "build.py"), os.path.join(repo, "build", "build.py"))
+
+js = open(os.path.join(src, "site", "app.js"), encoding="utf-8").read()
+
+def swap(pattern, new, text, flags=0):
+    out, n = re.subn(pattern, lambda m: new, text, flags=flags)
+    if n != 1:
+        sys.exit(f"Stopped: expected exactly one match for {pattern!r}, found {n}")
+    return out
+
+js = swap(r"preview: true", "preview: false", js)
+js = swap(r"localStorage\.getItem\('tsg-preview'\) !== '0'", "localStorage.getItem('tsg-preview') === '1'", js)
+js = swap(r"const FORM_IMG = \{.*?\} \};", "const FORM_IMG = {};", js, re.S)
+js = swap(r"\n\s*<label>\$\{T\('Look', 'デザイン'\)\}.*?</select></label>", "", js)
+open(os.path.join(repo, "docs", "app.js"), "w", encoding="utf-8").write(js)
+print("docs/ updated with public settings.")
