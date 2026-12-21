@@ -10,8 +10,8 @@ const S = { fpOpen: '', forms: new Set(), stu: { forms: new Set(), eng: false, a
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
   follow: null, q: '' };
 let D = null;
-try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; S.look = localStorage.getItem('tsg-look2') || 'print'; } catch (e) {}
-{ const q = new URLSearchParams(location.search).get('look'); if (q) S.look = q; }
+try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; S.look = 'print'; } catch (e) {}
+{ const q = new URLSearchParams(location.search).get('look');  }
 
 // ---------- small helpers ----------
 const T = (en, ja) => (S.lang === 'ja' ? ja : en);

@@ -28,5 +28,8 @@ js = swap(r"preview: true", "preview: false", js)
 js = swap(r"localStorage\.getItem\('tsg-preview'\) !== '0'", "localStorage.getItem('tsg-preview') === '1'", js)
 js = swap(r"const FORM_IMG = \{.*?\} \};", "const FORM_IMG = {};", js, re.S)
 js = swap(r"\n\s*<label>\$\{T\('Look', 'デザイン'\)\}.*?</select></label>", "", js)
+# the public site always uses the print look, whatever was stored or put in the address
+js = swap(r"S\.look = localStorage\.getItem\('tsg-look2'\) \|\| 'print';", "S.look = 'print';", js)
+js = swap(r"if \(q\) S\.look = q;", "", js)
 open(os.path.join(repo, "docs", "app.js"), "w", encoding="utf-8").write(js)
 print("docs/ updated with public settings.")
