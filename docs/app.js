@@ -4,13 +4,13 @@
 'use strict';
 
 // ---------- state ----------
-const S = { lang: 'en', preview: true, form: '', area: '', maxPrice: 0, lens: new Set(),
+const S = { stu: { form: '', eng: false, all: false, max: '', limit: 40 }, lang: 'en', preview: false, form: '', area: '', band: '', lens: new Set(),
   cal: { view: innerWidth < 720 ? 'list' : 'month', cursor: '', sales: true, sel: '' },
   plays: { q: '', form: '', theme: '', season: '', school: '', soon: false, dive: false, limit: 60 },
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
   follow: null, q: '' };
 let D = null;
-try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') !== '0'; } catch (e) {}
+try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; } catch (e) {}
 
 // ---------- small helpers ----------
 const T = (en, ja) => (S.lang === 'ja' ? ja : en);
@@ -19,6 +19,7 @@ const $ = id => document.getElementById(id);
 const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // Japan time
 const toDate = iso => new Date(iso + 'T00:00:00Z');
 const addDays = (iso, n) => new Date(toDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+const okDate = iso => !!iso && !isNaN(toDate(iso)); // skips sale rows whose date is missing or malformed
 const diffDays = (a, b) => Math.round((toDate(b) - toDate(a)) / 864e5);
 const dow = iso => (toDate(iso).getUTCDay() + 6) % 7; // 0 = Monday
 const DOW = { en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], ja: ['月', '火', '水', '木', '金', '土', '日'] };
@@ -67,11 +68,15 @@ const THEMES = {
 // ---------- data access ----------
 const pool = () => D.listings.filter(l => S.preview || l.verified);
 const upcoming = l => l.end >= TODAY;
+// Price points: bands on the cheapest full-price seat of each listing.
+const BANDS = { u3: ['Under ¥3,000', '3,000円未満', 0, 2999], b35: ['¥3,000 to ¥4,999', '3,000〜4,999円', 3000, 4999], b58: ['¥5,000 to ¥7,999', '5,000〜7,999円', 5000, 7999], o8: ['¥8,000 and up', '8,000円以上', 8000, Infinity], na: ['Price not announced', '料金未発表'] };
+const inBand = (l, k) => (k === 'na' ? l.minPrice == null : l.minPrice != null && l.minPrice >= BANDS[k][2] && l.minPrice <= BANDS[k][3]);
+const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin === 0;
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
   if (S.form && !l.forms.includes(S.form)) return false;
   if (S.area && D.venueBy[l.venue].area !== S.area) return false;
-  if (S.maxPrice && !(l.minPrice != null && l.minPrice <= S.maxPrice)) return false;
+  if (S.band && !inBand(l, S.band)) return false;
   for (const k of S.lens) if (!o.skipLens && !LENSES[k].test(l)) return false;
   return true;
 }
@@ -87,7 +92,7 @@ function inDays(n) {
   return T(`in ${n} days`, `あと${n}日`);
 }
 function nextSale(l, within) {
-  const s = l.sales.filter(x => (x.end || x.date) >= TODAY).sort((a, b) => a.date.localeCompare(b.date))[0];
+  const s = l.sales.filter(x => okDate(x.date) && (x.end || x.date) >= TODAY).sort((a, b) => a.date.localeCompare(b.date))[0];
   if (!s) return null;
   const n = Math.max(0, diffDays(TODAY, s.date));
   return within != null && n > within ? null : Object.assign({ n }, s);
@@ -133,7 +138,7 @@ function filterBar() {
   return followBanner() + `<div class="filters">
     <select id="f-form" data-change="form" aria-label="${T('Art form', '種別')}">${opt('', T('All art forms', 'すべての種別'), S.form)}${formsIn.map(k => opt(k, formName(k), S.form)).join('')}</select>
     <select id="f-area" data-change="area" aria-label="${T('Area', 'エリア')}">${opt('', T('All areas', 'すべてのエリア'), S.area)}${Object.entries(AREAS).map(([k, a]) => opt(k, T(a[0], a[1]), S.area)).join('')}</select>
-    <select id="f-price" data-change="maxPrice" aria-label="${T('Price', '料金')}">${opt(0, T('Any price', '料金指定なし'), S.maxPrice)}${[3000, 5000, 8000].map(n => opt(n, T(`Seats from ${yen(n)} or less`, `${yen(n)}以下の席あり`), S.maxPrice)).join('')}</select>
+    <select id="f-price" data-change="band" aria-label="${T('Price point', '価格帯')}">${opt('', T('Any price (cheapest seat)', '価格帯指定なし（最安席）'), S.band)}${Object.entries(BANDS).map(([k, b]) => opt(k, T(b[0], b[1]), S.band)).join('')}</select>
   </div>${lensChips()}`;
 }
 const section = (head, body, more) => `<section class="sec"><div class="sec-head"><h2>${esc(head)}</h2>${more || ''}</div>${body}</section>`;
@@ -174,6 +179,7 @@ V.home = () => {
     first ? T(`Nothing listed this weekend. The next listing is on ${fmt(first.start, true)}.`, `今週末の掲載公演はありません。次の公演は${fmt(first.start, true)}です。`) : ''))}
   ${section(T('In the next two weeks', '今後2週間'), cards(soon, T('Nothing in the next two weeks with these filters.', 'この条件では今後2週間の公演はありません。')), `<a class="more" href="#calendar">${T('Open the calendar', 'カレンダーを開く')}</a>`)}
   ${section(T('Going on sale in the next 14 days', '14日以内に発売'), cards(sales, T('No sale dates in the next 14 days.', '14日以内の発売はありません。')), `<a class="more" href="#book-soon">${T('All sale dates', '発売日一覧')}</a>`)}
+  ${section(T('Students', '学生の方へ'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${pool().filter(l => upcoming(l) && l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a></div>`)}
   ${section(T('Picks', 'おすすめ'), `<p class="note">${T('Stand-in: chosen automatically from listings with English support or a student price. On the real site these are hand-written each week with a line on why.', '仮の表示です。英語サポートや学生料金のある公演から自動で選んでいます。本番では毎週、理由を添えて選びます。')}</p>` + cards(picks))}`;
 };
 
@@ -191,7 +197,7 @@ V.calendar = () => {
     for (let d = a; d <= b; d = addDays(d, 1)) {
       const ev = on(d), sl = salesOn(d);
       if (!ev.length && !sl.length && !showEmpty) continue;
-      out += `<div class="agenda-day"><div class="agenda-date">${esc(fmt(d))}${d === TODAY ? `<small>${T('Today', '本日')}</small>` : ''}</div><div class="agenda-items">
+      out += `<div class="agenda-day" id="d-${d}"><div class="agenda-date">${esc(fmt(d))}${d === TODAY ? `<small>${T('Today', '本日')}</small>` : ''}</div><div class="agenda-items">
         ${sl.map(x => `<a class="salerow" href="#listing-${x.l.id}"><b>◆ ${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b><span>${esc(title(x.l))} (${esc(fmtRange(x.l))})</span></a>`).join('')}
         ${ev.map(card).join('') || (sl.length ? '' : `<span class="empty">${T('No listings', '掲載なし')}</span>`)}</div></div>`;
     }
@@ -220,7 +226,8 @@ V.calendar = () => {
     <div class="cal-bar">
       <div class="cal-nav"><button class="btn" type="button" data-act="month" data-n="-1" aria-label="${T('Previous month', '前の月')}">‹</button>
         <h2>${esc(allDates ? T('All dates', '全日程') : c.view === 'week' ? `${fmt(from)} – ${fmt(to)}` : monthName(first))}</h2>
-        <button class="btn" type="button" data-act="month" data-n="1" aria-label="${T('Next month', '次の月')}">›</button></div>
+        <button class="btn" type="button" data-act="month" data-n="1" aria-label="${T('Next month', '次の月')}">›</button>
+        <button class="btn todaybtn" type="button" data-act="today">${T('Today', '今日')}</button></div>
       <div class="filters"><label class="check"><input type="checkbox" id="cal-sales" data-change="calSales"${c.sales ? ' checked' : ''}> ◆ ${T('Show sale dates', '発売日を表示')}</label>
         <div class="tabs">${tabs.map(t => `<button type="button" data-act="calview" data-v="${t[0]}" aria-pressed="${c.view === t[0]}">${t[1]}</button>`).join('')}</div></div>
     </div>${body}`;
@@ -228,7 +235,7 @@ V.calendar = () => {
 
 V['book-soon'] = () => {
   const list = visible().filter(upcoming);
-  const ev = list.flatMap(l => l.sales.filter(s => (s.end || s.date) >= TODAY).map(s => ({ l, s, n: Math.max(0, diffDays(TODAY, s.date)) }))).sort((a, b) => a.s.date.localeCompare(b.s.date));
+  const ev = list.flatMap(l => l.sales.filter(s => okDate(s.date) && (s.end || s.date) >= TODAY).map(s => ({ l, s, n: Math.max(0, diffDays(TODAY, s.date)) }))).sort((a, b) => a.s.date.localeCompare(b.s.date));
   const row = x => `<div class="soon"><div class="count${x.n > 14 ? ' later' : ''}"><b>${x.n === 0 ? T('Now', '本日') : x.n}</b><span>${x.n === 0 ? '' : T(x.n === 1 ? 'day' : 'days', '日後')}</span>
       <span>${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</span><span>${esc(fmt(x.s.date))}</span></div>${card(x.l)}</div>`;
   const near = ev.filter(x => x.n <= 14), later = ev.filter(x => x.n > 14);
@@ -255,7 +262,7 @@ V.explore = () => {
     ${tile('glossary', 'Glossary', '用語集', 'Shite, waki, tayu, kashira and other stage words explained.', 'シテ、ワキ、太夫、かしらなど舞台の言葉。', D.glossary.length + T(' terms', '語'))}
     ${tile('themes', 'Seasons and themes', '季節とテーマ', 'Browse by season or by the kind of story.', '季節や物語の種類からさがす。', '')}
   </div></div>
-  ${section(T('For you', '目的からさがす'), `<div class="tiles">${Object.entries(LENSES).map(([k, x]) => `<a class="tile" href="#for-${k}"><b>${esc(T(x.en, x.ja))}</b><span>${pool().filter(l => upcoming(l) && x.test(l)).length} ${T('upcoming listings', '件の公演')}</span></a>`).join('')}</div>`)}
+  ${section(T('For you', '目的からさがす'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${pool().filter(l => upcoming(l) && l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a>${Object.entries(LENSES).map(([k, x]) => `<a class="tile" href="#for-${k}"><b>${esc(T(x.en, x.ja))}</b><span>${pool().filter(l => upcoming(l) && x.test(l)).length} ${T('upcoming listings', '件の公演')}</span></a>`).join('')}</div>`)}
   <p><a href="#about">${T('About this prototype', 'この試作について')}</a></p>`;
 };
 
@@ -441,6 +448,36 @@ V.theme = key => {
   ${section(T('Plays', '演目') + ` (${ps.length})`, `<div class="rows">${ps.sort((a, b) => (m[b.id] ? 1 : 0) - (m[a.id] ? 1 : 0)).map(p => playRow(p, m)).join('')}</div>`)}`;
 };
 
+// View for study abroad and other students in Japan: student or youth prices and language access side by side.
+V.students = () => {
+  const opt = (v, l, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(l)}</option>`;
+  const f = S.stu, stated = t => t && !/^not (stated|announced)/i.test(t);
+  const base = pool().filter(upcoming), formsIn = [...new Set(base.filter(l => l.hasStudent).flatMap(l => l.forms))];
+  const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.form || l.forms.includes(f.form)));
+  const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
+    <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
+    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
+    <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(l.station) : ''}</div>
+    <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(l.student)}</b>` : T('None recorded', '記録なし')}</dd>
+      <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`)) : T('not announced', '未発表')}</dd>
+      <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(l.lang) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
+  return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
+    <h1>${T('For students in Japan', '留学生・学生の方へ')}</h1>
+    <p class="lead">${T('Studying abroad in Japan, or a student here? These upcoming performances list a student or youth price. Each one shows the reduced price next to the full price, and what the organiser says about English or other language support.', '日本に留学中の方、学生の方へ。学生料金・若者向け料金のある今後の公演を集めました。一般料金と並べて表示し、英語などの言語サポートについて主催者の記載も載せています。')}</p>
+    <div class="filters">
+      <select id="s-form" data-change="stu.form" aria-label="${T('Art form', '種別')}">${opt('', T('All art forms', 'すべての種別'), f.form)}${formsIn.map(k => opt(k, formName(k), f.form)).join('')}</select>
+      <select id="s-max" data-change="stu.max" aria-label="${T('Student price', '学生料金')}">${opt('', T('Any student price', '学生料金の指定なし'), f.max)}${opt('free', T('Free for students', '学生無料'), f.max)}${['1000', '2000', '3000'].map(n => opt(n, T(`Student price ${yen(+n)} or less`, `学生料金${yen(+n)}以下`), f.max)).join('')}</select>
+      <label class="check"><input type="checkbox" id="s-eng" data-change="stu.eng"${f.eng ? ' checked' : ''}> ${T('English support only', '英語サポートありのみ')}</label>
+      <label class="check"><input type="checkbox" id="s-all" data-change="stu.all"${f.all ? ' checked' : ''}> ${T('Also show listings with no student price', '学生料金のない公演も表示')}</label></div>
+    <p class="note">${T(`${list.length} upcoming ${list.length === 1 ? 'listing' : 'listings'}. Prices are shown as the organiser wrote them.${f.max ? ' The price filter uses the lowest student or youth figure read from that text, so listings whose text has no clear figure are left out.' : ''}`, `今後の公演 ${list.length}件。料金は主催者の表記のままです。${f.max ? '絞り込みは表記から読み取った最安の学生・若者料金によるため、金額が読み取れない公演は表示されません。' : ''}`)}</p></div>
+  ${list.length ? `<div class="stulist">${list.slice(0, f.limit).map(row).join('')}</div>${list.length > f.limit ? `<button class="btn" type="button" data-act="more" data-k="stu">${T('Show more', 'もっと見る')}</button>` : ''}` : `<p class="empty">${T('No upcoming listings match.', '該当する今後の公演はありません。')}</p>`}
+  ${section(T('Before you book', '予約の前に'), `<ul class="tips">
+    <li>${T('<b>Who counts as a student differs by organiser.</b> Some reduced tickets go by age (for example U25) and some by school level. Our data does not record whether an exchange student ID or an overseas student card is accepted, so check the official page or ask the box office.', '<b>対象は主催者によって異なります。</b>年齢（U25など）で決まる券と、在学区分で決まる券があります。留学生の学生証や海外の学生証が使えるかどうかは当サイトのデータにないため、公式ページか窓口でご確認ください。')}</li>
+    <li>${T('<b>Carry your student ID.</b> As a general rule, organisers ask to see it when you collect or use a student ticket.', '<b>学生証をお持ちください。</b>一般に、学生券の受け取りや入場の際に提示を求められます。')}</li>
+    <li>${T('<b>"Not stated" does not mean "none".</b> It means the page we checked said nothing about language support.', '<b>「記載なし」は「サポートなし」という意味ではありません。</b>確認したページに言語サポートの記載がなかったという意味です。')}</li>
+    <li>${T('<b>New to these art forms?</b> Start with the <a href="#learn">Introductions</a> and the <a href="#glossary">Glossary</a>, then read the deep dive for the play you are going to see in the <a href="#plays">Repertoire</a>.', '<b>はじめての方は</b><a href="#learn">入門ガイド</a>と<a href="#glossary">用語集</a>から。観る演目が決まったら<a href="#plays">演目</a>の詳しい解説をどうぞ。')}</li></ul>`)}`;
+};
+
 V.for = k => {
   const x = LENSES[k]; if (!x) return V.missing();
   const ls = pool().filter(l => upcoming(l) && x.test(l) && passes(l, { skipLens: true }));
@@ -578,7 +615,7 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
 const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for'];
-const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', about: 'explore', listing: 'calendar' };
+const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar' };
 function parse() {
   const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
   if (h === 'glossary' || h === 'learn') return [h, ''];
@@ -620,7 +657,7 @@ function render(keepScroll) {
   const jump = view === 'term' ? $('t-' + arg) : view === 'glossary' && /^\d+$/.test(arg) ? $('cat-' + arg) : view === 'glossary' && arg ? $('gf-' + arg) : null;
   if (jump) jump.scrollIntoView({ block: view === 'term' ? 'center' : 'start' });
 }
-function refreshResults() { const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); tagJapanese(); } }
+function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); tagJapanese(); } }
 
 // ---------- events ----------
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
@@ -639,6 +676,13 @@ document.addEventListener('click', e => {
   else if (a === 'more') { S[el.dataset.k].limit += 120; refreshResults(); return; }
   else if (a === 'formplays') { S.plays.form = el.dataset.k; S.plays.limit = 60; location.hash = 'plays'; return; }
   else if (a === 'follow') { S.follow = { type: el.dataset.type, id: el.dataset.id }; c.cursor = ''; c.sel = ''; c.view = 'list'; location.hash = 'calendar'; return; }
+  else if (a === 'today') {
+    // Jump to this month, select today, then scroll to today's listings (or the next day that has any).
+    c.cursor = TODAY.slice(0, 8) + '01'; c.sel = TODAY; render(true);
+    const day = [...document.querySelectorAll('.agenda-day')].find(x => x.id.slice(2) >= TODAY);
+    if (day) scrollTo(0, scrollY + day.getBoundingClientRect().top - document.querySelector('.top').offsetHeight - 8);
+    return;
+  }
   else if (a === 'unfollow') { S.follow = null; c.cursor = ''; }
   else if (a === 'formcal') { S.form = el.dataset.k; location.hash = 'calendar'; return; }
   render(true);
@@ -648,7 +692,6 @@ document.addEventListener('change', e => {
   const val = el.type === 'checkbox' ? el.checked : el.value;
   if (k === 'preview') { S.preview = val; try { localStorage.setItem('tsg-preview', val ? '1' : '0'); } catch (x) {} }
   else if (k === 'calSales') S.cal.sales = val;
-  else if (k === 'maxPrice') S.maxPrice = +val;
   else if (k === 'peopleForm') { S.people = Object.assign(S.people, { form: val, role: '', school: '', limit: 60 }); render(true); return; }
   else setPath(k, val);
   if (k.includes('.')) refreshResults(); else render(true);
@@ -662,4 +705,4 @@ fetch('data.json').then(r => r.json()).then(d => {
   const index = (arr, key) => Object.fromEntries(arr.map(x => [x[key], x]));
   D.listingBy = index(d.listings, 'id'); D.playBy = index(d.plays, 'id'); D.personBy = index(d.performers, 'id'); D.venueBy = index(d.venues, 'slug');
   render();
-}).catch(() => { $('app').innerHTML = '<p class="empty">The data file could not be loaded. Reload the page to try again.</p>'; });
+}).catch(e => { console.error(e); $('app').innerHTML = '<p class="empty">The data file could not be loaded. Reload the page to try again.</p>'; });
