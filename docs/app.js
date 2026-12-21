@@ -4,7 +4,7 @@
 'use strict';
 
 // ---------- state ----------
-const S = { stu: { form: '', eng: false, all: false, max: '', limit: 40 }, lang: 'en', look: 'print', preview: false, form: '', area: '', band: '', lens: new Set(),
+const S = { fpOpen: '', forms: new Set(), stu: { forms: new Set(), eng: false, all: false, max: '', limit: 40 }, lang: 'en', look: 'print', preview: false, area: '', band: '', lens: new Set(),
   cal: { view: innerWidth < 720 ? 'list' : 'month', cursor: '', sales: true, sel: '' },
   plays: { q: '', form: '', theme: '', season: '', school: '', soon: false, dive: false, limit: 60 },
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
@@ -83,7 +83,7 @@ const inBand = (l, k) => (k === 'na' ? l.minPrice == null : l.minPrice != null &
 const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin === 0;
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
-  if (S.form && !l.forms.includes(S.form)) return false;
+  if (S.forms.size && !l.forms.some(k => S.forms.has(k))) return false;
   if (S.area && D.venueBy[l.venue].area !== S.area) return false;
   if (S.band && !inBand(l, S.band)) return false;
   for (const k of S.lens) if (!o.skipLens && !LENSES[k].test(l)) return false;
@@ -116,7 +116,7 @@ const personName = p => (S.lang === 'ja' ? p.ja : p.romaji || p.ja);
 // Credits and permission status for each file are in the README; check before public launch.
 const IMG_TBC = ['Image: source and permission to be confirmed before public launch.', '画像：出典と使用許諾は公開前に確認します。'];
 const FORM_IMG = {};
-const thumb = f => (FORM_IMG[f] ? `<div class="thumb photo" aria-hidden="true" style="background-image:url(${FORM_IMG[f].src});background-position:${FORM_IMG[f].pos}"></div>` : `<div class="thumb" aria-hidden="true">${GLYPH[f]}</div>`);
+const thumb = f => (FORM_IMG[f] ? `<div class="thumb photo" aria-hidden="true" style="background-image:url(${FORM_IMG[f].src});background-position:${FORM_IMG[f].pos}${FORM_IMG[f].contain ? ';background-size:78%;background-color:#fff' : ''}"></div>` : `<div class="thumb" aria-hidden="true">${GLYPH[f]}</div>`);
 function card(l) {
   const f = l.forms[0], v = D.venueBy[l.venue], s = nextSale(l, 14);
   const price = l.minPrice != null ? T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`) : T('price not announced', '料金未発表');
@@ -146,11 +146,21 @@ function followBanner() {
 }
 const followBtn = (type, id) => `<button type="button" class="btn" data-act="follow" data-type="${type}" data-id="${id}">${T('Follow on the calendar', 'カレンダーで追う')}</button>`;
 const PAST_EMPTY = () => T('Nothing yet. The database starts in January 2027. Ended performances are kept, so this record builds up over time.', 'まだありません。データは2027年1月からです。終了した公演は記録として残ります。');
+// Art form picker: a drop-down list of checkboxes, so several art forms can be chosen at once.
+// A listing passes when it belongs to any one of the ticked forms. Nothing ticked means all forms.
+function formPicker(scope, formsIn, set) {
+  const keys = Object.keys(FORMS).filter(k => formsIn.includes(k) || set.has(k));
+  const label = !set.size ? T('All art forms', 'すべての種別') : set.size <= 2 ? keys.filter(k => set.has(k)).map(formName).join(T(', ', '・')) : T(`${set.size} art forms`, `${set.size}種別`);
+  return `<details class="multi" id="fp-${scope}" data-scope="${scope}"${S.fpOpen === scope ? ' open' : ''}><summary>${T('Art form', '種別')}: <b>${esc(label)}</b></summary>
+    <div class="multi-panel"><div class="multi-list" role="group" aria-label="${T('Art forms', '種別')}">${keys.map(k => `<label class="check"><input type="checkbox" data-change="formpick" data-scope="${scope}" data-k="${k}"${set.has(k) ? ' checked' : ''}> ${esc(formName(k))}</label>`).join('')}</div>
+      <div class="multi-foot"><button type="button" class="chip" data-act="formclear" data-scope="${scope}"${set.size ? '' : ' disabled'}>${T('Clear all', 'すべて解除')}</button><button type="button" class="chip multi-done" data-act="formdone">${T('Done', '閉じる')}</button></div></div></details>`;
+}
+const formSet = scope => (scope === 'stu' ? S.stu.forms : S.forms);
 function filterBar() {
   const formsIn = [...new Set(pool().flatMap(l => l.forms))];
   const opt = (v, label, cur) => `<option value="${v}"${String(cur) === String(v) ? ' selected' : ''}>${esc(label)}</option>`;
   return followBanner() + `<div class="filters">
-    <select id="f-form" data-change="form" aria-label="${T('Art form', '種別')}">${opt('', T('All art forms', 'すべての種別'), S.form)}${formsIn.map(k => opt(k, formName(k), S.form)).join('')}</select>
+    ${formPicker('main', formsIn, S.forms)}
     <select id="f-area" data-change="area" aria-label="${T('Area', 'エリア')}">${opt('', T('All areas', 'すべてのエリア'), S.area)}${Object.entries(AREAS).map(([k, a]) => opt(k, T(a[0], a[1]), S.area)).join('')}</select>
     <select id="f-price" data-change="band" aria-label="${T('Price point', '価格帯')}">${opt('', T('Any price (cheapest seat)', '価格帯指定なし（最安席）'), S.band)}${Object.entries(BANDS).map(([k, b]) => opt(k, T(b[0], b[1]), S.band)).join('')}</select>
   </div>${lensChips()}`;
@@ -430,13 +440,13 @@ V.performer = id => {
 
 V['art-forms'] = () => `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Art forms guide', '芸能ガイド')])}<h1>${T('Art forms guide', '芸能ガイド')}</h1>
   <p class="lead">${T('A short introduction to each form, then straight into what is on.', '各芸能の短い紹介と、上演中・上演予定の公演です。')}</p>
-  <div class="tiles">${D.forms.map(f => { const n = pool().filter(l => upcoming(l) && l.forms.includes(f.key)).length; return `<a class="tile f-${f.key}${FORM_IMG[f.key] ? ' hasimg' : ''}" href="#art-${f.key}">${FORM_IMG[f.key] ? `<img class="tileimg" src="${FORM_IMG[f.key].src}" alt="" style="object-position:${FORM_IMG[f.key].pos}">` : ''}<b>${esc(T(f.en, f.ja))}</b><span lang="ja">${esc(T(f.ja, f.en))}</span><span>${n ? n + T(' upcoming listings', '件の公演') : T('Listings paused', '掲載休止中')}</span></a>`; }).join('')}</div></div>`;
+  <div class="tiles">${D.forms.map(f => { const n = pool().filter(l => upcoming(l) && l.forms.includes(f.key)).length; return `<a class="tile f-${f.key}${FORM_IMG[f.key] ? ' hasimg' : ''}" href="#art-${f.key}">${FORM_IMG[f.key] ? `<img class="tileimg" src="${FORM_IMG[f.key].src}" alt="" style="object-position:${FORM_IMG[f.key].pos}${FORM_IMG[f.key].contain ? ';object-fit:contain;background:#fff' : ''}">` : ''}<b>${esc(T(f.en, f.ja))}</b><span lang="ja">${esc(T(f.ja, f.en))}</span><span>${n ? n + T(' upcoming listings', '件の公演') : T('Listings paused', '掲載休止中')}</span></a>`; }).join('')}</div></div>`;
 V.art = key => {
   const f = D.forms.find(x => x.key === key); if (!f) return V.missing();
   const ls = pool().filter(l => upcoming(l) && l.forms.includes(key));
   const hasPlays = D.plays.some(p => p.form === key);
   return `<div class="sec f-${key}">${crumb([T('Art forms guide', '芸能ガイド'), 'art-forms'], [T(f.en, f.ja)])}<h1>${esc(T(f.en, f.ja))} <span lang="ja" style="color:var(--muted);font-size:1.1rem">${esc(T(f.ja, ''))}</span></h1>
-    ${FORM_IMG[key] ? `<figure class="formfig"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
+    ${FORM_IMG[key] ? `<figure class="formfig${FORM_IMG[key].contain ? ' icon' : ''}"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
     <p class="prose">${gloss(T(f.synEn, f.synJa), key)}</p>
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
@@ -468,7 +478,7 @@ V.students = () => {
   const opt = (v, l, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(l)}</option>`;
   const f = S.stu, stated = t => t && !/^not (stated|announced)/i.test(t);
   const base = pool().filter(upcoming), formsIn = [...new Set(base.filter(l => l.hasStudent).flatMap(l => l.forms))];
-  const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.form || l.forms.includes(f.form)));
+  const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.forms.size || l.forms.some(k => f.forms.has(k))));
   const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
     <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
@@ -480,7 +490,7 @@ V.students = () => {
     <h1>${T('For students in Japan', '留学生・学生の方へ')}</h1>
     <p class="lead">${T('Studying abroad in Japan, or a student here? These upcoming performances list a student or youth price. Each one shows the reduced price next to the full price, and what the organiser says about English or other language support.', '日本に留学中の方、学生の方へ。学生料金・若者向け料金のある今後の公演を集めました。一般料金と並べて表示し、英語などの言語サポートについて主催者の記載も載せています。')}</p>
     <div class="filters">
-      <select id="s-form" data-change="stu.form" aria-label="${T('Art form', '種別')}">${opt('', T('All art forms', 'すべての種別'), f.form)}${formsIn.map(k => opt(k, formName(k), f.form)).join('')}</select>
+      ${formPicker('stu', formsIn, f.forms)}
       <select id="s-max" data-change="stu.max" aria-label="${T('Student price', '学生料金')}">${opt('', T('Any student price', '学生料金の指定なし'), f.max)}${opt('free', T('Free for students', '学生無料'), f.max)}${['1000', '2000', '3000'].map(n => opt(n, T(`Student price ${yen(+n)} or less`, `学生料金${yen(+n)}以下`), f.max)).join('')}</select>
       <label class="check"><input type="checkbox" id="s-eng" data-change="stu.eng"${f.eng ? ' checked' : ''}> ${T('English support only', '英語サポートありのみ')}</label>
       <label class="check"><input type="checkbox" id="s-all" data-change="stu.all"${f.all ? ' checked' : ''}> ${T('Also show listings with no student price', '学生料金のない公演も表示')}</label></div>
@@ -665,6 +675,7 @@ function tagJapanese() {
 // so Back works the same wherever the site is embedded.
 const HIST = []; let CUR = location.hash || '#home', BACKING = null;
 function render(keepScroll) {
+  if (!keepScroll) S.fpOpen = '';
   const [view, arg] = parse();
   chrome(view);
   const back = view === 'home' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
@@ -679,7 +690,13 @@ function refreshResults() { if (parse()[0] === 'students') return render(true); 
 
 // ---------- events ----------
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
+document.addEventListener('toggle', e => {
+  // Remember whether the art form list is open, so it stays open while boxes are being ticked.
+  const d = e.target; if (!d.matches || !d.matches('details.multi')) return;
+  if (d.open) S.fpOpen = d.dataset.scope; else if (S.fpOpen === d.dataset.scope) S.fpOpen = '';
+}, true);
 document.addEventListener('click', e => {
+  if (S.fpOpen && !e.target.closest('details.multi')) { S.fpOpen = ''; document.querySelectorAll('details.multi[open]').forEach(d => { d.open = false; }); }
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act, c = S.cal;
   if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; if (h === location.hash) { CUR = h; render(); } else location.hash = h; return; }
@@ -701,8 +718,10 @@ document.addEventListener('click', e => {
     if (day) scrollTo(0, scrollY + day.getBoundingClientRect().top - document.querySelector('.top').offsetHeight - 8);
     return;
   }
+  else if (a === 'formclear') { formSet(el.dataset.scope).clear(); if (el.dataset.scope === 'stu') S.stu.limit = 40; }
+  else if (a === 'formdone') S.fpOpen = '';
   else if (a === 'unfollow') { S.follow = null; c.cursor = ''; }
-  else if (a === 'formcal') { S.form = el.dataset.k; location.hash = 'calendar'; return; }
+  else if (a === 'formcal') { S.forms = new Set([el.dataset.k]); location.hash = 'calendar'; return; }
   render(true);
 });
 document.addEventListener('change', e => {
@@ -711,6 +730,13 @@ document.addEventListener('change', e => {
   if (k === 'preview') { S.preview = val; try { localStorage.setItem('tsg-preview', val ? '1' : '0'); } catch (x) {} }
   else if (k === 'look') { S.look = val; try { localStorage.setItem('tsg-look2', val); } catch (x) {} }
   else if (k === 'calSales') S.cal.sales = val;
+  else if (k === 'formpick') {
+    const set = formSet(el.dataset.scope); val ? set.add(el.dataset.k) : set.delete(el.dataset.k);
+    if (el.dataset.scope === 'stu') S.stu.limit = 40;
+    S.fpOpen = el.dataset.scope; render(true);
+    const box = document.querySelector(`#fp-${el.dataset.scope} input[data-k="${el.dataset.k}"]`); if (box) box.focus({ preventScroll: true });
+    return;
+  }
   else if (k === 'peopleForm') { S.people = Object.assign(S.people, { form: val, role: '', school: '', limit: 60 }); render(true); return; }
   else setPath(k, val);
   if (k.includes('.')) refreshResults(); else render(true);

@@ -593,3 +593,24 @@ img.avatar { object-fit: cover; padding: 0; }
 @media (max-width: 720px) { [data-look="print"] .nav a[aria-current="page"] { color: var(--on-pine); background: var(--pine); box-shadow: none; } }
 .formfig img { width: auto; max-width: 100%; max-height: 540px; }
 .f-livehouse { --fc: #3d3d4a; }
+.formfig.icon img { max-height: 220px; background: #fff; padding: 14px; }
+
+/* Art form picker: a drop-down list of checkboxes (several art forms at once) */
+.multi { position: relative; }
+.multi summary { list-style: none; cursor: pointer; padding: 7px 30px 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface, #fff); font-size: .95rem; position: relative; user-select: none; }
+.multi summary::-webkit-details-marker { display: none; }
+.multi summary::after { content: '▾'; position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-size: .8rem; }
+.multi[open] summary::after { content: '▴'; }
+.multi summary b { font-weight: 700; }
+.multi-panel { position: absolute; z-index: 30; left: 0; top: calc(100% + 6px); width: min(92vw, 460px); background: var(--surface, #fff); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.18); padding: 12px; }
+.multi-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; max-height: min(56vh, 420px); overflow: auto; }
+.multi-list label.check { display: flex; gap: 8px; align-items: center; padding: 6px 4px; font-size: .92rem; cursor: pointer; }
+.multi-list input { width: 17px; height: 17px; flex: none; }
+.multi-foot { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.multi-foot .chip[disabled] { opacity: .45; cursor: default; }
+@media (max-width: 520px) { .multi-list { grid-template-columns: 1fr; } }
+[data-look="print"] .multi summary, [data-look="print"] .multi-panel { border-radius: 2px; border-color: var(--pine); }
+[data-look="editorial"] .multi summary { border-radius: 0; border: 0; border-bottom: 1px solid var(--ink); background: transparent; padding-left: 2px; }
+[data-look="city"] .multi summary { border: 2px solid var(--ink); border-radius: 99px; font-weight: 700; padding-left: 14px; }
+[data-look="refined"] .multi summary { border-radius: 999px; padding: 8px 32px 8px 16px; }
+.multi-foot .multi-done, [data-look] .multi-foot .multi-done { background: var(--ink, #1c2340); color: #fff; border-color: var(--ink, #1c2340); }
