@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tokyo performing arts guide prototype</title>
+<meta name="claude:search" content="A clickable prototype of a bilingual English and Japanese guide to Noh, Kyogen and other live performing arts in the Tokyo area. Browse performances by calendar, upcoming ticket sale dates, map, venue, play, performer, art form, audience filter, season and theme, and open any listing for dates, prices and the official booking link. Also called an event guide, what's-on site or theatre listings app.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">舞</span><span id="brand-text">Tokyo Stage Guide</span></a>
+  <nav class="nav" id="nav" aria-label="Main"></nav>
+  <form class="search" id="search-form" role="search">
+    <input id="q" type="search" autocomplete="off" aria-label="Search">
+  </form>
+  <button class="lang" id="lang" type="button" data-act="lang" aria-label="Switch language"></button>
+</header>
+<div class="proto" id="proto"></div>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+<footer class="foot" id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>

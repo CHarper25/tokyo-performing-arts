@@ -1,0 +1,429 @@
+Chapter ID,Order,Title (EN),Title (JA),Summary (EN),Summary (JA),"Body (EN, blank line between paragraphs)",Body (JA),Related plays (Repertoire IDs separated by |),"Related pages (app address=EN label=JA label, separated by |)",Sources,Last checked,Module (art form)
+LRN-01,1,What Noh is,能とは,"A masked dance-drama on a bare stage, and half of the art called Nōgaku.",何もない舞台で演じられる仮面の歌舞劇。狂言とともに「能楽」を成します。,"Noh is a form of theatre built from chant, dance and music. The lead actor often wears a mask, the stage has no scenery and no curtain, and the chorus and musicians sit in full view throughout. Movement is slow and stylised, so a few steps can stand for a long journey and a lowered mask for tears.
+
+Noh took shape between the late Kamakura period and the early Muromachi period, roughly the fourteenth century, out of older popular entertainments and ritual dances. Its hero is often a ghost, god or spirit who returns to tell of the past.
+
+Noh shares its stage with Kyogen, a spoken comedy. Together the two are called Nōgaku. UNESCO proclaimed Nōgaku a masterpiece of intangible heritage in 2001 and placed it on its Representative List in 2008.","能は、謡と舞と囃子で成り立つ演劇です。主役は多くの場合面をかけ、舞台には背景も幕もなく、地謡と囃子方は最初から最後まで観客の前に座っています。動きはゆっくりと様式的で、数歩で長い旅を、面を少し伏せることで涙を表します。
+
+能は鎌倉時代の末から室町時代の初め、およそ十四世紀に、それ以前の芸能や祭礼の舞をもとに形づくられました。主人公は亡霊や神、精であることが多く、過去の出来事を語りに現れます。
+
+能は、せりふ中心の喜劇である狂言と同じ舞台で演じられ、あわせて「能楽」と呼ばれます。能楽は2001年にユネスコの傑作宣言を受け、2008年に無形文化遺産の代表一覧表に記載されました。",REP-NOH-0184|REP-NOH-0002,art-noh=Noh in brief=能の概要|art-kyogen=Kyogen in brief=狂言の概要|glossary=Glossary=用語集,"the-noh.com, What is Noh?: https://www.the-noh.com/en/world/what.html
+UNESCO, Nôgaku theatre: https://ich.unesco.org/en/RL/nogaku-theatre-00012",2026-12-19,noh
+LRN-02,2,A short history,能の歴史,"From street entertainment to the shogun's official art, and through a near collapse in the 1860s.",大衆の芸能から幕府の式楽へ、そして明治の危機を越えて現代へ。,"The story begins in the Nara period, when an entertainment called sangaku arrived from China. It grew into sarugaku, a mix of mime, acrobatics and comic skits performed at shrines and by the roadside.
+
+By the fourteenth century, troupes in the Yamato region around Nara were competing for patrons in the capital. Kan'ami, who led one of them, brought a narrative dance called kusemai into sarugaku. His son Zeami, supported by the shogun Ashikaga Yoshimitsu, refined the art, made yūgen, a quiet and mysterious beauty, its ideal, and wrote plays such as Izutsu. More than fifty plays are attributed to him.
+
+The warlord Toyotomi Hideyoshi studied Noh himself. In the Edo period the Tokugawa shogunate made Noh and Kyogen its official arts and licensed the four Yamato troupes together with the newly formed Kita troupe.
+
+When the shogunate fell in 1868, the actors lost their patrons and the art was in danger. It recovered in the Meiji period with new supporters, indoor theatres, and a new name for Noh and Kyogen together: Nōgaku.","能の歴史は、奈良時代に中国から伝わった散楽に始まります。散楽はやがて猿楽となり、物まねや曲芸、滑稽な寸劇などが寺社や道ばたで演じられました。
+
+十四世紀になると、奈良周辺の大和の座が都での後援を競うようになります。その一つを率いた観阿弥は、曲舞という語りの舞を猿楽に取り入れました。子の世阿弥は将軍足利義満の後援を受けて芸を磨き、静かで奥深い美である「幽玄」を理想とし、『井筒』などを書きました。世阿弥作と伝わる曲は五十を超えます。
+
+豊臣秀吉は自ら能を習いました。江戸時代には徳川幕府が能と狂言を公式の芸能とし、大和の四座と新たにできた喜多流を公認しました。
+
+1868年に幕府が倒れると役者は後ろ盾を失い、能は存続の危機に立たされます。明治時代に新たな支援者と屋内の能楽堂を得て立ち直り、能と狂言をあわせて「能楽」と呼ぶようになりました。",REP-NOH-0017,performers=Performers today=現代の演者,"the-noh.com, Origins and history: https://www.the-noh.com/en/world/history.html",2026-12-19,noh
+LRN-03,3,The five schools,五つの流儀,"Lead actors belong to one of five schools, each with its own style and its own versions of the plays.",シテ方には五つの流儀があり、それぞれに芸風と演目の違いがあります。,"Every lead actor belongs to one of five schools: Kanze, Hōshō, Komparu, Kongō and Kita. The first four descend from the medieval Yamato troupes. Kita was founded in the early Edo period by an actor who had trained in Kongō.
+
+Each school has a character. Kanze is the most influential today and is known for its chant. Hōshō is described as dignified, Komparu, with its roots in Nara, as free and open, Kongō as graceful, and Kita as vigorous, in the spirit of the samurai who supported it.
+
+The schools do not perform identical repertoires. A play may exist in one school and not another, or carry a different title or staging. Each play page in this guide shows which schools perform it.
+
+The other professions have schools of their own: three for waki actors, two for Kyogen (Ōkura and Izumi), and several for each instrument.","シテ方の役者は、観世・宝生・金春・金剛・喜多の五つの流儀のいずれかに属します。はじめの四つは中世の大和猿楽の座の流れをくみ、喜多流は江戸時代の初めに、金剛流で修業した役者によって立てられました。
+
+流儀にはそれぞれ持ち味があります。観世流は現在最も影響力が大きく、謡に特色があります。宝生流は重厚、奈良にゆかりの深い金春流はのびやか、金剛流は優美、喜多流は武家に支えられた流儀らしい力強さがあるとされます。
+
+演目も流儀によって異なります。ある流儀にしかない曲や、曲名・演出が違う曲があります。このガイドの各演目ページには、上演する流儀を表示しています。
+
+ほかの役にもそれぞれ流儀があります。ワキ方に三流、狂言方に大蔵流と和泉流の二流、囃子方には楽器ごとに複数の流儀があります。",,plays=Browse the repertoire by school=流儀から演目をさがす|performers=Performers by school=流儀から演者をさがす,"the-noh.com, Shite-kata: https://www.the-noh.com/en/world/shite.html
+the-noh.com, Other Roles: https://www.the-noh.com/en/world/roles.html",2026-12-19,noh
+LRN-04,4,Who is on stage,舞台に立つ人々,"Lead, companion, counterpart, chorus, musicians and attendants, each a lifelong specialism.",シテ、ツレ、ワキ、地謡、囃子方、後見。それぞれが生涯の専門です。,"A Noh play is carried by a small number of clearly defined roles. The shite is the lead, who sings and dances the central part. A tsure is a companion to the lead. The waki is the counterpart who meets the lead and draws out the story, often a travelling priest. A kokata is a role played by a child.
+
+Between the two halves of many plays a Kyogen actor, the ai, comes forward and retells the story in plainer words.
+
+Around them sit the people who never play a character. The jiutai, a chorus of about eight, sits at the right of the stage and sings as one voice. The hayashi, three or four instrumentalists, sits at the back. Two kōken, stage attendants, wait behind them to adjust costumes and hand over props.
+
+These are separate professions. A waki actor does not play the lead, and a drummer does not switch to the flute.","能は、はっきり役割の決まった少人数で演じられます。シテは主役で、謡と舞の中心を担います。ツレはシテに連れ立つ役、ワキはシテと出会って物語を引き出す相手役で、旅の僧であることが多い役です。子方は子どもが演じる役です。
+
+多くの曲では前半と後半の間に狂言方のアイが登場し、物語をわかりやすい言葉で語り直します。
+
+そのまわりには、役を演じない人々が座っています。地謡はおよそ八人で舞台の右手に座り、声をそろえて謡います。囃子方は三人または四人で舞台の後方に並びます。その後ろには後見が二人控え、装束を直し、小道具を受け渡します。
+
+これらはそれぞれ独立した専門です。ワキ方がシテを演じることはなく、鼓の奏者が笛に替わることもありません。",REP-NOH-0002,glossary-1=Glossary: people and roles=用語集：人と役|performers=Performers=演者,"the-noh.com, Shite-kata: https://www.the-noh.com/en/world/shite.html
+the-noh.com, Other Roles: https://www.the-noh.com/en/world/roles.html
+the-noh.com Noh Terminology, Jiutaikata: https://db2.the-noh.com/edic/2008/07/jiutaikata.html",2026-12-19,noh
+LRN-05,5,The stage,能舞台,"A roofed square of cypress, a bridgeway, and one painted pine.",屋根のある檜の四角い舞台、橋掛り、そして一本の松。,"The Noh stage is a square of Japanese cypress, 5.4 metres on each side, open to the audience with no curtain. It keeps its own roof even inside a modern theatre, a reminder that Noh was once performed outdoors.
+
+Four pillars hold up the roof. They matter to the performers: a masked actor sees very little, and the front corner pillar, the metsuke-bashira, tells the lead where the edge of the stage is.
+
+The back wall, the kagami-ita, carries a painting of an old pine, the same whatever the play. To the audience's left runs the hashigakari, a bridgeway with three small pines in front of it. Actors enter along it from behind the five-coloured curtain, the agemaku. Behind that curtain is the mirror room, where the lead puts on the mask.
+
+Seats face the stage from two sides. Shōmen seats look at the front, waki-shōmen seats look across from the side by the bridgeway, and naka-shōmen seats sit at the corner between them. In our listings the side and corner seats usually cost less than the front.","能舞台は一辺5.4メートルの檜の四角い舞台で、幕はなく、客席に向かって開かれています。現代の能楽堂の中でも舞台には屋根があり、かつて屋外で演じられていた名残をとどめています。
+
+屋根を支えるのは四本の柱です。柱は演者にとって大切な目印でもあります。面をかけると視野がとても狭くなるため、正面の角にある目付柱が舞台の端を知らせてくれます。
+
+正面奥の鏡板には老松が描かれており、どの曲でも変わりません。客席から見て左には橋掛りがのび、その前に三本の小さな松が植えられています。役者は五色の揚幕の奥から橋掛りを通って登場します。揚幕の奥には鏡の間があり、シテはそこで面をかけます。
+
+客席は舞台を二方向から囲みます。正面席、橋掛り側の横から見る脇正面席、その間の角にある中正面席です。当サイトの掲載公演では、脇正面や中正面は正面より安いことが多くなっています。",,glossary-2=Glossary: the stage=用語集：舞台|venues=Venues=会場,"the-noh.com, Stage: https://www.the-noh.com/en/world/stage.html
+Seat prices: this project's Listings tab",2026-12-19,noh
+LRN-06,6,Masks and costume,面と装束,The mask tells you who the character is before a word is sung.,面を見れば、謡が始まる前にその役がどんな存在かがわかります。,"Performers call the mask omote, the face. Noh has more than two hundred types, sorted into broad families: the ritual old man of Okina, elders, women, men, demons, and ghosts and spirits. Knowing the family tells you what kind of being has walked on stage.
+
+Three masks are worth learning first. Ko-omote is a young, beautiful woman. Deigan is a woman with gold in her eyes, a sign that she is no longer quite of this world. Hannya is the horned mask of a woman turned demon by jealousy. In Aoi no Ue the lead wears Deigan in the first half and Hannya in the second.
+
+The waki never wears a mask, because he is always a living man.
+
+Costumes, called shōzoku, are mostly silk and are layered, bulky and formal. The most splendid robe is the brocaded karaori, worn mainly for women's roles. Props are few. A folding fan can become a sword or a cup, and a light frame wrapped in cloth, a tsukurimono, can stand for a boat, a hut or a grave.","演者は面を「おもて」と呼びます。能面は二百種を超え、『翁』に用いる翁面、尉（老人）、女、男、鬼神、怨霊といった系統に分けられます。どの系統の面かを知れば、舞台に現れたのがどんな存在なのかがわかります。
+
+まず覚えたい面を三つ挙げます。小面は若く美しい女性。泥眼は目に金泥を入れた女面で、この世の者ではなくなりつつあることを示します。般若は嫉妬のあまり鬼となった女性を表す角のある面です。『葵上』のシテは前半に泥眼、後半に般若をかけます。
+
+ワキは面をかけません。必ず現実に生きている男性の役だからです。
+
+衣装は装束と呼ばれ、多くは絹で、何枚も重ねた量感のある格式高い姿になります。最も華やかなのは唐織で、主に女性の役に用います。道具はごくわずかです。扇は刀にも盃にもなり、竹の骨組みに布を巻いた作リ物が、舟や庵、塚を表します。",REP-NOH-0002|REP-NOH-0171|REP-NOH-0184,glossary-5=Glossary: masks and costume=用語集：面と装束,"the-noh.com, Noh Masks: https://www.the-noh.com/en/world/mask.html
+the-noh.com Noh Terminology, Omote: https://db2.the-noh.com/edic/2009/03/omote.html
+the-noh.com Noh Terminology, Shōzoku: https://db2.the-noh.com/edic/2011/11/shozoku.html",2026-12-19,noh
+LRN-07,7,Music and chant,謡と囃子,"One flute, two or three drums, and voices that never harmonise.",笛一管と二、三の打楽器、そしてハーモニーを作らない声。,"The sung text is called utai. The actors and the chorus sing it in two styles: a strong, forceful one for solemn or heroic moments and a softer, melodic one for feeling and beauty. The chorus sings as one voice, with no harmonies.
+
+The ensemble, the hayashi, has four instruments. The flute is the only one that carries a melody. The kotsuzumi, a small drum held at the right shoulder, gives a soft sound and must be kept slightly moist. The ōtsuzumi, a larger drum held at the left side, gives a hard, dry crack, and its skins are heated before each performance to keep them dry. The taiko, a stick drum on a stand, appears only in some plays, usually when a god, demon or spirit dances in the second half.
+
+You will also hear the drummers call out, with sounds such as yo and ho. These calls, kakegoe, are part of the music. They set the timing between players, since there is no conductor.","謡われる詞章を謡といいます。役者と地謡が謡い、荘重な場面や勇ましい場面に用いる力強い謡い方と、情感や美しさを表す旋律的な謡い方の二つがあります。地謡は声をそろえて謡い、ハーモニーは作りません。
+
+囃子は四つの楽器で成り立ちます。旋律を奏でるのは笛だけです。小鼓は右肩にのせて打つ小さな鼓で、やわらかい音がし、革に適度な湿り気が必要です。大鼓は左側に構える大きめの鼓で、硬く乾いた音がし、演奏の前に革を火で温めて乾かします。太鼓は台に据えて撥で打つ楽器で、入る曲は限られ、多くは後半に神や鬼、霊が舞う場面で使われます。
+
+打楽器の奏者が「ヨー」「ホー」と声を出すのも耳に入るでしょう。この掛け声も音楽の一部です。指揮者がいないため、掛け声で互いの間合いを合わせます。",,glossary-4=Glossary: music=用語集：音楽,"the-noh.com, Vocal: https://www.the-noh.com/en/world/chant.html
+the-noh.com, Music: https://www.the-noh.com/en/world/music.html",2026-12-19,noh
+LRN-08,8,Kinds of plays,演目の種類,"Dream plays and present-time plays, sorted by tradition into five groups.",夢幻能と現在能、そして伝統的な五つの分類。,"Noh plays come in two broad shapes. In a present-time play, genzai Noh, the characters are living people and the story unfolds as you watch. In a dream play, mugen Noh, a traveller meets a local person who tells an old story and vanishes. After an interval the same figure returns in true form, as a ghost or spirit, and relives the event in the traveller's dream.
+
+Tradition also sorts the repertoire into five groups by the kind of lead character: gods, warriors, women, the distracted and miscellaneous, and demons. Takasago is a god play, Atsumori a warrior play, Hagoromo and Izutsu are women plays, Sumidagawa belongs to the fourth group, and the fifth holds fast, spectacular finales.
+
+A formal programme once presented one play from each group in that order, with a Kyogen between each, opening on special occasions with the ritual piece Okina. Such a five-play day is rare now, but the grouping still shapes how programmes are planned.
+
+Kyogen, the comedy performed between Noh plays, usually runs about fifteen to twenty minutes with two or three actors.","能の曲は大きく二つの型に分かれます。現在能では登場人物は現実に生きている人間で、物語は目の前で進みます。夢幻能では、旅人が土地の者に出会い、その人物が昔の物語を語って姿を消します。中入りの後、同じ人物が亡霊や精という本来の姿で現れ、旅人の夢の中で昔の出来事を再現します。
+
+また伝統的に、主人公の種類によって神・武将・女・狂いと雑・鬼の五つに分類されます。『高砂』は神の能、『敦盛』は武将の能、『羽衣』『井筒』は女の能、『隅田川』は四番目の分類に入り、五番目には動きの速い華やかな曲が並びます。
+
+かつての正式な番組は、この順に各分類から一番ずつ演じ、間に狂言を挟むものでした。特別な折には、はじめに儀式的な『翁』が置かれます。現在このような五番立てはまれですが、分類は今も番組づくりの目安になっています。
+
+能と能の間に演じられる喜劇である狂言は、二、三人の役者で十五分から二十分ほどのものが普通です。",REP-NOH-0137|REP-NOH-0008|REP-NOH-0184|REP-NOH-0017|REP-NOH-0120|REP-NOH-0041,themes=Browse plays by the five groups=五つの分類から演目をさがす|glossary-3=Glossary: how a play is built=用語集：曲の構成,"the-noh.com, Composition of Noh: https://www.the-noh.com/en/world/forms.html
+the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html",2026-12-19,noh
+LRN-09,9,Your first visit,はじめての観能,"Read the story first, pick your seat, and let the pace slow you down.",あらすじを読み、席を選び、ゆったりした時間に身をまかせましょう。,"Read the story before you go. Noh does not rely on surprise, and knowing the plot frees you to watch how it is told. Each play page in this guide has a synopsis, or will have one as the catalogue is filled in.
+
+Look at the mask when the lead enters. It tells you whether you are meeting a young woman, an old man, a ghost or a demon.
+
+Choose a programme that suits you. Lengths vary widely: the listings in this guide run from about one hour to a full afternoon of five. Many pair one or two Noh with a Kyogen. Some theatres provide English subtitles or commentary, and the English support filter shows which.
+
+Check the sale dates. Popular programmes can sell out in the presale, before general sale opens. The Book soon page lists what is coming up.
+
+Student and under-25 prices are common and often much cheaper than a full-price seat.","出かける前にあらすじを読んでおきましょう。能は結末の意外さで見せる演劇ではないので、筋を知っているほうが、どう演じられるかをじっくり味わえます。このガイドの演目ページにはあらすじを掲載しています（未掲載の曲は順次追加します）。
+
+シテが登場したら、まず面に注目してください。若い女性なのか、老人なのか、亡霊や鬼なのかがわかります。
+
+自分に合った公演を選びましょう。上演時間は公演によって大きく異なり、このガイドの掲載公演でも約一時間のものから、午後いっぱい五時間ほどのものまであります。能一、二番に狂言一番という組み合わせが多く見られます。英語字幕や英語解説のある能楽堂もあり、「英語サポート」の絞り込みで確認できます。
+
+発売日も確かめておきましょう。人気の公演は、一般発売の前の先行販売で売り切れることがあります。「発売日」のページで今後の発売予定を確認できます。
+
+学生料金やU25料金を設ける公演は多く、通常料金よりかなり安いことがよくあります。",REP-NOH-0184|REP-NOH-0153|REP-KYO-0225,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"the-noh.com, For Noh Beginners: https://www.the-noh.com/en/world/howto.html
+Programme lengths, subtitles, prices and sale patterns: this project's Listings tab",2026-12-19,noh
+LRN-BUN-01,1,What Bunraku is,文楽とは,"Puppet theatre for adults, made by three arts working as one.",三つの芸が一つになってつくる、大人のための人形芝居。,"Bunraku is Japan's classical puppet theatre, and it was made for adults. Three arts share the stage. A chanter, the tayu, tells the whole story in one voice: the narration and every character's lines. A shamisen player beside him sets the mood and drives the pace. On the main stage the puppeteers bring the figures to life, three people to each principal puppet.
+
+The older name is ningyo joruri, puppets joined to the sung storytelling called joruri. The word Bunraku comes from the Bunraku-za, the Osaka theatre that carried the tradition through the nineteenth century. Today it names the one professional troupe that survives.
+
+The art took shape in Osaka, and the chanting still follows the speech of old Osaka. Its plays are history epics and stories of townspeople caught between love and duty, and Kabuki later borrowed many of them. UNESCO counts Bunraku as Intangible Cultural Heritage of Humanity, proclaimed in 2003 and inscribed on its list in 2008.
+
+The puppeteers work in full view. Most wear black, which by stage convention means ""not there"", and the audience agrees not to see them.","文楽は日本の伝統的な人形芝居で、もともと大人のための芸能です。舞台では三つの芸が一つになります。太夫は、情景の描写もすべての登場人物のせりふも一人で語ります。隣に座る三味線弾きが、場面の空気をつくり、語りを引っぱります。舞台では人形遣いが人形に命を吹き込み、主な人形は一体を三人で遣います。
+
+古くからの呼び名は人形浄瑠璃で、語り物の浄瑠璃と人形が結びついたものです。「文楽」は、十九世紀にこの芸を支えた大阪の劇場「文楽座」に由来し、現在は唯一残る専門の一座の名になっています。
+
+大坂で育った芸なので、太夫の語りは今も昔の大阪ことばが基本です。演目は時代物と、恋と義理の間で苦しむ町人の物語が中心で、多くが歌舞伎にも取り入れられました。ユネスコの無形文化遺産でもあります（2003年に傑作宣言、2008年に代表一覧表に記載）。
+
+人形遣いは観客から見える場所で遣います。多くは黒衣姿で、舞台の約束事では黒は「そこにいない」ことを意味します。",REP-BUN-0005|REP-BUN-0007,art-bunraku=Bunraku in brief=文楽の概要|glossary-bunraku=Bunraku glossary=文楽の用語集,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽 (three professions): https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html
+UNESCO, Ningyo Johruri Bunraku puppet theatre: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
+National Diet Library, column on the Goryo Bunraku-za: https://ndl.go.jp/scenery/e/column/kansai/goryo_bunrakuza.html
+Our Bunraku Glossary tab",2026-12-19,bunraku
+LRN-BUN-02,2,A short history,文楽の歴史,From Osaka's hit plays of the 1700s to a nationally supported troupe.,十八世紀大坂の大当たりから、国が支える一座へ。,"Puppet shows and joruri storytelling were separate entertainments until they were joined around 1600. The new form found its voice in Osaka. In 1684 the chanter Takemoto Gidayu (1651–1714) opened the Takemoto-za theatre there, and his forceful style, gidayu-bushi, became the standard. His partner was the playwright Chikamatsu Monzaemon (1653–1725), who wrote more than a hundred puppet plays. Their Love Suicides at Sonezaki (1703) was a great success.
+
+At first one person worked each puppet. The three-person method was introduced in Osaka in 1734, and the figures could move with new delicacy. The middle of the eighteenth century was the high point. Afterwards audiences drifted to Kabuki, which had taken over many of the puppet plays.
+
+The tradition was kept alive by a line of promoters who used the name Uemura Bunrakuken. Their company began performing in the grounds of an Osaka shrine in 1811 and took the name Bunraku-za in 1872. The Shochiku company ran the theatre from 1909. It burned in the air raids of 1945 and reopened the next year, and a dispute then split the troupe in two.
+
+In 1963 the performers were reunited under the Bunraku Association, with public support. The National Theatre in Tokyo (1966) and the National Bunraku Theatre in Osaka (1984) gave the art permanent homes.","人形芝居と語り物の浄瑠璃は別々の芸能でしたが、1600年ごろに結びつきました。この新しい芸は大坂で花開きます。1684年、太夫の竹本義太夫（1651〜1714）が大坂に竹本座を開き、その力強い語り「義太夫節」が主流となりました。相方となった作者が近松門左衛門（1653〜1725）で、百を超える浄瑠璃を書きました。二人の『曽根崎心中』（1703年）は大当たりをとりました。
+
+人形は当初、一人で遣っていました。1734年に大坂で三人遣いが始まり、人形はいっそう細やかに動けるようになります。十八世紀半ばが全盛期で、その後は、人形浄瑠璃の作品を数多く取り入れた歌舞伎に観客が移っていきました。
+
+芸をつないだのは、植村文楽軒を名のった興行師の家です。一座は1811年に大坂の神社の境内で興行を始め、1872年に「文楽座」を名のりました。1909年からは松竹が経営します。劇場は1945年の空襲で焼け、翌年に再開しましたが、その後、待遇をめぐる対立から一座は二つに分かれました。
+
+1963年、公的な支援のもとで文楽協会が発足し、技芸員は再び一つになりました。東京の国立劇場（1966年）と大阪の国立文楽劇場（1984年）が、文楽の本拠地となりました。",REP-BUN-0005|REP-BUN-0011|REP-BUN-0010,performers=Performers today=現代の演者,"National Diet Library, column on the Goryo Bunraku-za: https://ndl.go.jp/scenery/e/column/kansai/goryo_bunrakuza.html
+nippon.com, The Rich History and Uncertain Future of Bunraku Puppet Theater: https://www.nippon.com/en/column/g00219/
+UNESCO: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
+Not checked against a fetched page: the 1684 opening of the Takemoto-za (general knowledge)",2026-12-19,bunraku
+LRN-BUN-03,3,The three professions,三業,"Chanter, shamisen player and puppeteer: each a lifelong specialism.",太夫・三味線・人形遣い。それぞれが一生をかける専門です。,"Bunraku performers belong to one of three professions, together called sangyo, and stay in it for life. A tayu chants. A shamisen player plays. A puppeteer works the puppets.
+
+The three do not follow a conductor. The chanter shapes the story through pitch and pace. The shamisen player supports him, and sometimes leads him. The puppeteers move to what they hear.
+
+Training is long. A puppeteer starts on the feet, moves to the left hand, and only then leads a puppet. One senior puppeteer puts it at about ten years on the feet and fifteen on the left hand.
+
+Bunraku has no schools in the Noh sense. Performers take stage names that mark their line instead. In our performer list every chanter is a Takemoto or a Toyotake, most shamisen players are Tsuruzawa, Nozawa, Takezawa or Toyozawa, and most puppeteers are Yoshida or Kiritake.
+
+The highest rank for a chanter is kiri-gatari, one trusted with the climactic final section of an act.","文楽の技芸員は、太夫・三味線・人形遣いのいずれかに属し、一生その道を歩みます。この三つを合わせて三業といいます。
+
+三業に指揮者はいません。太夫は声の高低や緩急で物語を形づくります。三味線は太夫を支え、ときには引っぱります。人形遣いは、その語りと音を聞いて人形を遣います。
+
+修業には長い年月がかかります。人形遣いは足遣いから始め、左遣いを経て、ようやく主遣いになります。ある人形遣いは、足十年、左十五年と語っています。
+
+文楽には能のような流儀はありません。その代わり、芸名が系統を表します。このアプリの演者一覧では、太夫は全員が竹本か豊竹、三味線は鶴澤・野澤・竹澤・豊澤、人形遣いはほとんどが吉田か桐竹です。
+
+太夫の最高位は切語りで、一段の山場である切場を任される太夫のことです。",REP-BUN-0006,performers=Performers=演者|glossary-bunraku=Bunraku glossary=文楽の用語集,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html
+nippon.com (training years, quoting Kiritake Kanjuro III): https://www.nippon.com/en/column/g00219/
+Stage names: our Bunraku Performers tab (from the Bunraku Association performer pages)
+Our Bunraku Glossary tab (kiri-gatari)",2026-12-19,bunraku
+LRN-BUN-04,4,The puppets,人形,"Three people, one figure: how a puppet comes to life.",三人で一体。人形が生きて見える仕組み。,"Each principal puppet is worked by three people, a method called sannin-zukai. The lead, the omo-zukai, holds the head and the right hand. The hidari-zukai works the left hand with a rod. The ashi-zukai works the feet and stamps the floor to give footsteps their sound.
+
+The lead stands on tall wooden clogs so that the foot operator has room to work beneath him. He gives no spoken cues. The other two read his body and the puppet's shoulders.
+
+Most puppeteers wear a black robe and hood. For important roles the lead performs with his face uncovered, in formal kimono, which is called de-zukai.
+
+The figures stand about 130 to 150 centimetres tall and can weigh from 3 to 10 kilograms. Female puppets are smaller and usually have no feet, so the foot operator shapes the hem of the kimono to suggest them.
+
+A puppet head is called a kashira. There are about 80 types, and one head serves many characters with a change of wig and face colour. Some have moving eyes, brows or mouth.
+
+Crowds and minor parts are played by simple one-person puppets called tsume ningyo.","主な人形は一体を三人で遣います。これを三人遣いといいます。主遣いは首（かしら）と右手を受け持ちます。左遣いは差金という棒で左手を遣います。足遣いは足を遣い、床を踏んで足音も出します。
+
+主遣いは高い舞台下駄をはき、その下で足遣いが動けるようにします。声で合図を出すことはなく、ほかの二人は主遣いの体と人形の肩の動きから次の動作を読み取ります。
+
+人形遣いの多くは黒衣に頭巾の姿です。重要な役では、主遣いが顔を出し、紋付の着物で遣います。これを出遣いといいます。
+
+人形の背丈はおよそ130〜150センチ、重さは3〜10キロほどです。女方の人形は小ぶりで、ふつう足がなく、足遣いが着物の裾をさばいて足があるように見せます。
+
+人形の頭は「かしら」と呼ばれ、約80種類あります。かつらや顔の色を変えて、一つのかしらをさまざまな役に使います。目や眉、口が動くものもあります。
+
+大勢の人物や端役には、一人で遣う簡素なツメ人形が使われます。",REP-BUN-0007|REP-BUN-0005,glossary-bunraku=Bunraku glossary: puppets=文楽の用語集：人形|performers=Performers=演者,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, puppet pages, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi1.html
+Same library, overview page: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html",2026-12-19,bunraku
+LRN-BUN-05,5,Chanting and shamisen,語りと三味線,"One voice for every character, and an instrument that is a partner.",すべての人物を語り分ける一人の声と、対等の相方である三味線。,"The music of Bunraku is gidayu-bushi, named after its founder Takemoto Gidayu. It is a kind of joruri, storytelling by voice to shamisen.
+
+One tayu normally voices everything in a scene. He moves between three layers. Kotoba is spoken dialogue, including laughter and tears. Jiai is narration over the shamisen and makes up more than half of a piece. Fushi is the most melodic, song-like part. He uses no microphone.
+
+His script, the yukahon, rests on a lacquered stand. Before and after performing he raises it to his forehead, in thanks to the author and to the chanters before him.
+
+The shamisen is the futozao, the largest and deepest of the three sizes, struck with a heavy plectrum. The player is a partner and not an accompanist. A few notes can paint the weather, a mood or a character, and he plays entirely from memory.
+
+Two variations are worth knowing. In kakeai, several chanters share a scene, one voice to a character. In su-joruri, chanter and shamisen perform with no puppets at all.","文楽の音楽は義太夫節で、創始者の竹本義太夫の名にちなみます。三味線に合わせて物語を語る浄瑠璃の一つです。
+
+ふつう一つの場面は太夫が一人で語ります。語りには三つの要素があります。詞は登場人物のせりふで、笑いや泣きも含みます。地合は三味線に乗せて語る部分で、全体の半分以上を占めます。節は最も旋律的で、歌に近い部分です。マイクは使いません。
+
+太夫の台本を床本といい、漆塗りの見台に置きます。語る前と後には床本を額の高さに押しいただき、作者と先人への感謝を表します。
+
+三味線は太棹で、三種類の中で最も大きく、音も低く、重い撥で弾きます。三味線弾きは伴奏者ではなく、太夫と対等の相方です。わずかな音で天気や気分、人物を描き分け、すべて暗譜で弾きます。
+
+覚えておきたい形が二つあります。掛け合いは、複数の太夫が役ごとに分かれて語る形です。素浄瑠璃は、人形を使わず太夫と三味線だけで聴かせる形です。",REP-BUN-0010|REP-BUN-0011|REP-BUN-0002,glossary-bunraku=Bunraku glossary: chanting and music=文楽の用語集：語りと音楽,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, chanter and shamisen pages, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/tayu/shikumi1.html https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/shamisen/shikumi1.html",2026-12-19,bunraku
+LRN-BUN-06,6,The stage,舞台,"A side stage for the sound, a trench for the puppeteers.",音のための床と、人形遣いのための船底。,"A Bunraku stage is built so that puppets held at arm's height look as if they are standing on the ground.
+
+The puppeteers stand in the funazoko, a strip of floor sunk about 36 centimetres. Along its front runs the tesuri, a low board that stands for the ground and hides their legs. Scenery is built to the scale of the puppets, so it is smaller than in Kabuki. Puppets come and go through small curtains at either side.
+
+The chanter and shamisen player sit on the yuka, a small side stage that juts into the seats on the audience's right. Part of it is a turntable about 2.7 metres across, divided by a screen. The two performers sit down behind the screen and are swung into view when their scene begins.
+
+A performance opens with the sharp crack of wooden clappers. A hooded puppeteer then calls out the name of the scene and of the chanter and shamisen player. This announcement is the kojo.
+
+Behind bamboo blinds above the stage are small rooms called misuuchi, where junior chanters and shamisen players perform unseen.","文楽の舞台は、腕の高さに差し上げた人形が地面に立っているように見えるよう作られています。
+
+人形遣いは船底に立ちます。舞台の床を約36センチ下げた部分です。その客席側に手摺という板があり、これが地面を表し、人形遣いの足元を隠します。大道具は人形の大きさに合わせて作るため、歌舞伎より小ぶりです。人形は舞台の左右にある小幕から出入りします。
+
+太夫と三味線は、客席から見て右手に張り出した床に座ります。床の一部は直径約2.7メートルの回り舞台で、衝立で仕切られています。二人は衝立の裏に座り、出番になると盆が回って客席の前に現れます。これを盆回しといいます。
+
+開演の合図は柝の鋭い音です。続いて頭巾をかぶった人形遣いが、場面の名と太夫・三味線の名を呼び上げます。これが口上です。
+
+舞台の上手・下手の上には御簾内という簾のかかった小部屋があり、若手の太夫と三味線が姿を見せずに演奏します。",,glossary-bunraku=Bunraku glossary: stage=文楽の用語集：舞台|venues=Venues=会場,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, stage page: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/butai/butai1.html
+Same library, how a performance begins: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int3.html",2026-12-19,bunraku
+LRN-BUN-07,7,Kinds of plays,作品の種類,"History plays, domestic plays and dance pieces, usually seen a scene at a time.",時代物・世話物・景事。多くは一段ずつ上演されます。,"Bunraku plays fall into three broad kinds.
+
+Jidaimono are history plays about warriors and nobles, usually in five acts. The Edo government banned plays about its own time, so recent events were dressed up as older history. Kamakura Sandaiki retells the siege of Osaka of 1615 as a war of the Kamakura period.
+
+Sewamono are domestic plays about townspeople: love affairs, money troubles and crimes, often taken from real incidents. They were the contemporary drama of their day. Shinpan Utazaimon and Natsumatsuri Naniwa Kagami are both of this kind.
+
+Keigoto are short pieces of music and dance, easy to enjoy without following the words. A related form is the michiyuki, a travel scene set to rich music, often of lovers on their way to die.
+
+Plays are long, and a full day's staging of one play, called toshi, is rare. Most programmes are midori, favourite scenes from several plays. A scene or act is called a dan. UNESCO notes that about 160 of the roughly 700 plays written in the Edo period are still performed.","文楽の作品は大きく三つに分けられます。
+
+時代物は、武士や公家の世界を描く歴史劇で、多くは五段構成です。江戸幕府は同時代の事件を芝居にすることを禁じたため、近い時代の出来事は昔の話に置き換えられました。『鎌倉三代記』は、1615年の大坂の陣を鎌倉時代の合戦として描いています。
+
+世話物は、町人の世界を描く作品です。恋や金の悩み、事件などを扱い、実際の出来事をもとにしたものも多くあります。当時の現代劇でした。『新版歌祭文』や『夏祭浪花鑑』がこれにあたります。
+
+景事は音楽と舞踊を中心とした短い作品で、言葉を追わなくても楽しめます。近いものに道行があり、旅の場面を豊かな音楽で描きます。心中へ向かう男女の道行がよく知られています。
+
+作品は長いため、一つの作品を通して上演する「通し」はまれです。多くの公演は、いくつかの作品から名場面を選ぶ「みどり」です。一つの場面を段といいます。ユネスコによれば、江戸時代に書かれた約700の作品のうち、現在も上演されるのは約160です。",REP-BUN-0003|REP-BUN-0002|REP-BUN-0011|REP-BUN-0008|REP-BUN-0007,plays=Browse the repertoire=演目をさがす|glossary-bunraku=Bunraku glossary: plays and structure=文楽の用語集：作品と構成,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, kinds of plays, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/sakuhin/bunrui.html
+UNESCO: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
+Play examples: our Bunraku Repertoire tab",2026-12-19,bunraku
+LRN-BUN-08,8,Your first visit,初めての鑑賞,"Pick a short part, read the story first, and sit where you can see the chanter.",短い部を選び、あらすじを読み、太夫の見える席へ。,"Bunraku in and around Tokyo comes in seasons, not every week. In our listings for 2027 the National Theatre's seasons fall in February to March and in May, in halls in Shinagawa, Yokohama and Kita-Senju. A short regional tour visits Fuchu, Utsunomiya and Takasaki in March.
+
+A day is sold in two or three separately ticketed parts. In the listings a part runs from about 1 hour 10 minutes to about 3 hours. For a first visit, look for a short part. In February 2027 Part 3 is billed as an introduction to a Bunraku classic and runs just over an hour.
+
+Read the story beforehand on the play page. For the National Theatre seasons the listings show English subtitles on a phone app, a paid English earphone guide and a bilingual programme. The regional tour listings show Japanese subtitles only.
+
+Student prices are listed for the National Theatre seasons, and two other listings have under-25 tickets.
+
+In the theatre, the chanter and shamisen player are on the audience's right. Let your eyes move between them and the puppets. Many regulars say the chanter is the heart of the performance.","東京とその近郊の文楽は、毎週ではなく、まとまった期間の公演として行われます。このアプリの2027年の公演情報では、国立劇場の文楽公演は2〜3月と5月で、会場は品川・横浜・北千住のホールです。3月には府中・宇都宮・高崎を回る地方公演もあります。
+
+一日の公演は二部または三部に分かれ、部ごとにチケットを買います。公演情報では、一つの部の上演時間は約1時間10分から約3時間です。初めての方は短い部を選ぶとよいでしょう。2027年2月の第三部は「文楽名作入門」として、一時間あまりで上演されます。
+
+事前に演目ページであらすじを読んでおくと安心です。国立劇場の公演では、スマートフォンのアプリによる英語字幕、有料の英語イヤホンガイド、日英併記のプログラムが案内されています。地方公演の公演情報にあるのは日本語字幕のみです。
+
+国立劇場の公演には学生料金があり、ほかに25歳以下の料金がある公演が二つあります。
+
+劇場では、太夫と三味線は客席から見て右手にいます。人形と床の両方に目を向けてみてください。文楽の中心は太夫の語りだと言う愛好家も少なくありません。",REP-BUN-0005|REP-BUN-0002|REP-BUN-0007,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"Our Bunraku Listings tab (dates, venues, running times, prices and language support as published by each organiser)
+Japan Arts Council Cultural Digital Library (position of the yuka): https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/butai/butai1.html
+The last sentence is a general observation, not from a source page",2026-12-19,bunraku
+LRN-KAB-01,1,What Kabuki is,歌舞伎とは,"Popular theatre of acting, dance and music, built to delight a crowd.",芝居・舞踊・音楽が一つになった、観客を楽しませるための大衆演劇。,"Kabuki is the popular theatre of the Edo period, and the most widely seen of Japan's traditional stage arts today. It joins acting, dance and live music, and it has always aimed to give a large audience a good day out.
+
+All roles are played by men. Actors who specialise in female roles are called onnagata.
+
+Much of what happens on stage is deliberately larger than life. An actor freezes in a held pose called a mie at the peak of a scene. Heroes in the bold aragoto style wear painted lines of colour on the face, called kumadori. A walkway, the hanamichi, runs from the stage through the audience and brings the actors close.
+
+A usual programme is not one play. It is several separate pieces: an act from a history play, a domestic drama, a dance. You can enjoy a first visit without catching every line.
+
+UNESCO counts Kabuki as Intangible Cultural Heritage of Humanity, proclaimed in 2005 and inscribed on its list in 2008.","歌舞伎は江戸時代に育った大衆演劇で、日本の伝統芸能の中で今も最も広く親しまれています。芝居・舞踊・生の音楽が一つになり、大勢の観客を楽しませることを大切にしてきました。
+
+役はすべて男性が演じます。女性の役を専門とする俳優を女方といいます。
+
+舞台の表現は、あえて大きく誇張されています。場面の頂点で俳優が動きを止めて決めるポーズが見得です。荒事の主人公は、隈取りという色の筋を顔に描きます。舞台から客席を貫く花道は、俳優を観客のすぐそばまで連れてきます。
+
+ふつうの公演は一つの芸居だけではありません。時代物の一幕、世話物、舞踊など、いくつかの演目が並びます。せりふをすべて聞き取れなくても、初めての方が楽しめます。
+
+ユネスコの無形文化遺産でもあります（2005年に傑作宣言、2008年に代表一覧表に記載）。",PLAY-KAB-0025|PLAY-KAB-0007,art-kabuki=Kabuki in brief=歌舞伎の概要|glossary-kabuki=Kabuki glossary=歌舞伎の用語集,"UNESCO, Kabuki theatre: https://ich.unesco.org/en/RL/kabuki-theatre-00163
+Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp)
+Our Art Forms tab",2026-12-19,kabuki
+LRN-KAB-02,2,A short history,歌舞伎の歴史,From a dancer in Kyoto in 1603 to four centuries of all-male theatre.,1603年の京の踊りから、四百年続く男性だけの芸居へ。,"Kabuki is traced to 1603, when a troupe led by Izumo no Okuni danced in Kyoto. Women and then boys took up the new entertainment. The shogunate banned women from the stage in 1629 and boys' troupes in 1652, on grounds of public morals. Adult men carried on, and the art of the onnagata grew out of that ban.
+
+Around 1700 two styles took shape. In Edo, Ichikawa Danjuro I created the bold aragoto style. In Kyoto and Osaka, Sakata Tojuro I shaped the gentle wagoto style.
+
+Kabuki then borrowed heavily from the puppet theatre. Many puppet plays were adapted for actors, and by one count about half the plays staged today began that way. The stage grew more inventive too: the hanamichi came into use and the revolving stage appeared in 1758.
+
+In the nineteenth century, raw domestic plays about the lower depths of the city became popular, and Kawatake Mokuami wrote his thief plays.
+
+After 1868 the old social order fell away. Attempts to westernise Kabuki did not last, and leading actors such as Danjuro IX and Kikugoro V turned back to the classics. In the twentieth century writers from outside the theatre added shin-kabuki, new plays in a more modern spirit.","歌舞伎の始まりは、1603年に出雲のお国の一座が京で踊った「かぶき踊り」とされています。この新しい芸能は女性たち、続いて少年たちに広がりました。幕府は風紀を理由に、1629年に女性の出演を、1652年に若衆歌舞伎を禁じます。その後は成人男性が演じるようになり、ここから女方の芸が磨かれていきました。
+
+1700年ごろ、二つの芸風が生まれます。江戸では初代市川團十郎が豪快な荒事を、上方では初代坂田藤十郎がやわらかな和事をつくりました。
+
+その後、歌舞伎は人形浄瑠璃から多くを取り入れます。人形浄瑠璃の作品が次々に歌舞伎に移され、現在上演される演目のおよそ半分は人形浄瑠璃がもとだともいわれます。舞台の工夫も進み、花道が使われるようになり、1758年には廻り舞台が登場しました。
+
+十九世紀には、都会の底辺を生々しく描く生世話物が人気を集め、河竹黙阿弥が白浪物を書きました。
+
+1868年以降、それまでの社会の仕組みは失われます。歌舞伎を西洋風に改める試みは長続きせず、九代目市川團十郎や五代目尾上菊五郎らは古典に立ち返りました。二十世紀には、劇場の外の作家たちが近代的な感覚の新歌舞伎を書き加えました。",PLAY-KAB-0055|PLAY-KAB-0042|PLAY-KAB-0089|PLAY-KAB-0011|PLAY-KAB-0076,performers=Actors today=現代の俳優|learn-bunraku-2=Bunraku: a short history=文楽の歴史,"Waseda University Theatre Museum (origins, 1603): https://enpaku.w.waseda.jp/qr23/
+Kabuki fact sheet on the site of the Embassy of Japan in Brazil (ban years, Danjuro I and Tojuro I, 1758, Meiji period): https://www.br.emb-japan.go.jp/cultura/pdf/kabuki.pdf
+UNESCO: https://ich.unesco.org/en/RL/kabuki-theatre-00163
+Our Kabuki Glossary tab",2026-12-19,kabuki
+LRN-KAB-03,3,"Actors, families and names",俳優・家・名前,"Guild names, inherited stage names, and the two broad specialisms.",屋号、受け継がれる名跡、そして立役と女方。,"Kabuki is a family business. Most actors are born or adopted into an acting house and first appear on stage as children.
+
+Each house has a guild name, the yago, such as Naritaya or Otowaya. Regulars in the far seats call it out at high points of the play. As a newcomer, listen and do not join in.
+
+Stage names are inherited. An actor moves up through a series of names during his career, and taking a great name is called shumei. That is why names carry a number: Danjuro XIII is the thirteenth actor to hold that name. A succession is celebrated on stage with a formal address to the audience, the kojo.
+
+Actors fall into two broad specialisms. Tachiyaku play male roles. Onnagata play female roles. Some do both.
+
+Within these there are many role types. The nimaime is the handsome young lover. The jitsuaku is the cold master villain, and the iroaku is the villain who looks like a hero. The akahime, the ""red princess"", is named after her robe.","歌舞伎は家の芸です。多くの俳優は俳優の家に生まれるか養子に入り、子どものころに初舞台を踏みます。
+
+それぞれの家には、成田屋や音羽屋といった屋号があります。芸居の山場では、大向うから屋号の掛け声がかかります。初めての方は声をかけず、耳を傾けてください。
+
+芸名は受け継がれます。俳優は成長につれて名を改め、大きな名跡を継ぐことを襲名といいます。名前に代数が付くのはそのためで、十三代目團十郎はその名を名のる十三人目です。襲名の際には、舞台から観客に挨拶する口上が行われます。
+
+俳優は大きく二つに分かれます。立役は男性の役、女方は女性の役を演じます。両方を務める俳優もいます。
+
+その中にさまざまな役柄があります。二枚目は美男の若い恋人役。実悪は冷酷な大悪人、色悪は二枚目の姿をした悪人です。赤姫は赤い衣裳からそう呼ばれるお姫様の役です。",PLAY-KAB-0052|PLAY-KAB-0046|PLAY-KAB-0034,performers=Actors=俳優|glossary-kabuki=Kabuki glossary: role types=歌舞伎の用語集：役柄,"Our Kabuki Glossary tab (role types from the Kabuki Play Guide, enmokudb.kabuki.ne.jp)
+Not yet checked against a source page: the glossary entries on yago, calls from the audience, shumei, and tachiyaku and onnagata, and the opening statement about acting families",2026-12-19,kabuki
+LRN-KAB-04,4,Acting styles and make-up,演技と化粧,"Rough and soft styles, the held pose, and faces painted in red and blue.",荒事と和事、見得、そして赤と藍の隈取り。,"Kabuki acting is built from set forms handed down from actor to actor.
+
+Two styles sit at opposite ends. Aragoto, the rough style of Edo, shows superhuman heroes with huge costumes, a ringing voice and exaggerated movement. Wagoto, the soft style of Kyoto and Osaka, shows gentle and elegant young lovers.
+
+The mie is the moment to watch for. After a large movement the actor freezes, often to sharp beats of wooden blocks, and the whole house looks at him as if in close-up. The roppo is a stylised, bounding walk, most famous as Benkei's exit down the hanamichi in Kanjincho.
+
+Fights, called tachimawari, are choreographed like dance. The hero hardly moves while his attackers tumble and somersault around him.
+
+Kumadori is the make-up of bold lines over a white base. Red marks heroes and righteous power. Blue marks villains and spirits.
+
+Costume has its own tricks. In hikinuki, threads are pulled and an outer robe falls away to show another underneath, in an instant.","歌舞伎の演技は、俳優から俳優へ受け継がれてきた型でできています。
+
+対照的な二つの芸風があります。江戸の荒事は、大きな衣裳、よく通る声、誇張した動きで超人的な英雄を表します。上方の和事は、やさしく優美な若い恋人を描きます。
+
+見逃せないのが見得です。大きな動きのあと、ツケの音とともに俳優がぴたりと動きを止め、客席の視線がクローズアップのように集まります。六方は様式的で力強い歩き方で、『勧進帳』の弁慶が花道を引っ込む飛び六方が有名です。
+
+立廻りは舞踊のように振り付けられています。主役はほとんど動かず、まわりの捉り手がトンボを切って転がります。
+
+隈取りは、白塗りの顔に太い筋を描く化粧です。紅は英雄や正義の力を、藍は悪人や霊を表します。
+
+衣裳にも仕掛けがあります。引き抜きは、糸を抜いて上の衣裳を落とし、一瞬で下の衣裳に変わる演出です。",PLAY-KAB-0025|PLAY-KAB-0055|PLAY-KAB-0042|PLAY-KAB-0007,glossary-kabuki=Kabuki glossary: acting and make-up=歌舞伎の用語集：演技と化粧,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): aragoto https://enmokudb.kabuki.ne.jp/phraseology/2817/ mie https://enmokudb.kabuki.ne.jp/phraseology/3369/ kumadori https://enmokudb.kabuki.ne.jp/phraseology/3314/
+UNESCO: https://ich.unesco.org/en/RL/kabuki-theatre-00163",2026-12-19,kabuki
+LRN-KAB-05,5,The stage,舞台,"A walkway through the audience, a floor that turns, and lifts for ghosts.",客席を貫く花道、回る舞台、そして幽霊がせり上がるスッポン。,"The Kabuki stage is wide and low, and full of machinery.
+
+The hanamichi is a raised walkway that runs from the stage through the audience on the left. Big entrances and exits happen here. Actors stop to pose at a point three-tenths of the way from the stage. The rattle of curtain rings at its far end tells you someone is about to enter.
+
+The revolving stage, the mawari-butai, is a Kabuki invention. The next set waits on the back half and swings into view. Sections of floor called seri rise and sink to bring up actors or whole buildings. The small lift in the hanamichi is the suppon, and whoever rises from it is not an ordinary human: a ghost, a sorcerer or an animal spirit.
+
+The striped curtain in three colours is pulled open by hand to the beat of wooden clappers. A pale blue curtain is sometimes dropped in an instant to reveal a whole scene at once.
+
+Showy effects are called keren: flying on wires, quick changes and real water. Stage assistants dressed in black, the kurogo, are by convention invisible.","歌舞伎の舞台は横に広く、さまざまな仕掛けを備えています。
+
+花道は、舞台から客席の左手を貫く通路です。主な人物の出入りに使われ、俳優は舞台から三分の位置「七三」で立ち止まって演技をします。突き当たりの揚幕がチャリンと鳴ると、誰かが出てくる合図です。
+
+廻り舞台は歌舞伎が生んだ仕掛けです。次の場面の道具を後ろ半分に用意しておき、回して見せます。セリは床の一部が上下する装置で、俳優や建物をせり上げます。花道にある小さなセリがすっぽんで、ここから現れるのは幽霊や妖術使い、動物の精など、ふつうの人間ではない役です。
+
+三色の縦縞の定式幕は、柝の音に合わせて人の手で横に引き開けます。浅葱幕は水色の幕で、一瞬で振り落として場面を一気に見せます。
+
+宙乗り、早替り、本水などの派手な演出をケレンといいます。黒衣は黒ずくめの後見で、約束事として「見えない」ことになっています。",PLAY-KAB-0025|PLAY-KAB-0080|PLAY-KAB-0046,glossary-kabuki=Kabuki glossary: stage=歌舞伎の用語集：舞台|venues=Venues=会場,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): hanamichi https://enmokudb.kabuki.ne.jp/phraseology/2543/ revolving stage https://enmokudb.kabuki.ne.jp/phraseology/2542/ suppon https://enmokudb.kabuki.ne.jp/phraseology/2545/
+Not from a source page: the opening description of the stage as wide and low",2026-12-19,kabuki
+LRN-KAB-06,6,Music and sound,音楽と音,"Singers and shamisen on stage, a hidden band at the side, and wooden clappers.",舞台に並ぶ唄と三味線、黒御簾の中の音楽、そして柝とツケ。,"Kabuki is never silent for long, and the shamisen is at the centre of its sound.
+
+Nagauta, ""long song"", is lyrical singing with shamisen that grew up with Kabuki and accompanies much of its dance. For dance pieces the musicians often sit in full view on a tiered platform draped in red.
+
+Plays taken from the puppet theatre keep their narrator. A chanter and shamisen player, called takemoto, sit at the audience's right and tell part of the story in the gidayu style. Two lighter narrative styles from Edo, tokiwazu and kiyomoto, are used mainly for dance.
+
+The percussion and flute are called narimono: the same hand drums, stick drum and flute as in Noh, and many more.
+
+From a screened room at the audience's left comes offstage music and sound. Set tunes tell you the place and the mood, and mark entrances and exits.
+
+Two wooden sounds frame everything. The ki are the clappers whose clear note opens and closes the curtain. The tsuke are blocks beaten on a board to underline a pose, a run or a blow.","歌舞伎の舞台にはいつも音があり、その中心は三味線です。
+
+長唄は歌舞伎とともに育った三味線音楽で、舞踊の多くを伴奏します。舞踊では、演奏者が緋毛氈を敷いた雛壇に並び、客席から見える形で演奏することがよくあります。
+
+人形浄瑠璃から移された芸居では、語りが残ります。竹本と呼ばれる太夫と三味線が客席から見て右手の床に座り、義太夫節で物語の一部を語ります。江戸で生まれた常磐津節と清元節は、主に舞踊に使われます。
+
+鼓や笛などは鳴物と呼ばれます。能と同じ小鼓・大鼓・太鼓・笛に加え、数多くの楽器があります。
+
+客席から見て左手の黒御簾の中では、下座音楽が演奏されます。決まった曲が場所や雰囲気を伝え、人物の出入りを知らせます。
+
+木の音が二つあります。柝は幕の開閉を告げる拍子木です。ツケは板を打つ音で、見得や駆け出し、立廻りを際立たせます。",PLAY-KAB-0007|PLAY-KAB-0013|PLAY-KAB-0032,glossary-kabuki=Kabuki glossary: music=歌舞伎の用語集：音楽|learn-bunraku-5=Bunraku: chanting and shamisen=文楽：語りと三味線,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): nagauta https://enmokudb.kabuki.ne.jp/phraseology/3412/ offstage music https://enmokudb.kabuki.ne.jp/phraseology/3402/ tsuke https://enmokudb.kabuki.ne.jp/phraseology/2559/",2026-12-19,kabuki
+LRN-KAB-07,7,Kinds of plays,演目の種類,"History plays, domestic plays and dance, usually served as a mixed bill.",時代物・世話物・舞踊。ふつうは取り合わせて上演されます。,"Kabuki plays are usually sorted into three kinds.
+
+Jidaimono are history plays set among nobles and warriors before the Edo period. The shogunate banned plays about its own samurai world, so writers moved events back in time and lightly disguised famous names.
+
+Sewamono are domestic plays about ordinary townspeople. In their day they were contemporary drama. A rawer kind, kizewa, shows the poor and the darker side of human nature, and thief plays made heroes of charming outlaws such as Benten Kozo.
+
+Shosagoto are dance pieces. One group, matsubamemono, is taken from Noh and Kyogen and played before a painted pine. Kanjincho is the best known.
+
+Cutting across these, many plays came from the puppet theatre and keep a chanter on stage. The three great classics, Sugawara Denju Tenarai Kagami, Yoshitsune Senbon Zakura and Kanadehon Chushingura, belong here. The Eighteen Kabuki Plays are the house specialities of the Danjuro line, mostly in the aragoto style. Shin-kabuki are modern plays written from the Meiji era onward.
+
+A long play given whole is called toshi kyogen. More often a programme is midori, a bill of famous single acts and dances from different plays.","歌舞伎の演目は、ふつう三つに分けられます。
+
+時代物は、江戸時代より前の公家や武家の世界を描く歴史劇です。幕府が同時代の武家社会を芸居にすることを禁じたため、作者は時代を昔に移し、人物の名を少し変えて描きました。
+
+世話物は、町人の暮らしを描く芸居で、当時の現代劇でした。その中でも生世話は、貧しい人々の暮らしや人間の暗い面を生々しく描きます。白浪物は、弁天小僧のような魅力ある盗賊を主人公にします。
+
+所作事は舞踊です。そのうち松羽目物は能や狂言から取った作品で、松を描いた背景の前で演じられます。『勧進帳』が代表作です。
+
+この分類とは別に、人形浄瑠璃から移された義太夫狂言が数多くあり、舞台に太夫が登場します。三大名作とされる『菅原伝授手習鑑』『義経千本桜』『仮名手本忠臣蔵』もこれにあたります。歌舞伎十八番は市川團十郎家の家の芸で、多くが荒事です。新歌舞伎は明治以降に書かれた近代の作品です。
+
+長い作品を通して上演することを通し狂言といいます。より一般的なのは見取りで、さまざまな作品から名場面や舞踊を選んで並べます。",PLAY-KAB-0047|PLAY-KAB-0057|PLAY-KAB-0089|PLAY-KAB-0011|PLAY-KAB-0025|PLAY-KAB-0076|PLAY-KAB-0018,plays=Browse the repertoire=演目をさがす|glossary-kabuki=Kabuki glossary: play types=歌舞伎の用語集：演目の種類,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): jidaimono https://enmokudb.kabuki.ne.jp/phraseology/3217/ sewamono https://enmokudb.kabuki.ne.jp/phraseology/3214/ gidayu kyogen https://enmokudb.kabuki.ne.jp/phraseology/3202/
+Not yet checked against a source page: the glossary entry on toshi kyogen and midori",2026-12-19,kabuki
+LRN-KAB-08,8,Your first visit,初めての鑑賞,"Pick a part or a single act, read the stories first, and watch the walkway.",部や一幕を選び、あらすじを読み、花道に注目。,"Kabuki is the easiest of the classical forms to find. In our listings Kabuki-za in Ginza has a programme every month through September 2027, and each run lasts about three and a half weeks. Other Tokyo theatres add runs in January, March and April, and a short tour visits halls around the region in March.
+
+A day is split into a matinee and an evening part, each ticketed separately. Where a running time is published, a part lasts about four and a half hours with intervals. You do not have to commit to that. For January 2027 the National Theatre's production sells single-act tickets from ¥2,000.
+
+Prices vary widely. In the listings the cheapest seat for a full part is ¥3,000 to ¥5,000 and the best seats are ¥16,000 to ¥20,000. Two January runs list student prices, and Kabuki-za lists a same-day half-price ticket for people aged 30 and under when seats remain.
+
+English support differs by theatre and by month, so check each listing. The National Theatre's January run lists a paid English earphone guide and a bilingual programme.
+
+Read the play pages first, because a part holds several unrelated pieces. In the theatre, a seat with a view of the hanamichi on the left lets you see the big entrances and exits.","歌舞伎は古典芸能の中で最も観る機会の多い芸能です。このアプリの公演情報では、銀座の歌舞伎座は2027年9月まで毎月公演があり、一つの公演はおよそ三週間半続きます。ほかの東京の劇場でも1月・3月・4月に公演があり、3月には近郊のホールを回る巡業もあります。
+
+一日の公演は昼の部と夜の部に分かれ、それぞれ別のチケットです。上演時間が公表されている公演では、一つの部は幕間を含めて約4時間半です。全部を観なくても構いません。2027年1月の国立劇場の公演では、一幕だけのチケットが2,000円からあります。
+
+料金には大きな幅があります。公演情報では、一つの部を通して観る最も安い席が3,000〜5,000円、最も高い席が16,000〜20,000円です。1月の二つの公演には学生料金があり、歌舞伎座には、30歳以下が当日に空席があれば半額になる制度が案内されています。
+
+英語サポートは劇場や月によって異なるので、公演ごとに確認してください。国立劇場の1月公演には、有料の英語イヤホンガイドと日英併記のプログラムがあります。
+
+一つの部には互いに関係のない演目がいくつか並ぶので、先に演目ページを読んでおくと安心です。劇場では、客席左手の花道が見える席だと、人物の出入りがよく見えます。",PLAY-KAB-0025|PLAY-KAB-0012|PLAY-KAB-0018,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"Our Kabuki Listings tab (dates, venues, running times, prices and language support as published by each organiser)
+Our Kabuki Glossary tab (hanamichi)",2026-12-19,kabuki

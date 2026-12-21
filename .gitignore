@@ -1,0 +1,5 @@
+# Raw dumps of the Google Sheet still contain the private note columns. Never commit them.
+raw/
+*.dump.json
+__pycache__/
+.DS_Store

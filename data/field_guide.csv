@@ -1,0 +1,32 @@
+Field,How to fill it in
+General rule,"One row per performance or run. If a detail is not published, write ""not announced"". Never enter an estimate."
+ID,"Short stable code: art form, year-month, sequence. Example: KAB-2027-01-01. Never reuse an ID."
+Title (JA),"Official title in the original script, exactly as the presenter writes it."
+Title (EN) and EN title official?,"Official English title if one exists (Yes). Otherwise a plain translation (No, unofficial)."
+Company / artists,"Japanese in original script. English uses the established spelling, or Hepburn romanisation where there is none."
+City / ward,"Ward for Tokyo's 23 wards, otherwise city and prefecture. Example: Chuo-ku, Tokyo or Yokohama, Kanagawa."
+"Run start, Run end",Dates as yyyy-mm-dd. A single performance has the same start and end.
+Ticket prices by seat class,"Yen, tax included, one seat class per line. Example: 1st class ¥18,000."
+Presale and lottery windows,"Each window on its own line with who can apply, the type (lottery or first come) and the dates."
+General sale date,Date as yyyy-mm-dd. The cell turns yellow when the date falls in the next 14 days.
+Language access,"English subtitles, earphone guide, synopsis or surtitles, or how followable it is without Japanese."
+Group booking,"Whether available, minimum size and contact route."
+Audience flags,"Any of Personal, Minerva, General, separated by commas."
+Status,"Announced, On sale, Limited availability, Sold out, Ended or Cancelled. Ended runs stay in the sheet."
+"Source link, Last checked",The primary source page used and the date its details were last confirmed.
+"Note (EN), Note (JA)",Two or three sentences in our own words on what it is and why it might be worth seeing. No copied promotional text.
+Private columns,Minerva notes and Personal notes are never published on the public page.
+Programme (Listings),"The plays performed in this run, one per line, each as its Play ID and Japanese title. The story synopsis lives on the Plays tab, not here."
+Plays tab,"One row per play, however many times it is staged. Play ID example: PLAY-NOH-0001. Synopsis in our own words in EN and JA, with the source used to check the plot."
+Learn more (Plays),"Links to reliable background on the work, one per line with the site name. Example: the-noh.com play database for Noh. Link out; do not copy their text."
+Script columns (Plays),"Where the text can be read. Original: a free online text or a standard published edition. Translation: translator, publisher and year, or a link if legally free online. Write ""none found"" if a search turns up nothing."
+Region,"Tokyo, Kanagawa, Saitama and Chiba, plus day-trip destinations: Atami, Hakone, the Fuji area, Tochigi, Ibaraki and Gunma. For day-trip listings, note the travel time from central Tokyo in the Note columns."
+Flyer/poster image URL (Listings),"The address of the official flyer or poster image on the organiser's or venue's own site. Record the link only; do not download or re-host the image. If the flyer exists only as a PDF, record the PDF link. Write ""not found on official page"" if you looked and there is none, and ""not checked yet"" if you have not looked."
+Image credit (Listings),"The organiser or rights holder to credit beside the image, in Japanese and English. Note here if one flyer is shared by several listings or if the image is a photograph rather than a flyer. Permission to republish has not been requested yet; settle that before the page goes to a wider audience."
+"Archived Listings, Archived Plays","Rows set aside rather than deleted (Kabuki, paused December 2026). Same columns as Listings and Plays, so rows can be moved back without rework."
+Venue ID (listings column AJ),The ID of the building or site from the Venues tab (VEN-0001). Look the venue up in the Venues tab by its Japanese name or the 'Also written as' column; add a new row at the bottom of Venues if it is not there. Never reuse or renumber an ID. The hall or room name stays in the Venue (JA) column of the listing.
+Verified on an official page? (AK) and What it was checked against (AL),"Yes: date, venue and programme were read on the organiser's, venue's or official ticketing page. Partly: an official page confirms some of it (say which in AL). No: the row rests on a secondary site such as the fan-run schedule site. The public page shows only Yes rows. Change No to Yes only after opening the official page, and update Source link and Last checked at the same time."
+"Presale start / end, Lowest / Highest full price, Lowest student or youth price (AM:AQ)","Sortable copies of what the text columns say: dates as yyyy-mm-dd, prices as plain numbers in yen. They were first filled by pattern from the text, so the text columns stay the authority; if the two disagree, fix the number. Leave blank when not announced. A discount such as '¥1,100 off' is not a price and stays blank."
+Venues tab,One row per building or site. Address columns say 'not yet looked up' until the address has been read on the venue's own access page; record that page and the date. The Google Maps link searches on the Japanese name. Column O counts the listings that point at each venue.
+Listing Programme tab,"A join table: one row per piece on a listing's programme, in running order. Listing ID points to a listings tab, Repertoire ID points to a Repertoire tab. 'How the play was matched' says whether the ID came from the listing, an exact title, an alternate title or a spelling variant; 'No Repertoire row with this title' marks plays still to add to the catalogue. Add rows here when a listing's programme changes, and keep the Programme cell on the listing in step."
+Listing Cast tab,"A join table: one row per performer per listing (and per piece, when the organiser publishes who plays what). Performer ID points to a Performers tab; a blank ID means the person has no profile row yet. Role as listed is copied in Japanese exactly as published (シテ, ワキ, a Kabuki role name, 太夫 and so on); leave it blank rather than guess. 'Which shows' holds notes such as A / B casts or a start time."
