@@ -341,7 +341,7 @@ V.explore = () => {
     ${tile('themes', 'Seasons and themes', '季節とテーマ', 'Browse by season or by the kind of story.', '季節や物語の種類からさがす。', '')}
   </div></div>
   ${section(T('For you', '目的からさがす'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${pool().filter(l => upcoming(l) && l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a>${Object.entries(LENSES).map(([k, x]) => `<a class="tile" href="#for-${k}"><b>${esc(T(x.en, x.ja))}</b><span>${pool().filter(l => upcoming(l) && x.test(l)).length} ${T('upcoming listings', '件の公演')}</span></a>`).join('')}</div>`)}
-  <p><a href="#about">${T('About this prototype', 'この試作について')}</a></p>`;
+  <p><a href="#about">${T('About this guide', 'このサイトについて')}</a></p>`;
 };
 
 V.venues = () => {
@@ -575,7 +575,7 @@ V.listing = id => {
   const people = l.people.map(pid => D.personBy[pid]).filter(Boolean);
   return `<div class="sec f-${f}">${crumb([T('Calendar', 'カレンダー'), 'calendar'], [l.id])}
     <div class="hero">${thumb(f)}<div class="hgroup">
-      <div class="meta"><span class="tag">${esc(formLabel(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified: not on the public site', '未確認：公開対象外')}</span>`}</div>
+      <div class="meta"><span class="tag">${esc(formLabel(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified: not yet confirmed on an official page', '未確認：公式ページで未確認')}</span>`}</div>
       <h1>${esc(title(l))}</h1>
       ${S.lang === 'en' ? `<div class="jatitle ja" lang="ja">${esc(l.ja)}</div>${l.en && !l.enOfficial ? `<div class="meta">${T('English title is our own translation, not an official one.', '')}</div>` : ''}` : ''}
       ${l.bookUrl ? `<div><a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a></div>` : ''}
@@ -603,8 +603,7 @@ V.listing = id => {
       ${l.presale && !/^(none|not )/i.test(l.presale) ? `<p class="meta">${esc(l.presale)}</p>` : ''}
       ${!/^\d{4}/.test(l.general) && l.general ? `<p class="meta">${T('General sale: ', '一般発売：')}${esc(l.general)}</p>` : ''}
     </div>
-    <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${esc(l.credit)}</p>
-      <p class="note">${T('On the real site the flyer appears here as a thumbnail. This preview cannot load outside images.', '本番ではここにチラシ画像が表示されます。')}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
+    <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${esc(l.credit)}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
     <p class="trust">${T('Last checked ', '最終確認日 ')}${esc(fmt(l.checked, true))}${l.source ? ` · ${T('Source', '出典')}: <a href="${esc(l.source)}" rel="noopener">${esc(host(l.source))}</a>` : ''}</p>
     <p class="trust">${T('Is a date, price or link wrong? ', '日程・料金・リンクに誤りがありましたら ')}${reportLink(l.id, l.ja, T('Report a mistake in this listing', 'この公演の誤りを報告'))}</p>
   </div></div>`;
@@ -673,25 +672,40 @@ V.learn = arg => {
     <p class="trust">${T('Sources: ', '出典：')}${linkify(c.sources)} · ${T('Last checked ', '最終確認 ')}${esc(c.checked)}</p></article>`;
 };
 
-V.about = () => `<div class="sec"><h1>${T('About this prototype', 'この試作について')}</h1><div class="prose">${T(
-`This is a clickable prototype for trying out the pages and navigation. It is built from a snapshot of the project's Google Sheet taken on ${D.built}.
+V.about = () => {
+  const ver = D.listings.filter(l => l.verified).length, un = D.listings.length - ver;
+  const part = (h, body) => `<h2>${h}</h2><p class="prose">${body}</p>`;
+  return `<div class="sec about"><h1>${T('About The Tokyo Stage Guide', '東京舞台案内について')}</h1>
+  ${part(T('What this is', 'このサイトについて'), T(
+`The Tokyo Stage Guide is a bilingual guide to live performing arts in and around Tokyo: Noh, Kyogen, Kabuki and Bunraku, and also music, dance, theatre and comedy. Each listing gives the dates, prices, ticket sale dates and a link to the official booking page, with a short note in our own words on what it is.
 
-What is real: every listing, play, performer and venue shown here comes from the sheet. Private note columns were removed when the snapshot was made.
+It is an independent guide. It does not sell tickets and is not connected to any venue, company or ticket agency.`,
+`東京舞台案内は、東京とその近郊の舞台公演を日本語と英語で紹介するガイドです。能・狂言・歌舞伎・文楽をはじめ、音楽、ダンス、演劇、演芸まで幅広く掲載しています。各公演の日程、料金、チケット発売日、公式予約ページへのリンクに、内容を自分たちの言葉でまとめた短い紹介を添えています。
 
-What is a stand-in:
-• Flyers appear as coloured tiles with a link to the organiser's image.
-• Picks on the home page are chosen automatically.
-• The audience filters and sale dates are read from free-text notes.
-• "Performing next" matches performer names in cast text.
+当サイトは独立したガイドです。チケットの販売は行っておらず、劇場・団体・プレイガイドとの関係はありません。`))}
+  ${part(T('How listings are checked', '掲載内容の確認方法'), T(
+`A listing appears here once its details have been confirmed on the organiser's, the venue's or an official ticketing page. Every listing page shows that source and the date it was last checked. The data is refreshed every week; this copy was made on ${fmt(D.built, true)}. ${ver} listings are confirmed at present.
 
-Verified and unverified: a listing counts as verified when it was confirmed on the organiser's or venue's own page. The switch at the top lets you preview the unverified ones, which the public site would leave out.`,
-`ページ構成とナビゲーションを試すための試作版です。${D.built}時点のGoogleスプレッドシートのデータを使用しています。非公開メモの列は取り込んでいません。
+Dates, casts and prices change, and popular performances sell out. Always confirm on the official page before you book or travel.`,
+`主催者・会場・公式チケットサイトのいずれかで内容を確認できた公演を掲載しています。各公演ページに、確認に使ったページと最終確認日を記しています。データは毎週更新しており、現在の内容は${fmt(D.built, true)}時点のものです。確認済みの公演は現在${ver}件です。
 
-仮の表示：チラシ画像（色タイルとリンク）、おすすめ（自動選択）、絞り込みと発売日（自由記述から判定）、出演予定（出演者欄の名前照合）。
+日程・出演者・料金は変更されることがあり、人気公演は売り切れることもあります。ご予約やお出かけの前に、必ず公式ページでご確認ください。`))}
+  ${part(T('Listings not yet confirmed', '未確認の公演'), T(
+`We also know of ${un} listings found through other sources, such as fan calendars and press coverage, that have not yet been confirmed on an official page. They are hidden unless you tick the box at the top of the page, and each one carries an "Unverified" label. Treat them as leads to check, not as facts.`,
+`ファンサイトの公演カレンダーや報道などで見つけたものの、公式ページではまだ確認できていない公演が${un}件あります。ページ上部のチェックボックスを入れると表示され、「未確認」のラベルが付きます。確定情報ではなく、手がかりとしてご利用ください。`))}
+  ${part(T('Titles and translations', '題名と翻訳'), T(
+`Japanese titles, company names and venue names are kept exactly as the organiser writes them, because that is what you need in order to search and book. Where no official English title exists we give our own translation and say so on the listing page.`,
+`公演名・団体名・会場名は、検索や予約に必要なため、主催者の表記のまま掲載しています。公式の英語題名がない場合は当サイトで訳し、その旨を公演ページに記しています。料金や時間などの実用情報は、現在のところ英語のみで掲載している項目があります。`))}
+  ${part(T('Pictures', '画像について'), T(
+`The picture for each art form is openly licensed or in the public domain, and its maker and licence are credited on that art form's page. Flyers are not copied to this site; listing pages link to the organiser's own image.`,
+`各芸能の紹介画像は、オープンライセンスまたはパブリックドメインのものを使用し、作者とライセンスをその芸能のページに明記しています。公演チラシは当サイトに転載せず、主催者の画像へのリンクを掲載しています。`))}
+  ${part(T('Found a mistake?', '誤りを見つけたら'), typeof reportLink === 'function'
+    ? T('If a date, price or link is wrong, please tell us: ', '日程・料金・リンクなどに誤りがありましたら、お知らせください：') + reportLink('', '', T('Report a mistake', '誤りを報告'))
+    : T('If a date, price or link is wrong, please check the official page and rely on what it says. A way to report mistakes is being added.', '日程・料金・リンクなどに誤りがあった場合は、公式ページの内容を優先してください。誤りを報告する窓口を準備中です。'))}
+  </div>`;
+};
 
-確認済み・未確認：主催者や会場の公式ページで確認できた公演を「確認済み」としています。上部のスイッチで未確認の公演も表示できます（公開サイトでは非表示）。`)}</div></div>`;
-
-V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見つかりません')}</h1><p class="empty">${T('This page does not exist, or the listing is unverified and hidden from the public view.', 'ページが存在しないか、未確認の公演のため非表示です。')}</p><p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a></p></div>`;
+V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見つかりません')}</h1><p class="empty">${T('This page does not exist, or the listing has not yet been confirmed on an official page and is hidden.', 'ページが存在しないか、公式ページで未確認の公演のため非表示です。')}</p><p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a></p></div>`;
 
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
@@ -715,9 +729,9 @@ function chrome(view) {
   document.documentElement.lang = S.lang;
   document.documentElement.dataset.look = S.look; $('app').dataset.view = view;
   const ver = D.listings.filter(l => l.verified).length, un = D.listings.length - ver;
-  $('proto').innerHTML = `<span><b>${T('Prototype', '試作版')}</b> · ${T(`${ver} verified listings shown`, `確認済み${ver}件を表示`)}</span>
-    <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also preview ${un} unverified listings`, `未確認${un}件も表示`)}</label>
-    <a href="#about">${T('What is real and what is a stand-in', '試作の注意点')}</a>`;
+  $('proto').innerHTML = `<span>${T(`<b>${ver} listings</b> confirmed on official pages`, `公式ページで確認済みの公演 <b>${ver}件</b>`)}</span>
+    <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also show ${un} not yet confirmed`, `未確認の${un}件も表示`)}</label>
+    <a href="#about">${T('About this guide', 'このサイトについて')}</a>`;
   const here = (location.hash.match(/^#listing-(.+)$/) || [])[1], hl = here && D.listings.find(l => l.id === decodeURIComponent(here));
   $('foot').innerHTML = T(`Data snapshot ${D.built}. Always confirm details on the official booking page.`, `データ取得日 ${D.built}。詳細は必ず公式ページでご確認ください。`)
     + `<br>${T('Spotted something wrong on this page? ', 'このページに誤りを見つけたら ')}${reportLink(hl ? hl.id : '', hl ? hl.ja : '', T('Report a mistake', '誤りを報告'))}`;
