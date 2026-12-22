@@ -615,3 +615,8 @@ img.avatar { object-fit: cover; padding: 0; }
 [data-look="city"] .multi summary { border: 2px solid var(--ink); border-radius: 99px; font-weight: 700; padding-left: 14px; }
 [data-look="refined"] .multi summary { border-radius: 999px; padding: 8px 32px 8px 16px; }
 .multi-foot .multi-done, [data-look] .multi-foot .multi-done { background: var(--ink, #1c2340); color: #fff; border-color: var(--ink, #1c2340); }
+
+/* Book soon: subscribe to the sale-date calendar feed */
+.subscribe { margin: 14px 0 4px; padding: 12px 14px; border: 1px solid var(--line, #d8d2c4); border-radius: 8px; max-width: 70ch; }
+.subscribe .chips { margin: 8px 0 6px; }
+.subscribe .note { margin: 0; font-size: .86rem; }
