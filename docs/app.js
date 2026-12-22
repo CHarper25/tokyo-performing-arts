@@ -357,7 +357,7 @@ V.venue = slug => {
   const links = [[T('Official site', '公式サイト'), v.site], [T('Schedule', '公演スケジュール'), v.schedule], [T('Tickets', 'チケット'), v.ticketing]].filter(x => /^https?:/.test(x[1]));
   return `<div class="sec">${crumb([T('Venues', '会場'), 'venues'], [venueName(v)])}<h1>${esc(venueName(v))}</h1>${S.lang === 'en' ? `<p class="jatitle ja" lang="ja">${esc(v.ja)}</p>` : ''}</div>
   <div class="facts-box">${kv([[T('Area', 'エリア'), v.city], [T('Nearest station', '最寄り駅'), v.station], [T('Address', '住所'), [v.postal ? '〒' + v.postal : '', T(v.addrEn || v.addrJa, v.addrJa || v.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && v.addrJa && v.addrEn ? '\n' + v.addrJa : '')],
-    [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps.replace(/[^\x21-\x7e]/g, encodeURIComponent))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
+    [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps.replace(/[^!-~]/g, encodeURIComponent))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(' · '), true]])}</div>
   ${v.addrJa || v.addrEn ? '' : `<p class="note">${T('The street address has not been checked on the venue’s own page yet. The map link searches on the venue’s name.', '住所は公式ページで未確認です。地図リンクは会場名で検索します。')}</p>`}
   ${v.guide ? section(T('Visiting without Japanese', '日本語がわからない方へ'), guideBox(v)) : ''}
