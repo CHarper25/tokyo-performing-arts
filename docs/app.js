@@ -194,19 +194,20 @@ V.home = () => {
   const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart);
   const two = addDays(TODAY, 14);
   const soon = list.filter(l => l.start <= two);
-  const picks = list.filter(l => l.verified && (LENSES.english.test(l) || l.hasStudent) && statusOf(l) !== 'Sold out').slice(0, 4);
+  const picks = weekPicks();
   const sales = list.filter(l => nextSale(l, 14)).sort((a, b) => nextSale(a).date.localeCompare(nextSale(b).date));
   const first = list[0];
   return `<div class="sec"><h1>${T('What to see soon', '近日の公演')}</h1>
     <p class="lead">${T('Noh, Kyogen and other live performing arts in and around Tokyo, with sale dates and official booking links.', '東京とその近郊の能・狂言などの公演を、発売日と公式予約リンクつきでご案内します。')}</p>
     ${filterBar()}</div>
+  ${weekBanner()}
   ${learnBanner()}
   ${section(T('This weekend', '今週末') + ` (${fmt(wkStart)}${wkEnd !== wkStart ? ' – ' + fmt(wkEnd) : ''})`, cards(weekend,
     first ? T(`Nothing listed this weekend. The next listing is on ${fmt(first.start, true)}.`, `今週末の掲載公演はありません。次の公演は${fmt(first.start, true)}です。`) : ''))}
   ${section(T('In the next two weeks', '今後2週間'), cards(soon, T('Nothing in the next two weeks with these filters.', 'この条件では今後2週間の公演はありません。')), `<a class="more" href="#calendar">${T('Open the calendar', 'カレンダーを開く')}</a>`)}
   ${section(T('Going on sale in the next 14 days', '14日以内に発売'), cards(sales, T('No sale dates in the next 14 days.', '14日以内の発売はありません。')), `<a class="more" href="#book-soon">${T('All sale dates', '発売日一覧')}</a>`)}
   ${section(T('Students', '学生の方へ'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${pool().filter(l => upcoming(l) && l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a></div>`)}
-  ${section(T('Picks', 'おすすめ'), `<p class="note">${T('Stand-in: chosen automatically from listings with English support or a student price. On the real site these are hand-written each week with a line on why.', '仮の表示です。英語サポートや学生料金のある公演から自動で選んでいます。本番では毎週、理由を添えて選びます。')}</p>` + cards(picks))}`;
+  ${picks.length ? section(T('Picks this week', '今週のおすすめ'), pickList(picks), `<a class="more" href="#this-week">${T('This week in full', '今週のダイジェスト')}</a>`) : ''}`;
 };
 
 V.calendar = () => {
@@ -276,6 +277,39 @@ V['book-soon'] = () => {
   ${section(T('Announced, sale date not published yet', '発売日未発表'), cards(unknown, T('None.', 'ありません。')))}`;
 };
 
+// ---------- This week: a short digest ----------
+// Openings, ticket sales and last chances are worked out from the listings each time the page opens, so they stay
+// right between weekly updates. Picks are hand-written (Weekly Picks tab of the Sheet). Verified listings only.
+const weekStart = () => addDays(TODAY, -dow(TODAY)); // this week's Monday, Japan time
+function weekPicks() {
+  const live = (D.picks || []).map(p => Object.assign({ l: D.listingBy[p.id] }, p)).filter(p => p.l && p.l.verified && p.week <= weekStart() && upcoming(p.l) && statusOf(p.l) !== 'Cancelled');
+  const week = live.map(p => p.week).sort().pop();
+  return live.filter(p => p.week === week);
+}
+const pickList = picks => `<div class="picks">${picks.map(p => `<div class="pick">${card(p.l)}<p class="why"><b>${T('Why', 'おすすめの理由')}</b> ${esc(T(p.en, p.ja))}</p></div>`).join('')}</div>`;
+const weekBanner = () => `<a class="learnbar weekbar" href="#this-week"><span class="ico" aria-hidden="true">週</span><span><b>${T('This week: a five-minute digest', '今週のダイジェスト（5分で読めます）')}</b><small>${T('What opens, which tickets go on sale, last chances and a few picks.', '初日を迎える公演、チケット発売、まもなく終了の公演、おすすめをまとめました。')}</small></span></a>`;
+V['this-week'] = () => {
+  const end = addDays(TODAY, 14), mon = weekStart();
+  const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled');
+  const price = l => (l.minPrice != null ? T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`) : '');
+  const row = (l, when, extra) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
+      <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
+      <span class="act">${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
+  const rows = (items, empty) => (items.length ? `<div class="wklist">${items.join('')}</div>` : `<p class="empty">${esc(empty)}</p>`);
+  const picks = weekPicks();
+  const opening = list.filter(l => l.start >= TODAY && l.start <= end).sort((a, b) => a.start.localeCompare(b.start));
+  const sales = list.flatMap(l => l.sales.filter(s => okDate(s.date) && s.date >= TODAY && s.date <= end).map(s => ({ l, s }))).sort((a, b) => (a.s.date + a.s.time).localeCompare(b.s.date + b.s.time));
+  const last = list.filter(l => l.start < TODAY && l.end <= end).sort((a, b) => a.end.localeCompare(b.end));
+  const toDay = d => (d === TODAY ? T('Today', '本日') : fmt(d));
+  return `<div class="sec"><h1>${T('This week', '今週のダイジェスト')}</h1>
+    <p class="lead">${T(`Week of ${fmt(mon, true)}. A five-minute read on the next 14 days: what opens, which tickets go on sale, and what is about to close.`, `${fmt(mon, true)}の週。今後14日間に初日を迎える公演、チケット発売、まもなく終了する公演を5分でまとめます。`)}</p>
+    <p class="note">${T(`Only listings confirmed on an official page are shown. The lists are worked out from today's date (${fmt(TODAY)}, Tokyo time); the picks are chosen by hand each Monday. Data checked up to ${D.built}. Always confirm on the official page before you book.`, `公式ページで確認できた公演のみ掲載しています。一覧は本日（${fmt(TODAY)}・日本時間）を基準に自動で作成し、おすすめは毎週月曜に選んでいます。データ確認日：${D.built}。予約の前に必ず公式ページでご確認ください。`)}</p></div>
+  ${picks.length ? section(T('Picks', 'おすすめ'), (picks[0].week !== mon ? `<p class="note">${T(`Chosen in the week of ${fmt(picks[0].week)} and still to come.`, `${fmt(picks[0].week)}の週に選んだ公演のうち、これから観られるものです。`)}</p>` : '') + pickList(picks)) : ''}
+  ${section(T('Tickets going on sale', 'チケット発売') + ` (${sales.length})`, rows(sales.map(x => row(x.l, toDay(x.s.date) + (x.s.time ? ' ' + x.s.time : ''), ` · <b class="salekind">${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b> · ${T('performance', '公演日')} ${esc(fmtRange(x.l))}`)), T('No sale dates in the next 14 days.', '14日以内の発売はありません。')), `<a class="more" href="#book-soon">${T('All sale dates and reminders', '発売日一覧と通知')}</a>`)}
+  ${section(T('Opening in the next two weeks', '今後2週間に始まる公演') + ` (${opening.length})`, rows(opening.map(l => row(l, toDay(l.start), l.end !== l.start ? ` · ${T('until ', '')}${esc(fmt(l.end))}${T('', 'まで')}` : '')), T('Nothing opens in the next two weeks.', '今後2週間に始まる公演はありません。')), `<a class="more" href="#calendar">${T('Open the calendar', 'カレンダーを開く')}</a>`)}
+  ${section(T('Last chances', 'まもなく終了') + ` (${last.length})`, `<p class="note">${T('Already running and closing within 14 days. The date is the final day.', '上演中で、14日以内に終了する公演です。日付は最終日です。')}</p>` + rows(last.map(l => row(l, T('Ends ', '') + (l.end === TODAY ? T('today', '本日') : fmt(l.end)) + T('', 'まで'))), T('Nothing closes in the next two weeks.', '今後2週間に終了する公演はありません。')))}`;
+};
+
 // Venue location: a Google Maps search link built from the official Japanese name, so no coordinates are needed.
 const gmaps = (name, city) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ' ' + city.replace(/\s*\(.*?\)/g, ''));
 const mapLink = (name, city) => `<a href="${esc(gmaps(name, city))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>`;
@@ -283,6 +317,7 @@ const mapLink = (name, city) => `<a href="${esc(gmaps(name, city))}" rel="noopen
 V.explore = () => {
   const tile = (h, en, ja, den, dja, n) => `<a class="tile" href="#${h}"><b>${T(en, ja)}</b><span>${T(den, dja)}</span><span>${n}</span></a>`;
   return `<div class="sec"><h1>${T('Explore', 'さがす')}</h1><div class="tiles">
+    ${tile('this-week', 'This week', '今週のダイジェスト', 'Openings, ticket sales, last chances and a few picks for the next 14 days.', '今後14日間の初日・発売・まもなく終了とおすすめ。', '')}
     ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Bunraku and Kabuki for first-timers: history, performers, stage, music and your first visit.', '能・文楽・歌舞伎の入門。歴史・演者・舞台・音楽・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
     ${tile('art-forms', 'Art forms guide', '芸能ガイド', 'New to Noh or Kyogen? Start here.', 'はじめての方はこちらから。', D.forms.length + T(' forms', '種'))}
     ${tile('plays', 'Repertoire', '演目', 'Noh, Kyogen, Bunraku and Kabuki plays, with deep dives and upcoming performances.', '能・狂言・文楽・歌舞伎の演目。解説と上演予定つき。', D.plays.length + T(' plays', '曲'))}
@@ -645,7 +680,7 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
 const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for'];
-const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar' };
+const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
 function parse() {
   const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
   if (h === 'glossary' || h === 'learn') return [h, ''];

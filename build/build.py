@@ -341,7 +341,18 @@ for c in records(tabs.get("Learn", [[]])):
                   "sources": c["Sources"], "checked": c["Last checked"]})
 learn.sort(key=lambda c: (c["form"] != "noh", c["form"], c["n"]))
 
-data = {"learn": learn, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+# Weekly picks for the site's "This week" page (Weekly Picks tab): hand-chosen listings with a line on why.
+# A pick is left out, with a warning, if its week is not a date, its listing ID is unknown, or the listing is not verified.
+by_id = {l["id"]: l for l in listings}
+picks = []
+for p in tab("Weekly Picks"):
+    week, lid = p["Week starting (Monday, yyyy-mm-dd)"], p["Listing ID"]
+    if not ISO.match(week) or lid not in by_id or not by_id[lid]["verified"] or not p["Why (EN)"] or not p["Why (JA)"]:
+        print("WARNING: weekly pick left out:", week, lid)
+        continue
+    picks.append({"week": week, "id": lid, "en": p["Why (EN)"], "ja": p["Why (JA)"]})
+
+data = {"learn": learn, "picks": picks, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -351,6 +362,7 @@ open(OUT, "w", encoding="utf-8").write(blob)
 
 # ---------- report ----------
 c = collections.Counter
+print("weekly picks", len(picks), "latest week", max((p["week"] for p in picks), default="none"))
 print("listings", len(listings), "verified", sum(l["verified"] for l in listings), "bytes", len(blob.encode()))
 print("prog linked", sum(1 for l in listings for p in l["prog"] if p["play"]), "unlinked", sum(1 for l in listings for p in l["prog"] if not p["play"]))
 print("people links", sum(len(l["people"]) for l in listings), "listings with people", sum(bool(l["people"]) for l in listings))
