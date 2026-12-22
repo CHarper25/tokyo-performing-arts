@@ -34,6 +34,8 @@ function fmt(iso, withYear) {
 const fmtRange = l => (l.end && l.end !== l.start ? `${fmt(l.start)} – ${fmt(l.end)}` : fmt(l.start));
 const monthName = iso => { const [y, m] = iso.split('-').map(Number); return S.lang === 'ja' ? `${y}年${m}月` : `${MON[m - 1]} ${y}`; };
 const yen = n => '¥' + n.toLocaleString('en-US');
+// Cheapest full-price seat as shown on cards: "Free" when it costs nothing, otherwise "from ¥3,500".
+const fromPrice = n => (n === 0 ? T('Free', '無料') : T(`from ${yen(n)}`, `${yen(n)}〜`));
 const linkify = s => esc(s).replace(/https?:\/\/[^\s)]+/g, u => `<a href="${u}" rel="noopener">${u.replace(/^https?:\/\/(www\.)?/, '').slice(0, 48)}</a>`);
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
 
@@ -133,7 +135,7 @@ const FORM_IMG = {"noh": {"src": "img/noh.jpg", "pos": "50% 40%", "alt": ["Two m
 const thumb = f => (FORM_IMG[f] ? `<div class="thumb photo" aria-hidden="true" style="background-image:url(${FORM_IMG[f].src});background-position:${FORM_IMG[f].pos}${FORM_IMG[f].contain ? ';background-size:78%;background-color:#fff' : ''}"></div>` : `<div class="thumb" aria-hidden="true">${GLYPH[f]}</div>`);
 function card(l) {
   const f = l.forms[0], v = D.venueBy[l.venue], s = nextSale(l, 14);
-  const price = l.minPrice != null ? T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`) : T('price not announced', '料金未発表');
+  const price = l.minPrice != null ? fromPrice(l.minPrice) : T('price not announced', '料金未発表');
   return `<a class="card f-${f}" href="#listing-${l.id}">
     ${thumb(f)}
     <div class="body">
@@ -143,7 +145,7 @@ function card(l) {
       <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(l.station) : ''}</div>
       <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}
         ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
-      ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}</div>` : ''}
+      ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}</div>` : ''}
     </div></a>`;
 }
 const cards = (list, empty) => (list.length ? `<div class="cards">${list.map(card).join('')}</div>` : `<p class="empty">${esc(empty || T('Nothing matches these filters.', '条件に合う公演はありません。'))}</p>`);
@@ -275,7 +277,7 @@ V.calendar = () => {
 V['book-soon'] = () => {
   const list = visible().filter(upcoming);
   const ev = list.flatMap(l => l.sales.filter(s => okDate(s.date) && (s.end || s.date) >= TODAY).map(s => ({ l, s, n: Math.max(0, diffDays(TODAY, s.date)) }))).sort((a, b) => a.s.date.localeCompare(b.s.date));
-  const row = x => `<div class="soon"><div class="count${x.n > 14 ? ' later' : ''}"><b>${x.n === 0 ? T('Now', '本日') : x.n}</b><span>${x.n === 0 ? '' : T(x.n === 1 ? 'day' : 'days', '日後')}</span>
+  const row = x => `<div class="soon"><div class="count${x.n > 14 ? ' later' : ''}"><b>${x.n === 0 ? (x.s.date < TODAY ? T('Open', '受付中') : T('Today', '本日')) : x.n}</b><span>${x.n === 0 ? '' : T(x.n === 1 ? 'day' : 'days', '日後')}</span>
       <span>${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</span><span>${esc(fmt(x.s.date))}</span></div>${card(x.l)}</div>`;
   const near = ev.filter(x => x.n <= 14), later = ev.filter(x => x.n > 14);
   const unknown = list.filter(l => statusOf(l) === 'Announced' && !l.sales.some(s => (s.end || s.date) >= TODAY));
@@ -303,7 +305,7 @@ const weekBanner = () => `<a class="learnbar weekbar" href="#this-week"><span cl
 V['this-week'] = () => {
   const end = addDays(TODAY, 14), mon = weekStart();
   const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled');
-  const price = l => (l.minPrice != null ? T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`) : '');
+  const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
   const row = (l, when, extra) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
       <span class="act">${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
@@ -536,7 +538,7 @@ V.students = () => {
     <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(l.station) : ''}</div>
     <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(l.student)}</b>` : T('None recorded', '記録なし')}</dd>
-      <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(T(`from ${yen(l.minPrice)}`, `${yen(l.minPrice)}〜`)) : T('not announced', '未発表')}</dd>
+      <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(fromPrice(l.minPrice)) : T('not announced', '未発表')}</dd>
       <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(l.lang) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
     <h1>${T('For students in Japan', '留学生・学生の方へ')}</h1>
@@ -579,7 +581,7 @@ V.listing = id => {
       ${l.bookUrl ? `<div><a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a></div>` : ''}
     </div></div></div>
   <div class="detail"><div>
-    <div class="facts-box">${kv([[T('Dates', '日程'), fmtRange(l) + ' ' + l.start.slice(0, 4) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
+    <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(l.city)}${l.station ? ' · ' + esc(l.station) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
       [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Language access', '言語サポート'), l.lang], [T('Group booking', '団体予約'), l.group],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
@@ -610,8 +612,9 @@ V.listing = id => {
 
 V.search = () => {
   const q = S.q.trim().toLowerCase(); if (!q) return `<div class="sec"><h1>${T('Search', '検索')}</h1><p class="empty">${T('Type a title, play, performer or venue in the search box.', '検索欄に公演名・演目・演者・会場を入力してください。')}</p></div>`;
-  const has = (...xs) => xs.join(' ').toLowerCase().includes(q), m = soonByPlay();
-  const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' ')));
+  // Every word typed must appear somewhere in the text, in any order (so "noh shibuya" works).
+  const words = q.split(/\s+/), has = (...xs) => { const t = xs.join(' ').toLowerCase(); return words.every(w => t.includes(w)); }, m = soonByPlay();
+  const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' '))).sort((a, b) => upcoming(b) - upcoming(a)); // upcoming first, ended last
   const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana));
   return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1></div>
     ${section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし')))}
