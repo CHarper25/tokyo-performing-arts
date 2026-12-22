@@ -653,3 +653,16 @@ img.avatar { object-fit: cover; padding: 0; }
 /* The original Japanese shown after its English reading (English view). */
 .orig { color: var(--muted, #666); font-weight: 400; font-size: .88em; }
 .castlist .role .orig, .parthead .orig { font-size: .82em; }
+
+/* A switched-on filter chip keeps its dark fill in every look, so its label stays readable. */
+[data-look] .chip[aria-pressed="true"], [data-look] .chip.on { background: var(--pine); border-color: var(--pine); color: var(--on-pine); }
+.chip[aria-pressed="true"]::before { content: "\2713\00a0"; }
+.lens-note { margin: 8px 0 0; font-size: .9rem; max-width: 640px; }
+
+/* "Following the show without Japanese" box on a listing page */
+.follow-box { border-left: 3px solid var(--pine); padding: 2px 0 2px 14px; max-width: 640px; }
+.follow-box h3 { font-size: 1rem; margin: 10px 0 4px; }
+.follow-box p { margin: 0 0 6px; }
+.follow-box ul { margin: 0; padding-left: 1.2em; }
+.follow-box.guide { border-left-style: dashed; }
+.follow-box .follow-box { border-left: 0; padding-left: 0; }
