@@ -126,8 +126,8 @@ for l in data["listings"]:
             events[uid] = (date, lines)
 
 cal = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Tokyo Stage Guide//Ticket sale dates//EN", "CALSCALE:GREGORIAN",
-       "METHOD:PUBLISH", "X-WR-CALNAME:Tokyo Stage Guide: ticket sale dates 発売日",
-       "X-WR-CALDESC:Presale\\, lottery and general sale dates for verified listings in the Tokyo Stage Guide. "
+       "METHOD:PUBLISH", "X-WR-CALNAME:The Tokyo Stage Guide: ticket sale dates 発売日",
+       "X-WR-CALDESC:Presale\\, lottery and general sale dates for verified listings in The Tokyo Stage Guide. "
        "Times are Tokyo time. Confirm on the official page before booking.",
        "X-WR-TIMEZONE:Asia/Tokyo", "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
 for uid in sorted(events, key=lambda u: (events[u][0], u)):

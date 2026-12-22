@@ -1,4 +1,6 @@
-# Tokyo Performing Arts
+# The Tokyo Stage Guide 東京舞台案内
+
+Live site: https://charper25.github.io/tokyo-performing-arts/
 
 A bilingual (English and Japanese) guide to live performing arts in the Tokyo area:
 noh, kyogen, bunraku, kabuki and more, with dates, venues and official booking links.

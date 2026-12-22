@@ -694,7 +694,7 @@ function chrome(view) {
   const cur = GROUP[view] || view;
   $('nav').innerHTML = NAV.map(n => `<a href="#${n[0]}"${cur === n[0] ? ' aria-current="page"' : ''}><span class="ico" aria-hidden="true">${n[3]}</span>${T(n[1], n[2])}</a>`).join('');
   $('lang').textContent = S.lang === 'ja' ? 'English' : '日本語';
-  $('brand-text').textContent = T('Tokyo Stage Guide', '東京舞台ガイド');
+  $('brand-text').textContent = T('The Tokyo Stage Guide', '東京舞台案内');
   $('q').placeholder = T('Search', '検索');
   document.documentElement.lang = S.lang;
   document.documentElement.dataset.look = S.look; $('app').dataset.view = view;
