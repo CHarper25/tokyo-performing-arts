@@ -5,6 +5,7 @@ This is where the public/private rules are applied:
   - the working-notes column is only used to work out "verified", then dropped
 """
 import json, re, sys, unicodedata, collections
+from saledates import sales_for
 
 RAW, OUT = sys.argv[1], sys.argv[2]
 
@@ -59,18 +60,6 @@ def slug(s):
 
 def yen(text):
     return [int(x.replace(",", "")) for x in re.findall(r"¥\s?([\d,]+)", text)]
-
-def presale_dates(text):
-    """Find dates such as '31 Oct 2026' or '12 to 14 Jan 2027' in free text."""
-    found = []
-    for m in re.finditer(r"(\d{1,2})(?:\s*(?:to|-|–)\s*(\d{1,2}))?\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{4})", text):
-        mon = MONTHS.get(m.group(3).lower())
-        if not mon:
-            continue
-        start = f"{m.group(4)}-{mon:02d}-{int(m.group(1)):02d}"
-        end = f"{m.group(4)}-{mon:02d}-{int(m.group(2)):02d}" if m.group(2) else ""
-        found.append({"date": start, "end": end})
-    return found
 
 FORM_KEYS = [("noh", "Noh"), ("kyogen", "Kyogen"), ("bunraku", "Bunraku"), ("gagaku", "Gagaku"),
              ("hogaku", "Hogaku"), ("butoh", "Butoh"), ("english", "English-language"), ("kabuki", "Kabuki")]
@@ -261,10 +250,7 @@ listings = []
 for l in listings_raw:
     notes = l.get("Source conflicts / open questions", "")
     presale = l["Presale and lottery windows"]
-    sales = [dict(d, kind="lottery" if "lotter" in presale.lower() or "抽選" in presale else "presale", text=presale)
-             for d in presale_dates(presale)]
-    if ISO.match(l["General sale date"]):
-        sales.append({"date": l["General sale date"], "end": "", "kind": "general", "text": ""})
+    sales = sales_for(presale, l["General sale date"])  # see saledates.py
     prices = yen(l["Ticket prices by seat class"])
     student_text = l["Student / under-25 prices"]
     has_student = bool(student_text) and not re.match(r"(none|no student|not )", student_text.lower())

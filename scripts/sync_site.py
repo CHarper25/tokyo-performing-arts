@@ -14,7 +14,8 @@ import re, shutil, sys, os
 src, repo = sys.argv[1], sys.argv[2]
 for name in ("style.css", "index.html", "data.json", "placeholder-noh-mask.svg"):
     shutil.copy(os.path.join(src, "site", name), os.path.join(repo, "docs", name))
-shutil.copy(os.path.join(src, "build", "build.py"), os.path.join(repo, "build", "build.py"))
+for name in ("build.py", "saledates.py", "ics.py"):  # build.py imports saledates.py; ics.py writes the calendar feed
+    shutil.copy(os.path.join(src, "build", name), os.path.join(repo, "build", name))
 
 js = open(os.path.join(src, "site", "app.js"), encoding="utf-8").read()
 

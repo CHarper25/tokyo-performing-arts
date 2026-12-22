@@ -23,6 +23,15 @@ Every Monday morning (Tokyo time), and whenever asked, a scheduled run reads the
 removes the private columns, rebuilds `data/` and `docs/data.json`, and saves the result as one commit.
 The commit history is therefore a week-by-week record of how the listings changed.
 
+## Sale-date calendar feed
+
+`docs/sale-dates.ics` is a calendar anyone can subscribe to, so ticket sale dates show up in their own calendar app:
+`webcal://charper25.github.io/tokyo-performing-arts/sale-dates.ics` (the Book soon page on the site has one-click buttons).
+
+- `build/saledates.py` reads the dates out of the two sale columns. A date is used only when it is stated in full; it never guesses a year.
+- `build/ics.py` writes the feed from `docs/data.json`: verified listings only, one event when each presale, lottery or general sale opens, and one on the last day of a lottery or application window.
+- It is rebuilt with every copy of the Sheet. Calendar apps re-fetch a subscribed feed about once a day, so changes arrive without anyone doing anything.
+
 ## Accuracy
 
 Listings are checked against official venue or presenter pages where possible.

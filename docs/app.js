@@ -94,6 +94,8 @@ const statusOf = l => (l.end < TODAY ? 'Ended' : l.status);
 const STATUS = { 'Announced': ['b-ann', 'Announced', '発表済'], 'On sale': ['b-on', 'On sale', '発売中'], 'Limited availability': ['b-lim', 'Limited', '残りわずか'],
   'Sold out': ['b-sold', 'Sold out', '完売'], 'Ended': ['b-end', 'Ended', '終了'], 'Running': ['b-on', 'Running now', '上演中'], 'Cancelled': ['b-can', 'Cancelled', '中止'] };
 function badge(l) { const s = STATUS[statusOf(l)] || ['b-ann', statusOf(l), statusOf(l)]; return `<span class="badge ${s[0]}">${esc(T(s[1], s[2]))}</span>`; }
+// Calendar feed of sale dates, written by build/ics.py at each publish.
+const FEED = 'charper25.github.io/tokyo-performing-arts/sale-dates.ics';
 const KIND = { presale: ['Presale', '先行販売'], lottery: ['Lottery', '抽選'], general: ['General sale', '一般発売'] };
 function inDays(n) {
   if (n === 0) return T('today', '本日');
@@ -265,7 +267,10 @@ V['book-soon'] = () => {
   const near = ev.filter(x => x.n <= 14), later = ev.filter(x => x.n > 14);
   const unknown = list.filter(l => statusOf(l) === 'Announced' && !l.sales.some(s => (s.end || s.date) >= TODAY));
   return `<div class="sec"><h1>${T('Book soon', 'まもなく発売')}</h1>
-    <p class="lead">${T('Presale, lottery and general sale dates, soonest first. Popular performances can sell out in the presale, so the date to remember is often well before the show.', '先行販売・抽選・一般発売の日程を近い順に並べています。人気公演は先行で売り切れることもあります。')}</p>${filterBar()}</div>
+    <p class="lead">${T('Presale, lottery and general sale dates, soonest first. Popular performances can sell out in the presale, so the date to remember is often well before the show.', '先行販売・抽選・一般発売の日程を近い順に並べています。人気公演は先行で売り切れることもあります。')}</p>
+    <div class="subscribe"><b>◆ ${T('Get reminders in your calendar', 'カレンダーで発売日を受け取る')}</b>
+      <div class="chips"><a class="chip" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent('webcal://' + FEED)}" target="_blank" rel="noopener">Google Calendar</a><a class="chip" href="webcal://${FEED}">${T('Apple Calendar or Outlook', 'Appleカレンダー・Outlook')}</a><a class="chip" href="https://${FEED}" download>${T('Download the file (.ics)', 'ファイルをダウンロード (.ics)')}</a></div>
+      <p class="note">${T('Subscribing adds every sale date for verified listings to your own calendar, with a reminder the day before, and it updates by itself after each weekly check. Calendar apps fetch updates about once a day. Times are Tokyo time. Always confirm on the official page.', '確認済み公演の発売日がご自身のカレンダーに追加され、前日に通知されます。毎週の確認後に自動で更新されます（反映は1日程度かかることがあります）。時刻は日本時間です。必ず公式ページでご確認ください。')}</p></div>${filterBar()}</div>
   ${section(T('In the next 14 days', '14日以内'), near.length ? `<div class="soon-list">${near.map(row).join('')}</div>` : `<p class="empty">${T('No sale dates in the next 14 days.', '14日以内の発売はありません。')}</p>`)}
   ${section(T('Later', 'それ以降'), later.length ? `<div class="soon-list">${later.map(row).join('')}</div>` : `<p class="empty">${T('No later sale dates recorded.', '以降の発売日は未登録です。')}</p>`)}
   ${section(T('Announced, sale date not published yet', '発売日未発表'), cards(unknown, T('None.', 'ありません。')))}`;
