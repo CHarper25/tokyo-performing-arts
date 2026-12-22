@@ -644,3 +644,7 @@ img.avatar { object-fit: cover; padding: 0; }
   .wk { grid-template-columns: 1fr; }
   .wk .act { justify-content: flex-start; }
 }
+
+/* About page: short titled sections */
+.about h2 { font-size: 1.15rem; margin: 26px 0 6px; }
+.about .prose { margin: 0; }
