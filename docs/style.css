@@ -228,6 +228,8 @@ a.gl { color: inherit; text-decoration: underline dotted var(--pine); text-under
 .term { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
 .term.hit { border-color: var(--pine); box-shadow: 0 0 0 2px var(--pine); }
 .term h3 small { font-family: var(--body); font-weight: 400; color: var(--muted); font-size: .86rem; margin-left: 6px; }
+a.report { white-space: nowrap; }
+.foot { line-height: 1.9; }
 .foot { max-width: 1120px; margin: 0 auto; padding: 0 20px 30px; font-size: .84rem; color: var(--muted); }
 
 @media (max-width: 860px) {
