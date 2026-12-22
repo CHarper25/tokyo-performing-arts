@@ -51,3 +51,28 @@ with a warning when the site is built.
 Listings are checked against official venue or presenter pages where possible.
 The column "Verified on an official page?" says whether a row has been confirmed (Yes / Partly / No).
 Always confirm dates and prices on the official booking page before you buy.
+
+## Image credits
+
+The art form pictures in `docs/img/` come from Wikimedia Commons and were approved for the site on 22 Dec 2026. Each one is resized from the original. Pictures under a CC BY-SA licence stay under that licence here. The list is kept in `scripts/cleared_images.json`; a picture that is not in that list is never copied to the public site.
+
+| Art form | File | Creator | Licence | Source |
+| --- | --- | --- | --- | --- |
+| Noh | `docs/img/noh.jpg` | Jim Epler | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Noh_Man.jpg) |
+| Kyogen | `docs/img/kyogen.jpg` | lienyuan lee | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:%E7%A5%87%E5%9C%92%E8%A7%92%E7%8B%82%E8%A8%80%E8%A1%A8%E6%BC%94_Kyogen_Performance_at_Goin_Corner_-_panoramio.jpg) |
+| Kabuki | `docs/img/kabuki.jpg` | Actor print, 1862. Bibliothèque nationale de France (Gallica) | Public domain | [Commons page](https://commons.wikimedia.org/wiki/File:Acteur_de_kabuki_Ichimura_Uzaemon_-_btv1b10053465g.jpg) |
+| Bunraku | `docs/img/bunraku.jpg` | 氏子 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:%E6%96%87%E6%A8%82%E4%B8%89%E7%95%AA%E5%8F%9F%E6%88%B2%E5%81%B6.jpg) |
+| Gagaku and Bugaku | `docs/img/gagaku.jpg` | Josep Panadero | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Manyo_Gagaku_Performance_Festival_at_the_Manyo_Botanical_Garden%2C_Nara_-_P1580485_DATE_2019-11-03.jpg) |
+| Hogaku | `docs/img/hogaku.jpg` | U.S. Air Force photo by Staff Sgt. Josh Voyles | Public domain | [Commons page](https://commons.wikimedia.org/wiki/File:Kin-Yu-Kai_koto_player.JPG) |
+| Nihon Buyo | `docs/img/buyo.jpg` | Stéphane Gallay | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Nihon-Buyo_Gen%C3%A8ve_2018_%2844870171094%29.jpg) |
+| Kagura | `docs/img/kagura.jpg` | Ka23 13 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Matsudo_20151017_165906.jpg) |
+| Folk performing arts and festivals | `docs/img/folk.jpg` | Takashi Hososhima | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Koenji_Awaodori_%289588929561%29.jpg) |
+| Taiko | `docs/img/taiko.jpg` | Syced | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Taiko_stage_after_Futako-Tamagawa_fireworks_2.jpg) |
+| Rakugo | `docs/img/rakugo.jpg` | vera46 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Rakugo-sanmafestival.jpg) |
+| Yose | `docs/img/yose.jpg` | Kentin | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Shinjuku_suehirotei.jpg) |
+| Ballet | `docs/img/ballet.jpg` | Edgar Degas, c. 1876 | Public domain | [Commons page](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_Ballet_%28L%27%C3%89toile%29.jpg) |
+| Classical music | `docs/img/classical.jpg` | Nick-D | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Main_hall_of_Suntory_Hall_before_a_concert_in_November_2023.jpg) |
+| University and conservatory concerts | `docs/img/university.jpg` | hatch.m | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Interior_of_Sogakudo_Concert_Hall%2C_Tokyo_University_of_the_Arts_-_Sep_9%2C_2006.jpg) |
+| Live houses | `docs/img/livehouse.jpg` | Masao Nakagami | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:The_50kaitenz_%2847569994221%29.jpg) |
+| Takarazuka Revue | `docs/img/takarazuka.jpg` | 663highland | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) | [Commons page](https://commons.wikimedia.org/wiki/File:Takarazuka_grand_theater03s3200.jpg) |
+| Free public-space performances | `docs/img/free.jpg` | Yoshikazu TAKADA | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Street_Performer_%2810491956056%29.jpg) |
