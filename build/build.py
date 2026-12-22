@@ -364,7 +364,19 @@ for p in tab("Weekly Picks"):
         continue
     picks.append({"week": week, "id": lid, "en": p["Why (EN)"], "ja": p["Why (JA)"]})
 
-data = {"learn": learn, "picks": picks, "links": links, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+# English readings for Japanese text (English Lookup tab): one row per Japanese word, name or phrase, with the
+# romanised or translated form the English view shows in front of it. One place for each reading, so a term such
+# as シテ is translated once and reused on every page. Rows with an empty reading are skipped.
+en_map = {}
+for r in tab("English Lookup"):
+    ja, en = r["Japanese"], r.get("English or reading", "")
+    if en and ja in en_map and en_map[ja] != en:
+        print("WARNING: English Lookup has two readings for", ja)
+    if en:
+        en_map.setdefault(ja, en)
+print("English Lookup entries", len(en_map))
+
+data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

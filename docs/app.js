@@ -362,10 +362,120 @@ V.venue = slug => {
   ${section(T('Upcoming here', 'この会場の今後の公演') + ` (${up.length})`, cards(up, T('No upcoming listings recorded.', '今後の公演は未登録です。')))}`;
 };
 
+// ---------- English for Japanese text (English view only) ----------
+// Official Japanese titles, names and terms stay on the page, but never alone: enPair() puts a romanised
+// or translated reading in front of them. Readings come from three places, in this order:
+//   1. the "English Lookup" tab of the Sheet (D.enMap: Japanese text -> English), for anything written by hand;
+//   2. names already in the database (performers, plays, glossary terms, venues);
+//   3. the small rules below for dates, eras, generations and family or teacher phrases.
+// Text with no reading yet is shown as it is, so nothing is ever hidden.
+const JA_RE = /[\u3040-\u30ff\u3400-\u9fff]/;
+let EN = null, EN_TITLES = null, EN_PHRASES = [], EN_PREF = '';
+function enIndex() {
+  EN = new Map(); EN_TITLES = new Map();
+  const put = (k, v) => { k = String(k || '').trim(); if (k && v && JA_RE.test(k) && !EN.has(k)) EN.set(k, v); };
+  Object.entries(D.enMap || {}).forEach(([k, v]) => put(k, v));
+  D.performers.forEach(p => { if (p.romaji) { put(p.ja, p.romaji); put(p.ja.replace(/[\s\u3000]|[（(].*?[）)]/g, ''), p.romaji); } });
+  D.plays.forEach(p => { put(p.ja, p.romaji); if (p.romaji) EN_TITLES.set(p.ja, p.romaji); });
+  D.glossary.forEach(g => put(g.ja, g.term));
+  D.venues.forEach(v => put(v.ja, v.en));
+  EN_PHRASES = [...EN.keys()].filter(k => EN_SEP.test(k)).sort((a, b) => b.length - a.length); // lookup entries with a space or bracket inside
+}
+const KANJI_NUM = s => { if (/^\d+$/.test(s)) return +s; if (s === '元') return 1; let n = 0, cur = 0; for (const ch of s) { const d = '〇一二三四五六七八九'.indexOf(ch); if (d >= 0) cur = d; else if (ch === '十') { n += (cur || 1) * 10; cur = 0; } else if (ch === '百') { n += (cur || 1) * 100; cur = 0; } else return NaN; } return n + cur; };
+const ORD = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+const NUM = '[0-9〇一二三四五六七八九十百元]+';
+const ERA = { 明治: 1867, 大正: 1911, 昭和: 1925, 平成: 1988, 令和: 2018, 宝暦: 1750, 明和: 1763, 安永: 1771, 天明: 1780, 寛政: 1788, 享和: 1800, 文化: 1803, 文政: 1817, 天保: 1829, 弘化: 1843, 嘉永: 1847, 安政: 1853, 万延: 1859, 文久: 1860, 元治: 1863, 慶応: 1864, 元禄: 1687, 宝永: 1703, 正徳: 1710, 享保: 1715, 元文: 1735, 寛保: 1740, 延享: 1743, 寛延: 1747 };
+const KIN = { 長男: 'eldest son', 次男: 'second son', 二男: 'second son', 三男: 'third son', 四男: 'fourth son', 長女: 'eldest daughter', 次女: 'second daughter', 子: 'child', 孫: 'grandchild', 嫡男: 'son and heir', 養子: 'adopted son', 養嗣子: 'adopted heir', 甥: 'nephew', 弟: 'younger brother', 父: 'father', 祖父: 'grandfather', 伯父: 'uncle', 叔父: 'uncle', 門下: 'pupil' };
+// One piece of text with no spaces or brackets in it. Returns English, or '' when there is no reading yet.
+function enTok(t, depth) {
+  if (!t || !JA_RE.test(t)) return t;
+  if (EN_PREF === 'title' && EN_TITLES.has(t)) return EN_TITLES.get(t); // a programme line: 昆布売 is the play, not the role
+  if (EN.has(t)) return EN.get(t);
+  if ((depth || 0) > 4) return '';
+  const r = x => enTok(x, (depth || 0) + 1), nameOr = x => r(x) || x;
+  let m;
+  if ((m = t.match(new RegExp(`^(${Object.keys(ERA).join('|')})(${NUM})年(?:(${NUM})月)?(?:(${NUM})日)?$`)))) { const y = ERA[m[1]] + KANJI_NUM(m[2]); return [m[4] ? KANJI_NUM(m[4]) : '', m[3] ? MON[KANJI_NUM(m[3]) - 1] : '', y].filter(Boolean).join(' '); }
+  if ((m = t.match(new RegExp(`^(?:(\\d{4})年)?(${NUM})月(?:(${NUM})日)?$`)))) { const mo = MON[KANJI_NUM(m[2]) - 1]; if (mo) return [m[3] ? KANJI_NUM(m[3]) : '', mo, m[1] || ''].filter(Boolean).join(' '); }
+  if ((m = t.match(/^(\d{4})年$/))) return m[1];
+  if ((m = t.match(new RegExp(`^(${NUM})日$`)))) return 'on the ' + ORD(KANJI_NUM(m[1]));
+  if ((m = t.match(new RegExp(`^第?(${NUM})(部|幕|場|夜|回|番|期|弾)$`)))) { const w = { 部: 'Part', 幕: 'Act', 場: 'Scene', 夜: 'Night', 回: 'No.', 番: 'No.', 期: 'Term', 弾: 'Part' }[m[2]]; return w + ' ' + KANJI_NUM(m[1]); }
+  if ((m = t.match(/^(.+)のみ$/)) && r(m[1])) return r(m[1]) + ' only';
+  if ((m = t.match(/^(.+)より$/)) && r(m[1])) return 'from ' + r(m[1]);
+  if ((m = t.match(/^(.+)(?:に師事|門下)$/))) return 'studied under ' + m[1].split(/、|及び/).map(x => nameOr(x.trim())).join(', ');
+  if ((m = t.match(/^(.+)に入門$/))) return 'became a pupil of ' + nameOr(m[1]);
+  if ((m = t.match(/^国立劇場文楽第(\d+)期研修生$/))) return `National Theatre Bunraku trainee (intake ${m[1]})`;
+  if ((m = t.match(/^同年(\d+)月$/))) return MON[m[1] - 1] + ' the same year';
+  if ((m = t.match(/^(父|祖父)は(.+)$/))) return KIN[m[1]] + ': ' + nameOr(m[2]);
+  if ((m = t.match(/^(.+)と名のり初舞台$/))) return 'took the name ' + nameOr(m[1]) + ' and made a stage debut';
+  if ((m = t.match(new RegExp(`^(${NUM})世(.+)宗家$`))) && r(m[2])) return `${ORD(KANJI_NUM(m[1]))} head of the ${r(m[2])} school`;
+  if ((m = t.match(/^(.+方)(.+流)$/)) && r(m[1]) && r(m[2])) return `${r(m[1])}, ${r(m[2])}`;
+  if ((m = t.match(/^(.+)と名の[るり]$/))) return 'took the name ' + nameOr(m[1]);
+  if ((m = t.match(/^(.+)を襲名$/))) return 'succeeded to the name ' + nameOr(m[1]);
+  if ((m = t.match(new RegExp(`^(.+)の(${Object.keys(KIN).join('|')})$`)))) return KIN[m[2]] + ' of ' + nameOr(m[1]);
+  if ((m = t.match(/^(父|祖父|伯父|叔父)(.+)$/))) return KIN[m[1]] + ' ' + nameOr(m[2]);
+  if ((m = t.match(/^(?:故|先代)(.+)$/))) return (t[0] === '故' ? 'the late ' : 'the previous ') + nameOr(m[1]);
+  if ((m = t.match(/^(現)(.+)$/)) && r(m[2])) return 'now ' + r(m[2]);
+  // generation numbers in front of a name: 二十六世観世清和, 十九代宗家宝生英照, 六代目竹本織太夫
+  if ((m = t.match(new RegExp(`^(${NUM})(世|代目|代)(宗家)?(.*)$`))) && KANJI_NUM(m[1])) { const g = ORD(KANJI_NUM(m[1])) + (m[3] ? ' head of the school' : m[2] === '世' ? ' generation' : ''), nm = m[4] ? nameOr(m[4]) : ''; return nm ? (m[3] || m[2] === '世' ? `${nm} (${g})` : `${nm} ${toRoman(KANJI_NUM(m[1]))}`) : g; }
+  if ((m = t.match(/^(.+)の[段場]$/)) && r(m[1])) return r(m[1]) + ' scene';
+  if ((m = t.match(/^(.+)流$/)) && r(m[1])) return r(m[1]) + ' school';
+  if ((m = t.match(/^(.+)方$/)) && r(m[1])) return r(m[1]) + ' player';
+  return '';
+}
+const toRoman = n => { let s = ''; [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].forEach(([v, r]) => { while (n >= v) { s += r; n -= v; } }); return s; };
+const EN_SEP = /([\s\u3000（）()／\/・「」『』《》〈〉＜＞［］\[\]:：;；、,，。＝=]+)/;
+const SEP_EN = { '（': ' (', '）': ') ', '／': ' / ', '・': ' · ', '「': ' “', '」': '” ', '『': ' “', '』': '” ', '《': ' “', '》': '” ', '〈': ' ‘', '〉': '’ ', '＜': ' (', '＞': ') ', '［': ' [', '］': '] ', '：': ': ', '；': '; ', '、': ', ', '，': ', ', '。': '. ', '＝': ' = ', '\u3000': ' ' };
+// A whole value. Returns { text, any, all }: any = at least one piece got a reading, all = every piece did.
+// pref 'title' reads a piece as a play title first.
+function en(s, pref) {
+  EN_PREF = pref || '';
+  s = String(s == null ? '' : s);
+  if (!JA_RE.test(s)) return { text: s, any: false, all: true };
+  if (!EN) enIndex();
+  const whole = (EN_SEP.test(s.trim()) ? EN.get(s.trim()) : enTok(s.trim())) || EN.get(s.replace(/\s+/g, '')); if (whole) return { text: whole, any: true, all: true };
+  let any = false, all = true, src = s; const held = [];
+  EN_PHRASES.forEach(k => { if (src.includes(k)) { src = src.split(k).join(`\uE000${held.length}\uE001`); held.push(EN.get(k)); any = true; } });
+  const text = src.split(EN_SEP).map((part, i) => {
+    if (i % 2) return part.replace(/[^\s]/g, c => SEP_EN[c] || c);
+    if (!JA_RE.test(part)) return part;
+    const e = enTok(part); if (e) { any = true; return e; }
+    if (part.includes('・')) return part.split('・').map(x => { const y = enTok(x); if (y && JA_RE.test(x)) any = true; else if (!y) all = false; return y || x; }).join(' · ');
+    all = false; return part;
+  }).join('').replace(/\s+([)”’\],.;:])/g, '$1').replace(/([(“‘\[])\s+/g, '$1').replace(/\s{2,}/g, ' ').replace(/\uE000(\d+)\uE001/g, (x, i) => held[i]).trim();
+  return { text, any, all };
+}
+// English reading followed by the original Japanese (as HTML). Japanese view: the text unchanged.
+function enPair(s, sep, pref) {
+  if (S.lang !== 'en' || !JA_RE.test(s || '')) return esc(s);
+  const e = en(s, pref);
+  return e.any ? `${esc(e.text)}${sep == null ? ' ' : sep}<span class="orig" lang="ja">${esc(s)}</span>` : `<span lang="ja">${esc(s)}</span>`;
+}
+// English reading only (plain text), for tight places such as filters; falls back to the Japanese.
+const enOnly = s => (S.lang === 'en' && JA_RE.test(s || '') ? en(s).text : s);
+// English sentences that quote a Japanese name or term: adds the reading in brackets after it, when one is known
+// and the sentence has not already given it.
+function enInline(s) {
+  if (!JA_RE.test(s || '')) return s;
+  if (!EN) enIndex();
+  return s.replace(/[\u3040-\u30ff\u3400-\u9fff々ー・]{2,}/g, (run, i) => {
+    const before = s.slice(Math.max(0, i - 2), i), after = s.slice(i + run.length, i + run.length + 2);
+    if (/[(（]\s?$/.test(before) || /^\s?[(（][A-Z]/.test(after)) return run;
+    const e = (enTok(run) || '').split(' (')[0]; if (!e) return run;
+    const head = e.split(' ')[0].toLowerCase(); if (head.length > 3 && s.toLowerCase().includes(head)) return run;
+    return `${run} (${e})`;
+  });
+}
+// A fact that may be all Japanese (gets a reading in front) or an English sentence quoting Japanese (gets readings inline).
+const enField = (s, sep) => (S.lang !== 'en' || !JA_RE.test(s || '') ? esc(s) : /[A-Za-z]{3}/.test(s) ? esc(enInline(s)) : enPair(s, sep));
+// English fields that quote Japanese names or terms get their readings once, when the data loads.
+const EN_FIELDS = { listings: ['station', 'times', 'runtime', 'prices', 'student', 'presale', 'general', 'where', 'lang', 'group', 'noteEn', 'compEn'], venues: ['station', 'addrEn'],
+  plays: ['synEn', 'watchEn', 'bgEn', 'author', 'material', 'setting', 'roles'], performers: ['profEn'], forms: ['synEn'], glossary: ['defEn'], learn: ['sumEn', 'bodyEn'] };
+function enPrepare() { Object.entries(EN_FIELDS).forEach(([tab, fields]) => (D[tab] || []).forEach(row => fields.forEach(f => { if (typeof row[f] === 'string' && JA_RE.test(row[f])) row[f] = enInline(row[f]); }))); }
+
 // One line of a cast list: role, then the performer (linked when they have a profile).
 function castLine(c) {
-  const p = D.personBy[c.id], name = p ? `<a href="#performer-${p.id}">${esc(S.lang === 'en' && p.romaji ? p.romaji : p.ja)}</a>${S.lang === 'en' && p.romaji ? ` <span lang="ja">${esc(c.name)}</span>` : ''}` : `<span lang="ja">${esc(c.name)}</span>`;
-  return `<li>${c.role ? `<span class="role" lang="ja">${esc(c.role)}</span> ` : ''}${name}${c.shows ? ` <small>(${esc(c.shows)})</small>` : ''}</li>`;
+  const p = D.personBy[c.id], name = p ? `<a href="#performer-${p.id}">${esc(S.lang === 'en' && p.romaji ? p.romaji : p.ja)}</a>${S.lang === 'en' && p.romaji ? ` <span lang="ja">${esc(c.name)}</span>` : ''}` : enPair(c.name);
+  return `<li>${c.role ? `<span class="role">${enPair(c.role)}</span> ` : ''}${name}${c.shows ? ` <small>(${esc(enOnly(c.shows))})</small>` : ''}</li>`;
 }
 const hasDive = p => !!(p.synEn && (p.watchEn || p.bgEn));
 const learnBanner = () => `<a class="learnbar" href="#learn"><span class="ico" aria-hidden="true">入</span><span><b>${T('New to Noh, Bunraku or Kabuki? Start with an introduction', '能・文楽・歌舞伎は初めてですか？入門ガイドからどうぞ')}</b><small>${T('Short chapters on the history, the performers, the stage and the music, and how to enjoy a first visit.', '歴史・演者・舞台・音楽、そして初めての鑑賞のコツを短い章で紹介します。')}</small></span></a>`;
@@ -447,7 +557,7 @@ function deepDive(p, syn) {
     <p class="meta">${T('Underlined words open the ', '下線の語は')}<a href="#glossary">${T('glossary', '用語集')}</a>${T('.', 'に移動します。')}</p></div>`;
 }
 const avatar = (p, big) => p.mask ? `<img class="avatar${big ? ' big' : ''}" src="placeholder-noh-mask.svg" alt="">` : `<span class="avatar${big ? ' big' : ''}" aria-hidden="true">${esc((p.ja || '?').trim()[0])}</span>`;
-const personCard = p => `<a class="pcard" href="#performer-${p.id}">${avatar(p)}<span><b>${esc(personName(p))}</b><small>${esc([S.lang === 'en' ? p.ja : '', T(p.roleEn, p.roleJa), p.school].filter(Boolean).join(' · '))}</small></span></a>`;
+const personCard = p => `<a class="pcard" href="#performer-${p.id}">${avatar(p)}<span><b>${esc(personName(p))}</b><small>${esc([S.lang === 'en' ? p.ja : '', T(p.roleEn, p.roleJa), enOnly(p.school)].filter(Boolean).join(' · '))}</small></span></a>`;
 V.play = id => {
   const p = D.playBy[id]; if (!p) return V.missing();
   const ls = soonByPlay()[id] || [], pastP = pool().filter(l => !upcoming(l) && l.prog.some(x => x.play === id)).reverse(), same = (p.sameAs || '').split(/[,\s]+/).map(x => D.playBy[x]).filter(Boolean);
@@ -462,9 +572,9 @@ V.play = id => {
     ${section(T('Past performances', 'これまでの上演') + ` (${pastP.length})`, cards(pastP, PAST_EMPTY()))}
   </div><div>
     <div class="facts-box">${kv([[T('Art form', '種別'), formName(p.form)], [T('English title', '英題'), p.en ? p.en + (/^yes/i.test(p.enOfficial) ? '' : T(' (unofficial translation)', '（非公式訳）')) : ''],
-      [T('Category', '分類'), p.catEn ? T(p.form === 'noh' ? 'Category ' + p.catEn : p.catEn, p.catJa) + (p.unverified ? T(' (not yet verified)', '（未確認）') : '') : ''], [T('Season', '季節'), p.season], [T('Other titles', '別名'), p.alt], [T('First performed', '初演'), p.first && p.unverified ? p.first + T(' (not yet verified)', '（未確認）') : p.first], [T('Scenes staged in 2027', '2027年の上演段'), p.scenes], [T('Famous scenes', '名場面'), p.famous], [T('Music', '音楽'), p.music], [T('Status', '区分'), p.status],
+      [T('Category', '分類'), p.catEn ? T(p.form === 'noh' ? 'Category ' + p.catEn : p.catEn, p.catJa) + (p.unverified ? T(' (not yet verified)', '（未確認）') : '') : ''], [T('Season', '季節'), enField(p.season), true], [T('Other titles', '別名'), enField(p.alt), true], [T('First performed', '初演'), enField(p.first && p.unverified ? p.first + T(' (not yet verified)', '（未確認）') : p.first), true], [T('Scenes staged in 2027', '2027年の上演段'), (p.scenes || '').split('\n').map(x => enField(x)).join('\n'), true], [T('Famous scenes', '名場面'), enField(p.famous), true], [T('Music', '音楽'), enField(p.music), true], [T('Status', '区分'), enField(p.status), true],
       [T('Themes', 'テーマ'), p.themes.map(k => `<a href="#theme-${k}">${esc(themeName(k))}</a>`).join(', '), true],
-      [T('Same play as', '同一曲'), same.map(x => `<a href="#play-${x.id}">${esc(x.ja)}</a>`).join(', '), true]])}</div>
+      [T('Same play as', '同一曲'), same.map(x => `<a href="#play-${x.id}">${esc(playTitle(x))}</a>${S.lang === 'en' && playTitle(x) !== x.ja ? ` <span class="orig" lang="ja">${esc(x.ja)}</span>` : ''}`).join(', '), true]])}</div>
     ${p.form === 'noh' && p.schoolsKnown ? section(T('Schools that perform it', '上演する流儀'), `<div class="schools">${all.map(s => `<span class="school${p.schools.includes(s) ? ' y' : ''}">${s}${p.schools.includes(s) ? ' ✓' : ''}</span>`).join('')}</div>`) : ''}
     ${p.learn || p.scriptOrig || p.scriptTrans ? section(T('Read more', 'さらに読む'), `<ul class="linklist">${[[T('Background', '解説'), p.learn], [T('Original text', '原文'), p.scriptOrig], [T('Translation', '翻訳'), p.scriptTrans]].filter(x => x[1]).map(x => `<li><b>${x[0]}:</b> ${linkify(x[1])}</li>`).join('')}</ul>`) : ''}
     ${p.unverified ? `<p class="note">${T('Author, first-performance date and category on this page come from general reference knowledge and have not yet been checked against a source.', 'このページの作者・初演年・分類は一般的な知識によるもので、まだ出典で確認していません。')}</p>` : ''}
@@ -479,7 +589,7 @@ function peopleResults() {
     (!q || [p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji].join(' ').toLowerCase().includes(q)));
   return `<p class="meta">${list.length} ${T('people', '名')}</p>${list.length ? `<div class="rows">${list.slice(0, f.limit).map(p =>
     `<a class="row" href="#performer-${p.id}"><span class="t">${esc(personName(p))}${S.lang === 'en' ? `<small lang="ja">${esc(p.ja)}</small>` : `<small>${esc(p.kana)}</small>`}</span>
-      <span class="m">${esc([T(p.roleEn, p.roleJa), p.school].filter(Boolean).join(' · ') || T('Details to be verified', '詳細確認中'))}</span>
+      <span class="m">${esc([T(p.roleEn, p.roleJa), enOnly(p.school)].filter(Boolean).join(' · ') || T('Details to be verified', '詳細確認中'))}</span>
       <span class="r">${m[p.id] ? `<span class="badge b-on">${m[p.id].length} ${T('upcoming', '件')}</span>` : ''}</span></a>`).join('')}</div>` : `<p class="empty">${T('No performers match.', '該当する演者はいません。')}</p>`}
     ${list.length > f.limit ? `<button class="btn" type="button" data-act="more" data-k="people">${T('Show more', 'もっと見る')}</button>` : ''}`;
 }
@@ -491,7 +601,7 @@ V.performers = () => {
     <div class="filters"><input type="search" id="pe-q" data-input="people.q" value="${esc(f.q)}" placeholder="${T('Search by name', '名前で検索')}" aria-label="${T('Search by name', '名前で検索')}">
       <select id="pe-form" data-change="peopleForm" aria-label="${T('Art form', '種別')}">${opt('', T('All art forms', 'すべての芸能'), f.form)}${Object.keys(PF).filter(k => D.performers.some(p => p.form === k)).map(k => opt(k, T(PF[k][0], PF[k][1]), f.form)).join('')}</select>
       <select id="pe-role" data-change="people.role" aria-label="${T('Role', '役籍')}">${opt('', T('Any role', '役籍指定なし'), f.role)}${roles.map(r => opt(r, T(r, (D.performers.find(p => p.roleEn === r) || {}).roleJa || r), f.role)).join('')}</select>
-      <select id="pe-school" data-change="people.school" aria-label="${T('School', '流儀')}">${opt('', T('Any school or guild', '流儀・屋号指定なし'), f.school)}${schools.map(s => opt(s, s, f.school)).join('')}</select>
+      <select id="pe-school" data-change="people.school" aria-label="${T('School', '流儀')}">${opt('', T('Any school or guild', '流儀・屋号指定なし'), f.school)}${schools.map(s => opt(s, enOnly(s), f.school)).join('')}</select>
       <label class="check"><input type="checkbox" id="pe-lnt" data-change="people.lnt"${f.lnt ? ' checked' : ''}> ${T('Living National Treasure', '人間国宝')}</label>
       <label class="check"><input type="checkbox" id="pe-soon" data-change="people.soon"${f.soon ? ' checked' : ''}> ${T('Performing soon', '出演予定あり')}</label></div></div>
     <div class="sec" id="results">${peopleResults()}</div>`;
@@ -502,14 +612,14 @@ V.performer = id => {
   return `<div class="sec">${crumb([T('Performers', '演者'), 'performers'], [personName(p)])}
     <div class="hero person">${avatar(p, true)}<div class="hgroup"><h1>${esc(personName(p))}</h1>
       <div class="jatitle ja" lang="ja">${esc(p.ja)}${p.kana ? '（' + esc(p.kana) + '）' : ''}</div>
-      <div class="meta">${esc([T(p.roleEn, p.roleJa), p.school].filter(Boolean).join(' · '))}</div>
+      <div class="meta">${esc([T(p.roleEn, p.roleJa), enOnly(p.school)].filter(Boolean).join(' · '))}</div>
       <div class="meta">${p.photo ? `<a href="${esc(p.photo)}" rel="noopener">${T('Official profile photo', '公式プロフィール写真')}</a>${p.photoCredit ? ' · ' + T('Photo: ', '写真：') + esc(p.photoCredit) : ''}` : p.mask ? T('No official photo found yet. The mask is our own placeholder drawing.', '公式写真は未確認です。能面の絵は当サイトの仮画像です。') : T('Profile photo: none recorded yet.', 'プロフィール写真は未登録です。')}</div></div></div></div>
   <div class="detail"><div>
     ${section(T('Profile', 'プロフィール'), prof ? `<p class="prose">${esc(prof)}</p>` : `<p class="empty">${T('Profile coming soon.', 'プロフィールは準備中です。')}</p>`)}
     ${section(T('Performing next', '出演予定') + ` (${ls.length})`, `<div>${followBtn('person', p.id)}</div><p class="note">${T('Taken from the cast links recorded for each listing. Cast lists that end in “and others” are incomplete, so some appearances may be missing.', '各公演に記録した出演者リンクに基づいています。「ほか」で終わる出演者欄は不完全なため、未掲載の出演がある場合があります。')}</p>` + cards(ls, T('No verified upcoming appearance.', '確認済みの出演予定はありません。')) + hiddenNote(l => l.people.includes(id)))}
     ${section(T('Past performances', 'これまでの出演') + ` (${past.length})`, cards(past, PAST_EMPTY()))}
-  </div><div><div class="facts-box">${kv([[T('Role', '役籍'), gloss(T(p.roleEn, p.roleJa), p.form), true], [p.form === 'kabuki' ? T('Guild name (yagō)', '屋号') : T('School', '流儀'), p.school], [T('Family or group', '家・会'), p.group], [T('Born', '生年'), p.born],
-      [T('Based in', '所属支部'), p.branch], [T('Titles and honours', '認定・受賞'), gloss(p.honours, p.form), true], [T('Teacher and lineage', '師事・系譜'), p.lineage],
+  </div><div><div class="facts-box">${kv([[T('Role', '役籍'), gloss(T(p.roleEn, p.roleJa), p.form), true], [p.form === 'kabuki' ? T('Guild name (yagō)', '屋号') : T('School', '流儀'), enField(p.school), true], [T('Family or group', '家・会'), enField(p.group, '\n'), true], [T('Born', '生年'), p.born],
+      [T('Based in', '所属支部'), p.branch], [T('Titles and honours', '認定・受賞'), S.lang === 'en' && !/[A-Za-z]{3}/.test(p.honours) ? enPair(p.honours) : gloss(p.honours, p.form), true], [T('Teacher and lineage', '師事・系譜'), enField(p.lineage, '\n'), true],
       [T('Official site', '公式サイト'), /^https?:/.test(p.site) ? `<a href="${esc(p.site)}" rel="noopener">${esc(host(p.site))}</a>` : '', true],
       [T('Official profile page', '公式プロフィール'), p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(host(p.link))}</a>` : '', true]])}</div>
     <p class="trust">${T('Source: ', '出典：')}${esc(p.source)}</p></div></div>`;
@@ -609,15 +719,15 @@ V.listing = id => {
       [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Language access', '言語サポート'), l.lang], [T('Group booking', '団体予約'), l.group],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
     ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0])}</p>`) : ''}
-    ${l.prog.length ? section(T('Programme', '番組'), '<div class="proglist">' + l.prog.map((p, i) => { const pl = D.playBy[p.play], head = p.part && (i === 0 || l.prog[i - 1].part !== p.part) ? `<h3 class="parthead">${esc(p.part)}</h3>` : '';
+    ${l.prog.length ? section(T('Programme', '番組'), '<div class="proglist">' + l.prog.map((p, i) => { const pl = D.playBy[p.play], head = p.part && (i === 0 || l.prog[i - 1].part !== p.part) ? `<h3 class="parthead">${enPair(p.part)}</h3>` : '';
       const sub = [p.kind && S.lang === 'en' && p.kind !== 'Not stated' ? p.kind : '', pl ? (S.lang === 'en' ? pl.en || pl.romaji : pl.kana) : ''].filter(Boolean).join(' · ');
       const cast = (p.cast || []).length ? `<ul class="castlist">${p.cast.map(castLine).join('')}</ul>` : '';
       return head + (pl
-        ? `<a class="pcard f-${pl.form}" href="#play-${pl.id}"><span class="avatar sq" aria-hidden="true">${GLYPH[pl.form] || '演'}</span><span><b>${esc(p.text)}</b><small>${esc([sub, T('Story and background', 'あらすじと解説')].filter(Boolean).join(' · '))} →</small></span></a>`
-        : `<div class="pcard plain"><span><b>${esc(p.text)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span></div>`) + cast; }).join('') + '</div>') : ''}
+        ? `<a class="pcard f-${pl.form}" href="#play-${pl.id}"><span class="avatar sq" aria-hidden="true">${GLYPH[pl.form] || '演'}</span><span><b>${enPair(p.text, ' ', 'title')}</b><small>${esc([sub, T('Story and background', 'あらすじと解説')].filter(Boolean).join(' · '))} →</small></span></a>`
+        : `<div class="pcard plain"><span><b>${enPair(p.text, ' ', 'title')}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</span></div>`) + cast; }).join('') + '</div>') : ''}
     ${people.length || (l.cast || []).length ? section(T('Performers', '出演者') + ` (${people.length + (l.cast || []).filter(c => !c.id).length})`, `<div class="pcards">${people.map(personCard).join('')}</div>
       ${(l.cast || []).some(c => !c.id || c.role) ? `<ul class="castlist">${l.cast.filter(c => !c.id || c.role).map(castLine).join('')}</ul>` : ''}
-      <p class="note">${T('Who plays which role is shown only where the organiser has published it and we have recorded it. Names without a link have no profile in the database yet.', '配役は主催者が発表し、当データベースに記録済みのもののみ表示します。リンクのない名前はプロフィール未登録です。')}</p>`) : ''}
+      <p class="note">${T('Who plays which role is shown only where the organiser has published it and we have recorded it. Names without a link have no profile in the database yet.', '配役は主催者が発表し、当データベースに記録済みのもののみ表示します。リンクのない名前はプロフィール未登録です。')}${S.lang === 'en' && (l.cast || []).concat(...l.prog.map(p => p.cast || [])).some(c => JA_RE.test(c.name) && !(D.personBy[c.id] || {}).romaji && !en(c.name).any) ? ' A name shown only in Japanese is one whose reading we have not yet confirmed from an official source, so we do not guess it.' : ''}</p>`) : ''}
   </div><div>
     <div class="panel">
       ${l.bookUrl ? `<a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a>` : `<span class="empty">${T('No official booking link recorded yet.', '公式予約リンクは未登録です。')}</span>`}
@@ -626,7 +736,7 @@ V.listing = id => {
       ${l.presale && !/^(none|not )/i.test(l.presale) ? `<p class="meta">${esc(l.presale)}</p>` : ''}
       ${!/^\d{4}/.test(l.general) && l.general ? `<p class="meta">${T('General sale: ', '一般発売：')}${esc(l.general)}</p>` : ''}
     </div>
-    <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${esc(l.credit)}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
+    <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${enField(l.credit)}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
     <p class="trust">${T('Last checked ', '最終確認日 ')}${esc(fmt(l.checked, true))}${l.source ? ` · ${T('Source', '出典')}: <a href="${esc(l.source)}" rel="noopener">${esc(host(l.source))}</a>` : ''}</p>
     <p class="trust">${T('Is a date, price or link wrong? ', '日程・料金・リンクに誤りがありましたら ')}${reportLink(l.id, l.ja, T('Report a mistake in this listing', 'この公演の誤りを報告'))}</p>
   </div></div>`;
@@ -868,5 +978,6 @@ fetch('data.json').then(r => r.json()).then(d => {
   D = d;
   const index = (arr, key) => Object.fromEntries(arr.map(x => [x[key], x]));
   D.listingBy = index(d.listings, 'id'); D.playBy = index(d.plays, 'id'); D.personBy = index(d.performers, 'id'); D.venueBy = index(d.venues, 'slug');
+  enPrepare();
   render();
 }).catch(e => { console.error(e); $('app').innerHTML = '<p class="empty">The data file could not be loaded. Reload the page to try again.</p>'; });
