@@ -17,10 +17,11 @@ def _credit(e, lang):
     lic = html.escape(e["licence"])
     if e["licence_url"]:
         lic = f'<a href="{html.escape(e["licence_url"])}" rel="noopener license">{lic}</a>'
+    via = e.get("via")  # where the picture was found, when not Wikimedia Commons
     if lang == "en":
-        return f"Image: {who}, {lic}, via Wikimedia Commons. Resized."
-    lic = lic.replace("Public domain", "パブリックドメイン")
-    return f"画像：{who}、{lic}（ウィキメディア・コモンズより）。サイズを変更。"
+        return f"Image: {who}, {lic}, via {html.escape(via or 'Wikimedia Commons')}. Resized."
+    lic = lic.replace("Public domain", "パブリックドメイン").replace("Unsplash License", "Unsplashライセンス")
+    return f"画像：{who}、{lic}（{html.escape(via or 'ウィキメディア・コモンズ')}より）。サイズを変更。"
 
 
 def form_img_js():
