@@ -714,12 +714,16 @@ function guideBox(v, short) {
     <p class="meta">${T('Been there and something is wrong or missing? ', '実際に行って気づいた点があれば ')}${reportLink(g.id, v.ja, T('Tell us', 'お知らせください'))}</p>`}</div>`;
 }
 
+// The encouragement shown wherever we talk about language: a performance is more than its words.
+const LOOK_BEYOND = () => T('You can enjoy a performance without following the words. Give your attention to everything else on stage: the music and the voices as sound, the dance and the way performers move, the costumes, masks and make-up, and how the audience around you reacts.',
+  '言葉がわからなくても、舞台は楽しめます。音楽や声の響き、舞や身のこなし、装束・面・化粧、そして周りの観客の反応など、言葉以外のものに目と耳を向けてみてください。');
 // Advice on enjoying an art form without understanding Japanese (Art Forms tab), with its sources.
 function easyBox(f, short) {
   const t = f && T(f.easyEn, f.easyJa || f.easyEn); if (!t) return '';
   const paras = t.split('\n').filter(Boolean).map(p => { const i = p.search(/[:：]/); return `<p>${i > 0 && i < 40 ? `<b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}` : esc(p)}</p>`; });
-  if (short) return paras[0] + `<p><a href="#art-${f.key}">${esc(T('How to enjoy ' + f.en + ' without Japanese', f.ja + 'を日本語なしで楽しむには'))} →</a></p>`;
-  return `<div class="follow-box">${paras.join('')}${(f.easySrc || []).length ? `<p class="meta">${T('Drawn from, read ', '参考（確認日 ')}${esc(f.easyRead || '')}${T(': ', '）：')}${f.easySrc.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>` : ''}</div>`;
+  const senses = paras.filter(p => /^<p><b>(What to (watch|listen)|How it works|見どころ|聴きどころ|しくみ)/.test(p));
+  if (short) return (senses.length ? senses.join('') : paras[0]) + `<p><a href="#art-${f.key}">${esc(T('How to enjoy ' + f.en + ' without Japanese', f.ja + 'を日本語なしで楽しむには'))} →</a></p>`;
+  return `<div class="follow-box"><p class="lead-in">${LOOK_BEYOND()}</p>${paras.join('')}${(f.easySrc || []).length ? `<p class="meta">${T('Drawn from, read ', '参考（確認日 ')}${esc(f.easyRead || '')}${T(': ', '）：')}${f.easySrc.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>` : ''}</div>`;
 }
 
 // "Following the show without Japanese": what the organiser states about language, plus links to our story summaries.
@@ -730,7 +734,8 @@ function followBox(l) {
   return section(T('Following the show without Japanese', '日本語がわからない方へ'), `<div class="follow-box">
     <h3>${T('What the organiser says about language', '言語サポートについての主催者の記載')}</h3>
     <p>${said ? esc(l.lang) : T('The organiser’s page does not mention English subtitles, an English guide or other language help.', '主催者のページには、英語字幕・英語ガイドなどの記載がありません。')}</p>
-    ${(() => { const f = D.forms.find(x => x.easyEn && l.forms.includes(x.key)); return f ? `<h3>${T('You do not need the words', '言葉がわからなくても')}</h3>${easyBox(f, true)}` : ''; })()}
+    <h3>${T('Look and listen beyond the words', '言葉以外にも目と耳を')}</h3><p>${LOOK_BEYOND()}</p>
+    ${(() => { const f = D.forms.find(x => x.easyEn && l.forms.includes(x.key)); return f ? easyBox(f, true) : ''; })()}
     ${plays.length ? `<h3>${T('Read the story first', '先にあらすじを読む')}</h3>
     <p>${T('If you know the plot before you sit down, you can follow the action on stage without following the words.', 'あらすじを知っておくと、言葉がわからなくても舞台の流れを追えます。')}</p>
     <ul>${plays.map(pl => `<li><a href="#play-${pl.id}">${esc(S.lang === 'en' ? (pl.en || pl.romaji || pl.ja) : pl.ja)}</a>${S.lang === 'en' ? ` <span lang="ja">${esc(pl.ja)}</span>` : ''}</li>`).join('')}</ul>` : ''}

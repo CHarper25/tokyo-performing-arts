@@ -666,3 +666,4 @@ img.avatar { object-fit: cover; padding: 0; }
 .follow-box ul { margin: 0; padding-left: 1.2em; }
 .follow-box.guide { border-left-style: dashed; }
 .follow-box .follow-box { border-left: 0; padding-left: 0; }
+.follow-box .lead-in { font-weight: 600; }
