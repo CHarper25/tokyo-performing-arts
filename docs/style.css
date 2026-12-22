@@ -300,6 +300,7 @@ img.avatar { object-fit: cover; padding: 0; }
 .castlist .role{display:inline-block;min-width:7em;color:var(--muted,#666)}
 .castlist small{color:var(--muted,#666)}
 .proglist .pcard{display:flex;max-width:600px;margin-bottom:6px}
+.relnote{max-width:600px;margin:0 0 12px}
 
 .todaybtn { margin-left: .2rem; }
 @media (max-width: 480px) { .cal-nav { width: 100%; } .cal-nav h2 { min-width: 0; flex: 1; } }

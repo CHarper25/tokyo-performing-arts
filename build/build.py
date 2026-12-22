@@ -283,7 +283,7 @@ for l in listings_raw:
     cast = cast_by_listing.get(l["ID"], [])
     vflag = l.get("Verified on an official page?", "")
     col_min = l.get("Lowest full price (¥)", "")
-    img = l.get("Flyer/poster image URL", "")
+    img = (l.get("Flyer/poster image URL", "").split() or [""])[0]  # a cell can hold "front URL, new line, Flyer back: URL"; the link uses the front
     rec = {
         "id": l["ID"], "formText": l["Art form"], "forms": form_keys(l["Art form"]),
         "ja": l["Title (JA)"], "en": l["Title (EN)"], "enOfficial": l["EN title official?"].lower().startswith("yes"),
@@ -341,6 +341,18 @@ for c in records(tabs.get("Learn", [[]])):
                   "sources": c["Sources"], "checked": c["Last checked"]})
 learn.sort(key=lambda c: (c["form"] != "noh", c["form"], c["n"]))
 
+# ---------- related plays (Play Links tab) ----------
+# One row per link: "this play" -> relation -> "that play". The site shows a link on both plays' pages, so it is
+# stored once. A row is left out, with a warning, if either ID is not in the catalogue or the relation is unknown.
+RELATIONS = {"adapted-from", "draws-on", "scene-of", "version-of", "same-work", "same-legend"}
+links = []
+for r in tab("Play Links"):
+    f, t, rel = r["From play (Repertoire ID)"], r["To play (Repertoire ID)"], r["Relation"]
+    if f not in play_ids or t not in play_ids or f == t or rel not in RELATIONS:
+        print("WARNING: play link left out:", r["Link ID"], f, rel, t)
+        continue
+    links.append({"from": f, "to": t, "rel": rel, "en": r["Note (EN)"], "ja": r["Note (JA)"], "src": r["Source"]})
+
 # Weekly picks for the site's "This week" page (Weekly Picks tab): hand-chosen listings with a line on why.
 # A pick is left out, with a warning, if its week is not a date, its listing ID is unknown, or the listing is not verified.
 by_id = {l["id"]: l for l in listings}
@@ -352,7 +364,7 @@ for p in tab("Weekly Picks"):
         continue
     picks.append({"week": week, "id": lid, "en": p["Why (EN)"], "ja": p["Why (JA)"]})
 
-data = {"learn": learn, "picks": picks, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+data = {"learn": learn, "picks": picks, "links": links, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -362,6 +374,7 @@ open(OUT, "w", encoding="utf-8").write(blob)
 
 # ---------- report ----------
 c = collections.Counter
+print("play links", len(links))
 print("weekly picks", len(picks), "latest week", max((p["week"] for p in picks), default="none"))
 print("listings", len(listings), "verified", sum(l["verified"] for l in listings), "bytes", len(blob.encode()))
 print("prog linked", sum(1 for l in listings for p in l["prog"] if p["play"]), "unlinked", sum(1 for l in listings for p in l["prog"] if not p["play"]))

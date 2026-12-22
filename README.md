@@ -48,6 +48,19 @@ two weeks, and last chances. Two kinds of information feed it:
 Only listings confirmed on an official page appear, and a pick that points to an unknown or unverified listing is left out
 with a warning when the site is built.
 
+## Related plays
+
+Many Kabuki plays were taken from a Noh play, a Kyogen or a puppet play, and several plays are scenes of a longer work.
+The Sheet's "Play Links" tab (copied to `data/play_links.csv`) records these connections, one row per link:
+the ID of one play, the kind of relation, the ID of the other play, a short note in each language, and the source.
+
+- A link is written once and the site shows it on both plays' pages under "Related works", so the two pages can never disagree.
+- The link is made with the plays' IDs, never their titles. Titles vary between art forms and schools; IDs do not. The title columns are there only to make the tab readable.
+- Relations: `adapted-from`, `draws-on`, `scene-of`, `version-of`, `same-work` (the same work in Kabuki and Bunraku, where no source has yet been checked for which came first) and `same-legend`.
+- A row needs a source. `build/build.py` leaves out, with a warning, any row whose IDs are not in the catalogue.
+
+Record IDs written inside a note (for example "see YOS-2027-01-01") are shown on the site as a link carrying the title, never as the bare ID.
+
 ## Accuracy
 
 Listings are checked against official venue or presenter pages where possible.
