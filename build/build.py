@@ -318,7 +318,11 @@ for l in listings_raw:
 listings.sort(key=lambda r: (r["start"], r["id"]))
 
 forms = [{"key": form_keys(f["Art form (EN)"])[0], "en": f["Art form (EN)"], "ja": f["Art form (JA)"],
-          "synEn": f["Synopsis (EN)"], "synJa": f["Synopsis (JA)"]} for f in forms_raw]
+          "synEn": f["Synopsis (EN)"], "synJa": f["Synopsis (JA)"],
+          # advice on enjoying the form without understanding Japanese, with the pages it was drawn from
+          "easyEn": f.get("Enjoying it without Japanese (EN)", ""), "easyJa": f.get("Enjoying it without Japanese (JA)", ""),
+          "easySrc": re.findall(r"https?://\S+", f.get("Sources for that advice", "")), "easyRead": f.get("Advice sources read on", "")}
+         for f in forms_raw]
 
 glossary = [{"form": form, "id": g["Glossary ID"], "term": g["Term (romaji)"], "ja": g["Term (JA)"], "kana": g["Reading (kana)"],
              "catEn": g["Category (EN)"], "catJa": g["Category (JA)"], "defEn": g["Definition (EN)"], "defJa": g["Definition (JA)"],

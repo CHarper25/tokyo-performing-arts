@@ -637,6 +637,7 @@ V.art = key => {
   return `<div class="sec f-${key}">${crumb([T('Art forms guide', '芸能ガイド'), 'art-forms'], [T(f.en, f.ja)])}<h1>${esc(T(f.en, f.ja))} <span lang="ja" style="color:var(--muted);font-size:1.1rem">${esc(T(f.ja, ''))}</span></h1>
     ${FORM_IMG[key] ? `<figure class="formfig${FORM_IMG[key].contain ? ' icon' : ''}"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
     <p class="prose">${gloss(T(f.synEn, f.synJa), key)}</p>
+    ${f.easyEn ? section(T('Enjoying it without Japanese', '日本語がわからなくても楽しむには'), easyBox(f)) : ''}
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
 };
@@ -713,6 +714,14 @@ function guideBox(v, short) {
     <p class="meta">${T('Been there and something is wrong or missing? ', '実際に行って気づいた点があれば ')}${reportLink(g.id, v.ja, T('Tell us', 'お知らせください'))}</p>`}</div>`;
 }
 
+// Advice on enjoying an art form without understanding Japanese (Art Forms tab), with its sources.
+function easyBox(f, short) {
+  const t = f && T(f.easyEn, f.easyJa || f.easyEn); if (!t) return '';
+  const paras = t.split('\n').filter(Boolean).map(p => { const i = p.search(/[:：]/); return `<p>${i > 0 && i < 40 ? `<b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}` : esc(p)}</p>`; });
+  if (short) return paras[0] + `<p><a href="#art-${f.key}">${esc(T('How to enjoy ' + f.en + ' without Japanese', f.ja + 'を日本語なしで楽しむには'))} →</a></p>`;
+  return `<div class="follow-box">${paras.join('')}${(f.easySrc || []).length ? `<p class="meta">${T('Drawn from, read ', '参考（確認日 ')}${esc(f.easyRead || '')}${T(': ', '）：')}${f.easySrc.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>` : ''}</div>`;
+}
+
 // "Following the show without Japanese": what the organiser states about language, plus links to our story summaries.
 // Only facts already in the database are shown; nothing here rates a show by guesswork.
 function followBox(l) {
@@ -721,6 +730,7 @@ function followBox(l) {
   return section(T('Following the show without Japanese', '日本語がわからない方へ'), `<div class="follow-box">
     <h3>${T('What the organiser says about language', '言語サポートについての主催者の記載')}</h3>
     <p>${said ? esc(l.lang) : T('The organiser’s page does not mention English subtitles, an English guide or other language help.', '主催者のページには、英語字幕・英語ガイドなどの記載がありません。')}</p>
+    ${(() => { const f = D.forms.find(x => x.easyEn && l.forms.includes(x.key)); return f ? `<h3>${T('You do not need the words', '言葉がわからなくても')}</h3>${easyBox(f, true)}` : ''; })()}
     ${plays.length ? `<h3>${T('Read the story first', '先にあらすじを読む')}</h3>
     <p>${T('If you know the plot before you sit down, you can follow the action on stage without following the words.', 'あらすじを知っておくと、言葉がわからなくても舞台の流れを追えます。')}</p>
     <ul>${plays.map(pl => `<li><a href="#play-${pl.id}">${esc(S.lang === 'en' ? (pl.en || pl.romaji || pl.ja) : pl.ja)}</a>${S.lang === 'en' ? ` <span lang="ja">${esc(pl.ja)}</span>` : ''}</li>`).join('')}</ul>` : ''}
