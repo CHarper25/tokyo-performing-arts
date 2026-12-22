@@ -644,3 +644,8 @@ img.avatar { object-fit: cover; padding: 0; }
   .wk { grid-template-columns: 1fr; }
   .wk .act { justify-content: flex-start; }
 }
+
+/* A switched-on filter chip keeps its dark fill in every look, so its label stays readable. */
+[data-look] .chip[aria-pressed="true"], [data-look] .chip.on { background: var(--pine); border-color: var(--pine); color: var(--on-pine); }
+.chip[aria-pressed="true"]::before { content: "\2713\00a0"; }
+.lens-note { margin: 8px 0 0; font-size: .9rem; max-width: 640px; }

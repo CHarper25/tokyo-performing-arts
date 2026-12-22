@@ -151,7 +151,8 @@ function card(l) {
 const cards = (list, empty) => (list.length ? `<div class="cards">${list.map(card).join('')}</div>` : `<p class="empty">${esc(empty || T('Nothing matches these filters.', '条件に合う公演はありません。'))}</p>`);
 function lensChips() {
   return `<div class="chips" role="group" aria-label="${T('Audience filters', '絞り込み')}">${Object.entries(LENSES).map(([k, x]) =>
-    `<button type="button" class="chip" data-act="lens" data-k="${k}" aria-pressed="${S.lens.has(k)}">${esc(T(x.en, x.ja))}</button>`).join('')}</div>`;
+    `<button type="button" class="chip" data-act="lens" data-k="${k}" aria-pressed="${S.lens.has(k)}">${esc(T(x.en, x.ja))}</button>`).join('')}</div>${[...S.lens].map(k =>
+    `<p class="lens-note meta" role="status"><b>${esc(T('Showing only: ' + LENSES[k].en, LENSES[k].ja + 'のみ表示中'))}.</b> ${esc(T(LENSES[k].whyEn, LENSES[k].whyJa))} ${T('Press the button again to show everything.', 'もう一度押すと解除されます。')}</p>`).join('')}`;
 }
 function followBanner() {
   if (!S.follow) return '';
