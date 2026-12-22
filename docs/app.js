@@ -432,7 +432,7 @@ function en(s, pref) {
   s = String(s == null ? '' : s);
   if (!JA_RE.test(s)) return { text: s, any: false, all: true };
   if (!EN) enIndex();
-  const whole = EN_SEP.test(s.trim()) ? EN.get(s.trim()) : enTok(s.trim()); if (whole) return { text: whole, any: true, all: true };
+  const whole = (EN_SEP.test(s.trim()) ? EN.get(s.trim()) : enTok(s.trim())) || EN.get(s.replace(/\s+/g, '')); if (whole) return { text: whole, any: true, all: true };
   let any = false, all = true, src = s; const held = [];
   EN_PHRASES.forEach(k => { if (src.includes(k)) { src = src.split(k).join(`\uE000${held.length}\uE001`); held.push(EN.get(k)); any = true; } });
   const text = src.split(EN_SEP).map((part, i) => {
