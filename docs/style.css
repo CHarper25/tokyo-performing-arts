@@ -620,3 +620,23 @@ img.avatar { object-fit: cover; padding: 0; }
 .subscribe { margin: 14px 0 4px; padding: 12px 14px; border: 1px solid var(--line, #d8d2c4); border-radius: 8px; max-width: 70ch; }
 .subscribe .chips { margin: 8px 0 6px; }
 .subscribe .note { margin: 0; font-size: .86rem; }
+
+/* This week digest: compact rows (date, what, status and official link) and hand-written picks */
+.wklist { display: flex; flex-direction: column; }
+.wk { display: grid; grid-template-columns: 7.5rem 1fr auto; gap: 4px 14px; align-items: start; padding: 10px 0 10px 12px; border-top: 1px solid var(--line); border-left: 4px solid var(--fc, var(--pine)); }
+.wk:last-child { border-bottom: 1px solid var(--line); }
+.wk .when { font-family: var(--display); font-weight: 700; }
+.wk .what a { color: var(--ink); text-decoration: none; }
+.wk .what a:hover { text-decoration: underline; }
+.wk .what small { display: block; color: var(--muted); font-size: .86rem; }
+.wk .salekind { color: var(--warn); }
+.wk .act { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
+.picks { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.pick { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pick .why { margin: 0; font-size: .93rem; }
+.pick .why b { font-family: var(--display); margin-right: 4px; }
+.weekbar { margin-bottom: 12px; }
+@media (max-width: 640px) {
+  .wk { grid-template-columns: 1fr; }
+  .wk .act { justify-content: flex-start; }
+}
