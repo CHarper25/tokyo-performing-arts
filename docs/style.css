@@ -76,6 +76,8 @@ main:focus { outline: none; }
 .sec { display: flex; flex-direction: column; gap: 12px; }
 .sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; justify-content: space-between; }
 .sec-head .more { font-size: .9rem; }
+#app { overflow-wrap: break-word; }
+.hero h1, .meta { overflow-wrap: anywhere; }
 .note { font-size: .86rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; max-width: 75ch; }
 
 /* chips and filters */
