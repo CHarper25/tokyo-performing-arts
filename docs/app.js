@@ -356,7 +356,7 @@ V.venue = slug => {
   const links = [[T('Official site', '公式サイト'), v.site], [T('Schedule', '公演スケジュール'), v.schedule], [T('Tickets', 'チケット'), v.ticketing]].filter(x => /^https?:/.test(x[1]));
   return `<div class="sec">${crumb([T('Venues', '会場'), 'venues'], [venueName(v)])}<h1>${esc(venueName(v))}</h1>${S.lang === 'en' ? `<p class="jatitle ja" lang="ja">${esc(v.ja)}</p>` : ''}</div>
   <div class="facts-box">${kv([[T('Area', 'エリア'), v.city], [T('Nearest station', '最寄り駅'), v.station], [T('Address', '住所'), [v.postal ? '〒' + v.postal : '', T(v.addrEn || v.addrJa, v.addrJa || v.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && v.addrJa && v.addrEn ? '\n' + v.addrJa : '')],
-    [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps)}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
+    [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps.replace(/[^\x21-\x7e]/g, encodeURIComponent))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(' · '), true]])}</div>
   ${v.addrJa || v.addrEn ? '' : `<p class="note">${T('The street address has not been checked on the venue’s own page yet. The map link searches on the venue’s name.', '住所は公式ページで未確認です。地図リンクは会場名で検索します。')}</p>`}
   ${section(T('Upcoming here', 'この会場の今後の公演') + ` (${up.length})`, cards(up, T('No upcoming listings recorded.', '今後の公演は未登録です。')))}`;
@@ -410,6 +410,28 @@ function hiddenNote(test) {
   const n = S.preview ? 0 : D.listings.filter(l => !l.verified && upcoming(l) && test(l)).length;
   return n ? `<p class="note">${T(`${n} more unverified ${n === 1 ? 'listing is' : 'listings are'} hidden. Tick the preview box at the top of the page to see ${n === 1 ? 'it' : 'them'}.`, `未確認の公演が${n}件あります。上部のスイッチで表示できます。`)}</p>` : '';
 }
+// Related plays (the Sheet's "Play Links" tab). A link is stored once, from one play to another, and shown on both pages:
+// the first label is used on the "from" play's page, the second on the "to" play's page.
+const REL = {
+  'adapted-from': [['Adapted from', 'もとになった作品'], ['Adapted as', 'この作品をもとにした作品']],
+  'draws-on': [['Draws on', '取り入れている作品'], ['Drawn on by', 'この作品を取り入れた作品']],
+  'scene-of': [['Part of the longer work', '全体の作品'], ['Scenes staged on their own', '独立して上演される場面']],
+  'version-of': [['A version of', 'もとの作品'], ['Other versions', '別の版']],
+  'same-work': [['Same work in another art form', '他の芸能での同じ作品']],
+  'same-legend': [['Tells the same legend', '同じ伝説を扱う作品']] };
+function relatedPlays(p) {
+  const groups = {};
+  (D.links || []).forEach(k => {
+    const side = k.from === p.id ? 0 : k.to === p.id ? 1 : -1, o = D.playBy[side ? k.from : k.to], lab = REL[k.rel];
+    if (side < 0 || !o || !lab) return;
+    const key = k.rel + (lab[1] ? side : ''); (groups[key] = groups[key] || { n: Object.keys(REL).indexOf(k.rel) * 2 + side, label: lab[lab[1] ? side : 0], items: [] }).items.push([o, k]);
+  });
+  const gs = Object.values(groups).sort((a, b) => a.n - b.n);
+  if (!gs.length) return '';
+  return section(T('Related works', '関連する作品'), gs.map(g => `<h3 class="parthead">${T(g.label[0], g.label[1])}</h3><div class="proglist">${g.items.map(([o, k]) =>
+    `<a class="pcard f-${o.form}" href="#play-${o.id}"><span class="avatar sq" aria-hidden="true">${GLYPH[o.form] || '演'}</span><span><b>${esc(playTitle(o))}</b><small>${esc([formName(o.form), S.lang === 'en' ? o.ja : o.kana].filter(Boolean).join(' · '))} →</small></span></a>
+    <p class="meta relnote">${esc(T(k.en, k.ja))} ${k.src ? T('Source: ', '出典：') + esc(k.src) : ''}</p>`).join('')}</div>`).join(''));
+}
 function deepDive(p, syn) {
   const parts = [
     [T('The story', 'あらすじ'), syn],
@@ -435,6 +457,7 @@ V.play = id => {
     <p class="jatitle ja" lang="ja" style="font-family:var(--display);color:var(--muted)">${esc(p.ja)}${p.kana ? '（' + esc(p.kana) + '）' : ''} ${esc(p.romaji)}</p></div>
   <div class="detail"><div>
     ${deepDive(p, syn)}
+    ${relatedPlays(p)}
     ${section(T('Upcoming performances', '上演予定') + ` (${ls.length})`, `<div>${followBtn('play', p.id)}</div>` + cards(ls, T('No verified upcoming performance of this play.', '確認済みの上演予定はありません。')) + hiddenNote(l => l.prog.some(x => x.play === id)))}
     ${section(T('Past performances', 'これまでの上演') + ` (${pastP.length})`, cards(pastP, PAST_EMPTY()))}
   </div><div>
@@ -743,6 +766,29 @@ function tagJapanese() {
     for (const n of el.childNodes) if (n.nodeType === 3 && CJK.test(n.nodeValue)) { el.lang = 'ja'; break; }
   });
 }
+// Record IDs written inside notes ("see YOS-2027-01-01", "Kanjinchō (PLAY-KAB-0025)") are shown as links that carry the
+// title of the play or listing, never the bare ID. Runs on the finished page, so it covers every text field.
+const REF = /(?:PLAY|REP)-[A-Z]{3}-\d{4}|[A-Z]{3}-20\d\d-\d\d-\d\d/;
+const plain = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function linkRefs(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), nodes = [];
+  while (walker.nextNode()) if (REF.test(walker.currentNode.nodeValue)) nodes.push(walker.currentNode);
+  for (const node of nodes) {
+    const inLink = !!node.parentElement.closest('a'), frag = document.createDocumentFragment();
+    let rest = node.nodeValue, before = '', m;
+    while ((m = REF.exec(rest))) {
+      const id = m[0], play = D.playBy[id], l = D.listingBy[id], head = rest.slice(0, m.index);
+      frag.append(head); before = plain(before + head).slice(-80); rest = rest.slice(m.index + id.length);
+      if (!play && !l) { frag.append(id); continue; }
+      const names = play ? [play.en, play.romaji, play.ja] : [l.en, l.ja], said = names.some(n => n && before.includes(plain(n)));
+      const name = play ? playTitle(play) : title(l), open = play || S.preview || l.verified;
+      const text = said && open && !inLink ? (play ? T('play page', '演目ページ') : T('listing page', '公演ページ')) : name;
+      if (!open || inLink) { frag.append(said ? name : text); continue; }
+      const a = document.createElement('a'); a.href = '#' + (play ? 'play-' : 'listing-') + id; a.textContent = text; frag.append(a);
+    }
+    frag.append(rest); node.replaceWith(frag);
+  }
+}
 // Back button: the app keeps its own list of pages visited (and how far down each was scrolled),
 // so Back works the same wherever the site is embedded.
 const HIST = []; let CUR = location.hash || '#home', BACKING = null;
@@ -752,13 +798,14 @@ function render(keepScroll) {
   chrome(view);
   const back = view === 'home' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
   $('app').innerHTML = back + V[view](arg);
+  linkRefs($('app'));
   tagJapanese();
   if (!keepScroll) scrollTo(0, 0);
   if (BACKING) { const y = BACKING.y; BACKING = null; scrollTo(0, y); return; }
   const jump = view === 'term' ? $('t-' + arg) : view === 'glossary' && /^\d+$/.test(arg) ? $('cat-' + arg) : view === 'glossary' && arg ? $('gf-' + arg) : null;
   if (jump) jump.scrollIntoView({ block: view === 'term' ? 'center' : 'start' });
 }
-function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); tagJapanese(); } }
+function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); linkRefs(r); tagJapanese(); } }
 
 // ---------- events ----------
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
