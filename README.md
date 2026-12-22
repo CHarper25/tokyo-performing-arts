@@ -17,6 +17,12 @@ This repository holds a **copy** of the public part of that Sheet, plus the webs
 
 Do not edit the files in `data/` by hand. They are overwritten at every copy; change the Sheet instead.
 
+## How the copy is made
+
+Every Monday morning (Tokyo time), and whenever asked, a scheduled run reads the Google Sheet,
+removes the private columns, rebuilds `data/` and `docs/data.json`, and saves the result as one commit.
+The commit history is therefore a week-by-week record of how the listings changed.
+
 ## Accuracy
 
 Listings are checked against official venue or presenter pages where possible.
