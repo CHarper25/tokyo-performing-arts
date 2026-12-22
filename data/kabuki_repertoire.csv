@@ -1,7 +1,79 @@
 Repertoire ID,Art form,"Title (JA, formal 本名題)",Reading (kana),Reading (romaji),Title (EN),EN title official?,Common title and alternate titles (通称),Category (JA),Category (EN),Author (attributed),Origin and source material,First performed,Setting,Main roles,Music (竹本・長唄・常磐津・清元),Part of longer work (Repertoire ID),Repertoire status,Plays tab ID,Learn more link,Source and last checked,Notes and conflicts,Same play as (ID),What to watch for (EN),What to watch for (JA),Synopsis (EN),Synopsis (JA),Famous scenes and acts,Stage devices and props,Running time,Background and history (EN),Background and history (JA)
-PLAY-KAB-0001,Kabuki (dance),阿蘭陀萬歳,おらんだまんざい,Oranda Manzai,The Dutch Manzai Dancers,"No, unofficial",,所作事,Dance (shosagoto),to research,to research,to research,,,to research,,To research,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0002,Kabuki (dance),お祭り,おまつり,Omatsuri,The Festival,"No, unofficial",Formal title 再茲歌舞伎花轢; also called 申酉,所作事,Dance (shosagoto),to research,Original kabuki dance set at Edo's Sanno Festival,1826,,,清元 Kiyomoto,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0003,Kabuki (dance),鶴亀,つるかめ,Tsurukame,The Crane and the Tortoise,"No, unofficial",,所作事,Dance (shosagoto),to research,Taken from the Noh play Tsurukame,Nagauta piece 1851 (to verify),,,長唄 Nagauta,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0001,Kabuki (dance),阿蘭陀萬歳,おらんだまんざい,Oranda Manzai,The Dutch Manzai Dancers,"No, unofficial",,所作事,Dance (shosagoto),"Kabuki dance: not found in a source. The koto piece Oranda Manzai is by 市浦検校 Ichiura Kengyō, late 18th century (Sekai Daihyakka)",to research,not found in a source,Nagasaki at New Year,"萬歳 the manzai performer; 才造 Saizō, his partner",to research,,To research,,https://www.kabuki-bito.jp/theaters/kabukiza/play/997/,"Story from the official programme note (kabuki-bito.jp, link in column T); music background from the Sekai Daihyakka entry on kotobank.jp, checked 2026-12-22. No fuller source found, so the entry is short and fields without a source say so. Deep-dive text is in our own words; tips drawn from general knowledge should be spot-checked. Running time not given by the sources.",,,"A pair, not a soloist: manzai was a New Year act by two men who went from house to house, a dignified leader and his comic partner, the saizō, bringing luck with song and patter. Watch how the two dancers keep that contrast.
+
+Nagasaki colour: the setting is the one port where Edo-period Japan met Europe. The programme promises a blend of kabuki style and foreign atmosphere; the staging for this run is not described.
+
+The koto: unusually for a kabuki dance the programme names the koto. The piece called Oranda Manzai is known for a koto part in a tuning said to have been inspired by a Dutch music box.
+
+The words: a list of lucky things, one after another, which is the classic manzai way of blessing the year.
+
+It is the first of three short celebratory dances that open the January matinee.","二人組の芸：萬歳は、太夫と才造の二人が家々を回って新年を祝う門付け芸。品のよい萬歳と、おどけた才造の対比が見どころ。
+
+長崎の異国情緒：舞台は西洋文化が息づく長崎。公式の解説は「歌舞伎らしさと異国情緒の調和」とするが、今回の演出の詳細は未公表。
+
+箏の調べ：歌舞伎舞踊には珍しく箏が使われる。箏曲「阿蘭陀萬歳」は、オランダ渡来のオルゴールに想を得た調子の手付けで知られる。
+
+歌詞：めでたいもの尽くしで一年の福を招く。
+
+一月昼の部の幕開き、祝儀舞踊三題の一つ目。","There is no plot. Two New Year performers, the manzai and his partner Saizō, arrive in Nagasaki, where Western culture is part of daily life. In the town at New Year they dance and sing a string of auspicious words, wishing good fortune on everyone they meet.
+
+The official programme note gives no more than this, and we have not found a fuller source.","筋らしい筋はない。萬歳と才造の二人が、西洋文化の息づく長崎を訪れ、正月の町中でめでたいもの尽くしの歌詞にのせて賑やかに踊り、人々に福を招く。
+
+公式の解説はここまでで、より詳しい資料は見つかっていない。",A single short scene (one of three dances given together).,Koto music is named in the programme. Costumes and props for this run are not described.,not stated in the source,"The music goes back to a late 18th-century koto piece. According to the Sekai Daihyakka encyclopedia, Ichiura Kengyō added a koto part, in a tuning inspired by a Dutch music box, to an older shamisen song called Manzai. Who made the kabuki dance and when it was first staged are not given in the sources we checked, so those fields say not found. Manzai itself is the old New Year blessing act from which today's manzai stand-up comedy takes its name.",音楽のもとは18世紀末の箏曲。世界大百科事典によれば、地歌端歌「万歳」に市浦検校がオランダ渡来のオルゴールに想を得た調子の箏の手を付けたもの。歌舞伎舞踊としての作者・初演は確認できた資料になく「不明」としている。萬歳は新年の祝福芸で、現代の漫才の語源でもある。
+PLAY-KAB-0002,Kabuki (dance),お祭り,おまつり,Omatsuri,The Festival,"No, unofficial",Formal title 再茲歌舞伎花轢; also called 申酉,所作事,Dance (shosagoto),二世桜田治助 Sakurada Jisuke II (lyrics); music 初世清元斎兵衛 Kiyomoto Saibei I; choreography 松本五郎市 Matsumoto Goroichi (Sekai Daihyakka),Original kabuki dance set at Edo's Sanno Festival,"June 1826, Ichimura-za, Edo, danced by 三世坂東三津五郎 Bandō Mitsugorō III (Sekai Daihyakka)",Edo during the Sannō Festival of Hie Shrine,鳶頭 the fire-brigade chief (tobigashira); 芸者 geisha (two chiefs and three geisha in January 2027),清元 Kiyomoto,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/997/,"Story from the official programme note (kabuki-bito.jp, link in column T); author, first performance and background from encyclopedia entries on kotobank.jp (Sekai Daihyakka, Britannica), checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"The fire chief: the lead is a tobigashira, head of a fire brigade and the model of Edo style, pleasantly drunk after leading the festival float safely. The role is all ease and charm; nothing is forced.
+
+""Matte imashita!"": by long custom someone in the audience calls ""We've been waiting!"" as the lead appears, and he answers that it is kind of them to wait. Listen for it.
+
+The kudoki: a love-talk section in the soft Shinnai manner.
+
+Games and lists: a party hand game called kitsune-ken (fox, hunter and headman, like rock-paper-scissors) and a playful list of ""things that pull"".
+
+Geisha and young men: today's versions add geisha and festival lads. This January has two chiefs and three geisha.
+
+Music: Kiyomoto, a high, sweet narrative style.","鳶頭：主役は江戸の粋を体現する鳶頭。山車の先導を無事につとめ終え、ほろ酔いで現れる。力まず、軽く粋に踊るのが身上。
+
+「待ってました！」：登場の際に客席から声が掛かり、鳶頭が「待っていたとはありがたい」と受けるのが恒例。
+
+クドキ：新内がかりのしっとりした恋の語り。
+
+狐拳と「引く物づくし」：座敷遊びの拳や言葉遊びを軽妙に踊る。
+
+芸者と若い者：現在は芸者や若い者をからませる形が多い。今回は鳶頭二人、芸者三人。
+
+音楽：清元。","Edo is in holiday mood for the Sannō Festival of Hie Shrine. A fire-brigade chief, who has just finished the proud job of leading a festival float, comes along pleasantly tipsy. Geisha in their best are out too, and all eyes turn to him.
+
+He dances his way through talk of love, a party hand game and playful word lists, sometimes sparring lightly with the young men of the festival. There is no story beyond the pleasure of the day: it is a portrait of Edo townspeople at their most stylish.","日枝神社の山王祭で賑わう江戸。山車の先導をつとめ終えた鳶頭が、ほろ酔い機嫌で現れる。華やかな芸者たちも姿を見せ、往来の目は鳶頭に釘付け。
+
+恋の語り、狐拳、引く物づくしなどを粋に踊り、祭りの若い者を軽くあしらう。筋はなく、祭りの日の江戸っ子の姿を描く風俗舞踊。","One scene. Known sections: the opening words ""Saru tori no"" that give the nickname Sarutori; the kudoki; kitsune-ken; the ""things that pull"" list.",Not described in the sources checked.,not stated in the source,"A kabuki dance with Kiyomoto music, first danced by Bandō Mitsugorō III at the Ichimura-za in Edo in June 1826. It was the last part of a three-part quick-change dance whose formal title is Mata Koko ni Kabuki no Hanadashi; only this part is in regular use. Lyrics are by Sakurada Jisuke II and music by Kiyomoto Saibei I. The nickname Sarutori comes from the opening line. The Britannica entry notes that it was a signature piece of Nakamura Kanzaburō XVII. Reference works write the formal title 再爰歌舞妓花轢 or 再茲歌舞妓花轢. Compare Kioijishi (PLAY-KAB-0024), an ensemble picture of the same festival.",清元の歌舞伎舞踊。文政9年（1826）6月、江戸市村座で三世坂東三津五郎が初演。三段返しの変化舞踊『再茲歌舞妓花轢（またここにかぶきのはなだし）』の下の巻で、現在はこの曲だけが残る。作詞二世桜田治助、作曲初世清元斎兵衛。「申酉の」と始まる歌詞から通称『申酉』。十七世中村勘三郎の当たり芸としても知られた（ブリタニカ）。同じ祭りの世界を大勢で描く『勢獅子』（PLAY-KAB-0024）も参照。
+PLAY-KAB-0003,Kabuki (dance),鶴亀,つるかめ,Tsurukame,The Crane and the Tortoise,"No, unofficial",,所作事,Dance (shosagoto),"Music 十世杵屋六左衛門 Kineya Rokuzaemon X; words follow the Noh play, author unknown (Sekai Daihyakka)",Taken from the Noh play Tsurukame,"Nagauta piece first given 1851 at the Nanbu lord's mansion in Edo (Sekai Daihyakka); a title dictionary also lists January 1881, Tokyo",The imperial palace in China at the New Year court ceremony,皇帝 the Emperor; 鶴 the Crane; 亀 the Tortoise (in this production two courtiers who take those parts),長唄 Nagauta,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/997/,"Story from the official programme note (kabuki-bito.jp, link in column T); music, first performance and Noh background from encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica, Britannica), checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"A blessing, not a story: this is the stage equivalent of a New Year card. Everything is slow, bright and formal.
+
+The pairing: the crane stands for a thousand years of life and the tortoise for ten thousand. Watch how the two dancers mirror each other. In January they are father and son, Kōshirō and Somegorō.
+
+The Emperor: Hakuō, Kōshirō's father, plays the Emperor on programme A days only, which puts three generations on stage. Check which programme your date is.
+
+Noh flavour: the words are taken almost unchanged from the Noh play, and the movement keeps a Noh-like dignity.
+
+Music: Nagauta. The piece is counted among the stately classics of that repertoire.","筋ではなく祝福：舞台の年賀状のような一幕。ゆったりと、晴れやかに、格調高く。
+
+鶴と亀：鶴は千年、亀は万年の寿命の象徴。二人の息の合った舞に注目。今回は幸四郎・染五郎の親子。
+
+皇帝：白鸚が皇帝をつとめるのはAプロのみ。三代がそろう日かどうか、日程の確認を。
+
+能の風格：詞章はほぼ能のまま。動きにも能らしい品格が残る。
+
+音楽：長唄。荘重典雅な名曲とされる。","It is New Year in ancient China. At the palace the first court ceremony of the year is under way, and the Emperor receives the greetings of his ministers in a hall shining with gold and jewels.
+
+By yearly custom a crane and a tortoise dance before him and offer him their thousand and ten thousand years of life. In this production's telling, two courtiers take the parts of the crane and the tortoise. The dance closes with wishes for long life and a calm year.
+
+In the Noh original the delighted Emperor then dances himself and returns to his palace.","正月の唐土の宮廷。春の節会が行われ、皇帝は金銀珠玉に輝く宮殿で群臣の拝賀を受ける。
+
+毎年の嘉例として鶴と亀が舞い、千年万年の寿命を皇帝に捧げる（今回の解説では、二人の廷臣が鶴と亀に扮する）。長寿と一年の安寧を願って舞い納める。
+
+もとの能では、喜んだ皇帝もみずから舞い、宮殿へ還御する。",One scene.,Not described in the sources checked.,not stated in the source,"From the Noh play Tsurukame (called Gekkyūden in the Kita school), an old and very short celebratory piece of unknown authorship with the Chinese Emperor as the lead. The Nagauta version was composed by Kineya Rokuzaemon X and first given in 1851 at the Edo mansion of the Nanbu lord; it follows the Noh text closely. A title dictionary on kotobank also lists a first performance under this title in January 1881 in Tokyo.
+
+If you know the Noh: the content is the same. Kabuki gives the crane and tortoise to star dancers without masks.","能『鶴亀』（喜多流では『月宮殿』）による。作者不明の短い祝言曲で、シテは唐土の皇帝。長唄は十世杵屋六左衛門の作曲で、嘉永4年（1851）に南部藩邸で初演。詞章はほぼ能のまま。外題辞典には明治14年（1881）1月東京での初演記録もある。
+
+能を知っている方へ：内容は同じ。歌舞伎では鶴と亀を面をつけない花形の踊り手がつとめる。"
 PLAY-KAB-0004,Kabuki,一本刀土俵入,いっぽんがたなどひょういり,Ippongatana Dohyoiri,The Sword and the Sumo Ring,Yes (Kabuki Play Guide title),,新歌舞伎,Shin-kabuki (modern play by an outside author),長谷川伸 Hasegawa Shin,Original modern play (not taken from Noh or the puppet theatre),"June 1931, Tokyo Gekijō (Play Guide)","Toride post town in Hitachi (Ibaraki) and, ten years later, Fuse across the Tone river in Shimōsa (Chiba); Edo period","駒形茂兵衛 Komagata Mohei (failed wrestler, later gambler); お蔦 Otsuta (bar hostess); 辰三郎 Tatsusaburō (her husband); 波一里儀十 Namiichiri Gijū (local boss); お君 Okimi (her daughter); 船戸の弥八 Funato no Yahachi (bully)",,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/433/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-19. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"The gift from the window: Otsuta leans out of the upstairs window of the inn and lowers her purse, comb and hairpin to the starving young wrestler. Watch how each actor plays her: cheerful and tipsy, or quietly sad about her own fall.
 
 The song: Otsuta hums the Owara folk song of her home village. Ten years later the same tune, sung by her daughter, is what leads Mohei to her door.
@@ -78,7 +150,47 @@ Onoe Kikugorō V created it for the 33rd memorial of his grandfather Kikugorō I
 The role passed through Kikugorō VI's pupil Onoe Shōroku II to Kikugorō VII; Nakamura Kichiemon II also played it often, and Shōroku IV and Nakamura Kankurō VI have taken it on in their name-succession programmes.
 
 If you know the Noh: the plot is the same, but here the spider is a star turn with spectacle and a comic interlude added.",河竹黙阿弥作詞、三世杵屋正次郎作曲、1881年6月東京・新富座初演。能『土蜘蛛』が原作。五代目尾上菊五郎が祖父三代目の三十三回忌追善に、『勧進帳』に対抗して創り、のち尾上家の「新古演劇十種」の一つとなった。松羽目の舞台や衣裳は能に準じるが、胡蝶の舞と智籌の諸国修行の物語は歌舞伎のオリジナル。二代目松緑、七代目菊五郎へと受け継がれてきた。
-PLAY-KAB-0006,Kabuki,奥州安達原 袖萩祭文,おうしゅうあだちがはら そではぎさいもん,Oshu Adachigahara: Sodehagi Saimon,Adachigahara in Oshu: Sodehagi's Ballad,"No, unofficial",袖萩祭文; also called 安達三 (the third act),時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,近松半二 Chikamatsu Hanji and others,"Puppet play (ningyo joruri), act 3",1762 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0006,Kabuki,奥州安達原 袖萩祭文,おうしゅうあだちがはら そではぎさいもん,Oshu Adachigahara: Sodehagi Saimon,Adachigahara in Oshu: Sodehagi's Ballad,"No, unofficial",袖萩祭文; also called 安達三 (the third act),時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,"近松半二 Chikamatsu Hanji, 竹田和泉 Takeda Izumi, 北窓後一 Kitamado Goichi, 竹本三郎兵衛 Takemoto Saburobei (Sekai Daihyakka)","Puppet play (ningyo joruri), act 3","Puppet theatre September 1762, Takemoto-za, Osaka; kabuki February 1763, Morita-za, Edo (Sekai Daihyakka)","The empty palace of Prince Tamaki in Kyoto, in falling snow; after the Former Nine Years' War (11th century)","袖萩 Sodehagi; お君 Okimi (her daughter); 平傔仗直方 Taira no Kenjō Naokata (her father); 浜夕 Hamayū (her mother); 安倍貞任 Abe no Sadatō (her husband, disguised as the envoy 桂中納言 Katsura Chūnagon); 安倍宗任 Abe no Munetō; 八幡太郎義家 Hachiman Tarō Yoshiie",竹本 Takemoto,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/997/,"Story from the official programme note (kabuki-bito.jp, link in column T) and encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica, Britannica), which also give authors and first performance; checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"Snow and a torn shamisen: the blind Sodehagi, in rags, is led through the snow by her small daughter to her parents' gate. She may not come in or call them mother and father, so she sings a beggar's ballad (saimon) whose words are really her apology. This is the scene the act is named for.
+
+The child: Okimi looks after her blind mother in the cold. The part is a well-known test for a child actor.
+
+The parents: the father will not look at the daughter who shamed him; the mother aches to. Watch the mother.
+
+One actor, two roles: in January Kōshirō plays both Sodehagi and her husband Sadatō, a fragile woman and then a powerful rebel, by quick change. Nipponica notes that this doubling is a common way to stage it.
+
+The unmasking: the elegant court envoy is exposed as Sadatō. The change from courtier to warrior is the big kabuki moment of the second half.
+
+The ending: Sadatō and Munetō face Yoshiie and agree to meet again on the battlefield, a formal, picture-like close.","雪と破れ三味線：盲目の袖萩が、幼い娘お君に手を引かれて雪の中を親の館へたどり着く。親子と名のることは許されず、祭文に託して親不孝を詫びる。通称「袖萩祭文」の由来となる場面。
+
+子役：母をいたわるお君は子役の大役。
+
+両親：娘を許さぬ父直方と、哀れに思う母浜夕。浜夕の芝居に注目。
+
+二役早替り：今回は幸四郎が袖萩と夫の貞任を早替りでつとめる。よく行われる演出（ニッポニカ）。
+
+見顕し：勅使桂中納言が実は貞任と見破られ、公家から武将へ変わるところが後半の見せ場。
+
+幕切れ：貞任・宗任兄弟と義家が戦場での再会を約して別れる、絵のような幕切れ。","Background: the Abe clan of the far north has been crushed by Minamoto no Yoshiie, and the brothers Sadatō and Munetō are plotting a comeback. Years ago Sodehagi, daughter of the court samurai Naokata, ran off with a man her parents rejected. He was Abe no Sadatō. Disowned, and parted from him by the war, she has wept herself blind and lives by begging with her daughter Okimi.
+
+Now her father is in trouble. Prince Tamaki, whom he guarded, has been abducted, and he must answer for it with his life. Hearing this, Sodehagi comes through heavy snow for one last meeting. Her father refuses to see her. Her mother Hamayū, pitying the child, has the ""beggar"" sing. With a torn shamisen Sodehagi sings her own story and asks forgiveness.
+
+A court envoy, Katsura Chūnagon, arrives to press Naokata about the lost prince. Munetō, who has let himself be taken prisoner in order to get near Yoshiie, is also in the house and meets Sodehagi.
+
+Naokata kills himself to atone, and Sodehagi, caught between her father's side and her husband's, follows him in death.
+
+Yoshiie sees through the envoy: he is Sadatō in disguise. Yoshiie lets the brothers go, and they part promising to meet again in battle.","前九年の役で八幡太郎義家に滅ぼされた奥州安倍一族。貞任・宗任兄弟は再挙を図っている。平傔仗直方の娘袖萩は、親の反対を押し切って貞任と駆け落ちして勘当され、戦で夫とも離れ、泣きつぶした目で娘お君と袖乞いをして暮らしている。
+
+父直方は守護する環宮を奪われた責めで切腹の危機にある。それを知った袖萩は、一目会いたいと雪の中をやって来るが、対面は許されない。母浜夕が祭文を語らせると、袖萩は破れた三味線を手に、唄に託して詫びる。
+
+そこへ勅使桂中納言が現れ、直方を問責する。囚われの身の宗任も袖萩と巡り会う。
+
+直方は切腹し、父と夫の板ばさみとなった袖萩も後を追う。
+
+義家は中納言の正体を貞任と見破るが、戦場での再会を約して兄弟と別れる。","The finale of Act 3 of a five-act play, known as Sodehagi Saimon or Adasan. Key moments: Sodehagi's ballad in the snow; the deaths of father and daughter; Sadatō's unmasking. Other acts, rarely seen: Act 2 Bunji's House; Act 4 the Lonely House at Adachigahara.",Falling snow; Sodehagi's torn shamisen; quick change between Sodehagi and Sadatō when one actor plays both.,not stated in the source,"A five-act puppet play by Chikamatsu Hanji and three co-authors, first given at the Takemoto-za in Osaka in September 1762 and taken into kabuki at the Morita-za in Edo the following February. It tells of the Abe brothers' attempt to rise again after the Former Nine Years' War and folds in two northern legends also known from Noh: the bird-catcher of Utō and the demon woman of Adachigahara. The Sekai Daihyakka calls it the summing-up of the puppet plays about the northern wars. Act 3 is by far the most performed part in both bunraku and kabuki.
+
+If you know the Noh Kurozuka (Adachigahara): the demon-woman legend belongs to Act 4, not to the scene staged here.","近松半二ほか合作の人形浄瑠璃（五段）。宝暦12年（1762）9月大坂竹本座初演、翌年2月に江戸森田座で歌舞伎化。前九年の役後の安倍貞任・宗任兄弟の再挙を軸に、能でも知られる「善知鳥」と安達原の鬼女伝説を織り込む。奥州攻めを扱う浄瑠璃の集大成とされ（世界大百科）、三段目切が文楽・歌舞伎ともに最もよく上演される。
+
+能『黒塚（安達原）』を知っている方へ：鬼女伝説は四段目「一つ家」の題材で、今回の場面には出てこない。"
 PLAY-KAB-0007,Kabuki (dance),京鹿子娘道成寺,きょうがのこむすめどうじょうじ,Kyoganoko Musume Dojoji,The Maiden at Dojoji Temple,Yes (Kabuki Play Guide title),娘道成寺,所作事,Dance (shosagoto),藤本斗文 Fujimoto Tobun; music 初代杵屋弥三郎 Kineya Yasaburō I (Play Guide),Taken from the Noh play Dojoji,"March 1753, Nakamura-za, Edo (Play Guide)","Dōjōji temple in Kishū (Wakayama), cherry-blossom season",白拍子花子 the dancer Hanako (in reality the serpent woman's spirit); 所化 the young monks,長唄 Nagauta,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/968/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-19. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"There is almost no plot. Think of it as a revue on one theme: a young woman in love. Each section has its own costume, prop and song.
 
 Costume changes: Hanako changes about eight times, several of them in full view by hikinuki, where threads are pulled and one kimono falls away to show the next. Listen for the audience's gasp.
@@ -122,9 +234,109 @@ It uses the Noh play Dōjōji as scaffolding: the dancer who arrives at the bell
 The long-sleeved furisode had just come into fashion for young women when the piece was new. From here on, onnagata dance became an art of making the sleeves act, a line that runs down to modern Japanese classical dance.
 
 If you know the Noh: there the climax is the leap into the falling bell. Here the bell is climbed, not entered, and the horror is mostly held back for the final image.",1753年3月江戸・中村座初演。作者は藤本斗文、作曲は初代杵屋弥三郎とされる。女方舞踊の決定版で、能『道成寺』の枠組みを借りながら、一人の女の執念ではなく多くの娘に共通する恋心を描く点が大きな違い。初演の頃に流行し始めた振袖が衣裳に取り入れられ、以後の女方舞踊は「振袖に演技させる舞踊」の系譜となった。
-PLAY-KAB-0008,Kabuki (new work),大富豪同心,だいふごうどうしん,Daifugo Doshin,The Millionaire Constable,"No, unofficial",2027 instalment subtitled 贋の小判に流れ星,新作歌舞伎,New kabuki,戸部和久 Tobe Kazuhisa (script); original novels by 幡大介 Ban Daisuke,Novel series 大富豪同心 (Futaba Bunko),Second instalment January 2027; date of the first to research,,,,,New work,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0009,Kabuki,雷神不動北山櫻,なるかみふどうきたやまざくら,Narukami Fudo Kitayama Zakura,"Narukami, Fudo and the Cherry Blossoms of Kitayama","No, unofficial","Full-length play containing 毛抜, 鳴神 and 不動",時代物（通し狂言）,"History play (jidaimono), full-length","安田蛙文 Yasuda Abun, 中田万助 Nakata Mansuke",Original kabuki; source of three Kabuki Juhachiban pieces,1742,,,,,Standard repertoire (revived as a full-length play),,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0010,Kabuki,御所桜堀川夜討 弁慶上使,ごしょざくらほりかわようち べんけいじょうし,Gosho Zakura Horikawa Youchi: Benkei Joshi,The Night Attack at Horikawa: Benkei the Envoy,"No, unofficial",弁慶上使,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,"文耕堂 Bunkodo, 三好松洛 Miyoshi Shoraku","Puppet play (ningyo joruri), act 3",1737 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0008,Kabuki (new work),大富豪同心,だいふごうどうしん,Daifugo Doshin,The Millionaire Constable,"No, unofficial",2027 instalment subtitled 贋の小判に流れ星,新作歌舞伎,New kabuki,戸部和久 Tobe Kazuhisa (script); original novels by 幡大介 Ban Daisuke,Novel series 大富豪同心 (Futaba Bunko),Second instalment January 2027; date of the first to research,Edo,"八巻卯之吉 Yamaki Unokichi (the rich young constable); 幸千代 Yukichiyo (the shogun's younger brother, his double); 三国屋徳右衛門 Mikuniya Tokuemon (his grandfather); 荒海ノ三右衛門; 徳川家政 (readings of the last two not checked)",,,New work,,https://www.kabuki-bito.jp/theaters/kabukiza/play/997/,"Story and credits from the official programme note only (kabuki-bito.jp, link in column T), checked 2026-12-22. The note gives the set-up, not the full plot, so the entry is short. Character-name readings for Unokichi and Yukichiyo are from general knowledge of the novels and TV series and should be checked. Running time not given by the source.",,,"A sequel you can follow cold: the programme note retells the set-up, so there is no need to have seen the first part.
+
+One actor, two men: Nakamura Hayato plays both the soft, rich constable Unokichi and his look-alike Yukichiyo, the shogun's younger brother. Watch how he separates the two.
+
+Comedy with a mystery: this time the case is counterfeit gold coins flooding Edo.
+
+New kabuki: a recent work based on popular novels, so the language is easy to follow. The note promises laughter and warmth and a large cast of distinct characters.
+
+The plot beyond the set-up is not published, which is fair for a mystery.","予習不要の続編：公式の解説に設定のおさらいがあり、前作を見ていなくても楽しめる。
+
+二役：中村隼人が、ひ弱な大富豪の同心・卯之吉と、瓜二つの将軍の弟・幸千代をつとめる。演じ分けに注目。
+
+謎解きと笑い：今回の事件は江戸に出回る贋小判。
+
+新作歌舞伎：人気時代小説が原作で、せりふも分かりやすい。個性豊かな登場人物と「笑いと温かさ」が売り。
+
+設定より先の筋は未公表。","Mikuniya Tokuemon, the richest merchant in Edo, has a pleasure-loving grandson, Yamaki Unokichi, and has pushed him into a post as a constable (dōshin) at the town magistrate's office. Unokichi is physically feeble, but with money and learning he keeps solving cases. By a twist of events he has also ended up changing places with Yukichiyo, the shogun's younger brother, who looks exactly like him.
+
+One day a rumour spreads that large numbers of fake gold coins are going round the city...
+
+The official note stops there. The rest of the story is not published.","江戸随一の大富豪・三国屋徳右衛門は、放蕩三昧の孫・八巻卯之吉を強引に町奉行所の同心にしてしまう。ひ弱な卯之吉だが、財力と教養で次々に事件を解決。さらにひょんなことから、瓜二つの将軍の弟・幸千代と入れ替わることになる。
+
+そんなある日、江戸の町に大量の贋小判が出回っているという噂が…。
+
+公式の解説はここまでで、その先の筋は公表されていない。",not announced,not announced,not stated in the source,"Based on Ban Daisuke's popular period-novel series Daifugō Dōshin. The programme calls this the long-awaited second new kabuki made from the series; the date of the first is not on the page and is still to be checked. The 2027 instalment carries the subtitle 贋の小判に流れ星 (roughly, fake coins and a shooting star; our translation).",幡大介の人気時代小説『大富豪同心』の歌舞伎化で、公式には「待望の新作第2弾」。第1弾の上演年月はページに記載がなく未確認。今回の副題は「贋の小判に流れ星」。
+PLAY-KAB-0009,Kabuki,雷神不動北山櫻,なるかみふどうきたやまざくら,Narukami Fudo Kitayama Zakura,"Narukami, Fudo and the Cherry Blossoms of Kitayama","No, unofficial","Full-length play containing 毛抜, 鳴神 and 不動",時代物（通し狂言）,"History play (jidaimono), full-length","津打半十郎 Tsuuchi Hanjūrō, 安田蛙文 Yasuda Abun, 中田万助 Nakata Mansuke (Sekai Daihyakka; the Play Guide names the latter two)",Original kabuki; source of three Kabuki Juhachiban pieces,"January 1742, Sadoshima-za, Osaka, with Ichikawa Danjūrō II (Play Guide, Sekai Daihyakka)","Kyoto and the northern hills (Kitayama) in the early Heian period, during a great drought",鳴神上人 the priest Narukami; 粂寺弾正 Kumedera Danjō; 早雲王子 Prince Hayakumo; 安倍清行 Abe no Kiyoyuki; 不動明王 the deity Fudō Myōō (all five played by one actor in this version); 雲の絶間姫 Princess Kumo no Taema; 八剣玄蕃 Yatsurugi Genba; 秦民部 Hata Minbu; 小野春道 Ono no Harumichi; 錦の前 Princess Nishiki no Mae; 文屋豊秀 Bun'ya no Toyohide; 腰元巻絹 Makiginu,,,Standard repertoire (revived as a full-length play),,https://www.kabuki-bito.jp/theaters/shinbashi/play/1010/,"Story from the official programme note (link in column T) and the Kabuki Play Guide pages for Kenuki (enmokudb.kabuki.ne.jp/repertoire/1292/) and Narukami (/repertoire/502/); authors, first performance and revival history from the Play Guide and encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica); checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"Five roles, one actor: Danjūrō plays the holy man Narukami, the clever retainer Danjō, the villain Prince Hayakumo, the diviner Kiyoyuki and finally the deity Fudō. Spotting the quick changes is half the fun.
+
+Three plays in one: the full-length play contains Kenuki, Narukami and Fudō, three of the Eighteen Great Plays of the Ichikawa family. Each can stand alone; here you see how they connect.
+
+Kenuki (The Tweezers): a detective comedy. Danjō's iron tweezers stand up and dance by themselves while his silver pipe lies still, and from that he works out the trick. He strikes five different poses of surprise, and before spearing the ceiling he gives an old aragoto shout.
+
+Narukami, the seduction: Princess Taema tells a teasing story with gestures (shikata-banashi) to draw the priest in. It has to be alluring without being coarse. Then she cuts the sacred rope and the rain comes.
+
+Narukami, the rage: tricked, the priest turns into a figure of fire and fury, wraps himself round a pillar in a famous pose (hashira-maki), hurls his monks about (some are life-size dummies) and storms off in a roppō exit.
+
+Fudō: the finale, with the lead as the deity. The programme promises quick changes and a mid-air appearance.","五役早替り：團十郎が鳴神上人、粂寺弾正、早雲王子、安倍清行、不動明王の五役をつとめる。早替りを見つけるのも楽しみ。
+
+三つの十八番を通しで：『毛抜』『鳴神』『不動』という歌舞伎十八番の三作が一つの物語としてつながる。
+
+『毛抜』：推理仕立ての一幕。鉄の毛抜が勝手に踊り、銀の煙管は動かないことから弾正が仕掛けを見破る。驚きの五つの見得、天井を槍で突く前の荒事の掛け声が見どころ。
+
+『鳴神』前半：雲の絶間姫の仕方話。艶やかでいて下品にならないのが女方の腕の見せ所。やがて注連縄を切ると雨が降る。
+
+『鳴神』後半：だまされたと知った上人の荒れ。柱巻きの見得、投げ人形を交えた立廻り、六方の引っ込み。
+
+『不動』：大詰。公式の解説は早替りや空中浮遊を予告している。","The emperor has no male heir. The diviner Abe no Kiyoyuki foretells disorder if Prince Hayakumo takes the throne, so the emperor has the great priest Narukami perform a rite that turns the child his consort is carrying from a girl into a boy. With an heir born, Hayakumo's hopes are gone. He has Narukami driven from the capital, and the priest, in his grudge against the court, shuts the dragon gods of rain in a waterfall in the northern hills. No rain falls and the people suffer.
+
+Kenuki. A poem card known as Kotowari ya, which has the power to bring rain, has vanished from the house of Ono no Harumichi, and his daughter Nishiki no Mae, engaged to Bun'ya no Toyohide, has a strange illness: her hair stands on end. Toyohide's retainer Kumedera Danjō comes to ask why the wedding is delayed. Left waiting, he flirts with a page and a maid, is turned down by both, and starts plucking his beard. His tweezers rise and dance. He exposes a false peasant sent to blackmail the family and finds the poem card on him, then pulls an iron ornament from the princess's hair and spears the ceiling: down falls a spy holding a great magnet. The plot is the work of the steward Yatsurugi Genba, and Danjō cuts him down.
+
+Narukami. To break the priest's spell the court sends Kumo no Taema, the most beautiful woman at court and a pupil of Kiyoyuki. She climbs to his hermitage posing as a widow who needs water to wash her dead husband's robe, and tells of their love so vividly that the priest leans closer. She pretends to fall ill; nursing her, he touches a woman's skin for the first time. She proposes marriage cups, gets him drunk, and cuts the rope across the waterfall. The dragon gods soar up and rain pours down.
+
+Waking, Narukami realises he has been deceived and rushes after her in a rage.
+
+Fudō. In the last part the evil prince is brought down and the deity Fudō Myōō appears. How this version stages the ending is not described on the page.","平安時代のはじめ。陰陽師安倍清行は、早雲王子が帝位につけば世が乱れると予言する。帝は鳴神上人に命じ、「変成男子」の行法で妃の身ごもった女子を男子に変えさせ、世継ぎが誕生する。望みを絶たれた早雲王子は上人を都から追放。上人は朝廷を恨んで竜神を北山の滝壺に封じ込め、都は日照りとなる。
+
+『毛抜』：小野春道の館では、雨乞いに効力のある短冊「ことわりや」が紛失し、姫の錦の前は髪が逆立つ奇病にかかっている。許嫁の文屋豊秀の家臣粂寺弾正が様子を確かめに来る。待たされた弾正は小姓と腰元を口説いて振られ、髭を抜いていた毛抜が勝手に踊るのを見る。偽の百姓万兵衛の懐から短冊を取り戻し、姫の鉄の髪飾りを抜いて天井を槍で突くと、大きな磁石を持った忍びの者が落ちてくる。黒幕は家老八剣玄蕃で、弾正はこれを成敗する。
+
+『鳴神』：上人の行法を破るため、清行の高弟で宮中一の美女、雲の絶間姫が遣わされる。亡き夫の衣を濯ぐ水を求めてと偽り、夫とのなれそめを仕方話で語ると、上人は思わず身を乗り出す。姫は仮病を使い、介抱する上人は初めて女の肌に触れる。夫婦の盃で酔いつぶすと、姫は滝の注連縄を切る。竜神は天へ昇り、大雨が降る。
+
+だまされたと知った上人は怒り狂い、姫の後を追う。
+
+『不動』：大詰では早雲王子が滅ぼされ、不動明王が出現する。今回の演出の詳細はページに記載がない。","Kenuki (Act 3 of the original), Narukami (Act 4) and Fudō (the finale of Act 5); the first two are also staged on their own (PLAY-KAB-0066, PLAY-KAB-0041). In Narukami: the storytelling with gestures, the cutting of the rope, the pillar pose, the roppō exit.","The dancing tweezers and the magnet (shown as a lump, a U shape or a compass, depending on the acting tradition); the waterfall with its sacred rope; life-size dummies thrown in the fight; quick changes; a flying effect, per the programme.",not stated in the source,"First staged in Osaka in January 1742 with Ichikawa Danjūrō II, who combined the family's old hits Narukami and Fudō with a new piece built on the then fashionable wonder of magnets. Danjūrō VII later placed all three among the Kabuki Jūhachiban. They dropped out of use in the late Edo period; Ichikawa Sadanji II revived Kenuki in 1909, Narukami in 1910 and Fudō in 1912. The full play returned at the National Theatre in January 1967. The version on stage now was rebuilt for Shinbashi Enbujō in January 2008 with five roles for one actor, and the programme says this is its first New Year run there in 19 years.
+
+If you know the Noh Ikkaku Sennin: Narukami draws on the same legend of a hermit who traps the rain dragons and is undone by a court lady.","寛保2年（1742）正月、大坂佐渡嶋座で二世市川團十郎らが初演。初世以来の当り芸『鳴神』『不動』に、当時流行した磁石の不思議を取り入れた『毛抜』を加えたもの。のち七世團十郎が三作を歌舞伎十八番に選んだ。幕末以降は中絶し、二世市川左團次が『毛抜』を1909年、『鳴神』を1910年、『不動』を1912年に復活。通し上演は1967年1月の国立劇場で実現した。現行の版は2008年1月に新橋演舞場で再構成され、五役早替りなどを取り入れたもの。公式には新橋演舞場のお正月公演で19年ぶり。
+
+能『一角仙人』を知っている方へ：竜神を封じた仙人が美女に惑わされて術を破られる、同じ伝説がもと。"
+PLAY-KAB-0010,Kabuki,御所桜堀川夜討 弁慶上使,ごしょざくらほりかわようち べんけいじょうし,Gosho Zakura Horikawa Youchi: Benkei Joshi,The Night Attack at Horikawa: Benkei the Envoy,"No, unofficial",弁慶上使,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,"文耕堂 Bunkōdō, 三好松洛 Miyoshi Shōraku (Sekai Daihyakka)","Puppet play (ningyo joruri), act 3","Puppet theatre January 1737, Takemoto-za, Osaka; kabuki possibly June 1755, Kyoto (Sekai Daihyakka)","The mansion of Jijū Tarō in Kyoto, late 12th century","武蔵坊弁慶 Musashibō Benkei; おわさ Owasa (a seamstress); 信夫 Shinobu (her daughter, a lady-in-waiting); 卿の君 Kyō no Kimi (Yoshitsune's wife); 侍従太郎 Jijū Tarō and his wife",竹本 Takemoto,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/shinbashi/play/1010/,"Story from the official programme note (kabuki-bito.jp, link in column T) and encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica, Britannica), which also give authors and first performance; checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"The one time Benkei weeps: legend says the giant warrior-monk loved only once in his life. This act supplies that one love and his tears. Watch a role built for bluster turn to grief.
+
+Owasa's story: the seamstress tells, half shy and half proud, of a single night with a young stranger eighteen years ago and the sleeve she kept as proof. It is the big speech for the onnagata, mixing a mature woman's memory of love with a mother's fear.
+
+The matching sleeve: Benkei, who has heard it all, strikes the girl and then produces the other half of the proof. He is the father she has waited to meet.
+
+One actor, two girls: in this run Kyō no Kimi and Shinobu are played by the same actor, which makes the substitution easy to believe.
+
+A second sacrifice: Jijū Tarō kills himself so that the false head will pass as real.
+
+The close: Benkei leaves with the head, a father and a loyal retainer at once.","弁慶ただ一度の涙：豪傑弁慶が生涯に一度だけ恋をしたという伝説を踏まえた一幕。荒々しい役柄が悲しみに変わるところが眼目。
+
+おわさの物語：十八年前、名も知らぬ若者とただ一度契ったこと、形見の片袖のことを語る。年増の恋心と母の情をあわせて見せる女方の聞かせどころ。
+
+片袖：話を聞いた弁慶は信夫を刺し、取り交わした証拠の片袖を見せて、自分こそその男、信夫の父だと明かす。
+
+二役：今回は卿の君と信夫を同じ俳優がつとめ、身替りに説得力が出る。
+
+もう一つの犠牲：侍従太郎は偽首を本物と思わせるために自害する。
+
+幕切れ：父であり忠臣である弁慶が首を抱えて去る。","Yoshitsune has married Kyō no Kimi, daughter of the Heike noble Taira no Tokitada. His brother Yoritomo, already suspicious of him, demands her head as proof of loyalty. She is expecting a child and is in the care of Jijū Tarō. Benkei arrives at Tarō's mansion as the official envoy.
+
+Tarō and his wife decide to save their lady with a substitute: Shinobu, a young lady-in-waiting. They put it to her mother, the seamstress Owasa. Owasa refuses. Shinobu, she says, has never met her father. Eighteen years ago Owasa spent one night with a young man whose name she never learned; all she has is a sleeve from his robe. Until father and daughter have met, the girl cannot die.
+
+Hearing this, Benkei suddenly stabs Shinobu. Over the dying girl he shows the matching sleeve: he was that young man. Shinobu is his own daughter, and he has killed her for his lord.
+
+He takes her head to present as Kyō no Kimi's. Jijū Tarō then takes his own life to make the false head convincing. Benkei, the man who never weeps, weeps, and departs.","源義経は平時忠の娘、卿の君を妻にしている。頼朝は潔白の証にその首を討てと命じ、懐妊中の卿の君を預かる侍従太郎の館へ、弁慶が上使としてやって来る。
+
+太郎夫婦は腰元の信夫を身替りに立てようと、母の物縫いおわさに頼む。しかしおわさは、十八年前にただ一度契って別れた信夫の父に会わせるまではと承知しない。手がかりは形見の片袖だけ。
+
+話を聞いた弁慶はいきなり信夫を刺す。そして証拠の片袖を見せ、自分こそ十八年前の男、信夫の父であると明かす。
+
+弁慶は娘の首を卿の君の首として持ち帰る。侍従太郎も偽首を本物と思わせるために自害する。泣いたことのない弁慶が涙を流し、去っていく。","The finale of Act 3 (Benkei Jōshi). Also staged now and then: Act 4, Tōyata's Tale.",The sleeve kept as a keepsake and its matching half. Other props are not described in the sources.,not stated in the source,"A five-act puppet play by Bunkōdō and Miyoshi Shōraku, first given at the Takemoto-za in January 1737. It draws on the Tale of the Heike and the Gikeiki for the story of Tosabō Shōshun's night raid on Yoshitsune's Horikawa mansion. The Benkei act is the part that lasted. Nipponica calls it an unusual substitution play because it joins the hero's one love affair to a mother's love.
+
+If you know Kanjinchō (PLAY-KAB-0025): this is the same Benkei, again giving up what he holds dear for Yoshitsune, but in the emotional puppet-theatre style with a chanter.","文耕堂・三好松洛合作の人形浄瑠璃（五段）。元文2年（1737）1月大坂竹本座初演。『平家物語』『義経記』をもとに、土佐坊昌俊の堀川夜討を中心に脚色。三段目切「弁慶上使」が今日までよく上演される。豪傑弁慶の一生に一度の恋に、おわさの恋情と母性愛を織り込んだ異色の身替り物（ニッポニカ）。
+
+『勧進帳』（PLAY-KAB-0025）と見比べると：同じ弁慶が義経のために大切なものを犠牲にするが、こちらは竹本の語りによる情の濃い義太夫狂言。"
 PLAY-KAB-0011,Kabuki,弁天娘女男白浪,べんてんむすめめおのしらなみ,Benten Musume Meo no Shiranami,Benten the Maiden and the Five Thieves,Yes (Kabuki Play Guide title),白浪五人男; 弁天小僧; full-length title 青砥稿花紅彩画,世話物（白浪物）,Domestic play (sewamono) about thieves,河竹黙阿弥 Kawatake Mokuami,Original kabuki,"March 1862, Ichimura-za, Edo (Play Guide)","A draper's shop at Yukinoshita in Kamakura, then the bank of the Inase river (Kamakura stands in for Edo)",弁天小僧菊之助 Benten Kozō Kikunosuke; 南郷力丸 Nangō Rikimaru; 日本駄右衛門 Nippon Daemon (as the samurai Tamashima Ittō); 忠信利平 Tadanobu Rihei; 赤星十三郎 Akaboshi Jūzaburō; 浜松屋幸兵衛 Hamamatsuya Kōbei; 宗之助 Sōnosuke; 鳶頭清次 the fire chief Seiji,,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/750/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-19. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"The switch: for the first half the lead plays a shy samurai daughter. Once exposed, he drops his voice, sprawls cross-legged in the bridal kimono and bares a tattooed arm. The pleasure is watching one actor be convincingly both.
 
 The speech: ""Shirazā itte kikaseyashō"" (""If you don't know, I'll tell you"") opens Benten's self-introduction in rolling seven-five rhythm. It is the most famous speech in kabuki; regulars wait for it.
@@ -271,7 +483,39 @@ Kikugorō V played the drunk with close realism, Kikugorō VI polished it furthe
 Sōgorō's house is at Shiba Katamonzen, by the gate of Zōjōji temple and near Shiba Daijingū shrine, whose festival is the one heard in the play. The district, close to today's Tokyo Tower, was full of fishmongers because of the nearby fish market.
 
 A good play for a first visit: the story is simple, the language is everyday Edo speech, and the centrepiece needs no explanation.",河竹黙阿弥作、1883年5月市村座初演。五代目尾上菊五郎の「酒乱の役を世話物で」という要望に応えて、お家騒動とからめて書かれた。外題のとおり怪談『皿屋敷』の世界を借りている。初演では五代目菊五郎がお蔦と宗五郎の二役を勤めた。六代目菊五郎が練り上げ、音羽屋の当たり役として伝わる。舞台は芝片門前で、芝神明の祭りの日。
-PLAY-KAB-0015,Kabuki,其俤対編笠 鞘當,reading of 其俤対編笠 to confirm; さやあて,Sayaate,The Clashing Scabbards,"No, unofficial",鞘當; a scene from 浮世柄比翼稲妻,時代世話物,Stylised period scene,鶴屋南北 Tsuruya Nanboku IV,Scene from the kabuki play Ukiyozuka Hiyoku no Inazuma,1823,,,,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0015,Kabuki,其俤対編笠 鞘當,reading of 其俤対編笠 to confirm; さやあて,Sayaate,The Clashing Scabbards,"No, unofficial",鞘當; a scene from 浮世柄比翼稲妻,時代世話物,Stylised period scene,四世鶴屋南北 Tsuruya Nanboku IV (Sekai Daihyakka),Scene from the kabuki play Ukiyozuka Hiyoku no Inazuma,"March 1823, Ichimura-za, Edo, as part of 浮世柄比翼稲妻 (Sekai Daihyakka, Nipponica)","Naka-no-chō, the main street of the Yoshiwara pleasure quarter in Edo, at night under cherry blossom","不破伴左衛門 Fuwa Banzaemon; 名古屋山三 Nagoya Sanza; 留男 the peacemaker (a woman, 留女, in the original)",,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/other/play/1000/,"Story from the official programme note (kabuki-bito.jp, link in column T) and encyclopedia entries on kotobank.jp for 鞘当 and 浮世柄比翼稲妻 (Sekai Daihyakka, Nipponica), which also give author and first performance; checked 2026-12-22. The reading of the heading 其俤対編笠 is still not confirmed. Deep-dive text is in our own words; costume and staging tips draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"Pure style: almost nothing happens. Two swaggering samurai meet, their scabbards knock, they quarrel, someone stops them. The point is colour, costume and voice.
+
+The costumes: by tradition Fuwa wears a robe with clouds and lightning and Sanza one with swallows in rain, and both hide their faces under deep sedge hats. The heading 対編笠 means, literally, a pair of sedge hats.
+
+Watari-zerifu: the speech is passed back and forth, each man taking a phrase in turn in seven-five rhythm. The programme singles this out.
+
+The clash and the stop: swords drawn, they are parted by a third figure. In the original this was a woman; this run has a man (tomeotoko).
+
+An everyday word: ""koi no saya-ate"", a scabbard clash of love, is still Japanese for two men competing over one woman, and it comes from this scene.
+
+At Asakusa the two rivals are played by young actors, Tatsunosuke and Hashinosuke.","様式美の一幕：筋はごく単純。二人の伊達男がすれ違い、刀の鞘が当たって争いになり、止めが入る。見るべきは色彩、衣裳、せりふの調子。
+
+衣裳：不破は雲に稲妻、山三は濡れ燕の模様が定番で、ともに深編笠で顔を隠して登場する。外題の「対編笠」は一対の編笠の意。
+
+渡りぜりふ：七五調のせりふを二人が交互に言い継ぐ。公式の解説も聴きどころに挙げる。
+
+止め：斬り合いになったところへ仲裁が入る。初演は女（留女）だったが、今回は留男。
+
+「恋の鞘当」：一人の女をめぐる男二人の争いをいう言葉は、この場面から出た。
+
+今回は辰之助と橋之助という若手の顔合わせ。","Night in the Yoshiwara, with the cherry trees in bloom. Two men in deep hats pass on the main street and their scabbards touch. For samurai that is an insult. Each demands satisfaction and neither gives way.
+
+They are Fuwa Banzaemon and Nagoya Sanza, rivals for the courtesan Katsuragi and enemies besides: in the longer play Fuwa killed Sanza's father. They draw their swords.
+
+Before blood is spilled a peacemaker steps between them and takes charge of the quarrel, and the scene closes on a three-figure pose.","夜桜の吉原仲の町。深編笠の二人の武士がすれ違いざまに刀の鞘が当たり、互いに一歩も譲らない。
+
+二人は不破伴左衛門と名古屋山三。傾城葛城をめぐる恋敵であり、通しの筋では不破は山三の父を殺した敵でもある。ついに刀を抜いて斬り合いとなる。
+
+そこへ止めに入る者が現れ、争いを預かって幕となる。","A single scene, the finale of the first half of Ukiyozuka Hiyoku no Inazuma. Other scenes from the same play staged on their own: Suzugamori; Sanza's Lodgings.",Deep sedge hats; the two contrasting patterned robes; cherry blossom and the look of the pleasure quarter at night.,not stated in the source,"The scabbard clash between Fuwa and Nagoya goes back to an Edo play of 1697, Sankai Nagoya. Tsuruya Nanboku IV gave it its lasting form in March 1823 inside a nine-act play, based on a novel by Santō Kyōden, that also weaves in the lovers Gonpachi and Komurasaki and the townsman hero Banzuiin Chōbei. At the premiere the peacemaker was a woman played by Iwai Hanshirō V, and the Sekai Daihyakka notes an in-joke: the two leads, Danjūrō VII and Kikugorō III, were on bad terms in real life.
+
+Link to another entry: the December 2026 dance about Okuni (PLAY-KAB-0099) features the same Nagoya Sanza as her lover.","不破と名古屋の鞘当は元禄10年（1697）の『参会名護屋』に始まる趣向。四世鶴屋南北が文政6年（1823）3月、山東京伝の読本をもとにした九幕の大作『浮世柄比翼稲妻』の中で現在の形に仕上げた。同作には白井権八と小紫、幡随院長兵衛の筋もからみ、「鈴ヶ森」も有名。初演では五世岩井半四郎の女房が仲裁に入り、不仲だった七世團十郎と三世菊五郎を止めるという楽屋落ちになっていた（世界大百科）。
+
+関連：2026年12月の『春霞歌舞伎草紙』（PLAY-KAB-0099）に登場する名古屋山三と同じ人物。"
 PLAY-KAB-0016,Kabuki,双蝶々曲輪日記 引窓,ふたつちょうちょうくるわにっき ひきまど,Futatsu Chocho Kuruwa Nikki: Hikimado,Hikimado (The Skylight),"Yes (Kabuki Play Guide title, shortened)",引窓,世話物（義太夫狂言）,Domestic play (sewamono) from the puppet theatre,"竹田出雲 Takeda Izumo II, 三好松洛 Miyoshi Shoraku, 並木千柳 Namiki Senryu","Puppet play (ningyo joruri), act 8","Puppet theatre July 1749, Takemoto-za, Osaka; kabuki August 1749, Kyoto (Play Guide)","A house in Yawata village near Iwashimizu Hachiman shrine, south of Kyoto, on the eve of the harvest moon","南与兵衛後に南方十次兵衛 Nan Yohei, later Nanpō Jūjibei; 濡髪長五郎 Nuregami Chōgorō (wrestler, fugitive); お幸 Okō (the mother); お早 Ohaya (Yohei's wife)",竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/504/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-19. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"The skylight: a hikimado is a roof window opened and shut by a rope, typical of the dark bamboo country around Yawata. Open, it lets in the full moon and means ""night is not over"" or ""it is light""; shut, the room goes dark. Every turn of the plot hangs on that rope, so keep an eye on it.
 
 The water basin: Jūjibei glances at the garden basin and sees, in the moonlit water, the face of the wanted man looking down from upstairs. His wife slams the skylight shut.
@@ -426,11 +670,139 @@ The play is built on three partings between parent and child, said to have been 
 The triplets were topical: triplets had been born in Osaka in the year of the premiere and were the talk of the town. In the story all three are ox-drivers to great men, the lowest rank of attendant.
 
 It is staged less often than Kuruma-biki or Terakoya.",『菅原伝授手習鑑』三段目の後半。竹田出雲・三好松洛・並木千柳の合作で、1746年8月大坂・竹本座初演、翌月歌舞伎化。作品全体で三組の親子の別れが描かれ、「道明寺」は生き別れ、「賀の祝」は死に別れ、「寺子屋」は身替わりの別れ。三つ子の設定は、初演の年に大坂で実際に三つ子が生まれて話題になったことを取り入れたもの。
-PLAY-KAB-0020,Kabuki (dance),藤娘,ふじむすめ,Fuji Musume,The Wisteria Maiden,"No, unofficial",,所作事,Dance (shosagoto),to research,"Originally one section of a quick-change dance, inspired by Otsu folk pictures",1826,,,長唄 Nagauta,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0021,Kabuki (dance),三升猿曲舞,しかくばしらさるのくせまい,Shikakubashira Saru no Kusemai,not yet translated,"No, unofficial",,所作事,Dance (shosagoto),to research,to research,to research,,,to research,,To research,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0022,Kabuki,源氏物語 末摘花,げんじものがたり すえつむはな,Genji Monogatari: Suetsumuhana,The Tale of Genji: The Safflower Princess,"No, unofficial",末摘花,新作（戦後）,Modern play written for kabuki,北條秀司 Hojo Hideji,The Suetsumuhana chapter of The Tale of Genji,to research,,,,,Occasionally staged,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0023,Kabuki,沓手鳥孤城落月,ほととぎすこじょうのらくげつ,Hototogisu Kojo no Rakugetsu,The Cuckoo and the Setting Moon over the Lonely Castle,"No, unofficial",,新歌舞伎,Shin-kabuki (modern play by an outside author),坪内逍遙 Tsubouchi Shoyo,Original modern history play on the fall of Osaka Castle,1905,,,,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0024,Kabuki (dance),勢獅子,きおいじし,Kioi Jishi,The Spirited Lion Dance,"No, unofficial",,所作事,Dance (shosagoto),to research,Original kabuki festival dance,1851,,,常磐津 Tokiwazu,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0020,Kabuki (dance),藤娘,ふじむすめ,Fuji Musume,The Wisteria Maiden,"No, unofficial",,所作事,Dance (shosagoto),勝井源八 Katsui Genpachi (lyrics); music 四世杵屋六三郎 Kineya Rokusaburō IV; choreography 藤間大助 Fujima Daisuke and 四世西川扇蔵 Nishikawa Senzō IV (Sekai Daihyakka),"Originally one section of a quick-change dance, inspired by Otsu folk pictures","September 1826, Nakamura-za, Edo, danced by 二世関三十郎 Seki Sanjūrō II (Sekai Daihyakka)",Under a great pine hung with wisteria; no fixed time or place,藤の精 the spirit of the wisteria (solo dance),長唄 Nagauta,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/998/,"Story from the official programme note (kabuki-bito.jp, link in column T); author, first performance and history from encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica, Britannica); checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"The opening: in the staging most often used, the house goes dark and the lights come up on a girl in a black lacquered hat, a wisteria branch over her shoulder, standing under giant wisteria.
+
+A trick of scale: the pine and the wisteria clusters are oversized, so the dancer looks small and young.
+
+The kudoki: she complains of a man's fickle heart, sulky and sweet by turns.
+
+Fuji ondo: the section added in 1937, where she takes a little sake and dances tipsy. Notice how lightly it is done.
+
+Costume changes: she changes more than once, always in wisteria colours.
+
+In February it is danced by Kikugorō VIII, who bears the name of the actor who created this version.","幕開き：現在よく行われる演出では、暗転から一気に明るくなると、塗笠をかぶり藤の枝をかついだ娘が大きな藤の下に立っている。
+
+大きさの工夫：松と藤の花房を大きく作り、踊り手を小さく可憐に見せる。
+
+クドキ：男心のつれなさを、すねたり甘えたりしながら踊る。
+
+藤音頭：1937年に加えられた部分。ほろ酔いの娘の風情を軽やかに。
+
+衣裳：何度か着替えるが、いずれも藤の色合い。
+
+今回は八代目尾上菊五郎。この演出を作った六代目の名跡を継ぐ人。","No story. A young woman appears among wisteria in full bloom, wearing a lacquered hat and carrying a wisteria branch. She is the spirit of the flowers in a girl's form.
+
+She dances a girl's feelings about love: the frustration of loving someone unreliable, coyness, a touch of jealousy. She takes some sake, grows pleasantly tipsy and dances more freely, and then she is gone.","筋はない。藤の花が咲き乱れる中、塗笠をかぶり藤の枝を手にした娘が現れる。実は藤の精である。
+
+恋のもどかしさ、すねる心、ほろ酔い気分となった娘の様子などを艶やかに踊り、やがて姿を消す。",One scene. Sections: the entrance with hat and branch; the kudoki; Fuji ondo (the tipsy dance); the close.,Black lacquered hat; wisteria branch; the oversized pine and wisteria set.,not stated in the source,"It began in September 1826 as one of five quick-change dances performed by Seki Sanjūrō II, each a figure stepping out of an Ōtsu-e folk painting; the girl with the wisteria branch was a stock subject of those pictures. In March 1937 Onoe Kikugorō VI recast her as the spirit of the wisteria, replaced the old Itako Dejima section with the new Fuji ondo by Oka Onitarō, and designed the dreamlike set. Most performances now follow him.
+
+A two-dancer version, Ninin Fuji Musume, is on the March 2027 tour (PLAY-KAB-0028).","文政9年（1826）9月、江戸中村座で二世関三十郎が踊った五変化舞踊『歌へす歌へす余波大津絵』の一つ。大津絵に描かれた藤の枝をかつぐ娘が絵から抜け出して踊る趣向だった。昭和12年（1937）3月、六世尾上菊五郎が藤の精として演じ、「潮来出島」のくだりを岡鬼太郎作の「藤音頭」に替え、幻想的な舞台装置にしたのが評判となり、以後はこの型が主流。
+
+二人で踊る『二人藤娘』（PLAY-KAB-0028）は2027年3月の巡業で上演。"
+PLAY-KAB-0021,Kabuki (dance),三升猿曲舞,しかくばしらさるのくせまい,Shikakubashira Saru no Kusemai,not yet translated,"No, unofficial",,所作事,Dance (shosagoto),not found in a source,to research,"Not confirmed. A title dictionary on kotobank lists a dance 猿曲舞 (original title 奴江戸花槍) first given September 1822, Kawarazaki-za, Edo; whether that is this piece is to check",The inner garden of the mansion of 小田春永 Oda Harunaga (a stage name for Oda Nobunaga),此下兵吉 Konoshita Hyōkichi (modelled on the young Toyotomi Hideyoshi); 奴 the footmen,to research,,To research,,https://www.kabuki-bito.jp/theaters/kabukiza/play/998/,"Story from the official programme note only (kabuki-bito.jp, link in column T), checked 2026-12-22. No fuller source found, so the entry is short and fields without a source say so. Tips drawn from general knowledge should be spot-checked. Running time not given by the source.",,,"A light showpiece: the programme calls it a witty dance that concentrates the appeal of kabuki dancing.
+
+The monkey: the hero is modelled on Kinoshita Tōkichirō, the future Toyotomi Hideyoshi, whose nickname was Monkey, and the title promises a ""monkey's kusemai"". Look for monkey-like touches.
+
+With the footmen: he dances to clear himself in front of the footmen who suspect him, so watch the patterns between the soloist and the group.
+
+Mimasu: the title carries the name of the three nested squares, the crest of the Ichikawa Danjūrō line.
+
+In February it is danced by Onoe Shōroku.","軽妙な一幕：公式の解説は「舞踊の魅力が凝縮された」「軽妙な舞踊」とする。
+
+猿：主人公は木下藤吉郎（のちの豊臣秀吉）がモデル。あだ名は猿で、外題も「猿曲舞」。猿らしい振りに注目。
+
+奴との絡み：怪しむ奴たちの前で、疑いを晴らすために舞う。一人と大勢の形の面白さ。
+
+三升：外題の「三升」は市川團十郎家の紋の名。
+
+今回は尾上松緑。","The inner garden of the mansion of Oda Harunaga. A Noh performance is going on, and Konoshita Hyōkichi is watching for a glimpse of it when the household footmen challenge him as a suspicious character. To clear himself he dances for them.
+
+That is all the official note gives; we have not found a fuller account.","小田春永の館の奥庭。此下兵吉が能の様子をうかがっていると、奴たちに怪しまれる。疑いを晴らすため、兵吉は舞を披露する。
+
+公式の解説はここまでで、より詳しい資料は見つかっていない。",One scene.,Not described in the source.,not stated in the source,"Hyōkichi stands for Kinoshita Tōkichirō, later Toyotomi Hideyoshi, and Oda Harunaga for Oda Nobunaga: Edo-period theatre did not put recent rulers on stage under their real names and used thin disguises like these. Author and first performance are not confirmed. A title dictionary on kotobank lists a dance called Saru no Kusemai (original title 奴江戸花槍) first given in September 1822 at the Kawarazaki-za in Edo, which may be this piece.",此下兵吉は木下藤吉郎（豊臣秀吉）、小田春永は織田信長のこと。江戸時代の芝居では近い時代の武将を実名で出せず、このように名を変えた。作者・初演は未確認。外題辞典には『猿曲舞』（元の外題『奴江戸花槍』、文政5年9月江戸河原崎座初演）の記載があり、本作に当たる可能性があるが要確認。
+PLAY-KAB-0022,Kabuki,源氏物語 末摘花,げんじものがたり すえつむはな,Genji Monogatari: Suetsumuhana,The Tale of Genji: The Safflower Princess,"No, unofficial",末摘花,新作（戦後）,Modern play written for kabuki,北條秀司 Hojo Hideji,The Suetsumuhana chapter of The Tale of Genji,to research,"The princess's run-down mansion in Kyoto, Heian period","末摘花 Princess Suetsumuhana; 光の君 the Shining Prince (Genji); 受領雅国 the provincial governor 雅国, a blind nobleman (reading not checked); 侍従 Jijū, her attendant",,,Occasionally staged,,https://www.kabuki-bito.jp/theaters/kabukiza/play/998/,"Story from the official programme note only (kabuki-bito.jp, link in column T), checked 2026-12-22. The note does not give the ending or the date of first performance. Background on the Genji chapter is general knowledge and should be spot-checked. Running time not given by the source.",,,"The princess: plain, awkward and entirely good-hearted. Kankurō plays her; the part asks for comedy and pathos without mockery.
+
+Two suitors, one actor: Danjūrō plays both the dazzling Prince and the sincere, blind governor. The contrast between glamour and steadiness is the argument of the play.
+
+Modern speech: this is a 20th-century play in spoken prose, easy to follow, in Heian costume.
+
+The letter: after three years of silence a letter from the Prince arrives. Watch what hope does to her.
+
+What the Prince learns: the note says that through her innocence a man of many loves comes to see what love really is.","姫：器量には恵まれないが、心の美しい末摘花。勘九郎がつとめる。笑いと哀れを、嘲りにならずに見せる役。
+
+一人二役：團十郎が、輝くばかりの光の君と、純朴で誠実な盲目の雅国の二役。華やかさと誠実さの対比が主題。
+
+現代のせりふ：昭和の作家による作品で、言葉は分かりやすい。
+
+文：三年ぶりに届く光の君の文。希望が姫をどう変えるか。
+
+光の君の悟り：姫の純真さに触れ、恋多き若君が恋の真実を悟る。","Princess Suetsumuhana is not beautiful, but her heart is. The Shining Prince once visited her; it is now three years since he stopped. She lives on in her decaying mansion, still devoted to him, and for his sake she turns down a proposal from a blind nobleman, a provincial governor who is honest and kind.
+
+Then a letter comes. It is from the Prince: he will visit soon...
+
+The official note does not give the ending. It says only that through the pure-hearted princess the Prince learns the truth of love, and that the play shows love between men and women and its sadness.","容姿に恵まれないながらも心の美しい姫・末摘花。光の君が通わなくなって三年、荒れ果てた屋敷でなおも君を慕い、盲目の貴公子・受領雅国の求婚も断っている。
+
+そこへ一通の文が届く。光の君からで、近く館を訪れるという…。
+
+結末は公式の解説に書かれていない。末摘花の純真さに触れて光の君が恋の真実を悟ること、男女の愛の姿と切なさを描く作であることだけが記されている。",not stated in the source,Not described in the source.,not stated in the source,"One of a series of plays in which Hōjō Hideji retold The Tale of Genji from a modern point of view. It takes up the Suetsumuhana (Safflower) princess: in the novel Genji courts her unseen, is dismayed by her looks, and years later finds her still waiting faithfully in her ruined house. Date of first performance still to check.",『源氏物語』を現代的な視点で描いた北條秀司の連作の一つ。原作の末摘花は、源氏が顔も見ずに通い、その容貌に驚くが、後年、荒れた邸で変わらず待ち続けていた姫を再び見いだす人物。初演年は未確認。
+PLAY-KAB-0023,Kabuki,沓手鳥孤城落月,ほととぎすこじょうのらくげつ,Hototogisu Kojo no Rakugetsu,The Cuckoo and the Setting Moon over the Lonely Castle,"No, unofficial",,新歌舞伎,Shin-kabuki (modern play by an outside author),坪内逍遙 Tsubouchi Shoyo,Original modern history play on the fall of Osaka Castle,"Published September 1897; first staged May 1905, Kado-za, Osaka; Tokyo March 1906, Tōkyō-za (Sekai Daihyakka)","Osaka Castle in its last days, summer 1615","淀の方 Lady Yodo; 豊臣秀頼 Toyotomi Hideyori (her son); 千姫 Senhime (his wife, Ieyasu's granddaughter); 大野修理之亮 Ōno Shuri; 氏家内膳 Ujiie Naizen; 正栄尼 Shōeini",,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/998/,"Story from the official programme note (kabuki-bito.jp, link in column T); author, dates and stage history from encyclopedia entries on kotobank.jp (Sekai Daihyakka, Britannica); checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"Lady Yodo's madness: one of the great tests for an onnagata. She has to be frightening and unhinged yet never lose the pride of the woman who was Hideyoshi's consort. The programme names exactly this, dignity showing through the madness, as the thing to watch.
+
+Words, not music: this is a play of speech, with no chanter and long speeches. The encyclopedia compares Yodo to Shakespeare's Lady Macbeth.
+
+Mother and son: Hideyori, gentle and cornered, has to choose between surrender and a last stand while his mother rages. In February he is played by the teenage Kantarō, opposite his uncle Shichinosuke as Yodo.
+
+Two scenes: first the fighting in the second bailey; then the upper floor of the storehouse (hoshiigura) inside the castle, where the family waits for the end. The storehouse scene is the famous one.
+
+The title: a cuckoo and the moon sinking over a lonely castle, an image of the Toyotomi house going down.","淀の方の狂乱：女方の大役。乱心しながらも、秀吉の側室としての気位と貫禄を失わないことが求められる。公式の解説も「気品と貫禄を滲ませる淀の方」をみどころに挙げる。
+
+せりふ劇：竹本などの音楽を使わず、長ぜりふで進む。事典は淀の方をシェークスピアのマクベス夫人になぞらえる。
+
+母と子：降伏か決戦か。狂う母を前に心を痛める秀頼が決断を迫られる。今回は十代の勘太郎が秀頼、叔父の七之助が淀の方。
+
+二場：二の丸乱戦の場と、城内山里糒庫階上の場。有名なのは糒庫の場。
+
+外題：ほととぎすの声と、孤城に沈む月。滅びゆく豊臣家の姿。","Summer 1615. Tokugawa Ieyasu's armies have closed round Osaka Castle, the last stronghold of the Toyotomi family, and it is about to fall.
+
+Inside is Lady Yodo, proud consort of the late Hideyoshi and mother of the young lord Hideyori. Hideyori's wife Senhime is the granddaughter of their enemy Ieyasu. When Yodo learns that Senhime has got away from the castle, she shakes with rage and loses her reason.
+
+The retainers are divided. Ōno Shuri urges surrender so that the family can survive. Ujiie Naizen argues for a final battle so that the Toyotomi name is not disgraced. Hideyori, watching his mother's mind give way and his men quarrel, is in anguish, and comes to a decision.
+
+The official note does not say what he decides. History records that mother and son died as the castle fell.","大坂夏の陣。徳川方に囲まれた大坂城は陥落が迫っている。
+
+亡き秀吉の側室で気位の高い淀の方は、息子秀頼の妻で敵家康の孫娘にあたる千姫が城から落ち延びたと知り、怒りに震えて乱心する。
+
+家来の意見は割れる。大野修理之亮は豊臣家存続のために降伏を促し、氏家内膳は家名を汚さぬよう決戦を主張する。狂気に陥った母と対立する家来を前に、秀頼は心を痛め、ある決断を下す。
+
+その決断の内容は公式の解説には書かれていない。史実では母子は落城とともに果てた。","Most often staged: the storehouse scene (Hoshiigura), frequently on its own. This run pairs it with the Battle in the Second Bailey.",Not described in the sources checked.,not stated in the source,"A sequel to Tsubouchi Shōyō's Kiri Hitoha, published in 1897 and first staged at the Kado-za in Osaka in May 1905, then in Tokyo in March 1906 with the future Nakamura Utaemon V as Yodo. The part became his signature and later Utaemon VI's. Shōyō meant the loyal minister Katagiri Katsumoto to be the centre of both plays, but audiences were gripped by Yodo, and the storehouse scene is now the most performed thing he wrote. The Sekai Daihyakka calls it outstanding among the new history plays of the Meiji period and notes that it is purely a play of spoken dialogue.",坪内逍遙作。『桐一葉』の続編で、1897年発表、1905年5月大阪角座初演。翌年3月の東京座で中村芝翫（のちの五世歌右衛門）が淀君を演じて当り役とし、六世歌右衛門も得意とした。本来の主人公は片桐且元だが、淀の方の性格悲劇に人気が集まり、糒庫の場は逍遙の戯曲中もっとも上演が多い。純然たるせりふ劇で、明治の新史劇の傑作とされる（世界大百科）。
+PLAY-KAB-0024,Kabuki (dance),勢獅子,きおいじし,Kioi Jishi,The Spirited Lion Dance,"No, unofficial",,所作事,Dance (shosagoto),三世瀬川如皐 Segawa Jokō III (lyrics); music 岸沢式佐 Kishizawa Shikisa (IV or V: the encyclopedias differ); choreography 初世花柳寿輔 Hanayagi Jusuke I and others,Original kabuki festival dance,"April 1851, Nakamura-za, Edo (Sekai Daihyakka, Nipponica)",Edo on festival day (the Sannō Festival since a revival in 1867),鳶頭 the fire-brigade chiefs; 芸者 geisha; 鳶の者 firemen; 手古舞 festival attendants,常磐津 Tokiwazu,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/998/,"Story from the official programme note (kabuki-bito.jp, link in column T); author, first performance and content from encyclopedia entries on kotobank.jp (Sekai Daihyakka, Nipponica, Britannica); checked 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"A stage full of stars: this is an ensemble piece. In February five senior actors appear as fire chiefs and three leading onnagata as geisha.
+
+The Soga story: the chiefs act out, in dance, the night attack of the Soga brothers on their father's killer. Edo theatres staged Soga plays every spring, and this dance grew out of the festival that celebrated a hit.
+
+The lion: two men under one lion head and cloth. Watch the lion's moods and the footwork of the man at the back.
+
+Comic dances: the Bōfura (mosquito-larva) dance to a comic song, and a hyottoko dance, named after the mask with the puckered mouth.
+
+Kiyari: the firemen's work chant, heard early on.
+
+Music: Tokiwazu.","顔ぶれ：大勢で見せる祭礼物。今回は鳶頭に五人、芸者に三人の幹部俳優がそろう。
+
+曽我物語：鳶頭が曽我兄弟の夜討ちを踊りで物語る。江戸の芝居では毎年春に曽我物を上演し、その当り祝い「曽我祭」がこの踊りのもと。
+
+獅子舞：二人立ちの獅子。獅子の表情と、後足の足さばきに注目。
+
+おどけた踊り：「おどけ節」によるぼうふら踊り、ひょっとこ踊り。
+
+木遣り：鳶の者の木遣りが序盤に聞かれる。
+
+音楽：常磐津。","Festival day in Edo. Fire-brigade chiefs, their men, festival attendants and geisha gather in high spirits.
+
+They entertain one another in turn: the workmen's chant, a danced telling of the Soga brothers' revenge, comic turns, and at the centre a lion dance, vigorous and playful. Everyone joins the finish. There is no plot, only the mood of a holiday.","祭りの日の江戸。鳶頭や鳶の者、手古舞、芸者衆が集まり、町は色めき立つ。
+
+木遣りに始まり、曽我兄弟の夜討ちの物語、おどけた踊り、そして勇壮な獅子舞と続き、一同そろってにぎやかに踊り納める。筋はなく、祭りの気分を味わう一幕。",One scene. Sections: kiyari chant; the Soga night-attack tale; Bōfura dance; lion dance; hyottoko dance.,Lion head and cloth worked by two dancers; festival costumes.,not stated in the source,"Formal title Kioijishi Kabuki no Hanakago, also called Soga Matsuri. First danced at the Nakamura-za in April 1851 by Ichikawa Kodanji IV and others. It revives an old custom: when the spring Soga play ran through to the fifth month, the Edo theatres held a Soga Festival with the whole company dancing on the 28th, the day of the brothers' revenge. From a revival in 1867 the setting became the Sannō Festival. The lyrics are by Segawa Jokō III, who also wrote Yowa Nasake Ukina no Yokogushi (PLAY-KAB-0035).
+
+Compare Omatsuri (PLAY-KAB-0002), a solo portrait of the same festival world.","本名題『勢獅子劇場花罾（きおいじしかぶきのはなかご）』、通称『曽我祭』。嘉永4年（1851）4月、江戸中村座で四世市川小団次らが初演。春の曽我狂言が五月まで続くと、兄弟の討入りの日の28日に座中総出で踊った「曽我祭」の行事を、所作事としてよみがえらせたもの。慶応3年（1867）の再演以降、背景は山王祭となった。作詞の三世瀬川如皐は『与話情浮名横櫛』（PLAY-KAB-0035）の作者。
+
+同じ祭りを一人の鳶頭で描く『お祭り』（PLAY-KAB-0002）も参照。"
 PLAY-KAB-0025,Kabuki,勧進帳,かんじんちょう,Kanjincho,The Donation List,Yes (Kabuki Play Guide title; also widely known as The Subscription List),One of the 歌舞伎十八番,松羽目物,Matsubame-mono (staged in Noh style),三世並木五瓶 Namiki Gohei III; music 四世杵屋六三郎 Kineya Rokusaburō IV (Play Guide),Taken from the Noh play Ataka,"March 1840, Kawarazaki-za, Edo (Play Guide)","The Ataka barrier in Kaga (Ishikawa), late 12th century","武蔵坊弁慶 Musashibō Benkei; 富樫左衛門 Togashi Saemon; 源義経 Minamoto no Yoshitsune; 四天王 the four retainers (亀井六郎, 片岡八郎, 駿河次郎, 常陸坊海尊); 番卒 the guards",長唄 Nagauta,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/673/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-19. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"Three men, three positions: Benkei must get his lord through, Togashi must stop him, and Yoshitsune, the reason for it all, must stay silent and small in a porter's hat. The play is about what Togashi decides to see.
 
 Reading the scroll: Benkei ""reads"" a subscription list from a blank scroll, inventing as he goes. Togashi edges closer to peek; Benkei swings it away. Their frozen pose is a famous mie.
@@ -480,16 +852,112 @@ Every generation has had its great Benkei: Danjūrō IX, his pupil Matsumoto Kō
 The nagauta score is itself a classic of the concert repertoire.
 
 Good for a first visit: about a single act, one clear situation, and the most famous exit in kabuki.",三世並木五瓶作詞、四世杵屋六三郎作曲、1840年3月江戸・河原崎座で七代目市川團十郎が初演。歌舞伎十八番の一つで、能『安宅』を原作とする松羽目物のさきがけ。あまりに繰り返し上演されるので「またかの関」とも呼ばれる。九代目團十郎、七代目幸四郎とその子・孫の世代まで、各時代に「弁慶役者」がいた。長唄の名曲としても知られる。
-PLAY-KAB-0026,Kabuki (dance),俄獅子,にわかじし,Niwaka Jishi,The Festival Lion Dance of Yoshiwara,"No, unofficial",,所作事,Dance (shosagoto),to research,Original dance set at the Yoshiwara Niwaka festival,to research,,,長唄 Nagauta,,Standard repertoire,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0027,Kabuki (dance),宿の月,やどのつき,Yado no Tsuki,Moon over the Home,"No, unofficial",,所作事,Dance (shosagoto),田中青滋 Tanaka Seiji; choreography 二世西川鯉三郎 Nishikawa Koisaburo II,Modern dance piece about a married couple,to research,,,長唄 Nagauta,,Occasionally staged,,https://nakamuraya-tour.srptokyo.com/shungyoyoshun2027/,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0028,Kabuki (dance),二人藤娘,ににんふじむすめ,Ninin Fuji Musume,The Two Wisteria Maidens,"No, unofficial",Two-dancer version of 藤娘,所作事,Dance (shosagoto),to research,Variant of Fuji Musume,to research,,,長唄 Nagauta,,Occasionally staged,,,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0029,Kabuki (new work),スクランブル歌舞伎 はたらく細胞,はたらくさいぼう,Hataraku Saibo,Cells at Work!,Manga's official English title; the stage title is unofficial,,新作歌舞伎,New kabuki,横内謙介 Yokouchi Kensuke (script and direction); original manga by 清水茜 Shimizu Akane,"Manga はたらく細胞 (Kodansha, Monthly Shonen Sirius)","2027 (premiere, Shinbashi Enbujo)",,,,,New work,,https://www.kabuki-bito.jp/theaters/shinbashi/play/1003/,"Title, reading and credits: programme page for the 2027 run (kabuki-bito.jp, ntj.jac.go.jp or the tour site), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0026,Kabuki (dance),俄獅子,にわかじし,Niwaka Jishi,The Festival Lion Dance of Yoshiwara,"No, unofficial",,所作事,Dance (shosagoto),to research,Original dance set at the Yoshiwara Niwaka festival,not found in a source,A teahouse in the Yoshiwara pleasure quarter on the day of the Niwaka festival,鳶頭 the fire-brigade chief and companions (on the 2027 tour: Nakamura Tsurumatsu with the troupe's junior actors),長唄 Nagauta,,Standard repertoire,,https://nakamuraya-tour.srptokyo.com/shungyoyoshun2027/,"Story from the tour's official programme note only (link in column T), checked 2026-12-22. No fuller source found (no encyclopedia entry on kotobank.jp), so the entry is short and author and date say not found. Running time not given by the source.",,,"Yoshiwara on holiday: Niwaka was the quarter's yearly festival, when people put on skits and dances in the streets. The dance is a postcard of that day.
+
+The lion: the tour note says the piece works the fun of a lion's frenzy (kurui) into a picture of life in the quarter. How the lion is shown in this staging is not described.
+
+A company piece: Nakamura Tsurumatsu leads as the fire chief with the troupe's junior actors, so it is also a look at the Nakamura-ya's next generation.
+
+Music: Nagauta with a live percussion and flute ensemble.
+
+On the tour it follows a talk by Kankurō and Shichinosuke, who take questions from the audience.","吉原の祭り：「仁和賀（にわか）」は吉原の年中行事で、さまざまな芸が披露された。その一日を切り取った舞踊。
+
+獅子：廓情緒の中に「獅子の狂い」のおもしろさを取り入れた一幕（巡業の解説）。今回の演出の詳細は書かれていない。
+
+一門の舞台：中村鶴松が鳶頭をつとめ、門弟一同が出演。中村屋の次の世代を見る機会でもある。
+
+音楽：長唄囃子連中。
+
+巡業では、勘九郎・七之助のトークコーナーに続いて上演される。","The day of Niwaka, the lively yearly festival of the Yoshiwara. Edo townsmen who have been showing off their party pieces at the festival come back to a teahouse and dance, bringing in scenes of life in the quarter and the wild play of a lion. There is no plot.",華やかで活気にあふれた吉原の年中行事「仁和賀」の日。祭でさまざまな芸を披露してきた江戸っ子たちが茶屋に戻り、廓の情景をたっぷりと交えて舞う。獅子の狂いも見せる。筋はない。,One scene.,Not described in the source.,not stated in the source,"A Nagauta dance set in the Yoshiwara. Author and date of first performance were not found in the sources checked. It sits alongside the other festival dances in this guide that bring on a lion, such as Kioijishi (PLAY-KAB-0024).",吉原を舞台にした長唄の舞踊。作者・初演は確認できた資料になく不明。獅子が登場する祭礼物として、『勢獅子』（PLAY-KAB-0024）などと見比べられる。
+PLAY-KAB-0027,Kabuki (dance),宿の月,やどのつき,Yado no Tsuki,Moon over the Home,"No, unofficial",,所作事,Dance (shosagoto),田中青滋 Tanaka Seiji; choreography 二世西川鯉三郎 Nishikawa Koisaburo II,Modern dance piece about a married couple,not found in a source,"A couple's home, over many years of marriage",亀太郎 Kametarō (the husband); おつる Otsuru (the wife),長唄 Nagauta,,Occasionally staged,,https://nakamuraya-tour.srptokyo.com/shungyoyoshun2027/,"Story and credits from the tour's official programme note only (link in column T), checked 2026-12-22. The note does not give the ending or the date of first performance. Running time not given by the source.",,,"A marriage in fast-forward: the same two dancers show a couple from their wedding day, through the arrival of children, and on into later years. The fun is in how posture and energy change: she grows sturdier, he more listless.
+
+Real brothers: Kankurō and Shichinosuke, stage partners since childhood, play husband and wife.
+
+Comedy with warmth: the note calls it a humorous picture of married love. It keeps back how the couple end up, so watch for the turn.
+
+The names: Kametarō and Otsuru, tortoise and crane, the lucky pair that stand for long life.","夫婦の歳月を早送りで：同じ二人が、祝言の日から子どもが生まれ、さらに年を重ねるまでを踊り分ける。おつるはたくましく、亀太郎は頼りなく。姿勢や勢いの変化が見どころ。
+
+兄弟共演：勘九郎と七之助が夫婦を演じる。
+
+笑いと情：夫婦の愛をユーモラスに描く。二人の仲がどこへ行き着くかは解説に書かれていないので、舞台でのお楽しみ。
+
+名前：亀太郎とおつる。鶴と亀は長寿のめでたい取り合わせ。","Otsuru and Kametarō have just held their wedding. At first they are shy and fresh with each other. When children come, Otsuru grows steadily tougher, while Kametarō turns spiritless and unreliable. As more years go by the balance between them keeps shifting...
+
+The tour note stops there.","祝言を挙げたおつると亀太郎。初々しかった二人だが、子宝を授かると、おつるは次第にたくましく、亀太郎は無気力で頼りない姿になっていく。さらに月日を重ねるうちに、二人の仲は変化を続けるが…。
+
+巡業の解説はここまで。",One scene.,Not described in the source.,not stated in the source,A modern dance piece with Nagauta music. The tour programme credits Tanaka Seiji as author and Nishikawa Koisaburō II as choreographer. Date of first performance not found.,長唄による近代の舞踊。巡業の番付には田中青滋作、二世西川鯉三郎振付とある。初演年は不明。
+PLAY-KAB-0028,Kabuki (dance),二人藤娘,ににんふじむすめ,Ninin Fuji Musume,The Two Wisteria Maidens,"No, unofficial",Two-dancer version of 藤娘,所作事,Dance (shosagoto),"勝井源八 Katsui Genpachi (lyrics of the original Fuji Musume, per Sekai Daihyakka); who arranged the two-dancer version is not found",Variant of Fuji Musume,"Two-dancer version: not found in a source. Original Fuji Musume: September 1826, Nakamura-za, Edo",Under a great pine hung with wisteria; no fixed time or place,藤の精 two spirits of the wisteria,長唄 Nagauta,,Occasionally staged,,https://nakamuraya-tour.srptokyo.com/shungyoyoshun2027/,"From the tour's official programme note (link in column T) and, for the original dance, encyclopedia entries on kotobank.jp (see PLAY-KAB-0020); checked 2026-12-22. Nothing found on when the two-dancer version was made. Running time not given by the source.",,,"See Fuji Musume (PLAY-KAB-0020) for the dance itself.
+
+With two: the solo becomes a duet, so watch for mirror images, moments in unison, and moments where one dancer answers the other.
+
+The opening: clappers sound in the dark, then the stage is suddenly bright and the wisteria maidens are there. The tour note singles this out and credits the staging to Kikugorō VI.
+
+Senior and junior: Shichinosuke dances with Tsurumatsu, who was brought up in the Nakamura-ya as an apprentice of the house.","踊りの内容は『藤娘』（PLAY-KAB-0020）を参照。
+
+二人で踊ると：一人の踊りが連れ舞になる。鏡のようにそろう振り、互いに掛け合う振りに注目。
+
+幕開き：暗転の中に柝が入り、一気に明るくなった舞台に藤娘が現れる。六代目菊五郎の演出（巡業の解説）。
+
+顔合わせ：七之助と、中村屋の部屋子として育った鶴松。",Two spirits of the wisteria appear as young women and dance a girl's feelings about love. The content follows Fuji Musume; there is no plot.,二人の藤の精が娘の姿で現れ、恋する娘の心を踊る。内容は『藤娘』に準じ、筋はない。,One scene.,"As for Fuji Musume: lacquered hat, wisteria branch, oversized wisteria set (general knowledge; this staging is not described in the source).",not stated in the source,A two-dancer arrangement of Fuji Musume in the staging created by Kikugorō VI. When and by whom the duet version was first made was not found in the sources checked. Note: the tour site at first listed Kankurō in this piece by mistake and has corrected it to Shichinosuke.,六代目菊五郎の演出による『藤娘』を二人で踊る形にしたもの。二人立ちの形がいつ誰によって作られたかは確認できていない。なお巡業サイトは当初、出演者を勘九郎と誤って掲載し、七之助に訂正している。
+PLAY-KAB-0029,Kabuki (new work),スクランブル歌舞伎 はたらく細胞,はたらくさいぼう,Hataraku Saibo,Cells at Work!,Manga's official English title; the stage title is unofficial,,新作歌舞伎,New kabuki,横内謙介 Yokouchi Kensuke (script and direction); original manga by 清水茜 Shimizu Akane,"Manga はたらく細胞 (Kodansha, Monthly Shonen Sirius)","2027 (premiere, Shinbashi Enbujo)",Inside the human body,白血球（好中球） White Blood Cell (neutrophil); 赤血球 Red Blood Cell; キラーT細胞 Killer T Cell; がん細胞 Cancer Cell; 黄色ブドウ球菌 Staphylococcus aureus (a bacterium),,,New work,,https://www.kabuki-bito.jp/theaters/shinbashi/play/1003/,"Cast and credits from the official production page (link in column T), checked 2026-12-22. The page has no story or highlights yet, so the deep dive says not announced. The one-line description of the manga is general knowledge.",,,"Not announced yet: the official page gives cast and credits but no story or highlights. This entry will be filled in when the organiser publishes more.
+
+What is known: the characters are cells of the human body. A white blood cell (neutrophil), a red blood cell, a killer T cell, a cancer cell and a Staphylococcus aureus bacterium are on the cast list.
+
+Mixed cast: kabuki actors (Ainosuke, Kazutarō, Chūsha) appear with performers from outside kabuki. ""Scramble Kabuki"" is the organiser's label for the production.
+
+Under 30: people aged 30 and under can buy leftover seats on the day at half price, according to the page.","未発表：公式ページには配役とスタッフのみで、あらすじ・みどころはまだ掲載されていない。発表され次第、追記する。
+
+分かっていること：登場するのは体の中の細胞たち。白血球（好中球）、赤血球、キラーT細胞、がん細胞、黄色ブドウ球菌が配役表にある。
+
+顔ぶれ：愛之助、壱太郎、中車ら歌舞伎俳優と、歌舞伎以外の出演者が共演。「スクランブル歌舞伎」は主催者による呼び名。
+
+U-30：30歳以下は当日残席がある場合に限り半額（公式ページによる）。",Not announced. The source manga turns the cells of the body into characters: red blood cells deliver oxygen and white blood cells fight invading germs. How the stage version tells the story has not been published.,未発表。原作漫画は体内の細胞を擬人化した作品で、赤血球が酸素を運び、白血球が侵入した細菌と戦う。舞台版の筋は公表されていない。,not announced,not announced,not announced,"Based on Shimizu Akane's manga Cells at Work! (Kodansha, Monthly Shōnen Sirius). Script and direction are by Yokouchi Kensuke. The run opens on 31 March 2027 at Shinbashi Enbujō; tickets go on sale on 25 February 2027.",清水茜の漫画『はたらく細胞』（講談社「月刊少年シリウス」所載）が原作。脚本・演出は横内謙介。2027年3月31日に新橋演舞場で開幕、チケットは2月25日発売。
 PLAY-KAB-0030,Kabuki (dance),六歌仙容彩,ろっかせんすがたのいろどり,Rokkasen Sugata no Irodori,Colorful Guises of the Six Immortal Poets,Yes (Kabuki Play Guide title),"六歌仙; sections 遍照, 文屋, 業平, 喜撰, 黒主",変化舞踊,Quick-change dance (henge buyo),to research,Original kabuki dance,1831,,,竹本・長唄・清元 (varies by section),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/60/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0031,Kabuki,梶原平三誉石切,かじわらへいぞうほまれのいしきり,Kajiwara Heizo Homare no Ishikiri,The Stone-Cutting Feat of Kajiwara,Yes (Kabuki Play Guide title),石切梶原; from 三浦大助紅梅鞁,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,"文耕堂 Bunkodo, 長谷川千四 Hasegawa Senshi","Puppet play (ningyo joruri), act 3",1730 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/286/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0032,Kabuki,一谷嫩軍記 熊谷陣屋,いちのたにふたばぐんき くまがいじんや,Ichinotani Futaba Gunki: Kumagai Jinya,Kumagai's Camp – A Chronicle of the Battle of Ichinotani,Yes (Kabuki Play Guide title),熊谷陣屋,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,並木宗輔 Namiki Sosuke and others,"Puppet play (ningyo joruri), act 3",1751 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/313/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0033,Kabuki,祇園祭礼信仰記 金閣寺,ぎおんさいれいしんこうき きんかくじ,Gion Sairei Shinkoki: Kinkakuji,The Golden Pavilion,Yes (Kabuki Play Guide title),金閣寺,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,中邨阮爺 Nakamura Akei and others,"Puppet play (ningyo joruri), act 4",1757 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/338/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0034,Kabuki,本朝廿四孝 十種香・奥庭狐火,ほんちょうにじゅうしこう じゅしゅこう・おくにわきつねび,"Honcho Nijushiko: Jushuko, Okuniwa Kitsunebi",Japan's 24 Paragons of Filial Piety,Yes (Kabuki Play Guide title),十種香; 狐火,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,近松半二 Chikamatsu Hanji and others,"Puppet play (ningyo joruri), act 4",1766 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/366/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0035,Kabuki,与話情浮名横櫛,よわなさけうきなのよこぐし,Yowa Nasake Ukina no Yokogushi,The Love Affair of Yosaburo and Otomi,Yes (Kabuki Play Guide title),切られ与三; お富与三郎; 源氏店,世話物,Domestic play (sewamono),三世瀬川如皐 Segawa Joko III,"Original kabuki, drawn from a storyteller's tale",1853,,,,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/399/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0035,Kabuki,与話情浮名横櫛,よわなさけうきなのよこぐし,Yowa Nasake Ukina no Yokogushi,The Love Affair of Yosaburo and Otomi,Yes (Kabuki Play Guide title),切られ与三; お富与三郎; 源氏店,世話物,Domestic play (sewamono),三代目瀬川如皐 Segawa Jokō III (Play Guide),"Original kabuki, drawn from a storyteller's tale","January 1853, Nakamura-za, Edo (Play Guide)","The beach at Kisarazu (Chiba); three years later, a kept woman's house at Genjidana in Kamakura (standing in for Gen'yadana in Edo)",与三郎 Yosaburō; お富 Otomi; 蝙蝠安 Kōmori Yasu; 和泉屋多左衛門 Izumiya Tazaemon; 赤間源左衛門 Akama Genzaemon; 番頭藤八 the clerk Tōhachi,,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/399/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"The speech: ""Shiganee koi no nasake ga ada"" (a worthless love was my undoing) begins Yosaburō's reproach in seven-five rhythm, which ends by saying that not even the Buddha could have guessed Otomi was alive. It is among the best-known speeches in kabuki. The Play Guide suggests listening to it from Otomi's side.
+
+""Iyasa Otomi, hisashiburi da naa"": the line just before it, as he drops the polite ""madam"" and names her. Regulars wait for it.
+
+Love at first sight: on the beach the two pass and look back at each other. Traditionally Yosaburō is so lost that his jacket slips from his shoulders without his noticing.
+
+The scars: thirty-four cuts. Uzaemon XV, a famous Yosaburō, chose to show them by simply rolling up one sleeve.
+
+Otomi: she comes back from the bathhouse with a red bran bag between her teeth, and at the shock of his name puts a hand to her breast with the fingers kept together. These small, exact touches were recorded by the onnagata Baikō VI.
+
+Kōmori Yasu: the small-time crook with a bat tattooed on his cheek is a prized character part. He does the talking until Yosaburō cuts in.
+
+December 2026: Danjūrō and Tamasaburō, in two scenes (the meeting and Genjidana).","名ぜりふ：「しがねえ恋の情けが仇」に始まる与三郎の七五調のせりふは、歌舞伎でもっとも有名なものの一つ。言われるお富の身になって聞くのも一興（演目案内）。
+
+「いやさお富、久しぶりだなあ」：その直前のひと言。「おかみさんへ、お富さんへ」から呼び捨てに変わる間が聞きどころ。
+
+見染め：浜辺ですれ違い、互いに振り返る。与三郎が見とれて羽織を落とすのがおなじみの型。
+
+傷：三十四か所の刀傷。十五代目羽左衛門は左の腕をまくって見せるだけに改めたという。
+
+お富：湯帰りに赤い糠袋をくわえる姿、与三郎の名のりに胸を押さえる手つきなど、世話物の女方の細かな工夫（六代目梅幸の芸談）。
+
+蝙蝠安：頬に蝙蝠の入れ墨のある小悪党。味のある脇の大役。
+
+2026年12月は團十郎と玉三郎で、見染めと源氏店の二場。","Yosaburō is the adopted heir of a well-off Edo shop. Feeling that the true-born younger son should inherit, he misbehaves on purpose, gets himself disowned and is sent to stay with acquaintances in Kisarazu, across the bay. Otomi, once a celebrated Edo geisha, lives there as the mistress of the local boss, Akama Genzaemon. On the beach they pass each other and both are struck.
+
+When Genzaemon goes away, Otomi calls Yosaburō to the villa. They are discovered. Otomi runs and throws herself into the sea; Yosaburō is caught, slashed in thirty-four places on face and body, and thrown out. Otomi, barely alive, is pulled from the water by a passing boat. (This scene is not in the December 2026 programme.)
+
+Three years later, in Kamakura. Otomi lives in comfort at Genjidana, kept by Tazaemon, head clerk of the Izumiya. Home from the bath, she passes the time powdering the face of a silly clerk.
+
+Yosaburō, ruined, has become the partner of Kōmori Yasu and lives by extortion, using his scars. The two call at the house for money. Otomi, bored with the haggling, tosses them a small coin. Yasu is ready to leave. Yosaburō stops him, turns to the woman and names himself. He shows the scars, mocks her easy life and claims the house as her husband.
+
+Tazaemon comes home. Otomi blurts out that the visitor is her brother. Tazaemon calmly says there is nothing between himself and Otomi, and gives Yosaburō money to start a trade. After he leaves, Otomi opens the amulet bag he handed her: the birth record inside shows that Tazaemon is her own elder brother. The lovers, together again, are grateful to him.","江戸の小間物問屋伊豆屋の養子与三郎は、実子の弟に跡目を譲ろうとわざと放蕩して勘当され、木更津に預けられている。土地の親分赤間源左衛門の妾で、元は江戸の芸者だったお富と浜辺ですれ違い、互いに一目で惹かれ合う。
+
+源左衛門の留守に二人は逢うが、見つかってしまう。お富は海へ飛び込み、与三郎は顔や体に三十四か所の傷を受けて放り出される。お富は通りかかった船に助けられる（この場は2026年12月の上演には含まれない）。
+
+三年後の鎌倉。お富は和泉屋の番頭多左衛門に囲われ、源氏店の妾宅で不自由なく暮らしている。
+
+落ちぶれた与三郎は蝙蝠安の相棒となり、傷を元手に強請りをしている。二人が源氏店を訪れ、お富が一分を投げ与えると、与三郎が向き直って名のり、傷を見せて恨みを言う。
+
+そこへ多左衛門が帰る。お富はとっさに「兄さんだ」と言いつくろう。多左衛門はお富とは男女の仲ではないと言い、与三郎に金を与える。多左衛門が去った後、守袋の臍の緒書から、多左衛門こそお富の実の兄と分かり、二人は感謝する。","Misome (the meeting on Kisarazu beach) and Genjidana, the two scenes in the December 2026 programme. Often Genjidana is given alone. The full play runs to nine acts and eighteen scenes.",Yosaburō's scars and the hand towel hiding his face; the bat tattoo on Yasu's cheek; Otomi's red bran bag; the amulet bag with the birth record.,not stated in the source,"By Segawa Jokō III, first staged at the Nakamura-za in January 1853, and said to be based on a real episode in the youth of the Nagauta singer Yoshimura Isaburō IV. Danjūrō VIII created Yosaburō and had a great hit; he took his own life in Osaka the following year. Genjidana stands for Gen'yadana, a real corner of what is now Nihonbashi Ningyōchō in Tokyo. The 1954 hit song Otomi-san, sung by Kasuga Hachirō, borrowed the play's most famous lines. Later acts, rarely seen, send Yosaburō into exile and back. Jokō also wrote the dance Kioijishi (PLAY-KAB-0024).",三代目瀬川如皐作。嘉永6年（1853）1月江戸中村座初演。長唄の四代目芳村伊三郎の若いころの実体験が題材といわれる。与三郎を初演した八代目團十郎は大当たりをとったが、翌年大坂で自刃した。「源氏店」は実在の地名「玄冶店」（現在の日本橋人形町の一部）のこと。昭和29年の春日八郎の歌謡曲「お富さん」は本作の名ぜりふを取り入れている。九幕十八場の長い芝居で、後半では与三郎の島送りなどが描かれるが、上演はまれ。如皐は舞踊『勢獅子』（PLAY-KAB-0024）の作者でもある。
 PLAY-KAB-0036,Kabuki,加賀見山旧錦絵,かがみやまこきょうのにしきえ,Kagamiyama Kokyo no Nishikie,The Women's Chushingura,Yes (Kabuki Play Guide title),鏡山; 尾上岩藤,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,容楊黛 Yo Yotai,Puppet play (ningyo joruri),1782 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/417/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0037,Kabuki,曽根崎心中,そねざきしんじゅう,Sonezaki Shinju,The Love Suicides at Sonezaki,No. Common English title; the Play Guide's English page shows a tagline instead of a title,お初徳兵衛,世話物（義太夫狂言）,Domestic play (sewamono) from the puppet theatre,近松門左衛門 Chikamatsu Monzaemon; kabuki adaptation by 宇野信夫 Uno Nobuo,Puppet play (ningyo joruri),1703 (puppet theatre); modern kabuki revival 1953,,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/426/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0038,Kabuki,梅雨小袖昔八丈 髪結新三,つゆこそでむかしはちじょう かみゆいしんざ,Tsuyu Kosode Mukashi Hachijo: Kamiyui Shinza,Shinza the Barber,Yes (Kabuki Play Guide title),髪結新三,世話物,Domestic play (sewamono),河竹黙阿弥 Kawatake Mokuami,"Original kabuki, drawn from a storyteller's tale",1873,,,,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/441/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
@@ -505,7 +973,47 @@ PLAY-KAB-0047,Kabuki,菅原伝授手習鑑,すがわらでんじゅてならい�
 PLAY-KAB-0048,Kabuki,夏祭浪花鑑,なつまつりなにわかがみ,Natsu Matsuri Naniwa Kagami,The Summer Festival,Yes (Kabuki Play Guide title),夏祭; 団七,世話物（義太夫狂言）,Domestic play (sewamono) from the puppet theatre,"並木千柳 Namiki Senryu, 三好松洛 Miyoshi Shoraku, 竹田小出雲 Takeda Koizumo",Puppet play (ningyo joruri),1745 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/760/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0049,Kabuki (dance),春興鏡獅子,しゅんきょうかがみじし,Shunkyo Kagami Jishi,The Mirror Lion,Yes (Kabuki Play Guide title),鏡獅子; one of the 新歌舞伎十八番,所作事（石橋物）,"Dance (shosagoto), lion-dance group",福地桜痴 Fukuchi Ochi,"Reworking of an earlier lion dance, ultimately from the Noh play Shakkyo",1893,,,長唄 Nagauta,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/878/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0050,Kabuki (dance drama),紅葉狩,もみじがり,Momijigari,Maple Viewing,Yes (Kabuki Play Guide title),One of the 新歌舞伎十八番,舞踊劇,Dance drama,河竹黙阿弥 Kawatake Mokuami,Taken from the Noh play Momijigari,1887,,,竹本・長唄・常磐津 (three ensembles together),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/889/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0051,Kabuki (dance drama),身替座禅,みがわりざぜん,Migawari Zazen,The Zen Substitute,Yes (Kabuki Play Guide title),One of the 新古演劇十種,松羽目物・舞踊劇,Matsubame-mono comic dance drama,岡村柿紅 Okamura Shiko,Taken from the kyogen play Hanago,1910,,,常磐津 and 長唄,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/897/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
+PLAY-KAB-0051,Kabuki (dance drama),身替座禅,みがわりざぜん,Migawari Zazen,The Zen Substitute,Yes (Kabuki Play Guide title),One of the 新古演劇十種,松羽目物・舞踊劇,Matsubame-mono comic dance drama,岡村柿紅 Okamura Shikō (lyrics); music 七代目岸澤式佐 Kishizawa Shikisa VII and 五代目杵屋巳太郎 Kineya Mitarō V (Play Guide),Taken from the kyogen play Hanago,"March 1910, Ichimura-za, Tokyo (Play Guide)","A lord's mansion, shown on a Noh-style pine-board stage",山蔭右京 Yamakage Ukyō; 奥方玉の井 his wife Tamanoi; 太郎冠者 Tarōkaja (his servant); 侍女千枝・小枝 the maids Chieda and Saeda,常磐津 Tokiwazu and 長唄 Nagauta in alternation (Play Guide),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/897/,"Author, first performance and story checked against the official Kabuki Play Guide (link in column T), 2026-12-22. Deep-dive text is in our own words; staging tips also draw on general knowledge and should be spot-checked. Running time not given by the source.",,,"The wife: Tamanoi is usually played by a leading actor of male roles, big, deep-voiced and devoted. She should be funny because she loves him too much, not because she is a monster. In December 2026 it is Danjūrō.
+
+The return: Ukyō comes home at dawn, tipsy and still in a dream. Many people think this entrance is the best moment.
+
+One man, two lovers: telling the night to the figure under the robe, he dances both himself and Hanago, to Tokiwazu and Nagauta in turn. This was the hit of the premiere.
+
+Under the robe: we know it is the wife. Keep an eye on the robe while he talks.
+
+The unveiling: as in the kyogen original, it ends with the wife chasing him off.
+
+The language is close to kyogen and easy to follow, and the Play Guide notes it goes down well with audiences abroad. A good first kabuki.","奥方：玉の井は立役の俳優がつとめることが多い。怖いだけでなく、夫を愛しすぎるゆえのおかしみが大切。2026年12月は團十郎。
+
+朝帰り：ほろ酔いで夢見心地のまま戻る右京の出が、一番の見どころともいわれる。
+
+踊り分け：衾をかぶった相手に、花子との一夜を常磐津と長唄の掛け合いで、自分と花子を一人で踊り分けて語る。初演で大評判となった場面。
+
+衾の中：そこにいるのは奥方。語る右京と、衾の様子の両方を見たい。
+
+幕切れ：狂言と同じく、奥方に追い込まれて終わる。
+
+言葉は狂言に近く分かりやすい。海外公演でも人気（演目案内）で、初めての歌舞伎にも向く。","Yamakage Ukyō has had a letter from Hanago, a courtesan he became close to on his travels: she wants to see him. The difficulty is his wife Tamanoi, who adores him and never lets him out of her sight.
+
+He claims bad dreams and asks leave to go on a pilgrimage. She will not hear of a year or two away. With the maids' help a compromise is reached: one night of Zen meditation, alone, in the family chapel.
+
+Ukyō calls his servant Tarōkaja, seats him in his place under the meditation robe that covers the whole body, and hurries off to Hanago.
+
+Tamanoi comes with tea and sweets, pulls off the robe and finds the servant. Furious, she takes his place under it.
+
+At dawn Ukyō comes home happy and tipsy. To the seated figure he pours out the whole night, acting it out, and adds the rude things he said about his wife. Then he lifts the robe.","山蔭右京のもとに、旅先で懇意になった遊女花子から逢いたいという文が届く。しかし右京には、片時もそばを離れない情の深い奥方玉の井がいる。
+
+右京は夢見が悪いので修行の旅に出たいと言い出すが、奥方は大反対。侍女の取りなしで、屋敷内の持仏堂で一晩だけ座禅をすることが許される。
+
+右京は太郎冠者を呼び、身替りに座禅衾をかぶせて座らせ、花子のもとへ出かける。
+
+様子を見に来た奥方は衾をはがして太郎冠者を見つけ、怒り心頭。自分が衾をかぶって夫を待ち受ける。
+
+明け方、ほろ酔いで戻った右京は、相手が太郎冠者と思い込んだまま、花子との一夜をのろけ、奥方の悪口まで口にする。そして衾を取ると…。",One act. High points: the bargaining for one night; the substitution; the dawn return; the danced account of the night; the unveiling.,"Pine-board backdrop (matsubame); the zazen-busuma, a robe worn over the head for all-night meditation.",not stated in the source,"Taken from the kyogen Hanago, one of the most difficult pieces in that repertoire, by Okamura Shikō, a critic and playwright who went on to adapt many kyogen as kabuki dances; this was his first. At the premiere in March 1910 the three leads were all in their twenties: Kikugorō VI (24), Mitsugorō VII (27) and Kichiemon I (23). Its success led to Bō Shibari, Tachi Nusubito and Chatsubo, and it was added to the Onoe family's collection Shinko Engeki Jusshu.
+
+If you know kyogen: the plot is Hanago's, opened out with music and dance.","狂言の大曲『花子』をもとに岡村柿紅が作詞した松羽目物。柿紅が狂言を歌舞伎舞踊に移した第一作。明治43年（1910）3月東京市村座初演で、右京の六代目菊五郎は24歳、玉の井の七代目三津五郎は27歳、太郎冠者の初代吉右衛門は23歳だった。この成功から『棒しばり』『太刀盗人』『茶壺』などが生まれ、菊五郎家の「新古演劇十種」にも加えられた。
+
+狂言を知っている方へ：筋は『花子』そのまま。音楽と踊りでふくらませている。"
 PLAY-KAB-0052,Kabuki,助六由縁江戸桜,すけろくゆかりのえどざくら,Sukeroku Yukari no Edozakura,Sukeroku: Flower of Edo,Yes (Kabuki Play Guide title),助六; one of the 歌舞伎十八番,世話物（荒事・和事）,Edo townsman play mixing rough and soft styles,to research,"Original kabuki, tied to the Soga brothers cycle",1713,,,河東節 Kato-bushi (in the Ichikawa family version),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/930/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0053,Kabuki,花街模様薊色縫 十六夜清心,さともようあざみのいろぬい いざよいせいしん,Sato Moyo Azami no Ironui: Izayoi Seishin,The Love Story of Izayoi & Seishin,Yes (Kabuki Play Guide title),十六夜清心; original title 小袖曽我薊色縫,世話物,Domestic play (sewamono),河竹黙阿弥 Kawatake Mokuami,Original kabuki,1859,,,清元 Kiyomoto (riverbank scene),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/1015/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0054,Kabuki (dance drama),船弁慶,ふなべんけい,Funa Benkei,Benkei and the Boat,Yes (Kabuki Play Guide title),One of the 新歌舞伎十八番,松羽目物・舞踊劇,Matsubame-mono dance drama,河竹黙阿弥 Kawatake Mokuami,Taken from the Noh play Funa Benkei,1885,,,長唄 Nagauta,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/1049/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
@@ -553,7 +1061,87 @@ PLAY-KAB-0095,Kabuki,芦屋道満大内鑑 葛の葉,あしやどうまんおお
 PLAY-KAB-0096,Kabuki,倭仮名在原系図 蘭平物狂,やまとがなありわらけいず らんぺいものぐるい,Yamatogana Ariwara Keizu: Ranpei Monogurui,Yamatogana Ariwara Keizu (Rampei's Madness),Yes (Kabuki Play Guide title),蘭平物狂,時代物（義太夫狂言）,History play (jidaimono) from the puppet theatre,浅田一鳥 Asada Itcho and others,"Puppet play (ningyo joruri), act 4",1752 (puppet theatre),,,竹本 Takemoto,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/2230/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0097,Kabuki,元禄忠臣蔵,げんろくちゅうしんぐら,Genroku Chushingura,Genroku Chushingura,Yes (Kabuki Play Guide title),"Ten-part cycle; often staged parts 御浜御殿綱豊卿, 大石最後の一日",新歌舞伎,Shin-kabuki (modern play by an outside author),真山青果 Mayama Seika,"Original modern cycle on the Ako revenge, using historical names",1934 to 1941,,,,,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/2264/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
 PLAY-KAB-0098,Kabuki,天衣紛上野初花 河内山と直侍,くもにまごううえののはつはな こうちやまとなおざむらい,Kumo ni Magou Ueno no Hatsuhana: Kochiyama to Naozamurai,Kumo ni Magou Ueno no Hatsuhana (Kochiyama & Naozamurai),Yes (Kabuki Play Guide title),河内山; 直侍; dance scene 忍逢春雪解 (三千歳),世話物,Domestic play (sewamono),河竹黙阿弥 Kawatake Mokuami,"Original kabuki, drawn from a storyteller's tale",1881,,,清元 Kiyomoto (Michitose scene),,Standard repertoire,,https://enmokudb.kabuki.ne.jp/repertoire/2293/,"Title, reading and English title: Kabuki Play Guide (enmokudb.kabuki.ne.jp), checked 2026-12-19. Author, date and category: general reference knowledge, not yet checked against a source.",,,,,,,,,,,
-PLAY-KAB-0099,Kabuki (dance),お国山三 春霞歌舞伎草紙,おくにさんざ はるがすみかぶきぞうし,Okuni Sanza: Harugasumi Kabuki Zoshi,Okuni and Sanza: A Kabuki Tale in Spring Mist,"No, unofficial",,to research,to research,長谷川時雨 Hasegawa Shigure (per the programme),to research,to research,,,to research,,To research,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Title, reading and author from the December 2026 Kabuki-za programme on kabuki-bito.jp, checked 2026-12-19. Nothing else checked yet.",,,,,,,,,,,
-PLAY-KAB-0100,Kabuki,刺青奇偶,いれずみちょうはん,Irezumi Chohan,The Gambler's Tattoo,"No, unofficial",,新歌舞伎,Shin-kabuki (modern play by an outside author),長谷川伸 Hasegawa Shin (per the programme),to research,to research,,,,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Title, reading and author from the December 2026 Kabuki-za programme on kabuki-bito.jp, checked 2026-12-19. Nothing else checked yet.",,,,,,,,,,,
-PLAY-KAB-0101,Kabuki,赤穂義士外伝の内 忠僕元助,あこうぎしがいでんのうち ちゅうぼくもとすけ,Chuboku Motosuke,The Loyal Servant Motosuke,"No, unofficial",,新作歌舞伎,New kabuki,"竹柴潤一 Takeshiba Jun'ichi (script), from the kodan of 神田松鯉 Kanda Shori; directed by 西森英行 (per the programme)","Kodan storytelling (Ako gishi gaiden, side-stories of the forty-seven ronin)","December 2026, Kabuki-za (billed as a new work)",,,,,New work,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Title, reading and credits from the December 2026 Kabuki-za programme on kabuki-bito.jp, checked 2026-12-19. Nothing else checked yet.",,,,,,,,,,,
-PLAY-KAB-0102,Kabuki (dance),伊達娘恋緋鹿子 櫓のお七,だてむすめこいのひがのこ やぐらのおしち,Date Musume Koi no Higanoko: Yagura no Oshichi,Oshichi at the Fire Tower,"No, unofficial",櫓のお七,to research,to research,to research,to research,to research,,,to research,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Title and reading from the December 2026 Kabuki-za programme on kabuki-bito.jp, checked 2026-12-19. Nothing else checked yet.",,,,,,,,,,,
+PLAY-KAB-0099,Kabuki (dance),お国山三 春霞歌舞伎草紙,おくにさんざ はるがすみかぶきぞうし,Okuni Sanza: Harugasumi Kabuki Zoshi,Okuni and Sanza: A Kabuki Tale in Spring Mist,"No, unofficial",,舞踊劇,Dance drama,長谷川時雨 Hasegawa Shigure (per the programme),"The tradition that Okuni, founder of kabuki, and Nagoya Sanza were lovers (per the programme)",not stated on the programme page; to check,not stated in the source (the world of early kabuki dance),出雲阿国 Izumo no Okuni; 名古屋山三 Nagoya Sanza (her dead lover),to research,,To research,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Story and author from the official programme note only (December 2026 Kabuki-za page, link in column T), checked 2026-12-22. The note does not give the ending, the music or the date of first performance. Running time not given by the source.",,,"The origin story: Okuni of Izumo is remembered as the founder of kabuki. The piece puts on stage the ""kabuki odori"" that was the craze of her day.
+
+The ghost lover: as she dances in memory of Nagoya Sanza, he appears as he was in life. Watch how the piece marks his entrance and how the two dance together.
+
+A picture scroll: the programme compares the look to a painted handscroll, gorgeous and dreamlike.
+
+Sanza again: the same dandy is one of the two rivals in Sayaate (PLAY-KAB-0015).","歌舞伎の始まり：出雲阿国は歌舞伎の始祖として知られる。当時流行した「かぶき踊り」の模様が舞台を彩る。
+
+亡き恋人：阿国が山三を偲んで踊り始めると、在りし日の山三が姿を現す。その出と、二人の連れ舞に注目。
+
+絵巻物の趣：公式の解説は「絵巻物さながらの華やかで幻想的な雰囲気」とする。
+
+名古屋山三：『鞘當』（PLAY-KAB-0015）で不破と争う伊達男と同じ人物。","Okuni of Izumo, known as the founder of kabuki, and Nagoya Sanza, a famously handsome man of fashion, are said to have been lovers. Sanza is dead. When Okuni begins to dance in his memory, he appears before her as he was in life...
+
+The programme note gives no more of the story.","歌舞伎の始祖として知られる出雲阿国と、美貌の伊達男・名古屋山三は恋仲だったといわれる。阿国が亡き山三を偲んで踊り始めると、在りし日の山三が姿を現し…。
+
+公式の解説はここまで。",One scene.,Not described in the source.,not stated in the source,"Written by Hasegawa Shigure, playwright and novelist, from the tradition that Okuni and Sanza were lovers. The date of first performance is not on the programme page and is still to check.",劇作家・小説家の長谷川時雨が、阿国と山三が恋仲であったという逸話をもとに書いた舞踊劇。初演年は公演ページに記載がなく未確認。
+PLAY-KAB-0100,Kabuki,刺青奇偶,いれずみちょうはん,Irezumi Chohan,The Gambler's Tattoo,"No, unofficial",,新歌舞伎,Shin-kabuki (modern play by an outside author),長谷川伸 Hasegawa Shin (per the programme),to research,to research,not stated in the source,"半太郎 Hantarō (a gambler); お仲 Onaka (a former bar hostess, his wife); 鮫の政五郎 Same no Masagorō",,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Story and author from the official programme note only (December 2026 Kabuki-za page, link in column T), checked 2026-12-22. The note does not give the ending, the setting or the date of first performance. Running time not given by the source.",,,"The tattoo scene: gravely ill, and wanting only that he give up gambling, Onaka tattoos a die on Hantarō's arm. The programme names this as the great scene.
+
+The title: irezumi means tattoo, and the characters for ""odd and even"" are read chōhan, the dice game.
+
+The last bet: a gambler stakes everything once more, this time for his wife. The note asks what that final game is and does not answer, so neither do we.
+
+Plain speech: a 20th-century play in everyday language by the author of Ippongatana Dohyōiri (PLAY-KAB-0004). It has the same world of drifters and bar women and the same ache.","刺青の場：重い病に伏したお仲が、博奕をやめてほしい一心で、半太郎の腕に骰子の刺青を彫る。公式の解説が挙げる大きなみどころ。
+
+外題：「奇偶」を「ちょうはん」（丁半）と読ませる。
+
+最後の大勝負：博奕好きの男が女房のために出る勝負とは。解説は結末を明かしていない。
+
+新歌舞伎：『一本刀土俵入』（PLAY-KAB-0004）と同じ長谷川伸の作。せりふは分かりやすく、流れ者と酌婦の世界、哀切な味わいも共通する。","Onaka, worn out by life as a bar hostess, throws herself into the water. The man who happens to save her is Hantarō, a born gambler who has been driven out of Edo because of it. Her life has been one misfortune after another, and his simple straightness moves her. She follows him.
+
+They become husband and wife. Then Onaka falls gravely ill. Wanting only that he stop gambling, she tattoos a die on his arm.
+
+And Hantarō, for his wife's sake, goes to one last great game... The programme note stops there.","酌婦勤めに疲れて身投げしたお仲を偶然助けたのは、生来の博奕好きのために江戸を追われた半太郎。不幸続きだったお仲は、純粋で真っすぐな半太郎に心を打たれ、後を追う。
+
+やがて二人は夫婦となるが、お仲は重い病に伏す。博奕をやめてほしい一心で、お仲は半太郎の腕に骰子の刺青を彫る。
+
+そして半太郎は女房のために最後の大勝負に出る…。公式の解説はここまで。",The tattoo scene is the one the programme singles out. Scene list not given in the source.,The die tattooed on Hantarō's arm. Other props are not described in the source.,not stated in the source,"One of the best-known plays of Hasegawa Shin, who wrote novels and plays before and after the war. The programme calls it a masterpiece of shin-kabuki about the love between a husband and wife. The date of first performance is not on the programme page and is still to check.",戦前戦後を通じて小説・戯曲に多くの名作を残した長谷川伸の代表作の一つ。公式には「夫婦の情愛を描く新歌舞伎の傑作」。初演年は公演ページに記載がなく未確認。
+PLAY-KAB-0101,Kabuki,赤穂義士外伝の内 忠僕元助,あこうぎしがいでんのうち ちゅうぼくもとすけ,Chuboku Motosuke,The Loyal Servant Motosuke,"No, unofficial",,新作歌舞伎,New kabuki,"竹柴潤一 Takeshiba Jun'ichi (script), from the kodan of 神田松鯉 Kanda Shori; directed by 西森英行 (per the programme)","Kodan storytelling (Ako gishi gaiden, side-stories of the forty-seven ronin)","December 2026, Kabuki-za (billed as a new work)","Edo, 13 December 1702 (old calendar), the day before the Akō raid","下部元助 the servant Motosuke; 片岡源五右衛門 Kataoka Gengoemon (his master, one of the Akō retainers); 浅野内匠頭 Asano Takumi-no-kami",,,New work,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Story and credits from the official programme note only (December 2026 Kabuki-za page, link in column T), checked 2026-12-22. The note does not give the ending. The reading of the director's name 西森英行 is not checked. Running time not given by the source.",,,"The eve of the raid: the action falls on the day before the forty-seven rōnin attack Kira's mansion. Everyone on stage knows what tomorrow means.
+
+Not a samurai: Motosuke is a servant. The play asks what loyalty looks like in a man with no rank and no place in the famous revenge.
+
+The dismissal: his master tries to let him go; Motosuke will not hear of it. That contest between the two men is the heart of the piece.
+
+From storytelling: it comes from kōdan, solo narrative performance, as told by Kanda Shōri, a Living National Treasure.
+
+A new work: first staged in December 2026 by the team behind earlier kabuki versions of kōdan stories.","討入り前日：赤穂義士が吉良邸へ討ち入る前日の物語。誰もが明日の意味を知っている。
+
+武士ならぬ忠義：元助は下部。名高い仇討ちの表には出ない、無名の男の忠義を描く。
+
+暇乞い：主人は元助に暇を出そうとし、元助は聞き入れない。主従の心の交流が眼目。
+
+講談から：人間国宝の講談師・神田松鯉の口演による「赤穂義士外伝」の一つが原作。
+
+新作：これまでの講談シリーズのスタッフによる新作歌舞伎で、2026年12月初演。","13 December 1702. Tomorrow the former retainers of the Akō domain will attack Kira's mansion. One of them, Kataoka Gengoemon, means to release Motosuke, the servant who has been with him for years. Motosuke, loyal to the bone, flatly refuses to leave...
+
+The note says the play shows the efforts of a man who was no samurai behind the success of the raid, and the bond between master and servant. It does not give the ending.","元禄15年（1702）12月13日。翌日に吉良邸への討入りを控えた赤穂義士の片岡源五右衛門は、長らく仕えてきた元助に暇を出そうとするが、忠義に厚い元助は決して聞き入れず…。
+
+討入りを果たした義士たちの裏で奮闘した、武士ならぬ元助の功と、主人へのまっすぐな忠心を描く。結末は公式の解説に書かれていない。",not stated in the source,Not described in the source.,not stated in the source,"A new kabuki made from one of the Akō Gishi Gaiden, the side-stories of the forty-seven rōnin in the kōdan repertoire, as performed by Kanda Shōri. Script by Takeshiba Jun'ichi, directed by 西森英行 (per the programme). For the main story see Kanadehon Chūshingura (PLAY-KAB-0089) and Genroku Chūshingura (PLAY-KAB-0097).",講談「赤穂義士外伝」の一席（神田松鯉口演）を新作歌舞伎にしたもの。脚本竹柴潤一、演出西森英行（番付による）。本伝は『仮名手本忠臣蔵』（PLAY-KAB-0089）、『元禄忠臣蔵』（PLAY-KAB-0097）を参照。
+PLAY-KAB-0102,Kabuki (dance),伊達娘恋緋鹿子 櫓のお七,だてむすめこいのひがのこ やぐらのおしち,Date Musume Koi no Higanoko: Yagura no Oshichi,Oshichi at the Fire Tower,"No, unofficial",櫓のお七,舞踊劇（人形振り）,Dance drama with puppet-style acting (ningyō-buri),"菅専助 Suga Sensuke, 松田和吉 Matsuda Wakichi, 若竹笛躬 Wakatake Fuemi (the puppet play; Sekai Daihyakka)","Puppet play (ningyo joruri) Date Musume Koi no Higanoko, the fire-tower scene; based on a real case","Puppet theatre April 1773, Kita-Horie, Osaka (Sekai Daihyakka); a title dictionary gives October 1756, Osaka, not reconciled","Edo in heavy snow, at a fire watchtower","八百屋お七 Oshichi, the greengrocer's daughter (solo); 吉三郎 Kichisaburō, her lover, is spoken of",to research,,Standard repertoire,,https://www.kabuki-bito.jp/theaters/kabukiza/play/987/,"Story from the official programme note (December 2026 Kabuki-za page, link in column T); origin and history from the Sekai Daihyakka entry on kotobank.jp; checked 2026-12-22. Deep-dive text is in our own words; staging tips (the stage assistants, the closed gates) draw on general knowledge and should be spot-checked. Running time not given by the sources.",,,"Ningyō-buri: partway through, the actor stops moving like a person and moves like a bunraku puppet, with stage assistants behind her as ""puppeteers"". It shows a girl no longer in control of herself.
+
+The switch: watch for the moment human acting gives way to puppet movement, and the moment it comes back.
+
+The ladder: she climbs the fire tower in the snow. In the puppet theatre this climb, done with the puppeteers hidden, is the famous trick.
+
+The drum: sounding a false alarm is a serious crime. The programme's line is that her love burns hotter as the drumbeat quickens.
+
+Snow and colour: a girl in a bright kimono against a white stage.
+
+Solo: Shichinosuke carries the piece alone.","人形振り：途中から、俳優が文楽人形のような動きで演じ、後ろに人形遣い役が付く。恋に我を忘れた娘の心を表す演出。
+
+切り替わり：人の動きから人形の動きへ、そしてまた人へ戻る瞬間に注目。
+
+梯子：雪の中、火の見櫓へ登る。文楽では人形遣いが姿を見せずに操る型で知られる場面。
+
+太鼓：みだりに打てば重い罪。「太鼓の音が早まるほどに、燃える娘の恋心」（公式の解説）。
+
+雪と色：白一面の舞台に、あでやかな娘の衣裳。
+
+七之助が一人でつとめる。","Edo under heavy snow. Oshichi, a greengrocer's daughter, is in love with Kichisaburō, who is under official investigation and in danger. To save him she makes up her mind and runs up the fire watchtower...
+
+The programme gives no more than this. In the version this dance comes from, she strikes the alarm so that she can get to him, knowing it is a crime. In older tellings of the story Oshichi sets a fire to see her lover again; this version replaced arson with the alarm.","大雪の江戸。八百屋の娘お七は、詮議の身の上である恋人・吉三郎の危機を救うため、覚悟を決めて火の見櫓へ駆け上がってゆく…。
+
+公式の解説はここまで。もとの浄瑠璃では、お七が放火をするのではなく、火の見櫓の半鐘（歌舞伎では太鼓）を打つという趣向になっている。","The Fire Tower scene (the end of Act 6 of the puppet play), the only part regularly staged.",Fire watchtower with ladder and drum; falling snow; puppet-style movement with stage assistants.,not stated in the source,"From the eight-act puppet play Date Musume Koi no Higanoko (Osaka, 1773), itself a reworking of earlier Oshichi plays. The programme says it is based on a real incident that arose from one girl's love. Its new idea, having her sound the alarm instead of starting a fire, was a success; in the puppet theatre she strikes a bell, in kabuki a drum. Kabuki took the scene into several plays and it became an independent dance piece built around puppet-style acting.",安永2年（1773）大坂初演の人形浄瑠璃『伊達娘恋緋鹿子』（八巻）の「火の見櫓」の段による。先行するお七吉三物の改作で、お七が放火するのではなく半鐘（歌舞伎では太鼓）を打つという新趣向が成功した。のちに歌舞伎にも採り入れられ、人形振りを見せ場とする独立した所作事となった（世界大百科）。実在の事件がもと（公式の解説）。
