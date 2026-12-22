@@ -4,12 +4,15 @@ Usage:  python3 scripts/sync_site.py <preview folder holding site/ and build/> .
 
 Public settings (the preview keeps its own):
   1. Unverified listings are hidden unless the visitor ticks the box.
-  2. Art-form photos are left out until their sources and permissions are confirmed (img/ is not copied).
+  2. Only art-form pictures listed in scripts/cleared_images.json are shown, each with its credit and
+     licence. The preview's own img/ folder is never copied; cleared files live in docs/img/.
   3. The "Look" design switch is removed; the site uses the chosen look.
 Each change must match the source exactly once, otherwise the script stops, so a change in
 the preview code can never silently skip a public setting.
 """
 import re, shutil, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from cleared_images import form_img_js
 
 src, repo = sys.argv[1], sys.argv[2]
 for name in ("style.css", "index.html", "data.json", "placeholder-noh-mask.svg"):
@@ -27,7 +30,7 @@ def swap(pattern, new, text, flags=0):
 
 js = swap(r"preview: true", "preview: false", js)
 js = swap(r"localStorage\.getItem\('tsg-preview'\) !== '0'", "localStorage.getItem('tsg-preview') === '1'", js)
-js = swap(r"const FORM_IMG = \{.*?\} \};", "const FORM_IMG = {};", js, re.S)
+js = swap(r"const FORM_IMG = \{.*?\} \};", form_img_js(), js, re.S)
 js = swap(r"\n\s*<label>\$\{T\('Look', 'デザイン'\)\}.*?</select></label>", "", js)
 # the public site always uses the print look, whatever was stored or put in the address
 js = swap(r"S\.look = localStorage\.getItem\('tsg-look2'\) \|\| 'print';", "S.look = 'print';", js)
