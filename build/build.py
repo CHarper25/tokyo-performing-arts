@@ -352,6 +352,17 @@ for p in tab("Weekly Picks"):
         continue
     picks.append({"week": week, "id": lid, "en": p["Why (EN)"], "ja": p["Why (JA)"]})
 
+# ---------- visitor guides: one per venue, for people who do not read Japanese ----------
+# A guide is labelled "not yet checked by a person" on the site until the "Checked by" cell names who vetted it.
+for g in tab("Visitor Guides"):
+    v = venues.get(g.get("Venue ID", ""))
+    if not v or not g.get("Guide (EN)"):
+        continue
+    by = next((g[k] for k in g if k.startswith("Checked by")), "")
+    v["guide"] = {"id": g["Guide ID"], "en": g["Guide (EN)"], "ja": g.get("Guide (JA)", ""),
+                  "sources": re.findall(r"https?://\S+", g.get("Sources (official pages)", "")),
+                  "read": g.get("Sources read on", ""), "by": by, "on": g.get("Checked on", "")}
+
 data = {"learn": learn, "picks": picks, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}

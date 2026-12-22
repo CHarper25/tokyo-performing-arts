@@ -35,6 +35,7 @@ PUBLIC_TABS = {
     "Art Forms": "art_forms",
     "Learn": "learn",
     "Weekly Picks": "weekly_picks",
+    "Visitor Guides": "visitor_guides",
     "Field Guide": "field_guide",
 }
 # Left out on purpose: Changelog, Validation, Refresh Sources, Lookup the-noh,

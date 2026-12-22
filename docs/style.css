@@ -655,3 +655,5 @@ img.avatar { object-fit: cover; padding: 0; }
 .follow-box h3 { font-size: 1rem; margin: 10px 0 4px; }
 .follow-box p { margin: 0 0 6px; }
 .follow-box ul { margin: 0; padding-left: 1.2em; }
+.follow-box.guide { border-left-style: dashed; }
+.follow-box .follow-box { border-left: 0; padding-left: 0; }

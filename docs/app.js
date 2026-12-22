@@ -360,6 +360,7 @@ V.venue = slug => {
     [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps)}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(' · '), true]])}</div>
   ${v.addrJa || v.addrEn ? '' : `<p class="note">${T('The street address has not been checked on the venue’s own page yet. The map link searches on the venue’s name.', '住所は公式ページで未確認です。地図リンクは会場名で検索します。')}</p>`}
+  ${v.guide ? section(T('Visiting without Japanese', '日本語がわからない方へ'), guideBox(v)) : ''}
   ${section(T('Upcoming here', 'この会場の今後の公演') + ` (${up.length})`, cards(up, T('No upcoming listings recorded.', '今後の公演は未登録です。')))}`;
 };
 
@@ -566,6 +567,19 @@ V.for = k => {
   ${cards(ls, T('No upcoming listings match.', '該当する今後の公演はありません。'))}`;
 };
 
+// Visitor guide for people who do not read Japanese. Drafted from the official pages listed under it,
+// and labelled as unchecked until the Sheet names the person who vetted it.
+function guideBox(v, short) {
+  const g = v && v.guide; if (!g) return '';
+  const paras = T(g.en, g.ja || g.en).split('\n').filter(Boolean).map(p => { const i = p.search(/[:：]/); return `<p>${i > 0 && i < 60 ? `<b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}` : esc(p)}</p>`; });
+  const label = g.by ? `<span class="badge">${esc(T('Checked by ' + g.by, g.by + ' が確認') + (g.on ? T(' on ', '・') + g.on : ''))}</span>`
+    : `<span class="badge b-unv">${T('Not yet checked by a person', '人による確認はまだです')}</span>`;
+  const body = short ? paras.slice(0, 2).join('') + `<p><a href="#venue-${v.slug}">${T('Read the full venue guide', '会場ガイドをすべて読む')} →</a></p>` : paras.join('');
+  return `<div class="follow-box guide"><p class="meta">${label} ${g.by ? '' : T('Written from the official pages below. Nobody has yet tested it on a real visit.', '下記の公式ページをもとに作成しました。実際の来場による確認はまだです。')}</p>${body}
+    ${short ? '' : `<p class="meta">${T('Sources, read ', '出典（確認日 ')}${esc(g.read)}${T(': ', '）：')}${g.sources.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>
+    <p class="meta">${T('Been there and something is wrong or missing? ', '実際に行って気づいた点があれば ')}${reportLink(g.id, v.ja, T('Tell us', 'お知らせください'))}</p>`}</div>`;
+}
+
 // "Following the show without Japanese": what the organiser states about language, plus links to our story summaries.
 // Only facts already in the database are shown; nothing here rates a show by guesswork.
 function followBox(l) {
@@ -577,6 +591,7 @@ function followBox(l) {
     ${plays.length ? `<h3>${T('Read the story first', '先にあらすじを読む')}</h3>
     <p>${T('If you know the plot before you sit down, you can follow the action on stage without following the words.', 'あらすじを知っておくと、言葉がわからなくても舞台の流れを追えます。')}</p>
     <ul>${plays.map(pl => `<li><a href="#play-${pl.id}">${esc(S.lang === 'en' ? (pl.en || pl.romaji || pl.ja) : pl.ja)}</a>${S.lang === 'en' ? ` <span lang="ja">${esc(pl.ja)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+    ${D.venueBy[l.venue] && D.venueBy[l.venue].guide ? `<h3>${T('At the venue', '会場について')}</h3>${guideBox(D.venueBy[l.venue], true)}` : ''}
   </div>`);
 }
 
