@@ -566,6 +566,20 @@ V.for = k => {
   ${cards(ls, T('No upcoming listings match.', '該当する今後の公演はありません。'))}`;
 };
 
+// "Following the show without Japanese": what the organiser states about language, plus links to our story summaries.
+// Only facts already in the database are shown; nothing here rates a show by guesswork.
+function followBox(l) {
+  const said = l.lang && !/^(not (stated|announced)|no english support stated)/i.test(l.lang);
+  const plays = [...new Set(l.prog.map(p => p.play))].map(id => D.playBy[id]).filter(pl => pl && T(pl.synEn, pl.synJa));
+  return section(T('Following the show without Japanese', '日本語がわからない方へ'), `<div class="follow-box">
+    <h3>${T('What the organiser says about language', '言語サポートについての主催者の記載')}</h3>
+    <p>${said ? esc(l.lang) : T('The organiser’s page does not mention English subtitles, an English guide or other language help.', '主催者のページには、英語字幕・英語ガイドなどの記載がありません。')}</p>
+    ${plays.length ? `<h3>${T('Read the story first', '先にあらすじを読む')}</h3>
+    <p>${T('If you know the plot before you sit down, you can follow the action on stage without following the words.', 'あらすじを知っておくと、言葉がわからなくても舞台の流れを追えます。')}</p>
+    <ul>${plays.map(pl => `<li><a href="#play-${pl.id}">${esc(S.lang === 'en' ? (pl.en || pl.romaji || pl.ja) : pl.ja)}</a>${S.lang === 'en' ? ` <span lang="ja">${esc(pl.ja)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+  </div>`);
+}
+
 V.listing = id => {
   const l = D.listingBy[id]; if (!l || (!l.verified && !S.preview)) return V.missing();
   const f = l.forms[0], v = D.venueBy[l.venue];
@@ -584,9 +598,10 @@ V.listing = id => {
   <div class="detail"><div>
     <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(l.city)}${l.station ? ' · ' + esc(l.station) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
-      [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Language access', '言語サポート'), l.lang], [T('Group booking', '団体予約'), l.group],
+      [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Group booking', '団体予約'), l.group],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
     ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0])}</p>`) : ''}
+    ${followBox(l)}
     ${l.prog.length ? section(T('Programme', '番組'), '<div class="proglist">' + l.prog.map((p, i) => { const pl = D.playBy[p.play], head = p.part && (i === 0 || l.prog[i - 1].part !== p.part) ? `<h3 class="parthead">${esc(p.part)}</h3>` : '';
       const sub = [p.kind && S.lang === 'en' && p.kind !== 'Not stated' ? p.kind : '', pl ? (S.lang === 'en' ? pl.en || pl.romaji : pl.kana) : ''].filter(Boolean).join(' · ');
       const cast = (p.cast || []).length ? `<ul class="castlist">${p.cast.map(castLine).join('')}</ul>` : '';

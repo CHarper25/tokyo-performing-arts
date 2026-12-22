@@ -649,3 +649,9 @@ img.avatar { object-fit: cover; padding: 0; }
 [data-look] .chip[aria-pressed="true"], [data-look] .chip.on { background: var(--pine); border-color: var(--pine); color: var(--on-pine); }
 .chip[aria-pressed="true"]::before { content: "\2713\00a0"; }
 .lens-note { margin: 8px 0 0; font-size: .9rem; max-width: 640px; }
+
+/* "Following the show without Japanese" box on a listing page */
+.follow-box { border-left: 3px solid var(--pine); padding: 2px 0 2px 14px; max-width: 640px; }
+.follow-box h3 { font-size: 1rem; margin: 10px 0 4px; }
+.follow-box p { margin: 0 0 6px; }
+.follow-box ul { margin: 0; padding-left: 1.2em; }
