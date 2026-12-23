@@ -688,3 +688,23 @@ img.avatar { object-fit: cover; padding: 0; }
 .timeline .addcal-menu::before { display: none; }
 [data-look="print"] .addcal summary { border-radius: 2px; }
 @media (max-width: 720px) { .wk .act .addcal-menu { right: auto; left: 0; } }
+
+/* The "Next chapter" button on introduction pages: filled, in the accent colour, with larger text, so the
+   way onward stands out from the quieter "Previous" button beside it. */
+.prevnext a.nx { background: var(--pine); border-color: var(--pine); color: var(--on-pine); padding: 14px 18px; }
+.prevnext a.nx small { color: inherit; opacity: .9; font-size: .95rem; font-weight: 700; letter-spacing: .04em; }
+.prevnext a.nx b { font-size: 1.3rem; line-height: 1.3; }
+.prevnext a.nx b::after { content: ' \2192'; }
+.prevnext a.nx:hover { filter: brightness(.92); color: var(--on-pine); }
+[data-look="print"] .prevnext a.nx, [data-look="editorial"] .prevnext a.nx, [data-look="city"] .prevnext a.nx { background: var(--shu); border-color: var(--shu); color: #fff; }
+[data-look="print"] .prevnext a.nx:hover, [data-look="editorial"] .prevnext a.nx:hover, [data-look="city"] .prevnext a.nx:hover { color: #fff; }
+
+/* Introduction pages: the art form's picture, and the list of videos to watch (links out, nothing embedded). */
+.modfig { margin: 14px 0 18px; }
+.media { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 75ch; }
+.media a { display: flex; gap: 14px; align-items: center; padding: 12px 14px; border-radius: var(--radius); border: 1px solid var(--line); border-left: 4px solid var(--fc, var(--pine)); background: var(--surface); color: inherit; text-decoration: none; }
+.media a:hover { border-color: var(--pine); }
+.media .play { flex: none; width: 2.4em; height: 2.4em; display: grid; place-items: center; border-radius: 50%; background: var(--pine); color: var(--on-pine); font-size: .95rem; }
+.media b { display: block; font-family: var(--display); font-size: 1.02rem; line-height: 1.4; }
+.media small { color: var(--muted); font-size: .84rem; }
+[data-look="print"] .media .play { background: var(--shu); color: #fff; }

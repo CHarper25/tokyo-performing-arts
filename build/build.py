@@ -330,7 +330,19 @@ glossary = [{"form": form, "id": g["Glossary ID"], "term": g["Term (romaji)"], "
              "source": g["Source"], "checked": g["Last checked"]}
             for form, name in (("noh", "Glossary"), ("bunraku", "Bunraku Glossary"), ("kabuki", "Kabuki Glossary")) for g in tab(name)]
 
-# Introduction to Noh chapters (Learn tab). Related pages are written as "address=EN label=JA label".
+# Introduction chapters (Learn tab). Related pages are written as "address=EN label=JA label".
+# Media (videos and pictures to link to) is one item per line: kind | address | EN label | JA label | credit.
+MEDIA_COL = "Media (one per line: kind | address | EN label | JA label | credit)"
+def media_items(cell, chapter):
+    out = []
+    for line in (cell or "").splitlines():
+        if not line.strip():
+            continue
+        parts = [x.strip() for x in line.split(" | ")]
+        assert len(parts) == 5 and parts[0] in ("video", "photo") and parts[1].startswith("https://"), f"Learn chapter {chapter}: media line not understood: {line}"
+        out.append(dict(zip(("kind", "url", "en", "ja", "credit"), parts)))
+    return out
+
 play_ids = {p["id"] for p in plays}
 learn = []
 for c in records(tabs.get("Learn", [[]])):
@@ -342,7 +354,7 @@ for c in records(tabs.get("Learn", [[]])):
                   "sumEn": c["Summary (EN)"], "sumJa": c["Summary (JA)"],
                   "bodyEn": c["Body (EN, blank line between paragraphs)"], "bodyJa": c["Body (JA)"],
                   "plays": rel, "pages": [{"to": a, "en": b, "ja": j} for a, b, j in pages],
-                  "sources": c["Sources"], "checked": c["Last checked"]})
+                  "sources": c["Sources"], "checked": c["Last checked"], "media": media_items(c.get(MEDIA_COL, ""), c["Chapter ID"])})
 learn.sort(key=lambda c: (c["form"] != "noh", c["form"], c["n"]))
 
 # ---------- related plays (Play Links tab) ----------

@@ -1,4 +1,4 @@
-Chapter ID,Order,Title (EN),Title (JA),Summary (EN),Summary (JA),"Body (EN, blank line between paragraphs)",Body (JA),Related plays (Repertoire IDs separated by |),"Related pages (app address=EN label=JA label, separated by |)",Sources,Last checked,Module (art form)
+Chapter ID,Order,Title (EN),Title (JA),Summary (EN),Summary (JA),"Body (EN, blank line between paragraphs)",Body (JA),Related plays (Repertoire IDs separated by |),"Related pages (app address=EN label=JA label, separated by |)",Sources,Last checked,Module (art form),Media (one per line: kind | address | EN label | JA label | credit)
 LRN-01,1,What Noh is,能とは,"A masked dance-drama on a bare stage, and half of the art called Nōgaku.",何もない舞台で演じられる仮面の歌舞劇。狂言とともに「能楽」を成します。,"Noh is a form of theatre built from chant, dance and music. The lead actor often wears a mask, the stage has no scenery and no curtain, and the chorus and musicians sit in full view throughout. Movement is slow and stylised, so a few steps can stand for a long journey and a lowered mask for tears.
 
 Noh took shape between the late Kamakura period and the early Muromachi period, roughly the fourteenth century, out of older popular entertainments and ritual dances. Its hero is often a ghost, god or spirit who returns to tell of the past.
@@ -8,7 +8,7 @@ Noh shares its stage with Kyogen, a spoken comedy. Together the two are called N
 能は鎌倉時代の末から室町時代の初め、およそ十四世紀に、それ以前の芸能や祭礼の舞をもとに形づくられました。主人公は亡霊や神、精であることが多く、過去の出来事を語りに現れます。
 
 能は、せりふ中心の喜劇である狂言と同じ舞台で演じられ、あわせて「能楽」と呼ばれます。能楽は2001年にユネスコの傑作宣言を受け、2008年に無形文化遺産の代表一覧表に記載されました。",REP-NOH-0184|REP-NOH-0002,art-noh=Noh in brief=能の概要|art-kyogen=Kyogen in brief=狂言の概要|glossary=Glossary=用語集,"the-noh.com, What is Noh?: https://www.the-noh.com/en/world/what.html
-UNESCO, Nôgaku theatre: https://ich.unesco.org/en/RL/nogaku-theatre-00012",2026-12-19,noh
+UNESCO, Nôgaku theatre: https://ich.unesco.org/en/RL/nogaku-theatre-00012",2026-12-19,noh,"video | https://www.youtube.com/watch?v=lBl6FGVuFQo | Nôgaku Theatre: UNESCO's short film on Noh and Kyogen | ユネスコによる能楽（能と狂言）の紹介映像 | UNESCO, on YouTube"
 LRN-02,2,A short history,能の歴史,"From street entertainment to the shogun's official art, and through a near collapse in the 1860s.",大衆の芸能から幕府の式楽へ、そして明治の危機を越えて現代へ。,"The story begins in the Nara period, when an entertainment called sangaku arrived from China. It grew into sarugaku, a mix of mime, acrobatics and comic skits performed at shrines and by the roadside.
 
 By the fourteenth century, troupes in the Yamato region around Nara were competing for patrons in the capital. Kan'ami, who led one of them, brought a narrative dance called kusemai into sarugaku. His son Zeami, supported by the shogun Ashikaga Yoshimitsu, refined the art, made yūgen, a quiet and mysterious beauty, its ideal, and wrote plays such as Izutsu. More than fifty plays are attributed to him.
@@ -21,7 +21,7 @@ When the shogunate fell in 1868, the actors lost their patrons and the art was i
 
 豊臣秀吉は自ら能を習いました。江戸時代には徳川幕府が能と狂言を公式の芸能とし、大和の四座と新たにできた喜多流を公認しました。
 
-1868年に幕府が倒れると役者は後ろ盾を失い、能は存続の危機に立たされます。明治時代に新たな支援者と屋内の能楽堂を得て立ち直り、能と狂言をあわせて「能楽」と呼ぶようになりました。",REP-NOH-0017,performers=Performers today=現代の演者,"the-noh.com, Origins and history: https://www.the-noh.com/en/world/history.html",2026-12-19,noh
+1868年に幕府が倒れると役者は後ろ盾を失い、能は存続の危機に立たされます。明治時代に新たな支援者と屋内の能楽堂を得て立ち直り、能と狂言をあわせて「能楽」と呼ぶようになりました。",REP-NOH-0017,performers=Performers today=現代の演者,"the-noh.com, Origins and history: https://www.the-noh.com/en/world/history.html",2026-12-19,noh,
 LRN-03,3,The five schools,五つの流儀,"Lead actors belong to one of five schools, each with its own style and its own versions of the plays.",シテ方には五つの流儀があり、それぞれに芸風と演目の違いがあります。,"Every lead actor belongs to one of five schools: Kanze, Hōshō, Komparu, Kongō and Kita. The first four descend from the medieval Yamato troupes. Kita was founded in the early Edo period by an actor who had trained in Kongō.
 
 Each school has a character. Kanze is the most influential today and is known for its chant. Hōshō is described as dignified, Komparu, with its roots in Nara, as free and open, Kongō as graceful, and Kita as vigorous, in the spirit of the samurai who supported it.
@@ -35,7 +35,7 @@ The other professions have schools of their own: three for waki actors, two for 
 演目も流儀によって異なります。ある流儀にしかない曲や、曲名・演出が違う曲があります。このガイドの各演目ページには、上演する流儀を表示しています。
 
 ほかの役にもそれぞれ流儀があります。ワキ方に三流、狂言方に大蔵流と和泉流の二流、囃子方には楽器ごとに複数の流儀があります。",,plays=Browse the repertoire by school=流儀から演目をさがす|performers=Performers by school=流儀から演者をさがす,"the-noh.com, Shite-kata: https://www.the-noh.com/en/world/shite.html
-the-noh.com, Other Roles: https://www.the-noh.com/en/world/roles.html",2026-12-19,noh
+the-noh.com, Other Roles: https://www.the-noh.com/en/world/roles.html",2026-12-19,noh,
 LRN-04,4,Who is on stage,舞台に立つ人々,"Lead, companion, counterpart, chorus, musicians and attendants, each a lifelong specialism.",シテ、ツレ、ワキ、地謡、囃子方、後見。それぞれが生涯の専門です。,"A Noh play is carried by a small number of clearly defined roles. The shite is the lead, who sings and dances the central part. A tsure is a companion to the lead. The waki is the counterpart who meets the lead and draws out the story, often a travelling priest. A kokata is a role played by a child.
 
 Between the two halves of many plays a Kyogen actor, the ai, comes forward and retells the story in plainer words.
@@ -50,7 +50,7 @@ These are separate professions. A waki actor does not play the lead, and a drumm
 
 これらはそれぞれ独立した専門です。ワキ方がシテを演じることはなく、鼓の奏者が笛に替わることもありません。",REP-NOH-0002,glossary-1=Glossary: people and roles=用語集：人と役|performers=Performers=演者,"the-noh.com, Shite-kata: https://www.the-noh.com/en/world/shite.html
 the-noh.com, Other Roles: https://www.the-noh.com/en/world/roles.html
-the-noh.com Noh Terminology, Jiutaikata: https://db2.the-noh.com/edic/2008/07/jiutaikata.html",2026-12-19,noh
+the-noh.com Noh Terminology, Jiutaikata: https://db2.the-noh.com/edic/2008/07/jiutaikata.html",2026-12-19,noh,
 LRN-05,5,The stage,能舞台,"A roofed square of cypress, a bridgeway, and one painted pine.",屋根のある檜の四角い舞台、橋掛り、そして一本の松。,"The Noh stage is a square of Japanese cypress, 5.4 metres on each side, open to the audience with no curtain. It keeps its own roof even inside a modern theatre, a reminder that Noh was once performed outdoors.
 
 Four pillars hold up the roof. They matter to the performers: a masked actor sees very little, and the front corner pillar, the metsuke-bashira, tells the lead where the edge of the stage is.
@@ -64,7 +64,7 @@ Seats face the stage from two sides. Shōmen seats look at the front, waki-shōm
 正面奥の鏡板には老松が描かれており、どの曲でも変わりません。客席から見て左には橋掛りがのび、その前に三本の小さな松が植えられています。役者は五色の揚幕の奥から橋掛りを通って登場します。揚幕の奥には鏡の間があり、シテはそこで面をかけます。
 
 客席は舞台を二方向から囲みます。正面席、橋掛り側の横から見る脇正面席、その間の角にある中正面席です。当サイトの掲載公演では、脇正面や中正面は正面より安いことが多くなっています。",,glossary-2=Glossary: the stage=用語集：舞台|venues=Venues=会場,"the-noh.com, Stage: https://www.the-noh.com/en/world/stage.html
-Seat prices: this project's Listings tab",2026-12-19,noh
+Seat prices: this project's Listings tab",2026-12-19,noh,
 LRN-06,6,Masks and costume,面と装束,The mask tells you who the character is before a word is sung.,面を見れば、謡が始まる前にその役がどんな存在かがわかります。,"Performers call the mask omote, the face. Noh has more than two hundred types, sorted into broad families: the ritual old man of Okina, elders, women, men, demons, and ghosts and spirits. Knowing the family tells you what kind of being has walked on stage.
 
 Three masks are worth learning first. Ko-omote is a young, beautiful woman. Deigan is a woman with gold in her eyes, a sign that she is no longer quite of this world. Hannya is the horned mask of a woman turned demon by jealousy. In Aoi no Ue the lead wears Deigan in the first half and Hannya in the second.
@@ -79,7 +79,7 @@ Costumes, called shōzoku, are mostly silk and are layered, bulky and formal. Th
 
 衣装は装束と呼ばれ、多くは絹で、何枚も重ねた量感のある格式高い姿になります。最も華やかなのは唐織で、主に女性の役に用います。道具はごくわずかです。扇は刀にも盃にもなり、竹の骨組みに布を巻いた作リ物が、舟や庵、塚を表します。",REP-NOH-0002|REP-NOH-0171|REP-NOH-0184,glossary-5=Glossary: masks and costume=用語集：面と装束,"the-noh.com, Noh Masks: https://www.the-noh.com/en/world/mask.html
 the-noh.com Noh Terminology, Omote: https://db2.the-noh.com/edic/2009/03/omote.html
-the-noh.com Noh Terminology, Shōzoku: https://db2.the-noh.com/edic/2011/11/shozoku.html",2026-12-19,noh
+the-noh.com Noh Terminology, Shōzoku: https://db2.the-noh.com/edic/2011/11/shozoku.html",2026-12-19,noh,
 LRN-07,7,Music and chant,謡と囃子,"One flute, two or three drums, and voices that never harmonise.",笛一管と二、三の打楽器、そしてハーモニーを作らない声。,"The sung text is called utai. The actors and the chorus sing it in two styles: a strong, forceful one for solemn or heroic moments and a softer, melodic one for feeling and beauty. The chorus sings as one voice, with no harmonies.
 
 The ensemble, the hayashi, has four instruments. The flute is the only one that carries a melody. The kotsuzumi, a small drum held at the right shoulder, gives a soft sound and must be kept slightly moist. The ōtsuzumi, a larger drum held at the left side, gives a hard, dry crack, and its skins are heated before each performance to keep them dry. The taiko, a stick drum on a stand, appears only in some plays, usually when a god, demon or spirit dances in the second half.
@@ -89,7 +89,7 @@ You will also hear the drummers call out, with sounds such as yo and ho. These c
 囃子は四つの楽器で成り立ちます。旋律を奏でるのは笛だけです。小鼓は右肩にのせて打つ小さな鼓で、やわらかい音がし、革に適度な湿り気が必要です。大鼓は左側に構える大きめの鼓で、硬く乾いた音がし、演奏の前に革を火で温めて乾かします。太鼓は台に据えて撥で打つ楽器で、入る曲は限られ、多くは後半に神や鬼、霊が舞う場面で使われます。
 
 打楽器の奏者が「ヨー」「ホー」と声を出すのも耳に入るでしょう。この掛け声も音楽の一部です。指揮者がいないため、掛け声で互いの間合いを合わせます。",,glossary-4=Glossary: music=用語集：音楽,"the-noh.com, Vocal: https://www.the-noh.com/en/world/chant.html
-the-noh.com, Music: https://www.the-noh.com/en/world/music.html",2026-12-19,noh
+the-noh.com, Music: https://www.the-noh.com/en/world/music.html",2026-12-19,noh,
 LRN-08,8,Kinds of plays,演目の種類,"Dream plays and present-time plays, sorted by tradition into five groups.",夢幻能と現在能、そして伝統的な五つの分類。,"Noh plays come in two broad shapes. In a present-time play, genzai Noh, the characters are living people and the story unfolds as you watch. In a dream play, mugen Noh, a traveller meets a local person who tells an old story and vanishes. After an interval the same figure returns in true form, as a ghost or spirit, and relives the event in the traveller's dream.
 
 Tradition also sorts the repertoire into five groups by the kind of lead character: gods, warriors, women, the distracted and miscellaneous, and demons. Takasago is a god play, Atsumori a warrior play, Hagoromo and Izutsu are women plays, Sumidagawa belongs to the fourth group, and the fifth holds fast, spectacular finales.
@@ -103,7 +103,7 @@ Kyogen, the comedy performed between Noh plays, usually runs about fifteen to tw
 かつての正式な番組は、この順に各分類から一番ずつ演じ、間に狂言を挟むものでした。特別な折には、はじめに儀式的な『翁』が置かれます。現在このような五番立てはまれですが、分類は今も番組づくりの目安になっています。
 
 能と能の間に演じられる喜劇である狂言は、二、三人の役者で十五分から二十分ほどのものが普通です。",REP-NOH-0137|REP-NOH-0008|REP-NOH-0184|REP-NOH-0017|REP-NOH-0120|REP-NOH-0041,themes=Browse plays by the five groups=五つの分類から演目をさがす|glossary-3=Glossary: how a play is built=用語集：曲の構成,"the-noh.com, Composition of Noh: https://www.the-noh.com/en/world/forms.html
-the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html",2026-12-19,noh
+the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html",2026-12-19,noh,
 LRN-09,9,Your first visit,はじめての観能,"Read the story first, pick your seat, and let the pace slow you down.",あらすじを読み、席を選び、ゆったりした時間に身をまかせましょう。,"Read the story before you go. Noh does not rely on surprise, and knowing the plot frees you to watch how it is told. Each play page in this guide has a synopsis, or will have one as the catalogue is filled in.
 
 Look at the mask when the lead enters. It tells you whether you are meeting a young woman, an old man, a ghost or a demon.
@@ -121,7 +121,7 @@ Student and under-25 prices are common and often much cheaper than a full-price 
 発売日も確かめておきましょう。人気の公演は、一般発売の前の先行販売で売り切れることがあります。「発売日」のページで今後の発売予定を確認できます。
 
 学生料金やU25料金を設ける公演は多く、通常料金よりかなり安いことがよくあります。",REP-NOH-0184|REP-NOH-0153|REP-KYO-0225,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"the-noh.com, For Noh Beginners: https://www.the-noh.com/en/world/howto.html
-Programme lengths, subtitles, prices and sale patterns: this project's Listings tab",2026-12-19,noh
+Programme lengths, subtitles, prices and sale patterns: this project's Listings tab",2026-12-19,noh,
 LRN-BUN-01,1,What Bunraku is,文楽とは,"Puppet theatre for adults, made by three arts working as one.",三つの芸が一つになってつくる、大人のための人形芝居。,"Bunraku is Japan's classical puppet theatre, and it was made for adults. Three arts share the stage. A chanter, the tayu, tells the whole story in one voice: the narration and every character's lines. A shamisen player beside him sets the mood and drives the pace. On the main stage the puppeteers bring the figures to life, three people to each principal puppet.
 
 The older name is ningyo joruri, puppets joined to the sung storytelling called joruri. The word Bunraku comes from the Bunraku-za, the Osaka theatre that carried the tradition through the nineteenth century. Today it names the one professional troupe that survives.
@@ -137,7 +137,7 @@ The puppeteers work in full view. Most wear black, which by stage convention mea
 人形遣いは観客から見える場所で遣います。多くは黒衣姿で、舞台の約束事では黒は「そこにいない」ことを意味します。",REP-BUN-0005|REP-BUN-0007,art-bunraku=Bunraku in brief=文楽の概要|glossary-bunraku=Bunraku glossary=文楽の用語集,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽 (three professions): https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html
 UNESCO, Ningyo Johruri Bunraku puppet theatre: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
 National Diet Library, column on the Goryo Bunraku-za: https://ndl.go.jp/scenery/e/column/kansai/goryo_bunrakuza.html
-Our Bunraku Glossary tab",2026-12-19,bunraku
+Our Bunraku Glossary tab",2026-12-19,bunraku,"video | https://www.youtube.com/watch?v=kEUQNvn8EJQ | Ningyo Johruri Bunraku Puppet Theatre: UNESCO's short film | ユネスコによる人形浄瑠璃文楽の紹介映像 | UNESCO, on YouTube"
 LRN-BUN-02,2,A short history,文楽の歴史,From Osaka's hit plays of the 1700s to a nationally supported troupe.,十八世紀大坂の大当たりから、国が支える一座へ。,"Puppet shows and joruri storytelling were separate entertainments until they were joined around 1600. The new form found its voice in Osaka. In 1684 the chanter Takemoto Gidayu (1651–1714) opened the Takemoto-za theatre there, and his forceful style, gidayu-bushi, became the standard. His partner was the playwright Chikamatsu Monzaemon (1653–1725), who wrote more than a hundred puppet plays. Their Love Suicides at Sonezaki (1703) was a great success.
 
 At first one person worked each puppet. The three-person method was introduced in Osaka in 1734, and the figures could move with new delicacy. The middle of the eighteenth century was the high point. Afterwards audiences drifted to Kabuki, which had taken over many of the puppet plays.
@@ -153,7 +153,7 @@ In 1963 the performers were reunited under the Bunraku Association, with public 
 1963年、公的な支援のもとで文楽協会が発足し、技芸員は再び一つになりました。東京の国立劇場（1966年）と大阪の国立文楽劇場（1984年）が、文楽の本拠地となりました。",REP-BUN-0005|REP-BUN-0011|REP-BUN-0010,performers=Performers today=現代の演者,"National Diet Library, column on the Goryo Bunraku-za: https://ndl.go.jp/scenery/e/column/kansai/goryo_bunrakuza.html
 nippon.com, The Rich History and Uncertain Future of Bunraku Puppet Theater: https://www.nippon.com/en/column/g00219/
 UNESCO: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
-Not checked against a fetched page: the 1684 opening of the Takemoto-za (general knowledge)",2026-12-19,bunraku
+Not checked against a fetched page: the 1684 opening of the Takemoto-za (general knowledge)",2026-12-19,bunraku,
 LRN-BUN-03,3,The three professions,三業,"Chanter, shamisen player and puppeteer: each a lifelong specialism.",太夫・三味線・人形遣い。それぞれが一生をかける専門です。,"Bunraku performers belong to one of three professions, together called sangyo, and stay in it for life. A tayu chants. A shamisen player plays. A puppeteer works the puppets.
 
 The three do not follow a conductor. The chanter shapes the story through pitch and pace. The shamisen player supports him, and sometimes leads him. The puppeteers move to what they hear.
@@ -173,7 +173,7 @@ The highest rank for a chanter is kiri-gatari, one trusted with the climactic fi
 太夫の最高位は切語りで、一段の山場である切場を任される太夫のことです。",REP-BUN-0006,performers=Performers=演者|glossary-bunraku=Bunraku glossary=文楽の用語集,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html
 nippon.com (training years, quoting Kiritake Kanjuro III): https://www.nippon.com/en/column/g00219/
 Stage names: our Bunraku Performers tab (from the Bunraku Association performer pages)
-Our Bunraku Glossary tab (kiri-gatari)",2026-12-19,bunraku
+Our Bunraku Glossary tab (kiri-gatari)",2026-12-19,bunraku,
 LRN-BUN-04,4,The puppets,人形,"Three people, one figure: how a puppet comes to life.",三人で一体。人形が生きて見える仕組み。,"Each principal puppet is worked by three people, a method called sannin-zukai. The lead, the omo-zukai, holds the head and the right hand. The hidari-zukai works the left hand with a rod. The ashi-zukai works the feet and stamps the floor to give footsteps their sound.
 
 The lead stands on tall wooden clogs so that the foot operator has room to work beneath him. He gives no spoken cues. The other two read his body and the puppet's shoulders.
@@ -195,7 +195,7 @@ Crowds and minor parts are played by simple one-person puppets called tsume ning
 人形の頭は「かしら」と呼ばれ、約80種類あります。かつらや顔の色を変えて、一つのかしらをさまざまな役に使います。目や眉、口が動くものもあります。
 
 大勢の人物や端役には、一人で遣う簡素なツメ人形が使われます。",REP-BUN-0007|REP-BUN-0005,glossary-bunraku=Bunraku glossary: puppets=文楽の用語集：人形|performers=Performers=演者,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, puppet pages, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/ningyo/shikumi1.html
-Same library, overview page: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html",2026-12-19,bunraku
+Same library, overview page: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int2.html",2026-12-19,bunraku,
 LRN-BUN-05,5,Chanting and shamisen,語りと三味線,"One voice for every character, and an instrument that is a partner.",すべての人物を語り分ける一人の声と、対等の相方である三味線。,"The music of Bunraku is gidayu-bushi, named after its founder Takemoto Gidayu. It is a kind of joruri, storytelling by voice to shamisen.
 
 One tayu normally voices everything in a scene. He moves between three layers. Kotoba is spoken dialogue, including laughter and tears. Jiai is narration over the shamisen and makes up more than half of a piece. Fushi is the most melodic, song-like part. He uses no microphone.
@@ -212,7 +212,7 @@ Two variations are worth knowing. In kakeai, several chanters share a scene, one
 
 三味線は太棹で、三種類の中で最も大きく、音も低く、重い撥で弾きます。三味線弾きは伴奏者ではなく、太夫と対等の相方です。わずかな音で天気や気分、人物を描き分け、すべて暗譜で弾きます。
 
-覚えておきたい形が二つあります。掛け合いは、複数の太夫が役ごとに分かれて語る形です。素浄瑠璃は、人形を使わず太夫と三味線だけで聴かせる形です。",REP-BUN-0010|REP-BUN-0011|REP-BUN-0002,glossary-bunraku=Bunraku glossary: chanting and music=文楽の用語集：語りと音楽,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, chanter and shamisen pages, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/tayu/shikumi1.html https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/shamisen/shikumi1.html",2026-12-19,bunraku
+覚えておきたい形が二つあります。掛け合いは、複数の太夫が役ごとに分かれて語る形です。素浄瑠璃は、人形を使わず太夫と三味線だけで聴かせる形です。",REP-BUN-0010|REP-BUN-0011|REP-BUN-0002,glossary-bunraku=Bunraku glossary: chanting and music=文楽の用語集：語りと音楽,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, chanter and shamisen pages, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/tayu/shikumi1.html https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/shamisen/shikumi1.html",2026-12-19,bunraku,
 LRN-BUN-06,6,The stage,舞台,"A side stage for the sound, a trench for the puppeteers.",音のための床と、人形遣いのための船底。,"A Bunraku stage is built so that puppets held at arm's height look as if they are standing on the ground.
 
 The puppeteers stand in the funazoko, a strip of floor sunk about 36 centimetres. Along its front runs the tesuri, a low board that stands for the ground and hides their legs. Scenery is built to the scale of the puppets, so it is smaller than in Kabuki. Puppets come and go through small curtains at either side.
@@ -230,7 +230,7 @@ Behind bamboo blinds above the stage are small rooms called misuuchi, where juni
 開演の合図は柝の鋭い音です。続いて頭巾をかぶった人形遣いが、場面の名と太夫・三味線の名を呼び上げます。これが口上です。
 
 舞台の上手・下手の上には御簾内という簾のかかった小部屋があり、若手の太夫と三味線が姿を見せずに演奏します。",,glossary-bunraku=Bunraku glossary: stage=文楽の用語集：舞台|venues=Venues=会場,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, stage page: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/butai/butai1.html
-Same library, how a performance begins: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int3.html",2026-12-19,bunraku
+Same library, how a performance begins: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/aramashi/int3.html",2026-12-19,bunraku,
 LRN-BUN-07,7,Kinds of plays,作品の種類,"History plays, domestic plays and dance pieces, usually seen a scene at a time.",時代物・世話物・景事。多くは一段ずつ上演されます。,"Bunraku plays fall into three broad kinds.
 
 Jidaimono are history plays about warriors and nobles, usually in five acts. The Edo government banned plays about its own time, so recent events were dressed up as older history. Kamakura Sandaiki retells the siege of Osaka of 1615 as a war of the Kamakura period.
@@ -249,7 +249,7 @@ Plays are long, and a full day's staging of one play, called toshi, is rare. Mos
 
 作品は長いため、一つの作品を通して上演する「通し」はまれです。多くの公演は、いくつかの作品から名場面を選ぶ「みどり」です。一つの場面を段といいます。ユネスコによれば、江戸時代に書かれた約700の作品のうち、現在も上演されるのは約160です。",REP-BUN-0003|REP-BUN-0002|REP-BUN-0011|REP-BUN-0008|REP-BUN-0007,plays=Browse the repertoire=演目をさがす|glossary-bunraku=Bunraku glossary: plays and structure=文楽の用語集：作品と構成,"Japan Arts Council Cultural Digital Library, 人形浄瑠璃文楽, kinds of plays, via our Bunraku Glossary tab: https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/sakuhin/bunrui.html
 UNESCO: https://ich.unesco.org/en/RL/ningyo-johruri-bunraku-00064
-Play examples: our Bunraku Repertoire tab",2026-12-19,bunraku
+Play examples: our Bunraku Repertoire tab",2026-12-19,bunraku,
 LRN-BUN-08,8,Your first visit,初めての鑑賞,"Pick a short part, read the story first, and sit where you can see the chanter.",短い部を選び、あらすじを読み、太夫の見える席へ。,"Bunraku in and around Tokyo comes in seasons, not every week. In our listings for 2027 the National Theatre's seasons fall in February to March and in May, in halls in Shinagawa, Yokohama and Kita-Senju. A short regional tour visits Fuchu, Utsunomiya and Takasaki in March.
 
 A day is sold in two or three separately ticketed parts. In the listings a part runs from about 1 hour 10 minutes to about 3 hours. For a first visit, look for a short part. In February 2027 Part 3 is billed as an introduction to a Bunraku classic and runs just over an hour.
@@ -268,7 +268,7 @@ In the theatre, the chanter and shamisen player are on the audience's right. Let
 
 劇場では、太夫と三味線は客席から見て右手にいます。人形と床の両方に目を向けてみてください。文楽の中心は太夫の語りだと言う愛好家も少なくありません。",REP-BUN-0005|REP-BUN-0002|REP-BUN-0007,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"Our Bunraku Listings tab (dates, venues, running times, prices and language support as published by each organiser)
 Japan Arts Council Cultural Digital Library (position of the yuka): https://www2.ntj.jac.go.jp/dglib/contents/learn/edc26/butai/butai1.html
-The last sentence is a general observation, not from a source page",2026-12-19,bunraku
+The last sentence is a general observation, not from a source page",2026-12-19,bunraku,
 LRN-KAB-01,1,What Kabuki is,歌舞伎とは,"Popular theatre of acting, dance and music, built to delight a crowd.",芝居・舞踊・音楽が一つになった、観客を楽しませるための大衆演劇。,"Kabuki is the popular theatre of the Edo period, and the most widely seen of Japan's traditional stage arts today. It joins acting, dance and live music, and it has always aimed to give a large audience a good day out.
 
 All roles are played by men. Actors who specialise in female roles are called onnagata.
@@ -287,7 +287,7 @@ UNESCO counts Kabuki as Intangible Cultural Heritage of Humanity, proclaimed in 
 
 ユネスコの無形文化遺産でもあります（2005年に傑作宣言、2008年に代表一覧表に記載）。",PLAY-KAB-0025|PLAY-KAB-0007,art-kabuki=Kabuki in brief=歌舞伎の概要|glossary-kabuki=Kabuki glossary=歌舞伎の用語集,"UNESCO, Kabuki theatre: https://ich.unesco.org/en/RL/kabuki-theatre-00163
 Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp)
-Our Art Forms tab",2026-12-19,kabuki
+Our Art Forms tab",2026-12-19,kabuki,"video | https://www.youtube.com/watch?v=67-bgSFJiKc | Kabuki Theatre: UNESCO's short film | ユネスコによる歌舞伎の紹介映像 | UNESCO, on YouTube"
 LRN-KAB-02,2,A short history,歌舞伎の歴史,From a dancer in Kyoto in 1603 to four centuries of all-male theatre.,1603年の京の踊りから、四百年続く男性だけの芸居へ。,"Kabuki is traced to 1603, when a troupe led by Izumo no Okuni danced in Kyoto. Women and then boys took up the new entertainment. The shogunate banned women from the stage in 1629 and boys' troupes in 1652, on grounds of public morals. Adult men carried on, and the art of the onnagata grew out of that ban.
 
 Around 1700 two styles took shape. In Edo, Ichikawa Danjuro I created the bold aragoto style. In Kyoto and Osaka, Sakata Tojuro I shaped the gentle wagoto style.
@@ -307,7 +307,7 @@ After 1868 the old social order fell away. Attempts to westernise Kabuki did not
 1868年以降、それまでの社会の仕組みは失われます。歌舞伎を西洋風に改める試みは長続きせず、九代目市川團十郎や五代目尾上菊五郎らは古典に立ち返りました。二十世紀には、劇場の外の作家たちが近代的な感覚の新歌舞伎を書き加えました。",PLAY-KAB-0055|PLAY-KAB-0042|PLAY-KAB-0089|PLAY-KAB-0011|PLAY-KAB-0076,performers=Actors today=現代の俳優|learn-bunraku-2=Bunraku: a short history=文楽の歴史,"Waseda University Theatre Museum (origins, 1603): https://enpaku.w.waseda.jp/qr23/
 Kabuki fact sheet on the site of the Embassy of Japan in Brazil (ban years, Danjuro I and Tojuro I, 1758, Meiji period): https://www.br.emb-japan.go.jp/cultura/pdf/kabuki.pdf
 UNESCO: https://ich.unesco.org/en/RL/kabuki-theatre-00163
-Our Kabuki Glossary tab",2026-12-19,kabuki
+Our Kabuki Glossary tab",2026-12-19,kabuki,
 LRN-KAB-03,3,"Actors, families and names",俳優・家・名前,"Guild names, inherited stage names, and the two broad specialisms.",屋号、受け継がれる名跡、そして立役と女方。,"Kabuki is a family business. Most actors are born or adopted into an acting house and first appear on stage as children.
 
 Each house has a guild name, the yago, such as Naritaya or Otowaya. Regulars in the far seats call it out at high points of the play. As a newcomer, listen and do not join in.
@@ -325,7 +325,7 @@ Within these there are many role types. The nimaime is the handsome young lover.
 俳優は大きく二つに分かれます。立役は男性の役、女方は女性の役を演じます。両方を務める俳優もいます。
 
 その中にさまざまな役柄があります。二枚目は美男の若い恋人役。実悪は冷酷な大悪人、色悪は二枚目の姿をした悪人です。赤姫は赤い衣裳からそう呼ばれるお姫様の役です。",PLAY-KAB-0052|PLAY-KAB-0046|PLAY-KAB-0034,performers=Actors=俳優|glossary-kabuki=Kabuki glossary: role types=歌舞伎の用語集：役柄,"Our Kabuki Glossary tab (role types from the Kabuki Play Guide, enmokudb.kabuki.ne.jp)
-Not yet checked against a source page: the glossary entries on yago, calls from the audience, shumei, and tachiyaku and onnagata, and the opening statement about acting families",2026-12-19,kabuki
+Not yet checked against a source page: the glossary entries on yago, calls from the audience, shumei, and tachiyaku and onnagata, and the opening statement about acting families",2026-12-19,kabuki,
 LRN-KAB-04,4,Acting styles and make-up,演技と化粧,"Rough and soft styles, the held pose, and faces painted in red and blue.",荒事と和事、見得、そして赤と藍の隈取り。,"Kabuki acting is built from set forms handed down from actor to actor.
 
 Two styles sit at opposite ends. Aragoto, the rough style of Edo, shows superhuman heroes with huge costumes, a ringing voice and exaggerated movement. Wagoto, the soft style of Kyoto and Osaka, shows gentle and elegant young lovers.
@@ -347,7 +347,7 @@ Costume has its own tricks. In hikinuki, threads are pulled and an outer robe fa
 隈取りは、白塗りの顔に太い筋を描く化粧です。紅は英雄や正義の力を、藍は悪人や霊を表します。
 
 衣裳にも仕掛けがあります。引き抜きは、糸を抜いて上の衣裳を落とし、一瞬で下の衣裳に変わる演出です。",PLAY-KAB-0025|PLAY-KAB-0055|PLAY-KAB-0042|PLAY-KAB-0007,glossary-kabuki=Kabuki glossary: acting and make-up=歌舞伎の用語集：演技と化粧,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): aragoto https://enmokudb.kabuki.ne.jp/phraseology/2817/ mie https://enmokudb.kabuki.ne.jp/phraseology/3369/ kumadori https://enmokudb.kabuki.ne.jp/phraseology/3314/
-UNESCO: https://ich.unesco.org/en/RL/kabuki-theatre-00163",2026-12-19,kabuki
+UNESCO: https://ich.unesco.org/en/RL/kabuki-theatre-00163",2026-12-19,kabuki,
 LRN-KAB-05,5,The stage,舞台,"A walkway through the audience, a floor that turns, and lifts for ghosts.",客席を貫く花道、回る舞台、そして幽霊がせり上がるスッポン。,"The Kabuki stage is wide and low, and full of machinery.
 
 The hanamichi is a raised walkway that runs from the stage through the audience on the left. Big entrances and exits happen here. Actors stop to pose at a point three-tenths of the way from the stage. The rattle of curtain rings at its far end tells you someone is about to enter.
@@ -365,7 +365,7 @@ Showy effects are called keren: flying on wires, quick changes and real water. S
 三色の縦縞の定式幕は、柝の音に合わせて人の手で横に引き開けます。浅葱幕は水色の幕で、一瞬で振り落として場面を一気に見せます。
 
 宙乗り、早替り、本水などの派手な演出をケレンといいます。黒衣は黒ずくめの後見で、約束事として「見えない」ことになっています。",PLAY-KAB-0025|PLAY-KAB-0080|PLAY-KAB-0046,glossary-kabuki=Kabuki glossary: stage=歌舞伎の用語集：舞台|venues=Venues=会場,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): hanamichi https://enmokudb.kabuki.ne.jp/phraseology/2543/ revolving stage https://enmokudb.kabuki.ne.jp/phraseology/2542/ suppon https://enmokudb.kabuki.ne.jp/phraseology/2545/
-Not from a source page: the opening description of the stage as wide and low",2026-12-19,kabuki
+Not from a source page: the opening description of the stage as wide and low",2026-12-19,kabuki,
 LRN-KAB-06,6,Music and sound,音楽と音,"Singers and shamisen on stage, a hidden band at the side, and wooden clappers.",舞台に並ぶ唄と三味線、黒御簾の中の音楽、そして柝とツケ。,"Kabuki is never silent for long, and the shamisen is at the centre of its sound.
 
 Nagauta, ""long song"", is lyrical singing with shamisen that grew up with Kabuki and accompanies much of its dance. For dance pieces the musicians often sit in full view on a tiered platform draped in red.
@@ -386,7 +386,7 @@ Two wooden sounds frame everything. The ki are the clappers whose clear note ope
 
 客席から見て左手の黒御簾の中では、下座音楽が演奏されます。決まった曲が場所や雰囲気を伝え、人物の出入りを知らせます。
 
-木の音が二つあります。柝は幕の開閉を告げる拍子木です。ツケは板を打つ音で、見得や駆け出し、立廻りを際立たせます。",PLAY-KAB-0007|PLAY-KAB-0013|PLAY-KAB-0032,glossary-kabuki=Kabuki glossary: music=歌舞伎の用語集：音楽|learn-bunraku-5=Bunraku: chanting and shamisen=文楽：語りと三味線,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): nagauta https://enmokudb.kabuki.ne.jp/phraseology/3412/ offstage music https://enmokudb.kabuki.ne.jp/phraseology/3402/ tsuke https://enmokudb.kabuki.ne.jp/phraseology/2559/",2026-12-19,kabuki
+木の音が二つあります。柝は幕の開閉を告げる拍子木です。ツケは板を打つ音で、見得や駆け出し、立廻りを際立たせます。",PLAY-KAB-0007|PLAY-KAB-0013|PLAY-KAB-0032,glossary-kabuki=Kabuki glossary: music=歌舞伎の用語集：音楽|learn-bunraku-5=Bunraku: chanting and shamisen=文楽：語りと三味線,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): nagauta https://enmokudb.kabuki.ne.jp/phraseology/3412/ offstage music https://enmokudb.kabuki.ne.jp/phraseology/3402/ tsuke https://enmokudb.kabuki.ne.jp/phraseology/2559/",2026-12-19,kabuki,
 LRN-KAB-07,7,Kinds of plays,演目の種類,"History plays, domestic plays and dance, usually served as a mixed bill.",時代物・世話物・舞踊。ふつうは取り合わせて上演されます。,"Kabuki plays are usually sorted into three kinds.
 
 Jidaimono are history plays set among nobles and warriors before the Edo period. The shogunate banned plays about its own samurai world, so writers moved events back in time and lightly disguised famous names.
@@ -408,7 +408,7 @@ A long play given whole is called toshi kyogen. More often a programme is midori
 この分類とは別に、人形浄瑠璃から移された義太夫狂言が数多くあり、舞台に太夫が登場します。三大名作とされる『菅原伝授手習鑑』『義経千本桜』『仮名手本忠臣蔵』もこれにあたります。歌舞伎十八番は市川團十郎家の家の芸で、多くが荒事です。新歌舞伎は明治以降に書かれた近代の作品です。
 
 長い作品を通して上演することを通し狂言といいます。より一般的なのは見取りで、さまざまな作品から名場面や舞踊を選んで並べます。",PLAY-KAB-0047|PLAY-KAB-0057|PLAY-KAB-0089|PLAY-KAB-0011|PLAY-KAB-0025|PLAY-KAB-0076|PLAY-KAB-0018,plays=Browse the repertoire=演目をさがす|glossary-kabuki=Kabuki glossary: play types=歌舞伎の用語集：演目の種類,"Our Kabuki Glossary tab (Kabuki Play Guide terms, enmokudb.kabuki.ne.jp): jidaimono https://enmokudb.kabuki.ne.jp/phraseology/3217/ sewamono https://enmokudb.kabuki.ne.jp/phraseology/3214/ gidayu kyogen https://enmokudb.kabuki.ne.jp/phraseology/3202/
-Not yet checked against a source page: the glossary entry on toshi kyogen and midori",2026-12-19,kabuki
+Not yet checked against a source page: the glossary entry on toshi kyogen and midori",2026-12-19,kabuki,
 LRN-KAB-08,8,Your first visit,初めての鑑賞,"Pick a part or a single act, read the stories first, and watch the walkway.",部や一幕を選び、あらすじを読み、花道に注目。,"Kabuki is the easiest of the classical forms to find. In our listings Kabuki-za in Ginza has a programme every month through September 2027, and each run lasts about three and a half weeks. Other Tokyo theatres add runs in January, March and April, and a short tour visits halls around the region in March.
 
 A day is split into a matinee and an evening part, each ticketed separately. Where a running time is published, a part lasts about four and a half hours with intervals. You do not have to commit to that. For January 2027 the National Theatre's production sells single-act tickets from ¥2,000.
@@ -426,4 +426,547 @@ Read the play pages first, because a part holds several unrelated pieces. In the
 英語サポートは劇場や月によって異なるので、公演ごとに確認してください。国立劇場の1月公演には、有料の英語イヤホンガイドと日英併記のプログラムがあります。
 
 一つの部には互いに関係のない演目がいくつか並ぶので、先に演目ページを読んでおくと安心です。劇場では、客席左手の花道が見える席だと、人物の出入りがよく見えます。",PLAY-KAB-0025|PLAY-KAB-0012|PLAY-KAB-0018,for-english=Listings with English support=英語サポートのある公演|for-students=Student prices=学生料金のある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"Our Kabuki Listings tab (dates, venues, running times, prices and language support as published by each organiser)
-Our Kabuki Glossary tab (hanamichi)",2026-12-19,kabuki
+Our Kabuki Glossary tab (hanamichi)",2026-12-19,kabuki,
+LRN-KYO-01,1,What Kyogen is,狂言とは,"The spoken comedy that shares the Noh stage, about ordinary people and their small schemes.",能と同じ舞台で演じられる、ふつうの人々のせりふ劇・喜劇。,"Kyogen is the comic half of Nōgaku. It is played on the same bare stage as Noh, often on the same programme, and its first aim is to make people laugh.
+
+Where Noh sings and dances the stories of ghosts, gods and famous figures from old tales, Kyogen talks. Its plays are built from dialogue and mime, and the people in them are nobody in particular: a servant and his master, a husband and wife, a country lord visiting the capital. No historical heroes appear.
+
+A typical piece has two or three actors and lasts fifteen to twenty minutes, though some run past forty. The actors usually play with bare faces. Their speech is based on the everyday language of the Muromachi period, delivered in a broad, rhythmic style with large, exact gestures, so a good deal can be followed by ear and eye even without much Japanese.
+
+Kyogen actors have three jobs. They perform these independent comedies. They appear inside Noh plays, usually as a local person who retells the story in plainer words. And in the ritual piece Okina they dance the blessing called Sanbasō.
+
+Together with Noh, Kyogen was proclaimed a masterpiece of intangible heritage by UNESCO in 2001 and placed on its Representative List in 2008.","狂言は、能とともに「能楽」を成す喜劇です。能と同じ何もない舞台で、多くは同じ番組の中で演じられ、何よりもまず人を笑わせることを大切にします。
+
+能が亡霊や神、古典に名高い人物の物語を謡と舞で描くのに対し、狂言はせりふで進みます。対話としぐさで組み立てられ、登場するのは名もない人々です。召使いと主人、夫と妻、都にのぼった田舎の大名。歴史上の英雄は出てきません。
+
+ふつうは二、三人の役者で十五分から二十分ほど、長いものは四十分を超えます。役者は多くの場合、面をかけずに演じます。せりふは室町時代の話し言葉がもとで、大きくはっきりした抑揚と、誇張しながらも正確なしぐさで演じられるため、日本語に自信がなくても、耳と目でかなりの部分を追うことができます。
+
+狂言の役者には三つの仕事があります。独立した喜劇である本狂言を演じること。能の中に登場し、多くは土地の者として物語をわかりやすい言葉で語り直すこと。そして儀式的な『翁』で、祝福の舞である三番叟を勤めることです。
+
+狂言は能とともに、2001年にユネスコの傑作宣言を受け、2008年に無形文化遺産の代表一覧表に記載されました。",REP-KYO-0225|REP-KYO-0237,art-kyogen=Kyogen in brief and what is on=狂言の概要と公演|learn-1=Introduction to Noh=能入門|glossary=Glossary=用語集,"the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html
+Waseda University Theatre Museum, Kyogen (E-18): https://enpaku.w.waseda.jp/qr24/
+Web Japan fact sheet, Noh and Kyogen (copy on the site of the Embassy of Japan in Azerbaijan): https://www.az.emb-japan.go.jp/files/000180853.pdf
+Kyoto City Tourism Association, Nohgaku: Noh and Kyogen Theater: https://kyoto.travel/en/travel-inspiration/nohgaku-noh-and-kyogen-theater/
+UNESCO, Nôgaku theatre: https://ich.unesco.org/en/RL/nogaku-theatre-00012",2026-12-24,kyogen,"video | https://www.youtube.com/watch?v=lBl6FGVuFQo | Nôgaku Theatre: UNESCO's short film on Noh and Kyogen | ユネスコによる能楽（能と狂言）の紹介映像 | UNESCO, on YouTube
+video | https://www.youtube.com/watch?v=R-eRjzNlHgY | A Kyogen performance by the Shigeyama family (Okura school), filmed at the University of Chicago | 茂山家（大蔵流）による狂言の公演（シカゴ大学での収録） | The University of Chicago, on YouTube"
+LRN-KYO-02,2,A short history,狂言の歴史,"From improvised skits beside Noh to an art in its own right, with a boom after the war.",能のかたわらの即興の寸劇から、独立した芸能へ。戦後には「狂言ブーム」も。,"Kyogen and Noh grew from the same root. An entertainment called sangaku came to Japan from China in the Nara period and turned into sarugaku, in which comedy played a large part. As Noh took shape in the fourteenth century, the comic side developed next to it. Records from the middle of that century mention comic actors, and Zeami wrote about them.
+
+Early Kyogen was improvised. There were no fixed scripts, so little is known about what it looked like, and it could be coarse. Zeami advised his comic actors to avoid vulgarity and aim for a lighter, gentler humour. Script books appear only in the second half of the sixteenth century.
+
+In the Edo period Kyogen was drawn, with Noh, into the official arts of the warrior government, and its repertoire and style were fixed. Three schools formed. Ōkura and Sagi served the shogunate directly. Izumi was supported by the Owari Tokugawa domain and was active in Kyoto, Owari and Kaga.
+
+The fall of the shogunate in 1868 took away those patrons. The Sagi school died out in the Meiji period. Ōkura and Izumi recovered and continue today.
+
+After the Second World War, Kyogen came to be valued as an art in its own right, not as an appendix to Noh, and by around 1960 people spoke of a ""Kyogen boom"". All-Kyogen programmes are now common in theatres and public halls, the art is performed abroad, and Kyogen actors appear in modern plays, films and television.","狂言と能は同じ根から育ちました。奈良時代に中国から伝わった散楽は、やがて滑稽な芸を大きな柱とする猿楽になります。十四世紀に能が形づくられるなかで、笑いの芸もそのかたわらで育ちました。十四世紀半ばの記録には滑稽な芸を演じる役者が現れ、世阿弥も彼らについて書き残しています。
+
+初期の狂言は即興でした。決まった台本がなかったため、その姿はよくわかっておらず、品のないものもあったようです。世阿弥は、卑俗に流れず、軽やかでおだやかな笑いをめざすよう説きました。台本が現れるのは十六世紀の後半になってからです。
+
+江戸時代、狂言は能とともに武家の式楽に組み込まれ、演目と芸が定まっていきます。流儀は三つありました。大蔵流と鷺流は幕府に直接仕え、和泉流は尾張徳川家の後援を受けて、京都・尾張・加賀で活動しました。
+
+1868年に幕府が倒れると、役者は後ろ盾を失います。鷺流は明治時代に絶え、大蔵流と和泉流は立ち直って現在に続いています。
+
+第二次世界大戦後、狂言は能の添え物ではなく独立した芸能として評価されるようになり、1960年前後には「狂言ブーム」という言葉も生まれました。現在では能楽堂や各地のホールで狂言だけの公演が盛んに行われ、海外公演も重ねられています。狂言の役者が現代劇や映画、テレビで活躍することも珍しくありません。",,learn-2=Noh: a short history=能の歴史|performers=Performers today=現代の演者,"the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html
+Waseda University Theatre Museum, Kyogen (E-18): https://enpaku.w.waseda.jp/qr24/
+Kyoto City, 能楽入門の入門 (2016 booklet): https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000179/179200/nougakunyuumon2.pdf",2026-12-24,kyogen,
+LRN-KYO-03,3,Schools and families,流儀と家,"Two schools, Ōkura and Izumi, and within them the families whose names fill the programmes.",大蔵流と和泉流の二流と、番組に名を連ねる「家」。,"Kyogen today has two schools, Ōkura and Izumi. A third, Sagi, died out in the Meiji period.
+
+Within each school the actors work in family groups, and the family is the unit you will notice on a programme. In the performer list of this guide the Izumi actors include several branches of the Nomura family and the Miyake family, and the Ōkura actors include the Shigeyama, Yamamoto and Ōkura families.
+
+The groups that present all-Kyogen programmes are built on these families. In our listings you will see Mansaku no Kai and Yorozu Kyogen, both Nomura companies of the Izumi school, the Shigeyama Sengorō family of the Ōkura school, and the Miyake Kyogen-kai.
+
+The same play can differ from one school to the other. In Nariagari, for example, the Ōkura version ends when the master scolds Tarō Kaja, while the Izumi version goes on to show master and servant trying to catch the thief. Titles can be written differently too: the play the Ōkura school writes 文山立 is 文山賊 in the Izumi school.
+
+In a Noh programme the Kyogen actors are listed as kyōgen-kata, one of the separate professions of the Noh stage. They take the comic play between the Noh plays and the ai role inside them.","現在の狂言には、大蔵流と和泉流の二つの流儀があります。もう一つの鷺流は明治時代に絶えました。
+
+それぞれの流儀の中で、役者は「家」を単位に活動しています。番組でまず目に入るのも家の名です。このガイドの演者一覧では、和泉流に野村家のいくつかの家と三宅家、大蔵流に茂山家・山本家・大藏家の役者がいます。
+
+狂言だけの公演を主催する団体も、こうした家を母体としています。掲載公演には、和泉流野村家の「万作の会」と「萬狂言」、大蔵流の「茂山千五郎家」、「三宅狂言会」などの名が見られます。
+
+同じ曲でも、流儀によって違いがあります。たとえば「成上り」は、大蔵流では主人が太郎冠者を叱るところで終わりますが、和泉流ではその後、主従がすっぱを捕らえようとする場面まで続きます。曲名の表記が違うこともあり、大蔵流で「文山立」と書く曲は、和泉流では「文山賊」と書きます。
+
+能の番組では、狂言の役者は「狂言方」と記されます。能舞台を支える専門の一つで、能と能の間の狂言と、能の中のアイを受け持ちます。",,performers=Performers by school=流儀から演者をさがす|learn-3=Noh: the five schools=能の五つの流儀,"the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html
+Kyoto City, 能楽入門の入門 (2016 booklet): https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000179/179200/nougakunyuumon2.pdf
+Family and company names: this project's Performers and Listings tabs
+Difference between the schools in Nariagari: Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 87 (National Noh Theatre staff, 2021): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_087.html
+Title 文山立 / 文山賊: Nipponica list of current Kyogen plays on Kotobank: https://kotobank.jp/word/%E7%8B%82%E8%A8%80%E7%8F%BE%E8%A1%8C%E6%9B%B2%E4%B8%80%E8%A6%A7-1614463",2026-12-24,kyogen,
+LRN-KYO-04,4,The people in the plays,登場する人々,"Tarō Kaja the servant, his master, boastful lords, nervous sons-in-law and some very human demons.",召使いの太郎冠者と主人、いばった大名、落ち着かない聟、そして人間くさい鬼たち。,"Kyogen is played by stock characters, known by their type more than by a name.
+
+The one to know first is Tarō Kaja, the servant. He is a clever everyman who never stops being a servant but regularly gets the better of his master. In Busu he and a fellow servant are told that a tub holds deadly poison, discover that it is sugar, and eat the lot. In Bōshibari two servants are tied up to keep them from the sake, and drink it anyway.
+
+Around him are the others. The daimyo is a provincial lord, usually pompous and a little ignorant. The son-in-law pays his first formal visit to his wife's family and gets it wrong. There are sharp-tongued wives, priests of doubtful learning, mountain priests whose magic misfires, and blind men.
+
+Gods, demons and spirits appear too, but they are far less frightening than their cousins in Noh, and the demons tend to lose. Animals have parts: a fox, a monkey, even a mosquito that comes to wrestle.
+
+Much of the fun is in how things are shown. An actor mimes with a folding fan and supplies the sound effects aloud himself, such as zuka-zuka for sawing wood and sara-sara for a sliding door. The face, kept still in Noh, is used freely.
+
+The laughter is seldom cruel, and the plays can also touch on sorrow, sympathy and nostalgia.","狂言の登場人物は、名前よりも役柄で知られる、型の決まった人々です。
+
+まず覚えたいのは召使いの太郎冠者です。機転のきく庶民の代表で、召使いの身分は変わらないものの、たびたび主人をやりこめます。『附子』では、桶の中身は猛毒だと言い聞かされた太郎冠者と次郎冠者が、それが砂糖だと気づいて食べ尽くしてしまいます。『棒縛』では、酒を盗み飲みしないよう縛られた二人が、それでもなんとか飲んでしまいます。
+
+そのまわりにさまざまな人物がいます。大名は地方の領主で、たいていいばっていて、少しものを知りません。聟は妻の実家への初めての挨拶でしくじります。口の達者な妻、学のあやしい出家、祈りの効かない山伏、座頭も登場します。
+
+神や鬼、精も現れますが、能に出てくるものほど恐ろしくはなく、鬼はたいてい負けてしまいます。狐や猿、さらには相撲を取りに来る蚊の精といった動物の役もあります。
+
+見せ方そのものも楽しみの一つです。役者は扇を使ってしぐさを見せ、擬音も自分の声で出します。のこぎりを引く音は「ずかずか」、戸を開ける音は「さらさら」。能では動かさない顔の表情も、狂言ではのびのびと使います。
+
+人をおとしめるような笑いは少なく、哀しみや思いやり、懐かしさを描く曲もあります。",REP-KYO-0225|REP-KYO-0237|REP-KYO-0193|REP-KYO-0229|REP-KYO-0045|REP-KYO-0050,themes=Browse Kyogen by type of character=分類から狂言をさがす|plays=Browse the repertoire=演目をさがす,"Web Japan fact sheet, Noh and Kyogen (copy on the site of the Embassy of Japan in Azerbaijan): https://www.az.emb-japan.go.jp/files/000180853.pdf
+Kyoto City Tourism Association, Nohgaku: Noh and Kyogen Theater: https://kyoto.travel/en/travel-inspiration/nohgaku-noh-and-kyogen-theater/
+the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html
+Plots of Busu and Bōshibari, and the mosquito of Kazumō: this project's Repertoire tab",2026-12-24,kyogen,
+LRN-KYO-05,5,"Masks, costume and props",面・装束・道具,"Bare faces as a rule, with masks kept for animals, gods and spirits.",基本は素顔。面をかけるのは動物や神、精などの役です。,"Most Kyogen is played without a mask. Only about fifty plays use one, and then usually for a character who is not human: an animal, a god or a spirit. Kyogen masks are comic where Noh masks are solemn. They show down-to-earth deities such as the God of Good Fortune, animals such as the fox, the dog and the mosquito, and sometimes a woman who is meant to be plain.
+
+Female roles are otherwise played by men without a mask.
+
+Costume is simpler than in Noh. Where a Noh lead wears layered silk brocade, Kyogen dress is based on what people actually wore in medieval Japan, so a servant looks like a servant and a lord like a lord.
+
+There is almost no scenery and very little in the way of props. The folding fan does most of the work. In an actor's hands it becomes a saw, a sake cup or a door, and the audience is trusted to see it.
+
+Inside a Noh play the Kyogen actor is usually a local man who tells the story to the travelling priest. For that role he wears a matched hemp suit with long trailing trousers and no mask, plain beside the brocade and mask of the lead actor. In some plays he is instead a minor shrine deity, with a mask and a cloth hat.","狂言の多くは面をかけずに演じます。面を使う曲は五十ほどで、たいていは人間ではない役、つまり動物や神、精の役です。能面が厳かなのに対し、狂言面にはおかしみがあります。福の神のような親しみやすい神、狐や犬、蚊といった動物、ときには器量のよくない女性を表す面もあります。
+
+それ以外の女性の役は、男性の役者が面をかけずに演じます。
+
+装束は能より簡素です。能のシテが絹の織物を何枚も重ねるのに対し、狂言の装束は中世の人々が実際に着ていた衣服がもとになっています。召使いは召使いらしく、大名は大名らしく見えます。
+
+舞台装置はほとんどなく、道具もごくわずかです。活躍するのは扇で、役者の手の中でのこぎりにも盃にも戸にもなります。それを見立てるのは観客です。
+
+能の中では、狂言方はたいてい土地の男として登場し、旅の僧に物語を語って聞かせます。この役は麻の裃に長袴という姿で面はつけず、錦の装束に面をつけたシテと並ぶと簡素に見えます。曲によっては、面と頭巾をつけた末社の神として現れることもあります。",REP-KYO-0159|REP-KYO-0026|REP-KYO-0218|REP-KYO-0050,learn-6=Noh: masks and costume=能の面と装束|glossary-5=Glossary: masks and costume=用語集：面と装束,"Web Japan fact sheet, Noh and Kyogen (copy on the site of the Embassy of Japan in Azerbaijan): https://www.az.emb-japan.go.jp/files/000180853.pdf
+Kyoto City Tourism Association, Nohgaku: Noh and Kyogen Theater: https://kyoto.travel/en/travel-inspiration/nohgaku-noh-and-kyogen-theater/
+Waseda University Theatre Museum, Kyogen (E-18): https://enpaku.w.waseda.jp/qr24/
+The ai role: Nohgaku Performers' Association, Kyogen guide: https://www.nohgaku.or.jp/en/guide/kyogen
+The ai's costume in Hashitomi and Kokaji: Stanford University, Noh as Intermedia, costume essay by Monica Bethe: https://noh.stanford.edu/staging/costumes",2026-12-24,kyogen,
+LRN-KYO-06,6,Kinds of plays,演目の種類,"About 260 comedies sorted by their lead character, plus the roles Kyogen actors take inside Noh.",主役の種類で分けられる約260曲と、能の中で狂言方が担う役。,"The two schools between them have about 260 plays. Tradition sorts them by the kind of lead character.
+
+Auspicious plays, with gods of good fortune and lucky farmers, come first. Then there are plays of daimyo, of Tarō Kaja and other servants, of sons-in-law, of women, of demons, of mountain priests, of Buddhist priests and of blind men. Dance plays borrow the form of Noh and make fun of it. Whatever is left goes under miscellaneous, where many of the animal plays sit. Apart from that last group, the Tarō Kaja plays are the largest. The Themes page of this guide lets you browse our catalogue by these groups.
+
+These independent comedies are called hon-kyōgen. The lead is the shite, as in Noh.
+
+The second kind of work is ai-kyōgen, the part a Kyogen actor takes inside a Noh play. In the commonest form a single actor comes forward between the two halves and tells the story again in ordinary language. This lets the audience catch up, and gives the Noh lead time to change costume.
+
+The third is Sanbasō, the vigorous second half of the ritual piece Okina, given on occasions such as the New Year. Kyogen actors say they ""stamp"" Sanbasō. They do not call it dancing.
+
+A full Noh programme once had a Kyogen between each pair of Noh plays. Today one or two is usual. An all-Kyogen programme typically offers about three plays in two hours.","大蔵流と和泉流を合わせて、狂言はおよそ260曲あります。伝統的には、主役の種類によって分類されます。
+
+はじめに、福の神やめでたい百姓が登場する祝言の曲（脇狂言）。続いて大名、太郎冠者などの召使い、聟、女、鬼、山伏、出家、座頭の曲があります。舞狂言は能の形式を借りて、それをもじったものです。どれにも入らない曲は雑狂言とされ、動物が主役の曲の多くがここに入ります。雑狂言を除くと、いちばん多いのは太郎冠者の曲です。このガイドの「テーマ」のページでは、この分類から演目をさがせます。
+
+こうした独立した喜劇を本狂言といいます。主役は能と同じくシテと呼ばれます。
+
+二つ目の仕事が間狂言（アイ）で、能の中で狂言方が受け持つ役です。最も多いのは、前半と後半の間に一人で登場し、物語をふだんの言葉で語り直す形です。観客は筋を確かめることができ、その間に能のシテは装束を替えます。
+
+三つ目が三番叟です。正月などのめでたい折に演じられる儀式的な『翁』の後半にあたる、躍動的な祝福の舞です。狂言の役者は三番叟を「舞う」とは言わず「踏む」と言います。
+
+かつての正式な能の番組では、能と能の間ごとに狂言が入りました。現在は一、二番がふつうです。狂言だけの公演では、二時間ほどで三番前後を上演するのが一般的です。",REP-KYO-0218|REP-KYO-0193|REP-KYO-0225|REP-KYO-0229|REP-KYO-0045|REP-KYO-0154|REP-KYO-0159,themes=Browse Kyogen by type of character=分類から狂言をさがす|learn-8=Noh: kinds of plays=能の演目の種類,"Web Japan fact sheet, Noh and Kyogen (copy on the site of the Embassy of Japan in Azerbaijan): https://www.az.emb-japan.go.jp/files/000180853.pdf
+the-noh.com, What is Kyōgen?: https://www.the-noh.com/en/world/kyogen.html
+Kyoto City Tourism Association, Nohgaku: Noh and Kyogen Theater: https://kyoto.travel/en/travel-inspiration/nohgaku-noh-and-kyogen-theater/
+Kyoto City, 能楽入門の入門 (2016 booklet): https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000179/179200/nougakunyuumon2.pdf (about three plays in two hours, as told by the actor Shigeyama Ippei)",2026-12-24,kyogen,
+LRN-KYO-07,7,Your first visit,はじめての狂言,"Pick an all-Kyogen programme, read the stories, and laugh out loud.",狂言だけの公演を選び、あらすじを読み、声を出して笑いましょう。,"There are two ways to see Kyogen. Almost every Noh programme includes one, so a Noh ticket usually buys you a Kyogen as well. Or you can choose an all-Kyogen programme, which is the easier start if comedy is what you came for.
+
+When this chapter was written, in December 2026, this guide listed twenty all-Kyogen programmes between early January and early April 2027, and more than seventy Noh programmes in 2027 with a Kyogen on the bill. The National Noh Theatre in Sendagaya and the Yokohama Noh Theatre host the most all-Kyogen dates.
+
+Kyogen is among the cheaper traditional arts. In those twenty listings the least expensive seat costs between ¥1,500 and ¥7,500, and for most it is ¥3,500 or less. Thirteen of them have a student or youth price.
+
+Language support is thinner than for Noh. Only one of the twenty lists English subtitles, so check each listing. It matters less than you might expect: the stories are simple and the acting is broad. Read the synopsis on our play pages before you go, and you will know what the argument is about.
+
+In the theatre, laugh. The audience is meant to, and the actors play to it.
+
+Seats follow the Noh layout: front, side and corner. At the National Noh Theatre the side and corner seats cost less than the front ones, and they are our suggestion for a first Kyogen.","狂言を観る方法は二つあります。能の公演にはほぼ必ず狂言が入るので、能のチケットを買えば狂言も観られます。もう一つは狂言だけの公演で、笑いがお目当てならこちらが入りやすいでしょう。
+
+この章を書いた2026年12月の時点で、このガイドには2027年1月上旬から4月上旬までの狂言だけの公演が20件、狂言を含む2027年の能の公演が70件以上掲載されています。狂言の会が多いのは、千駄ヶ谷の国立能楽堂と横浜能楽堂です。
+
+狂言は伝統芸能の中では手ごろな料金です。この20件では、最も安い席が1,500円から7,500円で、大半は3,500円以下です。13件に学生や若者向けの料金があります。
+
+言葉のサポートは能より少なめです。英語字幕を案内しているのは20件のうち1件だけなので、公演ごとに確認してください。ただ、筋は単純で演技も大きいので、思うほど困りません。出かける前に演目ページであらすじを読んでおけば、何をめぐって言い争っているのかがわかります。
+
+客席では、どうぞ声を出して笑ってください。狂言は笑ってもらうための芸能で、役者も客席の反応を受けて演じます。
+
+客席は能と同じく、正面・脇正面・中正面に分かれます。国立能楽堂では脇正面と中正面が正面より安く、初めての狂言にはこちらをおすすめします。",REP-KYO-0225|REP-KYO-0237|REP-KYO-0045,art-kyogen=Kyogen: what is on=狂言の公演|for-students=Student prices=学生料金のある公演|for-english=Listings with English support=英語サポートのある公演|book-soon=Book soon=発売日|calendar=Calendar=カレンダー,"Counts, venues, prices and language support: this project's Listings tab, read on 2026-12-24
+Laughter in the audience: this project's Art Forms tab
+Seat types and their prices at the National Noh Theatre: Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 145 (National Noh Theatre staff, 2026): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_145.html
+The suggestion to choose side or corner seats is our own",2026-12-24,kyogen,"video | https://www.youtube.com/@nohgakukyokai/videos | More videos from the Nohgaku Performers' Association (mostly in Japanese) | 能楽協会の公式チャンネルの動画一覧 | The Nohgaku Performers' Association, on YouTube"
+LRN-BUT-01,1,What Butoh is,舞踏とは,"An avant-garde dance born in Tokyo around 1960, and known around the world by its Japanese name.",1960年前後の東京で生まれ、世界で「Butoh」と呼ばれる前衛の踊り。,"Butoh is a dance form that began in Japan at the end of the 1950s. It set out to overturn what dance was supposed to be, and it has since spread around the world, where it is known by its Japanese name.
+
+Its pioneers were Hijikata Tatsumi (1928–1986) and Ohno Kazuo (1906–2010). Hijikata called his work ankoku butoh, the dance of darkness. The darkness he meant was that of human existence, the parts of life that polite art leaves out.
+
+Butoh turned away from the upward grace of ballet and from the modern dance of its day. What it puts on stage can look grotesque or morbid, though not always. It can also be tender, comic or very still.
+
+Many people picture shaved heads, bodies painted white and extremely slow movement. That is one style of butoh, made famous by a few companies, and not a definition. There is no fixed technique and no set of steps. Companies range from large, spectacular group works to a single dancer in a bare room.
+
+From the start butoh was as much an art movement as a kind of dance. Writers, photographers, painters and musicians worked alongside the dancers.
+
+It is wordless or nearly so. No Japanese is needed, which makes it one of the most open forms in this guide, though the imagery can be stark.","舞踏は、1950年代の終わりに日本で生まれた踊りです。それまでの「ダンスとはこういうもの」という考えをくつがえそうとして始まり、その後世界に広がって、海外でも日本語のまま「Butoh」と呼ばれています。
+
+草創期を担ったのは、土方巽（1928〜1986）と大野一雄（1906〜2010）です。土方は自らの踊りを「暗黒舞踏」と名づけました。ここでいう暗黒とは、人間の存在そのものが抱える闇、上品な芸術が目を向けないものを指しています。
+
+舞踏は、上へ上へと伸びるバレエの優美さにも、当時のモダンダンスにも背を向けました。舞台に現れるものは、グロテスクに、あるいは病的に見えることもありますが、いつもそうとは限りません。やさしさや滑稽さ、深い静けさが現れることもあります。
+
+剃った頭、白く塗った体、きわめてゆっくりした動き。舞踏といえばそう思い浮かべる人が多いでしょう。しかしそれは、いくつかのカンパニーによって知られるようになった一つのスタイルで、舞踏の定義ではありません。決まった技法も振りの型もなく、大がかりで華やかな群舞から、何もない部屋での独舞まで、作風はさまざまです。
+
+舞踏は当初から、踊りであると同時に一つの芸術運動でもありました。作家、写真家、画家、音楽家が踊り手とともに活動しました。
+
+言葉はほとんど使われません。日本語がわからなくても観られるという点で、このガイドの中でも特に間口の広い芸術です。ただし、舞台の光景は強烈なこともあります。",,art-butoh=Butoh in brief and what is on=舞踏の概要と公演,"Keio University, course handout for ""Exploring Japanese Avant-garde Art Through Butoh Dance"", week 1: https://ugc.futurelearn.com/uploads/files/c2/60/c260768f-e939-4c47-8dd2-c34b9942b48f/Butoh_Week1_20190107s.pdf
+Keio University, research feature on butoh and the Hijikata Tatsumi Archive (2024): https://www.keio.ac.jp/en/st/research/learning/2401/
+Japan Foundation, Performing Arts Network Japan, Morishita Takashi: https://performingarts.jpf.go.jp/en/article/person/takashi-morishita
+This project's Art Forms tab (no fixed style, wordless)",2026-12-24,butoh,"video | https://www.youtube.com/watch?v=aTHTPBp842g | Sankai Juku, MEGURI: the company's own digest film | 山海塾『めぐり』公式ダイジェスト映像 | Sankai Juku's channel, on YouTube"
+LRN-BUT-02,2,A short history,舞踏の歴史,"From a scandal in 1959 to Hijikata's last works, by way of a studio called Asbestos Hall.",1959年の『禁色』の衝撃から、アスベスト館を拠点とした土方巽の最後の仕事まで。,"Butoh is usually dated from May 1959, when Hijikata Tatsumi presented a short piece called Kinjiki (Forbidden Colours) with the young dancer Ohno Yoshito. The title came from a novel by Mishima Yukio and pointed to love between men. The piece shocked the modern dance world. Hijikata, Yoshito and his father Ohno Kazuo left the national modern dance association soon afterwards.
+
+Mishima admired the work, and Hijikata was soon at the centre of Tokyo's avant-garde. He drew on French writers such as Jean Genet and worked with the photographer Hosoe Eikoh and with artists such as Yokoo Tadanori, Akasegawa Genpei and Nakanishi Natsuyuki. From 1962 his base was a studio in Tokyo known as Asbestos Hall.
+
+The name settled slowly. Hijikata spoke of ankoku buyō in 1961. Ankoku butoh was first used in public for Rose-coloured Dance in 1965, which Hijikata and Ohno Kazuo danced together.
+
+In 1968 Hijikata gave a solo titled Hijikata Tatsumi and the Japanese, remembered as Rebellion of the Body. It ran for two nights at the Nippon Seinenkan hall and became the legend of early butoh.
+
+In 1972 he staged a major cycle, Twenty-seven Nights for Four Seasons. Hōsōtan (A Story of Smallpox), a work of about ninety minutes, was first performed that year. Hijikata called his 1972 work ""Tōhoku Kabuki"", after the northern region of Japan where he was born. He left the stage in 1973 and went on choreographing for his dancers and writing. He died in 1986, aged 57.","舞踏の始まりは、ふつう1959年5月とされます。この月、土方巽は若い踊り手の大野慶人と短い作品『禁色』を発表しました。題名は三島由紀夫の小説から取られ、男性同士の愛を暗示していました。この作品はモダンダンスの世界に衝撃を与え、まもなく土方、慶人、その父の大野一雄は、現代舞踊の全国団体を離れます。
+
+三島はこの作品を高く評価し、土方はやがて東京の前衛芸術の中心人物の一人になります。ジャン・ジュネなどフランスの作家に刺激を受け、写真家の細江英公や、横尾忠則、赤瀬川原平、中西夏之といった美術家と仕事をともにしました。1962年からは、東京の稽古場「アスベスト館」が活動の拠点になります。
+
+呼び名はすぐに定まったわけではありません。土方は1961年に「暗黒舞踊」という言葉を使い、「暗黒舞踏」が初めて公に用いられたのは、1965年に土方と大野一雄が共演した『バラ色ダンス』でした。
+
+1968年、土方は独舞『土方巽と日本人』を発表します。『肉体の叛乱』の名で記憶されるこの公演は、日本青年館で二日間行われ、初期舞踏の伝説となりました。
+
+1972年、土方は大規模な連続公演『四季のための二十七晩』を行います。約90分の作品『疱瘡譚』が初演されたのもこの年です。土方は1972年の仕事を、自分が生まれた東北の名を取って「東北歌舞伎」と呼びました。1973年を最後に自らは舞台に立たなくなり、弟子たちへの振付と執筆を続けました。1986年、57歳で亡くなりました。",,art-butoh=Butoh in brief and what is on=舞踏の概要と公演,"Keio University, course handout for ""Exploring Japanese Avant-garde Art Through Butoh Dance"", week 1: https://ugc.futurelearn.com/uploads/files/c2/60/c260768f-e939-4c47-8dd2-c34b9942b48f/Butoh_Week1_20190107s.pdf
+Keio University, research feature on butoh and the Hijikata Tatsumi Archive (2024): https://www.keio.ac.jp/en/st/research/learning/2401/
+Japan Foundation, Performing Arts Network Japan, Morishita Takashi: https://performingarts.jpf.go.jp/en/article/person/takashi-morishita
+Torifune Butoh Sha on Google Arts & Culture, The things you don't know about Butoh (text by Mikami Kayo): https://artsandculture.google.com/story/qgUx_ZeHWiQYJw (Ohno Yoshito's part in Kinjiki)
+Dance Archive Network, Kazuo Ohno: https://dance-archive.net/en/archive/personalities/p1.html (the 1965 duet)
+Hijikata's term ""Tōhoku Kabuki"" for his 1972 work: Keio University, course handout for the same course, week 3: https://ugc.futurelearn.com/uploads/files/85/95/85958502-6b89-4e19-b477-0bf205638acf/Butoh_Week3_20190107s.pdf",2026-12-24,butoh,
+LRN-BUT-03,3,Hijikata and Ohno,土方巽と大野一雄,"Two very different founders: one built a movement, the other danced into his nineties.",対照的な二人の創始者。一人は運動を率い、一人は九十代まで踊り続けました。,"Butoh has two founding figures, a generation apart.
+
+Ohno Kazuo was born in Hakodate in 1906. In 1929 he saw the Spanish dancer known as La Argentina at the Imperial Theatre in Tokyo and never forgot her. He trained in modern dance in the 1930s, spent the years from 1938 to 1945 in the army and a further year as a prisoner of war, and gave his first recital in Tokyo in 1949, when he was already in his forties.
+
+Hijikata Tatsumi was in the audience. Born in Akita in 1928, he had come to Tokyo to dance, and he later studied jazz dance, flamenco and ballet there. The two began working together in the late 1950s.
+
+Hijikata was less a choreographer polishing a repertoire than the leader of an artistic movement. He stopped performing at 45 and worked through his dancers, chief among them Ashikawa Yōko, and through his writing. His book Yameru Maihime (Ailing Dancer) appeared in 1983.
+
+Ohno's fame came late. In 1977, aged 71, he danced Admiring La Argentina, a solo in homage to the dancer he had seen as a young man, directed by Hijikata. In 1980 he took it to the Nancy festival in France, his first appearance abroad, and toured the world for the next two decades. He gave his last solo performance in 2001 and died in Yokohama in 2010, aged 103.
+
+His son Ohno Yoshito, the boy of Kinjiki, danced beside both men and later directed his father's work.","舞踏には、一世代離れた二人の創始者がいます。
+
+大野一雄は1906年、函館に生まれました。1929年、東京の帝国劇場でスペインの舞踊家ラ・アルヘンチーナの舞台を観て、生涯忘れられない感銘を受けます。1930年代にモダンダンスを学び、1938年から1945年まで従軍、さらに一年を捕虜として過ごしました。東京で最初のリサイタルを開いたのは1949年、すでに四十代のことです。
+
+その客席に土方巽がいました。1928年に秋田で生まれ、踊りを志して上京した土方は、その後東京でジャズダンスやフラメンコ、バレエも学びます。二人は1950年代の後半から活動をともにするようになりました。
+
+土方は、作品を練り上げていく振付家というより、一つの芸術運動を率いた人でした。45歳で自らは踊るのをやめ、芦川羊子をはじめとする弟子たちへの振付と、文章によって仕事を続けます。著書『病める舞姫』は1983年に刊行されました。
+
+大野が広く知られるのは晩年になってからです。1977年、71歳で『ラ・アルヘンチーナ頌』を踊りました。若き日に観た舞踊家に捧げた独舞で、演出は土方です。1980年にはフランスのナンシー演劇祭でこの作品を踊り、これが初めての海外公演となりました。以後二十年にわたって世界各地で公演し、2001年に最後の独舞を踊り、2010年に横浜で103歳で亡くなりました。
+
+『禁色』の少年を演じた息子の大野慶人は、二人のかたわらで踊り続け、のちに父の作品の演出も手がけました。",,art-butoh=Butoh in brief and what is on=舞踏の概要と公演,"Dance Archive Network, Kazuo Ohno: https://dance-archive.net/en/archive/personalities/p1.html
+Keio University, course handout for ""Exploring Japanese Avant-garde Art Through Butoh Dance"", week 1: https://ugc.futurelearn.com/uploads/files/c2/60/c260768f-e939-4c47-8dd2-c34b9942b48f/Butoh_Week1_20190107s.pdf
+Keio University, research feature on butoh and the Hijikata Tatsumi Archive (2024): https://www.keio.ac.jp/en/st/research/learning/2401/
+Torifune Butoh Sha on Google Arts & Culture, The things you don't know about Butoh (text by Mikami Kayo): https://artsandculture.google.com/story/qgUx_ZeHWiQYJw (Ashikawa Yōko as Hijikata's first successor)",2026-12-24,butoh,"video | https://numeridanse.com/en/publication/admiring-la-argentina/ | Ohno Kazuo dancing Admiring La Argentina, filmed in Lyon in 1986 (the site asks you to confirm before it plays) | 大野一雄『ラ・アルヘンチーナ頌』（1986年、リヨンでの収録。再生前に確認画面が出ます） | Maison de la Danse, on Numeridanse"
+LRN-BUT-04,4,Companies and the wider world,カンパニーと世界への広がり,"Dairakudakan, Sankai Juku, and how a Tokyo underground art became a world dance form.",大駱駝艦、山海塾、そして東京のアンダーグラウンドから世界の舞踊へ。,"Butoh passed quickly from Hijikata's studio to a second generation with ideas of its own.
+
+Maro Akaji, born in 1943, was an actor in Kara Jūrō's underground theatre company and a student of Hijikata. In 1972 he founded Dairakudakan to fuse theatre and butoh. Its large group works set melancholy against spectacle and humour, a style he calls Temputenshiki. The company still performs, and its small studio in Kichijōji shows new pieces by its members.
+
+Amagatsu Ushio left Dairakudakan in 1975 to form Sankai Juku. The company gave its first performance in 1977 and made its name the next year with Kinkan Shōnen. Its spare, sculptural style, with shaved heads and white-painted bodies, is the picture many people have of butoh. Amagatsu died in 2024.
+
+The turning point abroad was 1980. That spring both Ohno Kazuo, then 73, and Sankai Juku appeared at the Nancy festival in France. Sankai Juku went on to the Avignon festival, and from 1982 it created its new works in partnership with the Théâtre de la Ville in Paris. It has since performed in about 700 cities. Dairakudakan made its overseas debut at the American Dance Festival in 1982.
+
+During the 1980s butoh, long treated as an oddity at home, was recognised around the world. Japanese dancers taught for years at centres in Europe, and today more butoh dancers are said to be active outside Japan than inside it.
+
+Hijikata's papers and films are kept in an archive at the Keio University Art Center in Tokyo.","舞踏は、土方の稽古場から、それぞれの考えを持つ次の世代へと早くに受け継がれていきました。
+
+1943年生まれの麿赤兒は、唐十郎の状況劇場の役者であり、土方巽に学んだ人でもあります。1972年、演劇と舞踏の融合をめざして大駱駝艦を旗揚げしました。大がかりな群舞は、哀しみにスペクタクルと笑いを取り合わせたもので、麿はこの様式を「天賦典式」と呼んでいます。大駱駝艦は現在も活動を続け、吉祥寺の小さなスタジオでは艦員による新作が上演されています。
+
+天児牛大は1975年に大駱駝艦を離れ、山海塾をつくりました。1977年に最初の公演を行い、翌年の『金柑少年』で広く知られるようになります。剃った頭と白塗りの体による、そぎ落とされた彫刻のような舞台は、多くの人が思い浮かべる舞踏の姿になりました。天児は2024年に亡くなりました。
+
+海外での転機は1980年です。この年の春、当時73歳の大野一雄と山海塾が、ともにフランスのナンシー演劇祭に出演しました。山海塾は続いてアヴィニョン演劇祭にも参加し、1982年からはパリ市立劇場との共同制作で新作を発表していきます。これまでに公演した都市はおよそ700にのぼります。大駱駝艦は1982年のアメリカン・ダンス・フェスティバルで海外デビューを果たしました。
+
+日本では長く異端と見られていた舞踏は、1980年代に世界で認められるようになりました。日本の舞踏家がヨーロッパの拠点で長年教え、現在では、国内よりも海外で活動する舞踏家のほうが多いともいわれます。
+
+土方巽の資料や映像は、東京の慶應義塾大学アート・センターのアーカイヴに収められています。",,art-butoh=Butoh in brief and what is on=舞踏の概要と公演,"Japan Foundation, Performing Arts Network Japan, Akaji Maro: https://performingarts.jpf.go.jp/en/article/person/akaji-maro/
+Japan Foundation, Performing Arts Network Japan, Ushio Amagatsu: https://performingarts.jpf.go.jp/en/article/person/ushio-amagatsu/
+Dance Archive Network, Kazuo Ohno: https://dance-archive.net/en/archive/personalities/p1.html
+Torifune Butoh Sha on Google Arts & Culture, The things you don't know about Butoh (text by Mikami Kayo): https://artsandculture.google.com/story/qgUx_ZeHWiQYJw
+Japan Foundation, Performing Arts Network Japan, Morishita Takashi: https://performingarts.jpf.go.jp/en/article/person/takashi-morishita (teaching in Europe, the archive)
+Keio University, research feature on butoh and the Hijikata Tatsumi Archive (2024): https://www.keio.ac.jp/en/st/research/learning/2401/ (Amagatsu's death)
+Dairakudakan's studio: this project's Listings tab",2026-12-24,butoh,"video | https://www.youtube.com/watch?v=Ahe76h8X4sc | Dairakudakan, Crazy Camel: official trailer | 大駱駝艦・天賦典式『クレイジーキャメル』公式予告編 | Dairakudakan's official channel, on YouTube"
+LRN-BUT-05,5,What you will see,舞台で目にするもの,"White paint, shaved heads and great slowness, and why none of them is a rule.",白塗り、剃髪、きわめてゆっくりした動き。そして、どれも決まりではない理由。,"There is no butoh uniform, but some things recur, and it helps to know where they come from.
+
+White body paint is the best known. The dancers themselves have explained it in different ways. Hijikata is said to have admired the plaster figures of the sculptor George Segal. Ohno Kazuo spoke of people being pure white at birth. One of Hijikata's students put it more plainly: white paint is a costume that costs nothing.
+
+Slowness is the second. It goes back to Hijikata's walking exercises, in which time and space are stretched until a single step fills the room. A dancer may take minutes to cross the stage or to lift an arm.
+
+Shaved heads and near-naked bodies are common, in group works especially. Dancers also cross lines of age and gender. In his 1968 solo Hijikata appeared in a kimono and in a girl's dress.
+
+Do not expect a plot. A Keio University course describes the scenes of Hijikata's works as collaged together. In one 1976 work the roles of his lead dancer Ashikawa Yōko included a baby, an old woman, a demon and a Buddha. Music was often a collage as well, and Ohno Kazuo danced Admiring La Argentina to tango.
+
+Since the 1990s some dancers and critics have argued that the white paint and the slow motion have become decoration, and many artists now work without them. The listings in this guide include both kinds.
+
+Some performances include near-nudity, as described above. Check with the company or venue if that matters for your group.","舞踏に決まった姿はありませんが、くり返し現れるものはあります。その由来を知っておくと、舞台が見やすくなります。
+
+いちばん知られているのは白塗りです。その理由は、踊り手たち自身がさまざまに語っています。土方巽は彫刻家ジョージ・シーガルの石膏の人体像に引かれていたといわれます。大野一雄は、人は生まれたとき真っ白なのだと語りました。土方の弟子の一人はもっとあっさりと、白塗りは金のかからない衣裳だ、と言っています。
+
+二つ目は遅さです。もとは土方の歩行の稽古で、時間と空間を引き伸ばし、一歩が部屋いっぱいに広がるような感覚をめざします。舞台を横切るのに、あるいは片腕を上げるのに、何分もかけることがあります。
+
+剃った頭や裸に近い体も、特に群舞ではよく見られます。年齢や性別の境を越えることも多く、土方は1968年の独舞で、着物姿や少女のドレス姿で現れました。
+
+筋書きを期待する必要はありません。慶應義塾大学の講座は、土方の作品の場面を、コラージュのようにつなぎ合わされたものと説明しています。1976年のある作品で、中心の踊り手だった芦川羊子の役には、赤ん坊、老婆、鬼、仏が含まれていました。音楽もコラージュの手法で扱われることが多く、大野一雄は『ラ・アルヘンチーナ頌』をタンゴで踊りました。
+
+1990年代以降、白塗りやスローモーションは飾りになってしまったのではないか、という声が踊り手や批評家から上がり、今ではそれらを使わない舞踏家も少なくありません。このガイドの掲載公演には、どちらのタイプもあります。
+
+上に書いたとおり、裸に近い姿が登場する公演もあります。団体で観る場合などは、主催者や会場に確認してください。",,art-butoh=Butoh in brief and what is on=舞踏の概要と公演,"Torifune Butoh Sha on Google Arts & Culture, The things you don't know about Butoh (text by Mikami Kayo): https://artsandculture.google.com/story/qgUx_ZeHWiQYJw
+Keio University, course handout for ""Exploring Japanese Avant-garde Art Through Butoh Dance"", week 1: https://ugc.futurelearn.com/uploads/files/c2/60/c260768f-e939-4c47-8dd2-c34b9942b48f/Butoh_Week1_20190107s.pdf (the 1968 costumes)
+Dance Archive Network, Kazuo Ohno: https://dance-archive.net/en/archive/personalities/p1.html (the tango band of Admiring La Argentina is credited on the Dance Archive Network's record of the work)
+Collaged scenes, Ashikawa's roles in Human Shape (1976), music as collage, tango: Keio University, course handout for the same course, week 3: https://ugc.futurelearn.com/uploads/files/85/95/85958502-6b89-4e19-b477-0bf205638acf/Butoh_Week3_20190107s.pdf
+The closing note on near-nudity repeats the fourth paragraph and adds our own advice",2026-12-24,butoh,
+LRN-BUT-06,6,Your first visit,はじめての舞踏,"Small rooms, short runs and low prices: how to catch butoh in and around Tokyo.",小さな会場、短い公演期間、手ごろな料金。東京近郊で舞踏を観るには。,"Butoh in Tokyo mostly happens in small rooms, for a night or two at a time. You have to look for it, and this guide lists what we can confirm on the organisers' own pages.
+
+Two addresses are worth knowing. Dairakudakan's basement studio in Kichijōji, called Kochūten, stages new works by company members several times a year. Terpsichore, a tiny studio in Nakano, has been a home for butoh since the 1980s. Festivals matter too. In February 2027 the YPAM festival in Yokohama includes several butoh works, two of them at KAAT on 13 and 14 February that look back at Ohno Kazuo.
+
+Prices are low for Tokyo. In our listings for December 2026 to February 2027, a standard ticket costs between ¥2,000 and ¥4,500. A few shows have student or under-25 prices.
+
+Shows are short. Where a running time is given, it is between 30 and 90 minutes.
+
+Some practical points. Seats are often unreserved, so arrive early. Small studios may take cash only at the door. Rooms hold few people, so book ahead when you can. Many organisers publish information in English, and since the work is wordless you lose nothing in the theatre.
+
+Go without expecting to understand it. Watch one dancer closely, notice what the slowness does to your sense of time, and decide afterwards what you saw.","東京の舞踏は、多くが小さな会場で、一晩か二晩だけ上演されます。自分から探さないと出会えません。このガイドには、主催者の公式ページで確認できた公演を掲載しています。
+
+覚えておきたい場所が二つあります。吉祥寺にある大駱駝艦の地下スタジオ「壺中天」では、艦員による新作が年に数回上演されます。中野の小さなスタジオ「テルプシコール」は、1980年代から舞踏の拠点となってきました。フェスティバルも大切な機会です。2027年2月に横浜で開かれるYPAMには舞踏の作品がいくつか含まれ、そのうち2月13・14日にKAATで上演される二作品は、大野一雄をふり返るものです。
+
+料金は東京の公演としては手ごろです。2026年12月から2027年2月の掲載公演では、一般料金が2,000円から4,500円です。学生料金や25歳以下の料金がある公演もあります。
+
+上演時間は短めで、公表されているものでは30分から90分です。
+
+実際に出かけるときの注意をいくつか。自由席が多いので、早めに着きましょう。小さなスタジオでは、当日券が現金のみのこともあります。客席数が少ないので、できれば予約を。英語で情報を出している主催者も多く、作品には言葉がほとんどないので、客席で困ることはありません。
+
+「わかろう」と構えずに出かけましょう。一人の踊り手をじっと見つめ、遅さが時間の感覚をどう変えるかを味わい、何を観たのかは終わってから考えれば十分です。",,art-butoh=Butoh: what is on=舞踏の公演|for-students=Student prices=学生料金のある公演|calendar=Calendar=カレンダー,"Venues, dates, prices, running times and language notes: this project's Other Forms Listings tab (BUT- rows), read on 2026-12-24
+The last paragraph is our own suggestion, not from a source page",2026-12-24,butoh,
+LRN-GAG-01,1,What Gagaku is,雅楽とは,Court music and dance with a history of more than a thousand years.,千年を超えて伝わる、宮廷の音楽と舞。,"Gagaku is the classical music and dance of the Japanese court. The word means ""elegant music"", and it was first used in contrast with popular music. UNESCO describes Gagaku as Japan's oldest traditional performing art, known for long, slow songs and dance-like movements.
+
+It grew from two roots: native Japanese songs and dances, and music brought from the Asian continent. The form was largely perfected in the tenth century and was performed at the Imperial Court, among the aristocracy and at important shrines and temples.
+
+When dance is performed to the music it is called Bugaku. Purely instrumental performance is called Kangen.
+
+Today the art is passed on by the masters of the Music Department of the Imperial Household Agency, many of whom come from families with deep roots in Gagaku. Their Gagaku was designated an Important Intangible Cultural Property of Japan in 1955 and inscribed on UNESCO's Representative List in 2009. It is performed in the Imperial Palace and in theatres around the country.","雅楽は、日本の宮廷に伝わる古典の音楽と舞です。「雅楽」とは「雅やかな音楽」という意味で、もとは俗楽に対する言葉でした。ユネスコは雅楽を、長くゆったりとした歌と舞のような所作で知られる、日本で最も古い伝統芸能と説明しています。
+
+雅楽には二つの源があります。日本古来の歌と舞、そしてアジア大陸から伝わった音楽です。おおよそ十世紀に今の形に整えられ、宮廷や貴族社会、主要な神社や寺院で演奏されてきました。
+
+音楽に合わせて舞うものを「舞楽」、楽器だけで演奏するものを「管絃」と呼びます。
+
+現在は宮内庁式部職楽部の楽師たちが伝承の中心で、その多くは雅楽と縁の深い家の出身です。楽部の雅楽は1955年に国の重要無形文化財に指定され、2009年にユネスコ無形文化遺産の代表一覧表に記載されました。皇居のほか、各地の劇場でも演奏されています。",,art-gagaku=Gagaku and Bugaku in brief and what is on=雅楽・舞楽の概要と公演,"UNESCO, Gagaku: https://ich.unesco.org/en/RL/gagaku-00265
+Embassy of Japan in the Netherlands, information sheet on gagaku: https://www.nl.emb-japan.go.jp/e/culture/gagaku_info.pdf",2026-12-24,gagaku,"video | https://www.youtube.com/watch?v=5OA8HFUNfIk | Gagaku: UNESCO's short film | ユネスコによる雅楽の紹介映像 | UNESCO, on YouTube"
+LRN-GAG-02,2,A short history,雅楽の歴史,"Four centuries of imports, then a Japanese form by the tenth century.",四百年にわたる伝来を経て、十世紀には日本の様式に。,"Music from the continent reached Japan over roughly four hundred years, from the fifth century to the beginning of the ninth. At first the foreign music was performed much as it had arrived.
+
+In the Heian period, which began in 794, the imported music was rearranged and made Japanese, and new pieces were composed in Japan. Two kinds of court song, saibara and rōei, developed at the court in the ninth and tenth centuries. By about the tenth century Gagaku had reached the form that is handed down today.
+
+With a history of well over a thousand years, Gagaku is often described as the oldest living orchestral tradition in the world.","大陸の音楽は、五世紀から九世紀の初めまで、およそ四百年をかけて日本に伝わりました。初めのうちは、伝わったままの形で演奏されていました。
+
+794年に始まる平安時代に、外来の音楽は編曲されて日本風に改められ、日本で作られる曲も増えていきます。宮廷の歌である催馬楽と朗詠は、九世紀から十世紀にかけて宮廷で発展しました。十世紀ごろには、今に伝わる雅楽の形がほぼ整います。
+
+千年をゆうに超える歴史をもつ雅楽は、現存する世界最古のオーケストラの伝統といわれることがあります。",,learn-gagaku-3=Three kinds of repertoire=三つのレパートリー,"Embassy of Japan in the Netherlands, information sheet on gagaku: https://www.nl.emb-japan.go.jp/e/culture/gagaku_info.pdf
+Stanford University, Gagaku site (Rose and Kapuscinski, with Ensemble Reigakusha), Repertoire: https://gagaku.stanford.edu/en/repertoire (saibara and rōei)",2026-12-24,gagaku,
+LRN-GAG-03,3,Three kinds of repertoire,三つのレパートリー,"Native songs and dances, music from the continent, and court songs.",日本古来の歌舞、大陸伝来の楽舞、そして宮廷の歌。,"Gagaku pieces are grouped by where they came from.
+
+The first group is kuniburi no utamai, songs and dances of native origin based on ancient Japanese songs. It includes kagura songs, Azuma-asobi, Yamato-uta and Kume-mai.
+
+The second group came from the Asian mainland. Tōgaku is music of Chinese origin and belongs to the ""Left"". Komagaku is music of Korean origin and belongs to the ""Right"". This is the group played as Kangen, for instruments alone, and as Bugaku, with dance. In Kangen today it is mainly Tōgaku that is played.
+
+The third group is vocal music. Saibara sets Japanese folk-song words, and rōei is the chanting of Chinese poems. In these songs the opening line is sung by one voice and the chorus then joins.","雅楽の曲は、その由来によって分けられます。
+
+一つ目は国風歌舞（くにぶりのうたまい）で、日本古来の歌にもとづく歌と舞です。神楽歌、東遊、大和歌、久米舞などがあります。
+
+二つ目はアジア大陸から伝わったものです。中国系の音楽を唐楽といい「左方」に、朝鮮半島系の音楽を高麗楽といい「右方」に属します。楽器だけの「管絃」と、舞をともなう「舞楽」として演奏されるのはこの系統で、現在の管絃では主に唐楽が演奏されます。
+
+三つ目は歌です。催馬楽は日本の民謡の詞を歌い、朗詠は漢詩を吟じます。これらの歌では、初めの句を一人が歌い、続いて全員が加わります。",,learn-gagaku-4=The instruments=楽器,"Embassy of Japan in the Netherlands, information sheet on gagaku: https://www.nl.emb-japan.go.jp/e/culture/gagaku_info.pdf
+Stanford University, Gagaku site (Rose and Kapuscinski, with Ensemble Reigakusha), Repertoire: https://gagaku.stanford.edu/en/repertoire",2026-12-24,gagaku,
+LRN-GAG-04,4,The instruments,楽器,"Three winds carry the music, with strings and percussion marking time.",三つの管楽器が旋律を担い、絃と打楽器が拍子を刻みます。,"A Kangen ensemble has three sections. The winds are the shō, a mouth organ, the hichiriki, an oboe-like instrument, and the ryūteki, a flute with seven holes. The strings are the biwa, a lute, and the koto. The percussion is the kakko and the taiko, both drums, and the shōko, a bronze gong.
+
+Each has its part. The hichiriki plays the main melody. The ryūteki plays the same melody with more ornament. The shō provides the chords. Strings and percussion mark the rhythm.
+
+In a full Kangen ensemble there are three players for each wind, two biwa, two koto and one player for each percussion instrument.
+
+For dance the sound changes. Kangen is played slowly and delicately, and Bugaku more vigorously. Strings are generally left out for the dances. In dances of the Right, the komabue, a six-holed flute, replaces the ryūteki, an hourglass drum called the san-no-tsuzumi replaces the kakko, and the shō is generally not used.","管絃の合奏は三つの部分から成ります。管楽器は笙（しょう）、篳篥（ひちりき）、龍笛（りゅうてき）。笙は口で吹くオルガンのような楽器、篳篥はオーボエに似た楽器、龍笛は指孔が七つの笛です。絃楽器は琵琶と箏。打楽器は鞨鼓（かっこ）と太鼓、そして青銅製の鉦鼓（しょうこ）です。
+
+それぞれに役割があります。篳篥が主旋律を吹き、龍笛は同じ旋律をより装飾的に奏で、笙が和音を受け持ちます。絃楽器と打楽器は拍子を刻みます。
+
+管絃の標準的な編成は、管楽器が各三人、琵琶と箏が各二人、打楽器が各一人です。
+
+舞がつくと響きも変わります。管絃はゆっくりと繊細に、舞楽はより力強く演奏されます。舞楽ではふつう絃楽器を使いません。右方の舞では、龍笛の代わりに指孔が六つの高麗笛、鞨鼓の代わりに砂時計形の三ノ鼓を用い、笙はふつう使いません。",,learn-gagaku-5=Bugaku: the dances=舞楽,"Embassy of Japan in the Netherlands, information sheet on gagaku: https://www.nl.emb-japan.go.jp/e/culture/gagaku_info.pdf
+Stanford University, Gagaku site (Rose and Kapuscinski, with Ensemble Reigakusha), Repertoire: https://gagaku.stanford.edu/en/repertoire (number of players)",2026-12-24,gagaku,
+LRN-GAG-05,5,Bugaku: the dances,舞楽,Dances of the Left in red and dances of the Right in green.,赤い装束の左方の舞と、緑の装束の右方の舞。,"Bugaku is Gagaku with dance, and the dances fall into three kinds.
+
+Dances of the Left are danced to Tōgaku. The costumes are generally red, and the dancers enter from stage left.
+
+Dances of the Right are danced to Komagaku. The costumes are generally green, and the dancers enter from stage right. Here the rhythm comes from the san-no-tsuzumi and the taiko.
+
+The third kind is the native-style dance, kuniburi no mai. These dances are elegant and dignified, the costumes are plain and simple, and both Japanese and imported instruments accompany them.
+
+So colour is the quickest clue at a performance: red for a dance of the Left, green for a dance of the Right.","舞楽は舞をともなう雅楽で、舞は三つに分けられます。
+
+左方の舞は唐楽で舞います。装束は赤系統が基本で、舞人は舞台の左から登場します。
+
+右方の舞は高麗楽で舞います。装束は緑系統が基本で、舞人は舞台の右から登場します。拍子を刻むのは三ノ鼓と太鼓です。
+
+三つ目は日本古来の様式の舞、国風舞です。優雅で品格があり、装束は簡素で、日本の楽器と外来の楽器の両方で伴奏します。
+
+公演では色がいちばんの手がかりになります。赤なら左方の舞、緑なら右方の舞です。",,learn-gagaku-6=Your first visit=初めての雅楽,"Embassy of Japan in the Netherlands, information sheet on gagaku: https://www.nl.emb-japan.go.jp/e/culture/gagaku_info.pdf
+The last paragraph is our own summary of the two colour statements above",2026-12-24,gagaku,
+LRN-GAG-06,6,Your first visit,初めての雅楽,"Concert-hall Gagaku in Tokyo, with nothing to translate.",東京のホールで聴く雅楽。言葉の壁はほとんどありません。,"Gagaku in Tokyo is mostly heard in concert halls. When this chapter was written, in December 2026, this guide listed four Gagaku programmes between late January and early March 2027: at Suntory Hall, at Kioi Hall and at the Fuchu no Mori Art Theatre.
+
+The least expensive seat in those listings costs between ¥2,000 and ¥5,000. None of them lists a student price. Running times had not been announced.
+
+The performers include the ensembles Tokyo Gakuso and Reigakusha, and there is a solo recital on the shō by Miyata Mayumi.
+
+Language is not a barrier. Our listings describe these programmes as music and dance that need little or no Japanese. Read the chapter on instruments first, so that you can pick out the hichiriki, the ryūteki and the shō when the ensemble begins.","東京の雅楽は、主にコンサートホールで聴くことができます。この章を書いた2026年12月の時点で、このガイドには2027年1月下旬から3月上旬までの雅楽公演が4件掲載されています。会場はサントリーホール、紀尾井ホール、府中の森芸術劇場です。
+
+この4件では、最も安い席が2,000円から5,000円です。学生料金の案内はどれにもなく、上演時間は発表されていません。
+
+出演は東京楽所や伶楽舎といった団体で、宮田まゆみの笙のリサイタルもあります。
+
+言葉の心配はほとんどいりません。掲載情報では、どの公演も日本語がほとんど、あるいはまったく必要ない音楽と舞とされています。先に楽器の章を読んでおくと、合奏が始まったときに篳篥、龍笛、笙の音を聴き分けやすくなります。",,art-gagaku=Gagaku and Bugaku: what is on=雅楽・舞楽の公演|calendar=Calendar=カレンダー,"Counts, venues, performers, prices and language notes: this project's Other Forms Listings tab (GAG- rows), read on 2026-12-24
+The advice in the last sentence is our own",2026-12-24,gagaku,
+LRN-KAG-01,1,What Kagura is,神楽とは,"Music and dance offered to the gods, at shrines all over Japan.",神に捧げる歌と舞。全国の神社に伝わります。,"Kagura is ritual performance offered to the kami, the gods of Shinto. The kami are invited to a sacred place and honoured there with music, song and dance. Most Kagura is performed once a year, or once every few years.
+
+The leading theory is that the word comes from kamukura, ""seat of the god"". The oldest story attached to it is in the Kojiki, where the goddess Ame-no-Uzume performs outside the cave in which the sun goddess Amaterasu has hidden herself.
+
+Whatever the local style, a Kagura generally has three parts: greeting the kami, entertaining them, and sending them off. Outside the Imperial Court it is tied to the life of a village and to prayers for harvest, health and long life.","神楽は、神に捧げる儀礼の芸能です。神を清められた場所に招き、音楽と歌と舞でもてなします。多くは年に一度、あるいは数年に一度、祭りの中で行われます。
+
+「かぐら」という言葉は「神座（かむくら）」から来たとする説が有力です。最も古い物語は古事記にあり、天照大神が隠れた岩屋の前で、アメノウズメが舞う場面です。
+
+土地ごとに様式は違っても、神楽はおおむね三つの部分から成ります。神を迎え、もてなし、送ることです。宮中の外では村の暮らしと結びつき、豊作や健康、長寿への祈りが込められています。",,art-kagura=Kagura in brief and what is on=神楽の概要と公演,"Kokugakuin University, Encyclopedia of Shinto, Kagura (Takayama Shigeru): https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9175",2026-12-24,kagura,
+LRN-KAG-02,2,Court Kagura and village Kagura,御神楽と里神楽,"One Kagura at the palace, and four broad families everywhere else.",宮中の御神楽と、各地に広がる四つの系統。,"Kagura at the Imperial Court is called mikagura. It became an annual ritual of the twelfth month from 1087. It centres on singing in call and response between two groups, accompanied by the kagura flute, the hichiriki, the wagon, which is a string instrument, and wooden clappers. The dancers hold branches of the sakaki tree. The Music Department of the Imperial Household Agency still performs it.
+
+All other Kagura is called satokagura, village Kagura. The Encyclopedia of Shinto sorts it into four main types.
+
+In miko kagura, shrine maidens dance holding bells, fans, bamboo or sakaki. The Izumo style is widespread from the Chūgoku region through Shikoku and Kyūshū. At Sada Shrine in Shimane it combines dances with hand-held objects and masked dances with dramatic content. The Ise style, also called yudate kagura, is performed with a large pot and masked dances, often through the night. In shishi kagura the lion's head is treated as the body of the god and is used for purification and prayer.
+
+One northern example, Hayachine Kagura in Iwate Prefecture, is on UNESCO's Representative List. It has twelve masked dances to drum, cymbals and flute, and the last is danced by a lion-like figure that represents the Hayachine deity.","宮中の神楽は御神楽（みかぐら）と呼ばれ、1087年から毎年十二月の恒例の儀式になりました。二組に分かれて歌を掛け合うのが中心で、神楽笛、篳篥、絃楽器の和琴、笏拍子が伴奏します。舞人は榊の枝を手にします。現在も宮内庁式部職楽部が奉仕しています。
+
+それ以外の神楽はすべて里神楽と呼ばれます。『神道事典』（國學院大學）は、これを大きく四つに分けています。
+
+巫女神楽では、巫女が鈴や扇、笹、榊を手に舞います。出雲流神楽は中国地方から四国、九州にかけて広く分布しています。島根県の佐太神社では、物を手に持って舞う採物舞と、面をつけた劇的な舞とで構成されます。伊勢流神楽は湯立神楽ともいい、大きな釜を据え、面をつけた舞もあり、夜通し続くことも少なくありません。獅子神楽では獅子頭を御神体として扱い、清めや祈祷を行います。
+
+北の例では、岩手県の早池峰神楽がユネスコ無形文化遺産の代表一覧表に記載されています。太鼓、鉦、笛の伴奏による面をつけた十二の舞から成り、最後は早池峰の神を表す獅子のような姿の舞です。",,learn-kagura-3=Kagura around Tokyo=東京周辺の神楽,"Kokugakuin University, Encyclopedia of Shinto, Kagura (Takayama Shigeru): https://d-museum.kokugakuin.ac.jp/eos/detail/?id=9175
+Kokugakuin University, Encyclopedia of Shinto, Shin-nō (Takayama Shigeru): https://d-museum.kokugakuin.ac.jp/eos/detail/?id=8937 (masked dramatic dances of the Izumo style)
+UNESCO, Hayachine Kagura: https://ich.unesco.org/en/RL/hayachine-kagura-00272",2026-12-24,kagura,
+LRN-KAG-03,3,Kagura around Tokyo,東京周辺の神楽,"Masked myth plays at Tokyo's shrine festivals, and their source in Saitama.",東京の祭礼で演じられる仮面の神話劇と、その源流とされる埼玉の神楽。,"Tokyo has its own tradition, Edo no sato kagura, which the national government designated an Important Intangible Folk Cultural Property in 1994. Four troupes hold it: the Wakayama (若山), Mamiya (間宮), Matsumoto (松本) and Yamamoto (山本) troupes, based in Kuramae, Higashi-Ōi, Nishi-Nippori and Inagi.
+
+Its main pieces are wordless plays in masks on stories from the myths. Later, pieces such as Tsuri Onna, Momijigari and Urashima Tarō were added. The troupes perform at the annual festivals of shrines, on the shrine's own kagura stage. The government's record names Kanda Shrine, Asakusa Shrine, Shinagawa Shrine, Hie Shrine and Ōkunitama Shrine.
+
+The tradition is said to begin with the Kagura of Washinomiya Shrine in Saitama, which reached Edo early in the Edo period. It was at its height in the early nineteenth century, when the repertoire is said to have passed a hundred pieces. Thirty-seven families of performers remained in the city in the early Meiji years.
+
+Washinomiya Saibara Kagura is still performed in Kuki, Saitama, and has been a national Important Intangible Folk Cultural Property since 1976. Saitama Prefecture describes it as the source of the Edo Kagura of the Kantō region. Its special feature is that it takes saibara, the old court songs, into its Kagura songs. It is offered at the shrine's kagura hall on six fixed days a year: 1 January, 14 February, 10 April, 31 July, 10 October and the first Day of the Rooster in December.","東京には「江戸の里神楽」という独自の伝統があり、1994年に国の重要無形民俗文化財に指定されました。伝えているのは若山社中、間宮社中、松本社中、山本社中の四つの社中で、それぞれ蔵前、東大井、西日暮里、稲城を拠点としています。
+
+主な演目は、神話を題材に面をつけて演じる無言劇です。のちに「釣女」「紅葉狩」「浦島太郎」なども加わりました。各地の神社の例大祭で、境内の神楽殿を舞台に演じられます。文化庁の記録には、神田神社、浅草神社、品川神社、日枝神社、大国魂神社の名が挙がっています。
+
+始まりは、江戸時代の初めに江戸へ伝わった埼玉の鷲宮神社の神楽とされます。文化文政期に最も盛んになり、演目は百を超えたといわれます。明治の初めには、江戸に三十七の家が残っていました。
+
+その鷲宮催馬楽神楽は、今も埼玉県久喜市で伝えられ、1976年に国の重要無形民俗文化財に指定されています。埼玉県は、関東の江戸神楽の源流とされると説明しています。宮廷の古い歌である催馬楽を神楽歌に取り入れているのが特徴です。奉奏は年に六日で、1月1日、2月14日、4月10日、7月31日、10月10日、12月の初酉の日に、鷲宮神社の神楽殿で行われます。",,learn-gagaku-3=Gagaku: saibara and the court songs=雅楽：催馬楽と宮廷の歌|learn-kagura-4=Your first visit=初めての神楽,"Agency for Cultural Affairs, national cultural properties database, 江戸の里神楽: https://online.bunka.go.jp/db/heritages/detail/214499
+Saitama Prefecture, list of Important Intangible Folk Cultural Properties: https://www.pref.saitama.lg.jp/documents/27121/05_r7juyomukeminzokubunkazai.pdf",2026-12-24,kagura,
+LRN-KAG-04,4,Your first visit,初めての神楽,"Fixed festival days at shrines, and one ticketed stage performance.",神社の決まった祭日と、チケット制の舞台公演。,"Most Kagura in our listings is not a ticketed show. It happens at a shrine on a fixed day of the year.
+
+When this chapter was written, in December 2026, this guide listed thirteen Kagura dates in 2027. Twelve are shrine performances on fixed days: Washinomiya Shrine in Kuki and Tamashiki Shrine in Kazo, both in Saitama, and the lion dances with the yudate rite in Hakone. These twelve list no ticket price. They also carry our ""not yet verified"" mark, so confirm with the shrine or the city before you travel.
+
+The thirteenth is a theatre performance. Takachiho Night Kagura comes to Tokyo on 30 and 31 January 2027, with seats from ¥5,000 to ¥8,000 and a running time of about 2 hours 45 minutes. The listing notes a free English summary sheet.
+
+You do not need Japanese for the shrine performances. Our listings describe them as dances to flute and drum with little or no spoken text.","このガイドに載っている神楽の多くは、チケットを買って観る公演ではありません。毎年決まった日に神社で行われます。
+
+この章を書いた2026年12月の時点で、このガイドには2027年の神楽が13件掲載されています。そのうち12件は、決まった日に神社で行われるものです。埼玉県久喜市の鷲宮神社、同じく加須市の玉敷神社、そして箱根の湯立獅子舞です。この12件には料金の記載がありません。また「未確認」の印がついていますので、出かける前に神社や市に確認してください。
+
+残る1件は劇場公演です。高千穂の夜神楽が2027年1月30日と31日に東京で上演されます。料金は5,000円から8,000円、上演時間は約2時間45分で、英語の解説シートが無料で用意されると案内されています。
+
+神社の神楽に日本語は必要ありません。掲載情報では、せりふがほとんどない、笛と太鼓による舞とされています。",,art-kagura=Kagura: what is on=神楽の公演|calendar=Calendar=カレンダー,"Counts, places, dates, prices, running time, language notes and verification status: this project's Other Forms Listings tab (KAG- rows), read on 2026-12-24",2026-12-24,kagura,
+LRN-RAK-01,1,What Rakugo is,落語とは,"One seated storyteller, a fan, a hand towel and your imagination.",座布団の上の語り手ひとり。扇子と手ぬぐい、あとは想像力。,"Rakugo is comic storytelling by a single performer. The storyteller wears kimono and stays seated from beginning to end, playing every character in the story.
+
+There is no costume change and no scenery. The only props are a folding fan and a hand towel. Everything else is left to the imagination of the audience.
+
+A story ends on a punchline called the ochi, literally the ""drop"". The same character can also be read raku, and that is where the name Rakugo comes from.
+
+The performers are called rakugoka. Rakugo is the central act of the yose, the variety halls of Tokyo, which have their own introduction in this guide.","落語は、ひとりの演者による滑稽な話芸です。演者は着物姿で、初めから終わりまで座ったまま、登場人物をすべて演じ分けます。
+
+衣裳を替えることも、舞台装置もありません。道具は扇子と手ぬぐいだけで、あとは聞き手の想像力にゆだねられます。
+
+噺は「オチ（落ち）」と呼ばれる結びの一言で終わります。「落」の字は「らく」とも読み、これが「落語」という名の由来です。
+
+演者は落語家と呼ばれます。落語は東京の寄席の中心となる芸で、寄席については別の入門があります。",,art-rakugo=Rakugo in brief and what is on=落語の概要と公演|learn-yose=Introduction to Yose=寄席入門,"Nippon.com, Rakugo (2015): https://www.nippon.com/en/features/jg00045/
+The link between Rakugo and the yose: Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 22 (National Engei Hall staff, 2016): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_022.html",2026-12-24,rakugo,
+LRN-RAK-02,2,A short history,落語の歴史,From Edo-period townspeople to Sunday-evening television.,江戸の町人の楽しみから、日曜夕方のテレビまで。,"Rakugo developed in the Edo period (1603 to 1868) as entertainment for ordinary townspeople. In the early days many kinds of entertainer told funny stories, and specialists emerged only gradually.
+
+The oldest publication connected with the art is Seisuishō, dated 1623. Its title means ""laughter to banish sleep"".
+
+Around the turn of the eighteenth century the first halls that charged admission appeared in Edo, Osaka and Kyoto, and each city developed its own style. Edo Rakugo continues in Tokyo. The Osaka style is called Kamigata Rakugo. The Kyoto school appears to have died out.
+
+The art is still widely known. The television programme Shōten, which features rakugoka, has been on the air on Sunday evenings since 1966, and schools often invite storytellers to perform for children.","落語は江戸時代（1603年から1868年）に、町の人々の娯楽として発展しました。初めはさまざまな芸人が滑稽な話を語っており、専門の演者が現れるのは少しずつでした。
+
+落語に関わる最も古い書物は、1623年の『醒睡笑』です。書名は「眠りを覚ます笑い」という意味です。
+
+十八世紀に入るころ、江戸・大坂・京都に木戸銭を取る小屋が現れ、三つの町でそれぞれの流儀が育ちました。江戸の落語は東京に受け継がれ、大阪のものは上方落語と呼ばれます。京都の流れは絶えたようです。
+
+落語は今も広く親しまれています。落語家が出演するテレビ番組『笑点』は1966年から日曜の夕方に放送されており、学校が落語家を招いて子どもたちに聞かせることもよくあります。",,learn-rakugo-3=Stories and storytellers=噺と落語家,"Nippon.com, Rakugo (2015): https://www.nippon.com/en/features/jg00045/",2026-12-24,rakugo,
+LRN-RAK-03,3,Stories and storytellers,噺と落語家,"Old stories handed from master to pupil, and three ranks to climb.",師匠から弟子へ伝わる噺と、三つの身分。,"A Rakugo story is usually either a farce or a warm human drama, and its people are often familiar types from Edo or Osaka.
+
+The classics date from the Edo period and are handed down from master to disciple. Their success depends largely on how each teller delivers them. Newer stories, from the twentieth century on, are often told only by the person who wrote them, and many are satires of society.
+
+A performance has a shape. The storyteller begins with the makura, a relaxed opening that warms up the room, moves into the story itself, and closes on the ochi.
+
+In a hall, a ledger backstage records what has been told that day, and by custom a storyteller avoids a story that is the same as, or close to, one already told.
+
+Storytellers rise through three ranks: zenza, futatsume and shin'uchi. A shin'uchi may take on disciples and train them.","落語の噺は、たいてい滑稽な話か、人情味のある話です。登場するのは、江戸や大坂のおなじみの人物たちです。
+
+古典は江戸時代から伝わり、師匠から弟子へと受け継がれてきました。その出来は演者の語り口に大きく左右されます。二十世紀以降の新しい噺は、作った本人だけが演じることも多く、世相を風刺したものが少なくありません。
+
+高座には型があります。落語家はまず「マクラ」で客席の気持ちをほぐし、本題に入り、「オチ」で締めくくります。
+
+寄席の楽屋には「ネタ帳」があり、その日に出た演目が書き込まれます。同じ噺や似た噺は避けるのが習わしです。
+
+落語家には前座、二ツ目、真打という三つの身分があります。真打になると弟子を取って育てることができます。",,learn-yose-2=Yose: how a programme works=寄席の番組のしくみ,"Nippon.com, Rakugo (2015): https://www.nippon.com/en/features/jg00045/
+Makura, ochi and the backstage ledger: Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 22 (National Engei Hall staff, 2016): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_022.html",2026-12-24,rakugo,
+LRN-RAK-04,4,Your first visit,初めての落語,"Start with Rakugo in English, in Asakusa, for the price of a lunch.",まずは浅草の英語落語から。料金も手ごろです。,"Rakugo is an art of words, so the language matters more here than in almost any other form in this guide. The good news is that Rakugo in English is growing, and Tokyo has regular shows.
+
+When this chapter was written, in December 2026, this guide listed five English Rakugo shows between late December 2026 and the end of February 2027. All are in Taito ward, at the Asakusa Culture Tourist Information Center or at Taito Kumin Kaikan. Each runs for two hours, and the least expensive ticket is ¥1,000 or ¥2,200, depending on the series.
+
+For Rakugo in Japanese, go to a yose. The Introduction to Yose in this guide explains how those halls work and what a ticket costs.","落語は言葉の芸なので、このガイドで扱う芸能の中でも、とくに言葉が大事になります。うれしいことに英語落語は広がっていて、東京では定期的に公演があります。
+
+この章を書いた2026年12月の時点で、このガイドには2026年12月下旬から2027年2月末までの英語落語が5件掲載されています。会場はすべて台東区で、浅草文化観光センターか台東区民会館です。上演時間はいずれも2時間、最も安いチケットはシリーズによって1,000円または2,200円です。
+
+日本語の落語を聞くなら寄席へどうぞ。寄席のしくみや料金は「寄席入門」で紹介しています。",,art-rakugo=Rakugo: what is on=落語の公演|learn-yose=Introduction to Yose=寄席入門|calendar=Calendar=カレンダー,"Counts, venues, prices, running times and language: this project's Other Forms Listings tab (RAK- rows), read on 2026-12-24
+That English Rakugo is growing: Nippon.com, Rakugo (2015): https://www.nippon.com/en/features/jg00045/
+The first sentence is our own remark",2026-12-24,rakugo,
+LRN-YOS-01,1,What a yose is,寄席とは,A hall where storytellers and variety acts play almost every day.,落語と演芸を、ほぼ毎日楽しめる小屋。,"A yose is a permanent hall for popular stage entertainment, with shows almost every day. Such a hall is also called a jōseki. Staff of the National Engei Hall describe its appeal as an atmosphere that anyone can walk into without ceremony.
+
+Rakugo is the main act, but not the only one. Acts other than Rakugo are called iromono. They include paper cutting, manzai comic dialogue, magic, daikagura, top spinning and comic monologue.
+
+A few words help. The stage is called the kōza. The last storyteller of the programme is the tori, and the whole bill builds towards that final spot.
+
+Tokyo has four traditional yose that present Rakugo almost every day: Suzumoto Engeijō in Ueno, Asakusa Engei Hall, Shinjuku Suehirotei and Ikebukuro Engeijō. The National Engei Hall opened in 1979.","寄席は、ほぼ毎日公演がある常設の演芸場です。「定席（じょうせき）」とも呼ばれます。国立演芸場の職員は、その魅力を、気軽に入れる雰囲気にあると書いています。
+
+中心は落語ですが、それだけではありません。落語以外の芸は「色物」と呼ばれ、紙切り、漫才、奇術、太神楽、曲独楽、漫談などがあります。
+
+言葉を少し覚えておくと便利です。舞台は「高座」。最後に高座に上がる噺家が「トリ」で、番組全体がトリに向けて盛り上がるように組まれています。
+
+東京には、ほぼ毎日落語を楽しめる昔ながらの寄席が四軒あります。上野の鈴本演芸場、浅草演芸ホール、新宿末廣亭、池袋演芸場です。国立演芸場は1979年に開場しました。",,art-yose=Yose in brief and what is on=寄席の概要と公演|learn-rakugo=Introduction to Rakugo=落語入門,"Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 46 (National Engei Hall staff, 2018): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_046.html
+Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 22 (National Engei Hall staff, 2016): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_022.html
+Nippon.com, Rakugo (2015): https://www.nippon.com/en/features/jg00045/ (the four halls)
+Let's Enjoy Tokyo, visit report on Shinjuku Suehirotei by the editor of the magazine Tokyo Kawaraban: https://www.enjoytokyo.jp/article/112068/ (kinds of iromono)",2026-12-24,yose,
+LRN-YOS-02,2,How a programme works,寄席の番組のしくみ,"Ten-day runs, many short acts, and a headliner at the end.",十日ごとに替わる番組、短い出番の連続、そして最後のトリ。,"A yose month is divided into runs of ten days, and the performers change with each run. The run from the 1st to the 10th is the kamiseki, and the run from the 11th to the 20th is the nakaseki.
+
+A day's bill is a relay. A beginner of zenza rank opens before the programme proper, and then one performer or pair follows another. A visit report on Shinjuku Suehirotei counted about seventeen acts in one session there, most lasting about fifteen minutes, with an iromono act placed after every few Rakugo. The tori at the end had about thirty minutes.
+
+The performers shape the day as they go. They weigh the style of each act, the nature of each story and the mood of the audience, and they also compete with one another.
+
+Suehirotei runs a day session and an evening session, and on ordinary days one ticket covers both.","寄席のひと月は十日ごとの興行に分かれ、そのたびに出演者が替わります。1日から10日までが上席、11日から20日までが中席です。
+
+一日の番組はリレーのようなものです。開演前に前座が高座に上がり、そのあと一人、あるいは一組ずつ、次々に出てきます。新宿末廣亭の訪問記によると、一つの部の出番はおよそ十七組で、多くは十五分ほど。落語がいくつか続くと色物が入り、最後のトリは三十分ほどでした。
+
+出演者は、それぞれの芸風や演目の性質、客席の反応を見ながら、その日の寄席を組み立てていきます。互いに競い合う場でもあります。
+
+末廣亭には昼の部と夜の部があり、通常の興行では一枚のチケットで昼夜を通して観られます。",,learn-rakugo-3=Rakugo: stories and storytellers=落語：噺と落語家|learn-yose-3=Your first visit=初めての寄席,"Agency for Cultural Affairs magazine Bunkaru, Welcome to the Theatre no. 46 (National Engei Hall staff, 2018): https://www.bunka.go.jp/prmagazine/rensai/youkoso/youkoso_046.html
+Let's Enjoy Tokyo, visit report on Shinjuku Suehirotei by the editor of the magazine Tokyo Kawaraban: https://www.enjoytokyo.jp/article/112068/ (number and length of acts, day and evening sessions)",2026-12-24,yose,
+LRN-YOS-03,3,Your first visit,初めての寄席,"Walk in, stay as long as you like, and expect Japanese only.",ふらりと入って、好きなだけ。ただし日本語のみです。,"A yose is the easiest traditional venue in Tokyo to try on impulse. At Shinjuku Suehirotei all seats are unreserved, and according to a visit report by the editor of the magazine Tokyo Kawaraban you may come in when you like and leave when you like. If you leave, wait until the act on stage has finished. The side galleries there are floor seating on cushions, where you take off your shoes.
+
+When this chapter was written, in December 2026, this guide listed twenty-two yose programmes. Four are the daily bills of Suzumoto Engeijō, Asakusa Engei Hall, Shinjuku Suehirotei and Ikebukuro Engeijō. The rest are New Year programmes and special shows, including the National Engei Hall's yose and its showcase for rising performers.
+
+The least expensive adult ticket in those listings is between ¥2,000 and ¥4,000, and twenty of the twenty-two have a student price. The first New Year programmes, from 1 to 10 January, are listed at ¥4,000 at Suzumoto, Asakusa and Suehirotei, which is more than an ordinary day there.
+
+Sessions are long. Our listings give three to four hours for a session at most halls, so plan to watch part of one if that suits you.
+
+The limit is language. Every yose listing in this guide is in Japanese only, with no English support. If your Japanese is not yet up to it, start with the English Rakugo shows described in the Introduction to Rakugo.","寄席は、東京の伝統芸能の中で、思い立ってすぐに入れるいちばん気軽な場所です。新宿末廣亭は全席自由席で、『東京かわら版』編集長の訪問記によれば、入りたいときに入り、出たいときに出てかまいません。出るときは、高座の一席が終わるのを待ちましょう。両脇の桟敷席は座布団に座る席で、靴を脱いで上がります。
+
+この章を書いた2026年12月の時点で、このガイドには寄席の公演が22件掲載されています。そのうち4件は、鈴本演芸場、浅草演芸ホール、新宿末廣亭、池袋演芸場の毎日の興行です。残りは正月興行や特別公演で、国立演芸場の寄席や若手の会も含まれます。
+
+この22件では、大人の最も安い料金が2,000円から4,000円で、20件に学生料金があります。1月1日から10日までの正月初席は、鈴本、浅草、末廣亭のいずれも4,000円で、同じ寄席の通常の日より高くなります。
+
+一つの部は長く、掲載情報では多くの寄席で三時間から四時間です。途中まで観るつもりで出かけてもよいでしょう。
+
+壁になるのは言葉です。このガイドに載っている寄席の公演はすべて日本語のみで、英語のサポートはありません。日本語にまだ自信がなければ、「落語入門」で紹介している英語落語から始めてください。",,art-yose=Yose: what is on=寄席の公演|learn-rakugo-4=Rakugo in English=英語落語|for-students=Student prices=学生料金のある公演,"Counts, halls, prices, student prices, session lengths and language: this project's Other Forms Listings tab (YOS- rows), read on 2026-12-24
+Let's Enjoy Tokyo, visit report on Shinjuku Suehirotei by the editor of the magazine Tokyo Kawaraban: https://www.enjoytokyo.jp/article/112068/ (unreserved seats, coming and going, gallery seating)
+The first sentence and the advice to watch part of a session are our own",2026-12-24,yose,
