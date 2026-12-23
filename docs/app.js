@@ -555,7 +555,7 @@ V.explore = () => {
   const tile = (h, en, ja, den, dja, n) => `<a class="tile" href="#${h}"><b>${T(en, ja)}</b><span>${T(den, dja)}</span><span>${n}</span></a>`;
   return `<div class="sec"><h1>${T('Explore', 'さがす')}</h1><div class="tiles">
     ${tile('this-week', 'This week', '今週のダイジェスト', 'Openings, ticket sales, last chances and a few picks for the next 14 days.', '今後14日間の初日・発売・まもなく終了とおすすめ。', '')}
-    ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Kyogen, Bunraku, Kabuki and Butoh for first-timers: history, performers, what you see on stage and your first visit.', '能・狂言・文楽・歌舞伎・舞踏の入門。歴史・演者・舞台・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
+    ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Kyogen, Bunraku, Kabuki, Butoh and more for first-timers: history, performers, what you see on stage and your first visit.', '能・狂言・文楽・歌舞伎・舞踏などの入門。歴史・演者・舞台・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
     ${tile('art-forms', 'Art forms guide', '芸能ガイド', 'New to Noh or Kyogen? Start here.', 'はじめての方はこちらから。', D.forms.length + T(' forms', '種'))}
     ${tile('plays', 'Repertoire', '演目', 'Noh, Kyogen, Bunraku and Kabuki plays, with deep dives and upcoming performances.', '能・狂言・文楽・歌舞伎の演目。解説と上演予定つき。', D.plays.length + T(' plays', '曲'))}
     ${tile('authors', 'Playwrights and sources', '作者と典拠', 'Zeami, Chikamatsu, Mokuami and the books the plays come from, such as The Tale of Genji.', '世阿弥・近松・黙阿弥などの作者と、源氏物語など演目のもとになった作品。', (D.authors || []).length + (D.works || []).length + T(' pages', 'ページ'))}
@@ -703,7 +703,7 @@ function castLine(c) {
   return `<li>${c.role ? `<span class="role">${enPair(c.role)}</span> ` : ''}${name}${c.shows ? ` <small>(${esc(enOnly(c.shows))})</small>` : ''}</li>`;
 }
 const hasDive = p => !!(p.synEn && (p.watchEn || p.bgEn));
-const learnBanner = () => `<a class="learnbar" href="#learn"><span class="ico" aria-hidden="true">入</span><span><b>${T('New to Noh, Kyogen, Bunraku, Kabuki or Butoh? Start with an introduction', '能・狂言・文楽・歌舞伎・舞踏は初めてですか？入門ガイドからどうぞ')}</b><small>${T('Short chapters on the history, the performers and what you see on stage, with videos to watch and tips for a first visit.', '歴史・演者・舞台の見どころを短い章で紹介します。映像へのリンクと、初めての鑑賞のコツも。')}</small></span></a>`;
+const learnBanner = () => `<a class="learnbar" href="#learn"><span class="ico" aria-hidden="true">入</span><span><b>${T('New to an art form? Start with an introduction', '初めての芸能なら、入門ガイドからどうぞ')}</b><small>${T('Short chapters on the history, the performers and what you see on stage, with videos to watch and tips for a first visit.', '歴史・演者・舞台の見どころを短い章で紹介します。映像へのリンクと、初めての鑑賞のコツも。')}</small></span></a>`;
 function playRow(p, soonMap) {
   const n = (soonMap[p.id] || []).length;
   return `<a class="row" href="#play-${p.id}"><span class="t">${esc(playTitle(p))}${S.lang === 'en' ? `<small lang="ja">${esc(p.ja)}</small>` : `<small>${esc(p.kana)}</small>`}</span>
@@ -1049,7 +1049,8 @@ V.term = id => V.glossary(id);
 // The order here is the order the introductions are shown in. To add one, add chapters to the Learn tab with a new
 // module name and add a line here.
 const MODS = { noh: ['Introduction to Noh', '能入門'], kyogen: ['Introduction to Kyogen', '狂言入門'], bunraku: ['Introduction to Bunraku', '文楽入門'],
-  kabuki: ['Introduction to Kabuki', '歌舞伎入門'], butoh: ['Introduction to Butoh', '舞踏入門'] };
+  kabuki: ['Introduction to Kabuki', '歌舞伎入門'], gagaku: ['Introduction to Gagaku and Bugaku', '雅楽・舞楽入門'], kagura: ['Introduction to Kagura', '神楽入門'],
+  rakugo: ['Introduction to Rakugo', '落語入門'], yose: ['Introduction to Yose', '寄席入門'], butoh: ['Introduction to Butoh', '舞踏入門'] };
 // The art form's cleared picture, with its credit, at the top of an introduction and of its first chapter.
 const modFig = k => FORM_IMG[k] ? `<figure class="formfig modfig${FORM_IMG[k].contain ? ' icon' : ''}"><img src="${FORM_IMG[k].src}" alt="${esc(T(FORM_IMG[k].alt[0], FORM_IMG[k].alt[1]))}"><figcaption>${T(FORM_IMG[k].credit[0], FORM_IMG[k].credit[1])}</figcaption></figure>` : '';
 // Videos and pictures to look at (Learn tab, Media column). These are links out to the makers' own pages:
