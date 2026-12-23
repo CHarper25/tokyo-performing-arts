@@ -555,7 +555,7 @@ V.explore = () => {
   const tile = (h, en, ja, den, dja, n) => `<a class="tile" href="#${h}"><b>${T(en, ja)}</b><span>${T(den, dja)}</span><span>${n}</span></a>`;
   return `<div class="sec"><h1>${T('Explore', 'さがす')}</h1><div class="tiles">
     ${tile('this-week', 'This week', '今週のダイジェスト', 'Openings, ticket sales, last chances and a few picks for the next 14 days.', '今後14日間の初日・発売・まもなく終了とおすすめ。', '')}
-    ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Bunraku and Kabuki for first-timers: history, performers, stage, music and your first visit.', '能・文楽・歌舞伎の入門。歴史・演者・舞台・音楽・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
+    ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Kyogen, Bunraku, Kabuki and Butoh for first-timers: history, performers, what you see on stage and your first visit.', '能・狂言・文楽・歌舞伎・舞踏の入門。歴史・演者・舞台・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
     ${tile('art-forms', 'Art forms guide', '芸能ガイド', 'New to Noh or Kyogen? Start here.', 'はじめての方はこちらから。', D.forms.length + T(' forms', '種'))}
     ${tile('plays', 'Repertoire', '演目', 'Noh, Kyogen, Bunraku and Kabuki plays, with deep dives and upcoming performances.', '能・狂言・文楽・歌舞伎の演目。解説と上演予定つき。', D.plays.length + T(' plays', '曲'))}
     ${tile('authors', 'Playwrights and sources', '作者と典拠', 'Zeami, Chikamatsu, Mokuami and the books the plays come from, such as The Tale of Genji.', '世阿弥・近松・黙阿弥などの作者と、源氏物語など演目のもとになった作品。', (D.authors || []).length + (D.works || []).length + T(' pages', 'ページ'))}
@@ -703,7 +703,7 @@ function castLine(c) {
   return `<li>${c.role ? `<span class="role">${enPair(c.role)}</span> ` : ''}${name}${c.shows ? ` <small>(${esc(enOnly(c.shows))})</small>` : ''}</li>`;
 }
 const hasDive = p => !!(p.synEn && (p.watchEn || p.bgEn));
-const learnBanner = () => `<a class="learnbar" href="#learn"><span class="ico" aria-hidden="true">入</span><span><b>${T('New to Noh, Bunraku or Kabuki? Start with an introduction', '能・文楽・歌舞伎は初めてですか？入門ガイドからどうぞ')}</b><small>${T('Short chapters on the history, the performers, the stage and the music, and how to enjoy a first visit.', '歴史・演者・舞台・音楽、そして初めての鑑賞のコツを短い章で紹介します。')}</small></span></a>`;
+const learnBanner = () => `<a class="learnbar" href="#learn"><span class="ico" aria-hidden="true">入</span><span><b>${T('New to Noh, Kyogen, Bunraku, Kabuki or Butoh? Start with an introduction', '能・狂言・文楽・歌舞伎・舞踏は初めてですか？入門ガイドからどうぞ')}</b><small>${T('Short chapters on the history, the performers and what you see on stage, with videos to watch and tips for a first visit.', '歴史・演者・舞台の見どころを短い章で紹介します。映像へのリンクと、初めての鑑賞のコツも。')}</small></span></a>`;
 function playRow(p, soonMap) {
   const n = (soonMap[p.id] || []).length;
   return `<a class="row" href="#play-${p.id}"><span class="t">${esc(playTitle(p))}${S.lang === 'en' ? `<small lang="ja">${esc(p.ja)}</small>` : `<small>${esc(p.kana)}</small>`}</span>
@@ -1046,7 +1046,16 @@ V.term = id => V.glossary(id);
 
 // Introductions: all modules at #learn, one module at #learn-bunraku, a chapter at #learn-3 (Noh) or #learn-bunraku-3.
 // Text comes from the Learn tab; the "Module (art form)" column says which introduction a chapter belongs to.
-const MODS = { noh: ['Introduction to Noh', '能入門'], bunraku: ['Introduction to Bunraku', '文楽入門'], kabuki: ['Introduction to Kabuki', '歌舞伎入門'] };
+// The order here is the order the introductions are shown in. To add one, add chapters to the Learn tab with a new
+// module name and add a line here.
+const MODS = { noh: ['Introduction to Noh', '能入門'], kyogen: ['Introduction to Kyogen', '狂言入門'], bunraku: ['Introduction to Bunraku', '文楽入門'],
+  kabuki: ['Introduction to Kabuki', '歌舞伎入門'], butoh: ['Introduction to Butoh', '舞踏入門'] };
+// The art form's cleared picture, with its credit, at the top of an introduction and of its first chapter.
+const modFig = k => FORM_IMG[k] ? `<figure class="formfig modfig${FORM_IMG[k].contain ? ' icon' : ''}"><img src="${FORM_IMG[k].src}" alt="${esc(T(FORM_IMG[k].alt[0], FORM_IMG[k].alt[1]))}"><figcaption>${T(FORM_IMG[k].credit[0], FORM_IMG[k].credit[1])}</figcaption></figure>` : '';
+// Videos and pictures to look at (Learn tab, Media column). These are links out to the makers' own pages:
+// nothing is copied or embedded, so no outside site is loaded until the visitor chooses to open one.
+const mediaBox = c => !(c.media || []).length ? '' : section(T('See it for yourself', '映像で見る'), `<ul class="media">${c.media.map(m => `<li><a href="${esc(m.url)}" target="_blank" rel="noopener"><span class="play" aria-hidden="true">${m.kind === 'video' ? '▶' : '↗'}</span><span><b>${esc(T(m.en, m.ja))}</b><small>${esc(m.credit)} · ${T('opens in a new tab', '新しいタブで開きます')}</small></span></a></li>`).join('')}</ul>
+    <p class="trust">${T('These links go to videos published by the organisations named. Nothing is copied onto this site.', '記載の団体が公開している映像へのリンクです。当サイトに映像は転載していません。')}</p>`);
 const modsHave = () => Object.keys(MODS).filter(k => D.learn.some(c => c.form === k));
 const chapHref = c => '#learn-' + (c.form === 'noh' ? '' : c.form + '-') + c.n;
 const chapList = k => `<ol class="chapters f-${k}">${D.learn.filter(c => c.form === k).map(c => `<li><a href="${chapHref(c)}"><span class="num">${c.n}</span><span><b>${esc(T(c.en, c.ja))}</b><small>${esc(T(c.sumEn, c.sumJa))}</small></span></a></li>`).join('')}</ol>`;
@@ -1061,18 +1070,19 @@ V.learn = arg => {
   const cs = D.learn.filter(c => c.form === form); if (!cs.length) return V.missing();
   const home = [T(MODS[form][0], MODS[form][1]), 'learn-' + form];
   if (!num) return `<div class="sec f-${form}">${crumb([T('Explore', 'さがす'), 'explore'], top, [home[0]])}<h1>${home[0]}</h1>
-    <p class="lead">${T(`${cs.length} short chapters. Read them in order or jump to what you need.`, `${cs.length}つの短い章です。順に読んでも、気になる章だけ読んでも構いません。`)}</p></div>
+    <p class="lead">${T(`${cs.length} short chapters. Read them in order or jump to what you need.`, `${cs.length}つの短い章です。順に読んでも、気になる章だけ読んでも構いません。`)}</p>${modFig(form)}</div>
     ${chapList(form)}
-    <p><a class="btn primary" href="${chapHref(cs[0])}">${T('Start with chapter 1', '第1章から読む')}</a> <a class="btn" href="#glossary-${form}">${T('Open the glossary', '用語集を開く')}</a></p>`;
+    <p><a class="btn primary" href="${chapHref(cs[0])}">${T('Start with chapter 1', '第1章から読む')}</a>${D.glossary.some(g => g.form === GLOSS_OF[form]) ? ` <a class="btn" href="#glossary-${GLOSS_OF[form]}">${T('Open the glossary', '用語集を開く')}</a>` : ''} <a class="btn" href="#art-${form}">${T('See what is on', '公演を見る')}</a></p>`;
   const i = cs.findIndex(c => String(c.n) === num), c = cs[i]; if (!c) return V.missing();
   const prev = cs[i - 1], next = cs[i + 1], m = soonByPlay();
   const plays = c.plays.map(id => D.playBy[id]).filter(Boolean);
   return `<article class="chapter f-${form}"><div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], home, [T(`Chapter ${c.n}`, `第${c.n}章`)])}
-    <p class="meta">${T(`Chapter ${c.n} of ${cs.length}`, `全${cs.length}章の第${c.n}章`)}</p><h1>${esc(T(c.en, c.ja))}</h1><p class="lead">${esc(T(c.sumEn, c.sumJa))}</p></div>
+    <p class="meta">${T(`Chapter ${c.n} of ${cs.length}`, `全${cs.length}章の第${c.n}章`)}</p><h1>${esc(T(c.en, c.ja))}</h1><p class="lead">${esc(T(c.sumEn, c.sumJa))}</p>${i === 0 ? modFig(form) : ''}</div>
     <div class="sec">${T(c.bodyEn, c.bodyJa).split(/\n\s*\n/).map(x => `<p class="prose">${gloss(x.trim(), form, { ja: c.bodyJa })}</p>`).join('')}</div>
+    ${mediaBox(c)}
     ${plays.length ? section(T('Plays to read about next', '関連する演目'), `<div class="rows">${plays.map(p => playRow(p, m)).join('')}</div>`) : ''}
     ${c.pages.length ? section(T('Go further in the app', 'さらにさがす'), `<div class="chips">${c.pages.map(x => `<a class="chip" href="#${esc(x.to)}">${esc(T(x.en, x.ja))}</a>`).join('')}</div>`) : ''}
-    <nav class="prevnext" aria-label="${T('Chapters', '章')}">${prev ? `<a href="${chapHref(prev)}"><small>${T('Previous', '前の章')}</small><b>${esc(T(prev.en, prev.ja))}</b></a>` : '<span></span>'}${next ? `<a class="nx" href="${chapHref(next)}"><small>${T('Next', '次の章')}</small><b>${esc(T(next.en, next.ja))}</b></a>` : `<a class="nx" href="#plays"><small>${T('Finished', '読み終えたら')}</small><b>${T('Browse the repertoire', '演目をさがす')}</b></a>`}</nav>
+    <nav class="prevnext" aria-label="${T('Chapters', '章')}">${prev ? `<a href="${chapHref(prev)}"><small>${T('Previous', '前の章')}</small><b>${esc(T(prev.en, prev.ja))}</b></a>` : '<span></span>'}${next ? `<a class="nx" href="${chapHref(next)}"><small>${T('Next', '次の章')}</small><b>${esc(T(next.en, next.ja))}</b></a>` : (D.plays.some(p => p.form === form) ? `<a class="nx" href="#plays"><small>${T('Finished', '読み終えたら')}</small><b>${T('Browse the repertoire', '演目をさがす')}</b></a>` : `<a class="nx" href="#art-${form}"><small>${T('Finished', '読み終えたら')}</small><b>${T('See what is on', '公演を見る')}</b></a>`)}</nav>
     <p class="trust">${T('Sources: ', '出典：')}${linkify(c.sources)} · ${T('Last checked ', '最終確認 ')}${esc(c.checked)}</p></article>`;
 };
 
