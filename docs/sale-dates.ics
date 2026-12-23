@@ -294,13 +294,13 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:FOL-2027-01-01-lottery-2026-12-11@tokyo-performing-arts
+UID:FOL-2027-01-01-presale-2026-12-11@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Lottery entry opens: Tokyo Fire Department New Year Review 2027 (ki
- yari procession and ladder acrobatics) ｜ 抽選受付開始：令和9年
- 東京消防出初式（木遣り行進・はしご乗り演技）
+SUMMARY:Presale opens: Tokyo Fire Department New Year Review 2027 (kiyari p
+ rocession and ladder acrobatics) ｜ 先行販売開始：令和9年東京
+ 消防出初式（木遣り行進・はしご乗り演技）
 DESCRIPTION:Tokyo Fire Department New Year Review 2027 (kiyari procession a
  nd ladder acrobatics) / 令和9年東京消防出初式（木遣り行進
  ・はしご乗り演技）\nPerformance 公演日: 2027-01-06\nVenue 会
@@ -320,8 +320,8 @@ URL:https://www.tfd.metro.tokyo.lg.jp/inf/dezome/index.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Tokyo Fire Department New Year Review 2027
-  (kiyari procession and ladder acrobatics)
+DESCRIPTION:Presale opens: Tokyo Fire Department New Year Review 2027 (kiya
+ ri procession and ladder acrobatics)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -653,13 +653,13 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OPN-2027-02-02-lottery-2026-12-14@tokyo-performing-arts
+UID:OPN-2027-02-02-presale-2026-12-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20261214T010000Z
 DTEND:20261214T013000Z
-SUMMARY:Lottery entry opens: Johanna related event: lecture by director Shi
- rai Akira ｜ 抽選受付開始：『ヨハンナ』関連企画 白井
- 晃レクチャー
+SUMMARY:Applications open: Johanna related event: lecture by director Shira
+ i Akira ｜ 申込受付開始：『ヨハンナ』関連企画 白井晃
+ レクチャー
 DESCRIPTION:Johanna related event: lecture by director Shirai Akira / 『
  ヨハンナ』関連企画 白井晃レクチャー\nPerformance 公演
  日: 2027-02-23\nVenue 会場: Setagaya Culture and Life Information Cente
@@ -677,19 +677,19 @@ URL:https://setagaya-pt.jp/stage/32295/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Johanna related event: lecture by director
-  Shirai Akira
+DESCRIPTION:Applications open: Johanna related event: lecture by director S
+ hirai Akira
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OPN-2027-03-01-lottery-2026-12-14@tokyo-performing-arts
+UID:OPN-2027-03-01-presale-2026-12-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20261214T010000Z
 DTEND:20261214T013000Z
-SUMMARY:Lottery entry opens: Johanna related event: backstage tour ｜ 抽
- 選受付開始：『ヨハンナ』関連企画 バックステージツ
- アー
+SUMMARY:Applications open: Johanna related event: backstage tour ｜ 申込
+ 受付開始：『ヨハンナ』関連企画 バックステージツア
+ ー
 DESCRIPTION:Johanna related event: backstage tour / 『ヨハンナ』関
  連企画 バックステージツアー\nPerformance 公演日: 2027-03-0
  7\nVenue 会場: Theatre Tram / シアタートラム\nPresale and lottery
@@ -707,7 +707,7 @@ URL:https://setagaya-pt.jp/stage/32295/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Johanna related event: backstage tour
+DESCRIPTION:Applications open: Johanna related event: backstage tour
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -942,15 +942,16 @@ SUMMARY:Lottery entry opens: 2nd Shoen no Kai (First Performances) ｜ 抽
 DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  nPerformance 公演日: 2027-03-13\nVenue 会場: Hosho Noh Theatre / 宝
  生能楽堂\nPresale and lottery 先行・抽選: Ticket Pia pre-reserve 
- lottery 17 Dec 2026 11:00 to 20 Dec 2026 23:59 (closed)\nGeneral sale 一
- 般発売: 2027-01-13\nPrices 料金: SS ¥9\,000\; S ¥8\,000\; A ¥7\,00
- 0\; B ¥5\,000\nWhere to book 購入先: Ticket Pia\, Confetti 050-3092-00
- 51\, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: https://ww
- w.mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-p
- erforming-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-12-21. S
- ale dates can change\, so confirm on the official page. 最終確認日 20
- 26-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ lottery 17 Dec 2026 11:00 to 20 Dec 2026 23:59 (closed)\; Confetti first-c
+ ome presale 24 Dec 2026 10:00 to 3 Jan 2027 23:00\nGeneral sale 一般発
+ 売: 2027-01-13 10:00 (student seats by phone from 11:00)\nPrices 料金: 
+ SS ¥9\,000\; S ¥8\,000\; A ¥7\,000\; B ¥5\,000\nWhere to book 購入
+ 先: Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778\nOf
+ ficial booking page 公式: https://www.mansaku.co.jp/\nFull listing 詳
+ 細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-0
+ 3-02\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
+ on the official page. 最終確認日 2026-12-21。発売日は変更さ
+ れることがあります。公式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1054,15 +1055,16 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  nPerformance 公演日: 2027-03-13\nVenue 会場: Hosho Noh Theatre / 宝
  生能楽堂\nWindow 受付期間: 2026-12-17 to 2026-12-20\nPresale and l
  ottery 先行・抽選: Ticket Pia pre-reserve lottery 17 Dec 2026 11:00 t
- o 20 Dec 2026 23:59 (closed)\nGeneral sale 一般発売: 2027-01-13\nPrice
- s 料金: SS ¥9\,000\; S ¥8\,000\; A ¥7\,000\; B ¥5\,000\nWhere to boo
- k 購入先: Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-
- 9778\nOfficial booking page 公式: https://www.mansaku.co.jp/\nFull listi
- ng 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-
- 2027-03-02\nDetails last checked 2026-12-21. Sale dates can change\, so co
- nfirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ o 20 Dec 2026 23:59 (closed)\; Confetti first-come presale 24 Dec 2026 10:
+ 00 to 3 Jan 2027 23:00\nGeneral sale 一般発売: 2027-01-13 10:00 (stude
+ nt seats by phone from 11:00)\nPrices 料金: SS ¥9\,000\; S ¥8\,000\; A
+  ¥7\,000\; B ¥5\,000\nWhere to book 購入先: Ticket Pia\, Confetti 050
+ -3092-0051\, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: ht
+ tps://www.mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io
+ /tokyo-performing-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-
+ 12-21. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-21。発売日は変更されることがあります。公
+ 式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1072,14 +1074,14 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OPN-2027-01-03-lottery-2026-12-20@tokyo-performing-arts
+UID:OPN-2027-01-03-presale-2026-12-20@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20261220T010000Z
 DTEND:20261220T013000Z
-SUMMARY:Lottery entry opens: Open Rehearsal for School Students (Kanagawa P
- hilharmonic\, Ongakudo Series 'Classic Modern' No. 38) ｜ 抽選受付開
- 始：小中高校生のための公開リハーサル（神奈川フィ
- ル 音楽堂シリーズ〈Classic Modern〉第38回）
+SUMMARY:Presale opens: Open Rehearsal for School Students (Kanagawa Philhar
+ monic\, Ongakudo Series 'Classic Modern' No. 38) ｜ 先行販売開始：
+ 小中高校生のための公開リハーサル（神奈川フィル 音
+ 楽堂シリーズ〈Classic Modern〉第38回）
 DESCRIPTION:Open Rehearsal for School Students (Kanagawa Philharmonic\, Ong
  akudo Series 'Classic Modern' No. 38) / 小中高校生のための公開
  リハーサル（神奈川フィル 音楽堂シリーズ〈Classic Moder
@@ -1099,8 +1101,8 @@ URL:https://www.kanagawa-ongakudo.com/d/rehearsal2701
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Open Rehearsal for School Students (Kanaga
- wa Philharmonic\, Ongakudo Series 'Classic Modern' No. 38)
+DESCRIPTION:Presale opens: Open Rehearsal for School Students (Kanagawa Phi
+ lharmonic\, Ongakudo Series 'Classic Modern' No. 38)
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -1134,8 +1136,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-02-04-presale-2026-12-21@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART:20261221T010000Z
+DTEND:20261221T013000Z
 SUMMARY:Presale opens: New National Theatre Ballet School: The Road to Etoi
  le 2027 ｜ 先行販売開始：新国立劇場バレエ研修所公演
  「エトワールへの道程2027」
@@ -1143,22 +1145,22 @@ DESCRIPTION:New National Theatre Ballet School: The Road to Etoile 2027 /
  新国立劇場バレエ研修所公演「エトワールへの道程2027
  」\nPerformance 公演日: 2027-02-27 to 2027-02-28\nVenue 会場: New Na
  tional Theatre\, Tokyo\, Playhouse / 新国立劇場 中劇場\nPresale an
- d lottery 先行・抽選: Atre members 21 to 26 Dec 2026\nGeneral sale 
- 一般発売: 2026-12-28\nPrices 料金: S ¥5\,500\; A ¥4\,400\; Z ¥1\,
- 980\nWhere to book 購入先: New National Theatre Box Office (web\, phone
-  03-5352-9999)\nOfficial booking page 公式: https://www.nntt.jac.go.jp/b
- allet/27etoile/\nFull listing 詳細: https://charper25.github.io/tokyo-pe
- rforming-arts/#listing-BAL-2027-02-04\nDetails last checked 2026-12-21. Sa
- le dates can change\, so confirm on the official page. 最終確認日 202
- 6-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ d lottery 先行・抽選: Atre members 21 Dec 2026 10:00 to 26 Dec 2026\n
+ General sale 一般発売: 2026-12-28 10:00\nPrices 料金: S ¥5\,500\; A
+  ¥4\,400\; Z ¥1\,980\nWhere to book 購入先: New National Theatre Box 
+ Office (web\, phone 03-5352-9999)\nOfficial booking page 公式: https://w
+ ww.nntt.jac.go.jp/ballet/27etoile/\nFull listing 詳細: https://charper25
+ .github.io/tokyo-performing-arts/#listing-BAL-2027-02-04\nDetails last che
+ cked 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/27etoile/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Ballet School: The Road to 
  Etoile 2027
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1244,15 +1246,15 @@ DESCRIPTION:Cerulean Tower Noh Theatre 25th Anniversary: March Regular Noh
  念 定期能三月－金剛流－\nPerformance 公演日: 2027-03-28\nVen
  ue 会場: Cerulean Tower Noh Theatre / セルリアンタワー能楽堂\
  nPresale and lottery 先行・抽選: MY Bunkamura presale 22 Dec 2026\, 1
- 0:00 to 23:59 (first come)\nGeneral sale 一般発売: 2026-12-23\nPrices 
- 料金: Per part: S ¥10\,000\, A ¥8\,000\, B ¥6\,000\nWhere to book 購
- 入先: MY Bunkamura (web)\, Bunkamura Ticket Centre 03-3477-9999\, theatr
- e 03-3477-6412 (student seats)\nOfficial booking page 公式: https://www.
- ceruleantower-noh.com/lineup/2027/20270328.html\nFull listing 詳細: http
- s://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-03-26\nDet
- ails last checked 2026-12-21. Sale dates can change\, so confirm on the of
- ficial page. 最終確認日 2026-12-21。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
+ 0:00 to 23:59 (first come)\nGeneral sale 一般発売: 2026-12-23 10:00\nP
+ rices 料金: Per part: S ¥10\,000\, A ¥8\,000\, B ¥6\,000\nWhere to bo
+ ok 購入先: MY Bunkamura (web)\, Bunkamura Ticket Centre 03-3477-9999\, 
+ theatre 03-3477-6412 (student seats)\nOfficial booking page 公式: https:
+ //www.ceruleantower-noh.com/lineup/2027/20270328.html\nFull listing 詳細
+ : https://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-03-2
+ 6\nDetails last checked 2026-12-21. Sale dates can change\, so confirm on 
+ the official page. 最終確認日 2026-12-21。発売日は変更され
+ ることがあります。公式ページでご確認ください。
 URL:https://www.ceruleantower-noh.com/lineup/2027/20270328.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1319,8 +1321,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-26-general-2026-12-23@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
+DTSTART:20261223T010000Z
+DTEND:20261223T013000Z
 SUMMARY:General sale: Cerulean Tower Noh Theatre 25th Anniversary: March Re
  gular Noh (Kongo school) ｜ 一般発売：セルリアンタワー能楽
  堂開場二十五周年記念 定期能三月－金剛流－
@@ -1328,22 +1330,22 @@ DESCRIPTION:Cerulean Tower Noh Theatre 25th Anniversary: March Regular Noh
  (Kongo school) / セルリアンタワー能楽堂開場二十五周年記
  念 定期能三月－金剛流－\nPerformance 公演日: 2027-03-28\nVen
  ue 会場: Cerulean Tower Noh Theatre / セルリアンタワー能楽堂\
- nGeneral sale 一般発売: 2026-12-23\nPrices 料金: Per part: S ¥10\,0
- 00\, A ¥8\,000\, B ¥6\,000\nWhere to book 購入先: MY Bunkamura (web)\
- , Bunkamura Ticket Centre 03-3477-9999\, theatre 03-3477-6412 (student sea
- ts)\nOfficial booking page 公式: https://www.ceruleantower-noh.com/lineu
- p/2027/20270328.html\nFull listing 詳細: https://charper25.github.io/tok
- yo-performing-arts/#listing-NOH-2027-03-26\nDetails last checked 2026-12-2
- 1. Sale dates can change\, so confirm on the official page. 最終確認
- 日 2026-12-21。発売日は変更されることがあります。公式
- ページでご確認ください。
+ nGeneral sale 一般発売: 2026-12-23 10:00\nPrices 料金: Per part: S 
+ ¥10\,000\, A ¥8\,000\, B ¥6\,000\nWhere to book 購入先: MY Bunkamura
+  (web)\, Bunkamura Ticket Centre 03-3477-9999\, theatre 03-3477-6412 (stud
+ ent seats)\nOfficial booking page 公式: https://www.ceruleantower-noh.co
+ m/lineup/2027/20270328.html\nFull listing 詳細: https://charper25.github
+ .io/tokyo-performing-arts/#listing-NOH-2027-03-26\nDetails last checked 20
+ 26-12-21. Sale dates can change\, so confirm on the official page. 最終
+ 確認日 2026-12-21。発売日は変更されることがあります。
+ 公式ページでご確認ください。
 URL:https://www.ceruleantower-noh.com/lineup/2027/20270328.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Cerulean Tower Noh Theatre 25th Anniversary: Marc
  h Regular Noh (Kongo school)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1431,6 +1433,34 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:KYO-2027-03-02-presale-2026-12-24@tokyo-performing-arts
+DTSTAMP:20261222T000000Z
+DTSTART:20261224T010000Z
+DTEND:20261224T013000Z
+SUMMARY:Presale opens: 2nd Shoen no Kai (First Performances) ｜ 先行販
+ 売開始：第二回 初演の会
+DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
+ nPerformance 公演日: 2027-03-13\nVenue 会場: Hosho Noh Theatre / 宝
+ 生能楽堂\nPresale and lottery 先行・抽選: Ticket Pia pre-reserve 
+ lottery 17 Dec 2026 11:00 to 20 Dec 2026 23:59 (closed)\; Confetti first-c
+ ome presale 24 Dec 2026 10:00 to 3 Jan 2027 23:00\nGeneral sale 一般発
+ 売: 2027-01-13 10:00 (student seats by phone from 11:00)\nPrices 料金: 
+ SS ¥9\,000\; S ¥8\,000\; A ¥7\,000\; B ¥5\,000\nWhere to book 購入
+ 先: Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778\nOf
+ ficial booking page 公式: https://www.mansaku.co.jp/\nFull listing 詳
+ 細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-0
+ 3-02\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
+ on the official page. 最終確認日 2026-12-21。発売日は変更さ
+ れることがあります。公式ページでご確認ください。
+URL:https://www.mansaku.co.jp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Presale opens: 2nd Shoen no Kai (First Performances)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:NOH-2027-02-21-presale-2026-12-24@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261224
@@ -1486,31 +1516,31 @@ END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-presale-2026-12-26@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+DTSTART:20261226T010000Z
+DTEND:20261226T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Der Rosenkavalier ｜ 
  先行販売開始：新国立劇場オペラ『ばらの騎士』
 DESCRIPTION:New National Theatre Opera: Der Rosenkavalier / 新国立劇場
  オペラ『ばらの騎士』\nPerformance 公演日: 2027-04-02 to 2027-
  04-11\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国
  立劇場 オペラパレス\nPresale and lottery 先行・抽選: Atre me
- mbers 26 Dec 2026 to 4 Jan 2027\; NNT Members 27 Dec 2026 to 4 Jan 2027\nG
- eneral sale 一般発売: 2027-01-09\nPrices 料金: S ¥34\,100\; A ¥28\
- ,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\, res
- tricted view)\nWhere to book 購入先: New National Theatre Box Office (w
- eb\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking page
-  公式: https://www.nntt.jac.go.jp/opera/derrosenkavalier/\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-202
- 7-04-01\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ mbers 26 Dec 2026 10:00 to 4 Jan 2027\; NNT Members 27 Dec 2026 10:00 to 4
+  Jan 2027\nGeneral sale 一般発売: 2027-01-09 10:00\nPrices 料金: S 
+ ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,
+ 980 (same day\, restricted view)\nWhere to book 購入先: New National Th
+ eatre Box Office (web\, phone 03-5352-9999)\; agencies to be confirmed\nOf
+ ficial booking page 公式: https://www.nntt.jac.go.jp/opera/derrosenkaval
+ ier/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-ar
+ ts/#listing-OPE-2027-04-01\nDetails last checked 2026-12-21. Sale dates ca
+ n change\, so confirm on the official page. 最終確認日 2026-12-21。
+ 発売日は変更されることがあります。公式ページでご
+ 確認ください。
 URL:https://www.nntt.jac.go.jp/opera/derrosenkavalier/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Der Rosenkavalier
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1547,38 +1577,38 @@ END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-presale-2026-12-27@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
+DTSTART:20261227T010000Z
+DTEND:20261227T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Der Rosenkavalier ｜ 
  先行販売開始：新国立劇場オペラ『ばらの騎士』
 DESCRIPTION:New National Theatre Opera: Der Rosenkavalier / 新国立劇場
  オペラ『ばらの騎士』\nPerformance 公演日: 2027-04-02 to 2027-
  04-11\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国
  立劇場 オペラパレス\nPresale and lottery 先行・抽選: Atre me
- mbers 26 Dec 2026 to 4 Jan 2027\; NNT Members 27 Dec 2026 to 4 Jan 2027\nG
- eneral sale 一般発売: 2027-01-09\nPrices 料金: S ¥34\,100\; A ¥28\
- ,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\, res
- tricted view)\nWhere to book 購入先: New National Theatre Box Office (w
- eb\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking page
-  公式: https://www.nntt.jac.go.jp/opera/derrosenkavalier/\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-202
- 7-04-01\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ mbers 26 Dec 2026 10:00 to 4 Jan 2027\; NNT Members 27 Dec 2026 10:00 to 4
+  Jan 2027\nGeneral sale 一般発売: 2027-01-09 10:00\nPrices 料金: S 
+ ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,
+ 980 (same day\, restricted view)\nWhere to book 購入先: New National Th
+ eatre Box Office (web\, phone 03-5352-9999)\; agencies to be confirmed\nOf
+ ficial booking page 公式: https://www.nntt.jac.go.jp/opera/derrosenkaval
+ ier/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-ar
+ ts/#listing-OPE-2027-04-01\nDetails last checked 2026-12-21. Sale dates ca
+ n change\, so confirm on the official page. 最終確認日 2026-12-21。
+ 発売日は変更されることがあります。公式ページでご
+ 確認ください。
 URL:https://www.nntt.jac.go.jp/opera/derrosenkavalier/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Der Rosenkavalier
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-02-04-general-2026-12-28@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTART:20261228T010000Z
+DTEND:20261228T013000Z
 SUMMARY:General sale: New National Theatre Ballet School: The Road to Etoil
  e 2027 ｜ 一般発売：新国立劇場バレエ研修所公演「エト
  ワールへの道程2027」
@@ -1586,21 +1616,21 @@ DESCRIPTION:New National Theatre Ballet School: The Road to Etoile 2027 /
  新国立劇場バレエ研修所公演「エトワールへの道程2027
  」\nPerformance 公演日: 2027-02-27 to 2027-02-28\nVenue 会場: New Na
  tional Theatre\, Tokyo\, Playhouse / 新国立劇場 中劇場\nGeneral sa
- le 一般発売: 2026-12-28\nPrices 料金: S ¥5\,500\; A ¥4\,400\; Z ¥
- 1\,980\nWhere to book 購入先: New National Theatre Box Office (web\, ph
- one 03-5352-9999)\nOfficial booking page 公式: https://www.nntt.jac.go.j
- p/ballet/27etoile/\nFull listing 詳細: https://charper25.github.io/tokyo
- -performing-arts/#listing-BAL-2027-02-04\nDetails last checked 2026-12-21.
-  Sale dates can change\, so confirm on the official page. 最終確認日 
- 2026-12-21。発売日は変更されることがあります。公式ペ
- ージでご確認ください。
+ le 一般発売: 2026-12-28 10:00\nPrices 料金: S ¥5\,500\; A ¥4\,400\
+ ; Z ¥1\,980\nWhere to book 購入先: New National Theatre Box Office (we
+ b\, phone 03-5352-9999)\nOfficial booking page 公式: https://www.nntt.ja
+ c.go.jp/ballet/27etoile/\nFull listing 詳細: https://charper25.github.io
+ /tokyo-performing-arts/#listing-BAL-2027-02-04\nDetails last checked 2026-
+ 12-21. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-21。発売日は変更されることがあります。公
+ 式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/27etoile/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: New National Theatre Ballet School: The Road to E
  toile 2027
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1628,6 +1658,35 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: RON CARTER FOURSIGHT QUARTET
+TRIGGER:-PT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:KYO-2027-03-02-close-2027-01-03@tokyo-performing-arts
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Last day to apply: 2nd Shoen no Kai (First Performances) ｜ 申込
+ 締切：第二回 初演の会
+DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
+ nPerformance 公演日: 2027-03-13\nVenue 会場: Hosho Noh Theatre / 宝
+ 生能楽堂\nWindow 受付期間: 2026-12-24 to 2027-01-03\nPresale and l
+ ottery 先行・抽選: Ticket Pia pre-reserve lottery 17 Dec 2026 11:00 t
+ o 20 Dec 2026 23:59 (closed)\; Confetti first-come presale 24 Dec 2026 10:
+ 00 to 3 Jan 2027 23:00\nGeneral sale 一般発売: 2027-01-13 10:00 (stude
+ nt seats by phone from 11:00)\nPrices 料金: SS ¥9\,000\; S ¥8\,000\; A
+  ¥7\,000\; B ¥5\,000\nWhere to book 購入先: Ticket Pia\, Confetti 050
+ -3092-0051\, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: ht
+ tps://www.mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io
+ /tokyo-performing-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-
+ 12-21. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-21。発売日は変更されることがあります。公
+ 式ページでご確認ください。
+URL:https://www.mansaku.co.jp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Last day to apply: 2nd Shoen no Kai (First Performances)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -1757,14 +1816,14 @@ DESCRIPTION:Mansaku Kyogen / 万作狂言会\nPerformance 公演日: 2027-0
  4-03\nVenue 会場: Cerulean Tower Noh Theatre / セルリアンタワー
  能楽堂\nPresale and lottery 先行・抽選: MY Bunkamura presale 5 Jan
   2027\, 10:00 to 23:59 (first come)\nGeneral sale 一般発売: 2027-01-06
- \nPrices 料金: S ¥8\,000\; A ¥7\,000\; B ¥6\,000\nWhere to book 購
- 入先: MY Bunkamura (web)\, Bunkamura Ticket Centre 03-3477-9999\, theatr
- e 03-3477-6412 (student seats)\nOfficial booking page 公式: https://www.
- ceruleantower-noh.com/lineup/2027/20270403.html\nFull listing 詳細: http
- s://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-04-01\nDet
- ails last checked 2026-12-21. Sale dates can change\, so confirm on the of
- ficial page. 最終確認日 2026-12-21。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
+  10:00\nPrices 料金: S ¥8\,000\; A ¥7\,000\; B ¥6\,000\nWhere to book
+  購入先: MY Bunkamura (web)\, Bunkamura Ticket Centre 03-3477-9999\, th
+ eatre 03-3477-6412 (student seats)\nOfficial booking page 公式: https://
+ www.ceruleantower-noh.com/lineup/2027/20270403.html\nFull listing 詳細: 
+ https://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-04-01\
+ nDetails last checked 2026-12-21. Sale dates can change\, so confirm on th
+ e official page. 最終確認日 2026-12-21。発売日は変更される
+ ことがあります。公式ページでご確認ください。
 URL:https://www.ceruleantower-noh.com/lineup/2027/20270403.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1802,26 +1861,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-04-01-general-2027-01-06@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
 SUMMARY:General sale: Mansaku Kyogen ｜ 一般発売：万作狂言会
 DESCRIPTION:Mansaku Kyogen / 万作狂言会\nPerformance 公演日: 2027-0
  4-03\nVenue 会場: Cerulean Tower Noh Theatre / セルリアンタワー
- 能楽堂\nGeneral sale 一般発売: 2027-01-06\nPrices 料金: S ¥8\,00
- 0\; A ¥7\,000\; B ¥6\,000\nWhere to book 購入先: MY Bunkamura (web)\,
-  Bunkamura Ticket Centre 03-3477-9999\, theatre 03-3477-6412 (student seat
- s)\nOfficial booking page 公式: https://www.ceruleantower-noh.com/lineup
- /2027/20270403.html\nFull listing 詳細: https://charper25.github.io/toky
- o-performing-arts/#listing-KYO-2027-04-01\nDetails last checked 2026-12-21
- . Sale dates can change\, so confirm on the official page. 最終確認日
-  2026-12-21。発売日は変更されることがあります。公式ペ
- ージでご確認ください。
+ 能楽堂\nGeneral sale 一般発売: 2027-01-06 10:00\nPrices 料金: S 
+ ¥8\,000\; A ¥7\,000\; B ¥6\,000\nWhere to book 購入先: MY Bunkamura 
+ (web)\, Bunkamura Ticket Centre 03-3477-9999\, theatre 03-3477-6412 (stude
+ nt seats)\nOfficial booking page 公式: https://www.ceruleantower-noh.com
+ /lineup/2027/20270403.html\nFull listing 詳細: https://charper25.github.
+ io/tokyo-performing-arts/#listing-KYO-2027-04-01\nDetails last checked 202
+ 6-12-21. Sale dates can change\, so confirm on the official page. 最終
+ 確認日 2026-12-21。発売日は変更されることがあります。
+ 公式ページでご確認ください。
 URL:https://www.ceruleantower-noh.com/lineup/2027/20270403.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Mansaku Kyogen
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1858,219 +1917,220 @@ END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-01-general-2027-01-09@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T010000Z
+DTEND:20270109T013000Z
 SUMMARY:General sale: Kyogen Performance in Sayama ｜ 一般発売：第31
  回 狂言入間川を観る会（狂言鑑賞会）
 DESCRIPTION:Kyogen Performance in Sayama / 第31回 狂言入間川を観
  る会（狂言鑑賞会）\nPerformance 公演日: 2027-03-07\nVenue 会
  場: Sayama City Hall / 狭山市市民会館\nGeneral sale 一般発売: 
- 2027-01-09\nPrices 料金: S ¥3\,500\; A ¥2\,500 (advance\, all reserved
- )\nWhere to book 購入先: Sayama Civic Hall window (no phone booking) an
- d the hall's online ticket service\, both from 9 Jan 2027 10:00\nOfficial 
- booking page 公式: https://www.sayama-kaikan.jp/event/35186/\nFull listi
- ng 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-
- 2027-03-01\nDetails last checked 2026-12-21. Sale dates can change\, so co
- nfirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ 2027-01-09 10:00\nPrices 料金: S ¥3\,500\; A ¥2\,500 (advance\, all re
+ served)\nWhere to book 購入先: Sayama Civic Hall window (no phone booki
+ ng) and the hall's online ticket service\, both from 9 Jan 2027 10:00\nOff
+ icial booking page 公式: https://www.sayama-kaikan.jp/event/35186/\nFull
+  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
+ g-KYO-2027-03-01\nDetails last checked 2026-12-21. Sale dates can change\,
+  so confirm on the official page. 最終確認日 2026-12-21。発売日
+ は変更されることがあります。公式ページでご確認く
+ ださい。
 URL:https://www.sayama-kaikan.jp/event/35186/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kyogen Performance in Sayama
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-general-2027-01-09@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T010000Z
+DTEND:20270109T013000Z
 SUMMARY:General sale: New National Theatre Opera: Der Rosenkavalier ｜ 一
  般発売：新国立劇場オペラ『ばらの騎士』
 DESCRIPTION:New National Theatre Opera: Der Rosenkavalier / 新国立劇場
  オペラ『ばらの騎士』\nPerformance 公演日: 2027-04-02 to 2027-
  04-11\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国
- 立劇場 オペラパレス\nGeneral sale 一般発売: 2027-01-09\nPrice
- s 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,2
- 50\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: New
-  National Theatre Box Office (web\, phone 03-5352-9999)\; agencies to be c
- onfirmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp/opera/d
- errosenkavalier/\nFull listing 詳細: https://charper25.github.io/tokyo-p
- erforming-arts/#listing-OPE-2027-04-01\nDetails last checked 2026-12-21. S
- ale dates can change\, so confirm on the official page. 最終確認日 20
- 26-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ 立劇場 オペラパレス\nGeneral sale 一般発売: 2027-01-09 10:00\
+ nPrices 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D 
+ ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入
+ 先: New National Theatre Box Office (web\, phone 03-5352-9999)\; agencies
+  to be confirmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp
+ /opera/derrosenkavalier/\nFull listing 詳細: https://charper25.github.io
+ /tokyo-performing-arts/#listing-OPE-2027-04-01\nDetails last checked 2026-
+ 12-21. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-21。発売日は変更されることがあります。公
+ 式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/derrosenkavalier/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: New National Theatre Opera: Der Rosenkavalier
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-01-general-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:General sale: February Regular Performance: Chigiriki\, Hyakuman 
  ｜ 一般発売：2月定例公演 千切木・百万
 DESCRIPTION:February Regular Performance: Chigiriki\, Hyakuman / 2月定例
  公演 千切木・百万\nPerformance 公演日: 2027-02-03\nVenue 会場
  : National Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-
- 01-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWh
- ere to book 購入先: National Theatre Ticket Centre (web)\, phone 050-36
- 41-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull
-  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
- g-NOH-2027-02-01\nDetails last checked 2026-12-19. Sale dates can change\,
-  so confirm on the official page. 最終確認日 2026-12-19。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
+ 01-10 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\; Side ¥4
+ \,000\; Corner ¥3\,500\nWhere to book 購入先: National Theatre Ticket 
+ Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://
+ ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/to
+ kyo-performing-arts/#listing-NOH-2027-02-01\nDetails last checked 2026-12-
+ 19. Sale dates can change\, so confirm on the official page. 最終確認
+ 日 2026-12-19。発売日は変更されることがあります。公式
+ ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: February Regular Performance: Chigiriki\, Hyakuma
  n
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-08-general-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:General sale: February Regular Performance: Inu Yamabushi\, Ama ｜
   一般発売：2月定例公演 犬山伏・海士
 DESCRIPTION:February Regular Performance: Inu Yamabushi\, Ama / 2月定例
  公演 犬山伏・海士\nPerformance 公演日: 2027-02-06\nVenue 会場
  : National Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-
- 01-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWh
- ere to book 購入先: National Theatre Ticket Centre (web)\, phone 050-36
- 41-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull
-  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
- g-NOH-2027-02-08\nDetails last checked 2026-12-19. Sale dates can change\,
-  so confirm on the official page. 最終確認日 2026-12-19。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
+ 01-10 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\; Side ¥4
+ \,000\; Corner ¥3\,500\nWhere to book 購入先: National Theatre Ticket 
+ Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://
+ ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/to
+ kyo-performing-arts/#listing-NOH-2027-02-08\nDetails last checked 2026-12-
+ 19. Sale dates can change\, so confirm on the official page. 最終確認
+ 日 2026-12-19。発売日は変更されることがあります。公式
+ ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: February Regular Performance: Inu Yamabushi\, Ama
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-10-general-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:General sale: 35th Young Noh Performers' Study Group\, Tokyo (Tokyo
   Wakate Noh) ｜ 一般発売：第35回能楽若手研究会東京公演 
  ‐東京若手能‐
 DESCRIPTION:35th Young Noh Performers' Study Group\, Tokyo (Tokyo Wakate No
  h) / 第35回能楽若手研究会東京公演 ‐東京若手能‐\nPerf
  ormance 公演日: 2027-02-20\nVenue 会場: National Noh Theatre / 国立
- 能楽堂\nGeneral sale 一般発売: 2027-01-10\nPrices 料金: Front ¥3
- \,700\; Side ¥3\,200\; Corner ¥2\,500\nWhere to book 購入先: National
-  Theatre Ticket Centre (web from 10:00 on sale day)\, phone 050-3641-2810\
- nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull listing
-  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NOH-20
- 27-02-10\nDetails last checked 2026-12-19. Sale dates can change\, so conf
- irm on the official page. 最終確認日 2026-12-19。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ 能楽堂\nGeneral sale 一般発売: 2027-01-10 10:00 (phone and internet
+ )\nPrices 料金: Front ¥3\,700\; Side ¥3\,200\; Corner ¥2\,500\nWhere 
+ to book 購入先: National Theatre Ticket Centre (web from 10:00 on sale 
+ day)\, phone 050-3641-2810\nOfficial booking page 公式: https://ticket.n
+ tj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-perf
+ orming-arts/#listing-NOH-2027-02-10\nDetails last checked 2026-12-19. Sale
+  dates can change\, so confirm on the official page. 最終確認日 2026-
+ 12-19。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: 35th Young Noh Performers' Study Group\, Tokyo (T
  okyo Wakate Noh)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-11-general-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:General sale: February Special Programme: Inabado\, Oeyama ｜ 一
  般発売：2月企画公演 因幡堂・大江山
 DESCRIPTION:February Special Programme: Inabado\, Oeyama / 2月企画公演
   因幡堂・大江山\nPerformance 公演日: 2027-02-25\nVenue 会場: N
  ational Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-01-
- 10\nPrices 料金: Front ¥6\,800\; Side ¥5\,300\; Corner ¥4\,400\nWhere
-  to book 購入先: National Theatre Ticket Centre (web)\, phone 050-3641-
- 2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull li
- sting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-N
- OH-2027-02-11\nDetails last checked 2026-12-19. Sale dates can change\, so
-  confirm on the official page. 最終確認日 2026-12-19。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
+ 10 10:00 (phone and internet)\nPrices 料金: Front ¥6\,800\; Side ¥5\,3
+ 00\; Corner ¥4\,400\nWhere to book 購入先: National Theatre Ticket Cen
+ tre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://tic
+ ket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo
+ -performing-arts/#listing-NOH-2027-02-11\nDetails last checked 2026-12-19.
+  Sale dates can change\, so confirm on the official page. 最終確認日 
+ 2026-12-19。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: February Special Programme: Inabado\, Oeyama
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-12-general-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:General sale: February Introductory Performance: Akutaro\, Zegai 
  ｜ 一般発売：2月普及公演 悪太郎・是界
 DESCRIPTION:February Introductory Performance: Akutaro\, Zegai / 2月普及
  公演 悪太郎・是界\nPerformance 公演日: 2027-02-27\nVenue 会場
  : National Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-
- 01-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWh
- ere to book 購入先: National Theatre Ticket Centre (web)\, phone 050-36
- 41-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull
-  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
- g-NOH-2027-02-12\nDetails last checked 2026-12-19. Sale dates can change\,
-  so confirm on the official page. 最終確認日 2026-12-19。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
+ 01-10 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\; Side ¥4
+ \,000\; Corner ¥3\,500\nWhere to book 購入先: National Theatre Ticket 
+ Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://
+ ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/to
+ kyo-performing-arts/#listing-NOH-2027-02-12\nDetails last checked 2026-12-
+ 19. Sale dates can change\, so confirm on the official page. 最終確認
+ 日 2026-12-19。発売日は変更されることがあります。公式
+ ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: February Introductory Performance: Akutaro\, Zega
  i
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-presale-2027-01-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTART:20270110T010000Z
+DTEND:20270110T013000Z
 SUMMARY:Presale opens: Nachtland ｜ 先行販売開始：ナハトラン
  ト～ずっと夜の国～
 DESCRIPTION:Nachtland / ナハトラント～ずっと夜の国～\nPerform
  ance 公演日: 2027-03-09 to 2027-03-22\nVenue 会場: New National Theat
  re\, Tokyo\, The Pit (small theatre) / 新国立劇場 小劇場\nPresale 
- and lottery 先行・抽選: Atre members 10 to 19 Jan 2027\; Shinkoku Mem
- bers 11 to 19 Jan 2027\nGeneral sale 一般発売: 2027-01-23\nPrices 料
- 金: A ¥7\,700\; B ¥3\,300\; Z (same-day) ¥1\,980\nWhere to book 購入
- 先: New National Theatre web box office\; 03-5352-9999\; Ticket Pia (P-co
- de 543-821)\; e+\; Lawson Ticket (L-code 31905)\nOfficial booking page 公
- 式: https://nntt.pia.jp/event.do?eventCd=2625929\nFull listing 詳細: ht
- tps://charper25.github.io/tokyo-performing-arts/#listing-THE-2027-03-01\nD
- etails last checked 2026-12-21. Sale dates can change\, so confirm on the 
- official page. 最終確認日 2026-12-21。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
+ and lottery 先行・抽選: Atre members 10 Jan 2027 10:00 to 19 Jan 2027
+ \; Shinkoku Members 11 Jan 2027 10:00 to 19 Jan 2027\nGeneral sale 一般
+ 発売: 2027-01-23 10:00\nPrices 料金: A ¥7\,700\; B ¥3\,300\; Z (same
+ -day) ¥1\,980\nWhere to book 購入先: New National Theatre web box offi
+ ce\; 03-5352-9999\; Ticket Pia (P-code 543-821)\; e+\; Lawson Ticket (L-co
+ de 31905)\nOfficial booking page 公式: https://nntt.pia.jp/event.do?even
+ tCd=2625929\nFull listing 詳細: https://charper25.github.io/tokyo-perfor
+ ming-arts/#listing-THE-2027-03-01\nDetails last checked 2026-12-21. Sale d
+ ates can change\, so confirm on the official page. 最終確認日 2026-12
+ -21。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:https://nntt.pia.jp/event.do?eventCd=2625929
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Nachtland
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2117,141 +2177,144 @@ END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-presale-2027-01-11@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTSTART:20270111T010000Z
+DTEND:20270111T013000Z
 SUMMARY:Presale opens: Nachtland ｜ 先行販売開始：ナハトラン
  ト～ずっと夜の国～
 DESCRIPTION:Nachtland / ナハトラント～ずっと夜の国～\nPerform
  ance 公演日: 2027-03-09 to 2027-03-22\nVenue 会場: New National Theat
  re\, Tokyo\, The Pit (small theatre) / 新国立劇場 小劇場\nPresale 
- and lottery 先行・抽選: Atre members 10 to 19 Jan 2027\; Shinkoku Mem
- bers 11 to 19 Jan 2027\nGeneral sale 一般発売: 2027-01-23\nPrices 料
- 金: A ¥7\,700\; B ¥3\,300\; Z (same-day) ¥1\,980\nWhere to book 購入
- 先: New National Theatre web box office\; 03-5352-9999\; Ticket Pia (P-co
- de 543-821)\; e+\; Lawson Ticket (L-code 31905)\nOfficial booking page 公
- 式: https://nntt.pia.jp/event.do?eventCd=2625929\nFull listing 詳細: ht
- tps://charper25.github.io/tokyo-performing-arts/#listing-THE-2027-03-01\nD
- etails last checked 2026-12-21. Sale dates can change\, so confirm on the 
- official page. 最終確認日 2026-12-21。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
+ and lottery 先行・抽選: Atre members 10 Jan 2027 10:00 to 19 Jan 2027
+ \; Shinkoku Members 11 Jan 2027 10:00 to 19 Jan 2027\nGeneral sale 一般
+ 発売: 2027-01-23 10:00\nPrices 料金: A ¥7\,700\; B ¥3\,300\; Z (same
+ -day) ¥1\,980\nWhere to book 購入先: New National Theatre web box offi
+ ce\; 03-5352-9999\; Ticket Pia (P-code 543-821)\; e+\; Lawson Ticket (L-co
+ de 31905)\nOfficial booking page 公式: https://nntt.pia.jp/event.do?even
+ tCd=2625929\nFull listing 詳細: https://charper25.github.io/tokyo-perfor
+ ming-arts/#listing-THE-2027-03-01\nDetails last checked 2026-12-21. Sale d
+ ates can change\, so confirm on the official page. 最終確認日 2026-12
+ -21。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:https://nntt.pia.jp/event.do?eventCd=2625929
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Nachtland
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-17-general-2027-01-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270112T010000Z
+DTEND:20270112T013000Z
 SUMMARY:General sale: Kita School Succession Celebration Noh ｜ 一般発
  売：喜多流宗家継承能
 DESCRIPTION:Kita School Succession Celebration Noh / 喜多流宗家継承
  能\nPerformance 公演日: 2027-03-20\nVenue 会場: National Noh Theatre
-  / 国立能楽堂\nGeneral sale 一般発売: 2027-01-12\nPrices 料金: 
- SS ¥35\,000\; S ¥30\,000\; A ¥25\,000\; B ¥20\,000\; C ¥15\,000\; D 
- ¥10\,000\nWhere to book 購入先: Internet and phone from 12 Jan 2027 10
- :00\; Kita Noh Theatre window from 20 Jan 2027 10:00. Two tickets per book
- ing. Kita Noh Theatre office 03-3491-8813\nOfficial booking page 公式: h
- ttps://kita-noh.com/\nFull listing 詳細: https://charper25.github.io/tok
- yo-performing-arts/#listing-NOH-2027-03-17\nDetails last checked 2026-12-2
- 1. Sale dates can change\, so confirm on the official page. 最終確認
- 日 2026-12-21。発売日は変更されることがあります。公式
- ページでご確認ください。
+  / 国立能楽堂\nGeneral sale 一般発売: 2027-01-12 10:00 (internet 
+ and phone\; counter from 20 Jan 10:00)\nPrices 料金: SS ¥35\,000\; S ¥
+ 30\,000\; A ¥25\,000\; B ¥20\,000\; C ¥15\,000\; D ¥10\,000\nWhere to 
+ book 購入先: Internet and phone from 12 Jan 2027 10:00\; Kita Noh Theat
+ re window from 20 Jan 2027 10:00. Two tickets per booking. Kita Noh Theatr
+ e office 03-3491-8813\nOfficial booking page 公式: https://kita-noh.com/
+ \nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#
+ listing-NOH-2027-03-17\nDetails last checked 2026-12-21. Sale dates can ch
+ ange\, so confirm on the official page. 最終確認日 2026-12-21。発
+ 売日は変更されることがあります。公式ページでご確
+ 認ください。
 URL:https://kita-noh.com/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kita School Succession Celebration Noh
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-18-presale-2027-01-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270112T030000Z
+DTEND:20270112T033000Z
 SUMMARY:Presale opens: Yokohama Noh Theatre: Barrier-Free Noh ｜ 先行販
  売開始：横浜能楽堂 普及公演「バリアフリー能」
 DESCRIPTION:Yokohama Noh Theatre: Barrier-Free Noh / 横浜能楽堂 普及
  公演「バリアフリー能」\nPerformance 公演日: 2027-03-22\nVenu
  e 会場: Yokohama Noh Theatre / 横浜能楽堂\nPresale and lottery 先
- 行・抽選: Accessibility presale (phone\, fax\, email) and LINE friends
-  presale (web) 12 to 14 Jan 2027\nGeneral sale 一般発売: 2027-01-16\nP
- rices 料金: S ¥5\,000\; A ¥4\,000\; B ¥3\,500\nWhere to book 購入
- 先: Yokohama Noh Theatre (phone 045-263-3055\, fax\, web\, email)\; count
- er from 17 Jan\nOfficial booking page 公式: https://yokohama-nohgakudou.
- org/schedule/3175169.html\nFull listing 詳細: https://charper25.github.i
- o/tokyo-performing-arts/#listing-NOH-2027-03-18\nDetails last checked 2026
- -12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
- 式ページでご確認ください。
+ 行・抽選: Accessibility presale (phone\, fax\, email\; time not stated
+ ) and LINE friends presale (web) 12 Jan 2027 12:00 to 14 Jan 2027\nGeneral
+  sale 一般発売: 2027-01-16 12:00 (phone\, fax\, web\, email\; counter 
+ from 17 Jan 9:00)\nPrices 料金: S ¥5\,000\; A ¥4\,000\; B ¥3\,500\nWh
+ ere to book 購入先: Yokohama Noh Theatre (phone 045-263-3055\, fax\, we
+ b\, email)\; counter from 17 Jan\nOfficial booking page 公式: https://yo
+ kohama-nohgakudou.org/schedule/3175169.html\nFull listing 詳細: https://
+ charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-03-18\nDetails
+  last checked 2026-12-21. Sale dates can change\, so confirm on the offici
+ al page. 最終確認日 2026-12-21。発売日は変更されることが
+ あります。公式ページでご確認ください。
 URL:https://yokohama-nohgakudou.org/schedule/3175169.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Yokohama Noh Theatre: Barrier-Free Noh
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-05-general-2027-01-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270112T010000Z
+DTEND:20270112T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (May) ｜ 一般発売
  ：銕仙会 定期公演〈5月〉
 DESCRIPTION:Tessenkai Regular Performance (May) / 銕仙会 定期公演〈
  5月〉\nPerformance 公演日: 2027-05-14\nVenue 会場: Kanze Noh Theatr
- e / 観世能楽堂\nGeneral sale 一般発売: 2027-01-12\nPrices 料金:
-  S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,500\nWhere to book 購入
- 先: Tessenkai 03-3401-2285\nOfficial booking page 公式: https://www.tes
- sen.org/schedule/regular/\nFull listing 詳細: https://charper25.github.i
- o/tokyo-performing-arts/#listing-NOH-2027-05-05\nDetails last checked 2026
- -12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
- 式ページでご確認ください。
+ e / 観世能楽堂\nGeneral sale 一般発売: 2027-01-12 10:00 (web and 
+ phone)\nPrices 料金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,500\n
+ Where to book 購入先: Tessenkai 03-3401-2285\nOfficial booking page 公
+ 式: https://www.tessen.org/schedule/regular/\nFull listing 詳細: https:
+ //charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-05-05\nDetai
+ ls last checked 2026-12-21. Sale dates can change\, so confirm on the offi
+ cial page. 最終確認日 2026-12-21。発売日は変更されること
+ があります。公式ページでご確認ください。
 URL:https://www.tessen.org/schedule/regular/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Tessenkai Regular Performance (May)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-13-general-2027-01-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270112T010000Z
+DTEND:20270112T013000Z
 SUMMARY:General sale: Aoyama Noh (May) ｜ 一般発売：青山能（5月
  ）
 DESCRIPTION:Aoyama Noh (May) / 青山能（5月）\nPerformance 公演日: 
  2027-05-30\nVenue 会場: Tessenkai Noh Theatre / 銕仙会能楽研修所
- \nGeneral sale 一般発売: 2027-01-12\nPrices 料金: ¥5\,000 (unreserv
- ed)\; Bench seat (10 only) ¥5\,500\nWhere to book 購入先: Tessenkai 03
- -3401-2285\nOfficial booking page 公式: http://www.tessen.org/\nFull lis
- ting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NO
- H-2027-05-13\nDetails last checked 2026-12-21. Sale dates can change\, so 
- confirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ \nGeneral sale 一般発売: 2027-01-12 10:00 (web and phone)\nPrices 料
+ 金: ¥5\,000 (unreserved)\; Bench seat (10 only) ¥5\,500\nWhere to book 
+ 購入先: Tessenkai 03-3401-2285\nOfficial booking page 公式: http://ww
+ w.tessen.org/\nFull listing 詳細: https://charper25.github.io/tokyo-perf
+ orming-arts/#listing-NOH-2027-05-13\nDetails last checked 2026-12-21. Sale
+  dates can change\, so confirm on the official page. 最終確認日 2026-
+ 12-21。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:http://www.tessen.org/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Aoyama Noh (May)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:UNI-2027-03-01-general-2027-01-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART:20270112T010000Z
+DTEND:20270112T013000Z
 SUMMARY:General sale: Kunion Musical 2026: Fiddler on the Roof ｜ 一般
  発売：2026年度くにおんミュージカル《屋根の上のヴァ
  イオリン弾き》
@@ -2259,46 +2322,47 @@ DESCRIPTION:Kunion Musical 2026: Fiddler on the Roof / 2026年度くにお
  んミュージカル《屋根の上のヴァイオリン弾き》\nPerfor
  mance 公演日: 2027-03-07\nVenue 会場: Kunitachi College of Music\, Au
  ditorium Main Hall / 国立音楽大学 講堂大ホール\nGeneral sale 
- 一般発売: 2027-01-12\nPrices 料金: General ¥2\,000\, all seats rese
- rved\nWhere to book 購入先: Ticket Pia (fee added)\; Miyaji Gakki shops
-  (Kunitachi College of Music shop\, LaLaport Tachikawa Tachihi\, Koganei s
- howroom)\nOfficial booking page 公式: https://www.kunitachi.ac.jp/event/
- concert/college/20270307_01.html\nFull listing 詳細: https://charper25.g
- ithub.io/tokyo-performing-arts/#listing-UNI-2027-03-01\nDetails last check
- ed 2026-12-22. Sale dates can change\, so confirm on the official page. 
- 最終確認日 2026-12-22。発売日は変更されることがありま
- す。公式ページでご確認ください。
+ 一般発売: 2027-01-12 10:00\nPrices 料金: General ¥2\,000\, all seat
+ s reserved\nWhere to book 購入先: Ticket Pia (fee added)\; Miyaji Gakki
+  shops (Kunitachi College of Music shop\, LaLaport Tachikawa Tachihi\, Kog
+ anei showroom)\nOfficial booking page 公式: https://www.kunitachi.ac.jp/
+ event/concert/college/20270307_01.html\nFull listing 詳細: https://charp
+ er25.github.io/tokyo-performing-arts/#listing-UNI-2027-03-01\nDetails last
+  checked 2026-12-22. Sale dates can change\, so confirm on the official pa
+ ge. 最終確認日 2026-12-22。発売日は変更されることがあ
+ ります。公式ページでご確認ください。
 URL:https://www.kunitachi.ac.jp/event/concert/college/20270307_01.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kunion Musical 2026: Fiddler on the Roof
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-general-2027-01-13@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+DTSTART:20270113T010000Z
+DTEND:20270113T013000Z
 SUMMARY:General sale: 2nd Shoen no Kai (First Performances) ｜ 一般発
  売：第二回 初演の会
 DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  nPerformance 公演日: 2027-03-13\nVenue 会場: Hosho Noh Theatre / 宝
- 生能楽堂\nGeneral sale 一般発売: 2027-01-13\nPrices 料金: SS ¥9
- \,000\; S ¥8\,000\; A ¥7\,000\; B ¥5\,000\nWhere to book 購入先: Tic
- ket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778\nOfficial b
- ooking page 公式: https://www.mansaku.co.jp/\nFull listing 詳細: https
- ://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-03-02\nDeta
- ils last checked 2026-12-21. Sale dates can change\, so confirm on the off
- icial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
+ 生能楽堂\nGeneral sale 一般発売: 2027-01-13 10:00 (student seats b
+ y phone from 11:00)\nPrices 料金: SS ¥9\,000\; S ¥8\,000\; A ¥7\,000\
+ ; B ¥5\,000\nWhere to book 購入先: Ticket Pia\, Confetti 050-3092-0051
+ \, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: https://www.
+ mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-per
+ forming-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-12-21. Sal
+ e dates can change\, so confirm on the official page. 最終確認日 2026
+ -12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: 2nd Shoen no Kai (First Performances)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2337,8 +2401,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-02-01-general-2027-01-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTART:20270114T010000Z
+DTEND:20270114T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, February and March 2027 (C
  urian) ｜ 一般発売：令和9年2・3月文楽公演（きゅりあん
   大ホール）
@@ -2346,29 +2410,29 @@ DESCRIPTION:National Theatre Bunraku\, February and March 2027 (Curian) /
  令和9年2・3月文楽公演（きゅりあん 大ホール）\nPerforma
  nce 公演日: 2027-02-05 to 2027-02-14\nVenue 会場: Curian Large Hall (
  Shinagawa Citizens' Hall) / きゅりあん 大ホール（品川区立総
- 合区民会館）\nGeneral sale 一般発売: 2027-01-14\nPrices 料金: 
- Part 1 ¥9\,000\; Part 2 ¥9\,000\; Part 3 ¥6\,000\; All seats reserved\,
-  one price per part\nWhere to book 購入先: National Theatre Ticket Cent
- re (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://tick
- et.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-
- performing-arts/#listing-BUN-2027-02-01\nDetails last checked 2026-12-19. 
- Sale dates can change\, so confirm on the official page. 最終確認日 2
- 026-12-19。発売日は変更されることがあります。公式ペ
- ージでご確認ください。
+ 合区民会館）\nGeneral sale 一般発売: 2027-01-14 10:00 (phone and
+  internet)\nPrices 料金: Part 1 ¥9\,000\; Part 2 ¥9\,000\; Part 3 ¥6\
+ ,000\; All seats reserved\, one price per part\nWhere to book 購入先: N
+ ational Theatre Ticket Centre (web)\, phone 050-3641-2810\nOfficial bookin
+ g page 公式: https://ticket.ntj.jac.go.jp/\nFull listing 詳細: https:/
+ /charper25.github.io/tokyo-performing-arts/#listing-BUN-2027-02-01\nDetail
+ s last checked 2026-12-19. Sale dates can change\, so confirm on the offic
+ ial page. 最終確認日 2026-12-19。発売日は変更されること
+ があります。公式ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: National Theatre Bunraku\, February and March 202
  7 (Curian)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-02-02-general-2027-01-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTART:20270114T010000Z
+DTEND:20270114T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, February and March 2027 (K
  AAT Yokohama) ｜ 一般発売：令和9年2・3月文楽公演（KAAT神
  奈川芸術劇場〈ホール〉）
@@ -2376,51 +2440,51 @@ DESCRIPTION:National Theatre Bunraku\, February and March 2027 (KAAT Yokoha
  ma) / 令和9年2・3月文楽公演（KAAT神奈川芸術劇場〈ホー
  ル〉）\nPerformance 公演日: 2027-02-20 to 2027-03-06\nVenue 会場: 
  KAAT Kanagawa Arts Theatre (Hall) / KAAT神奈川芸術劇場〈ホール
- 〉\nGeneral sale 一般発売: 2027-01-14\nPrices 料金: Part 1 ¥9\,000
- \; Part 2 ¥9\,000\; Part 3 ¥6\,000\; All seats reserved\, 1st floor only
- \nWhere to book 購入先: National Theatre Ticket Centre (web)\, phone 05
- 0-3641-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\n
- Full listing 詳細: https://charper25.github.io/tokyo-performing-arts/#li
- sting-BUN-2027-02-02\nDetails last checked 2026-12-19. Sale dates can chan
- ge\, so confirm on the official page. 最終確認日 2026-12-19。発売
- 日は変更されることがあります。公式ページでご確認
- ください。
+ 〉\nGeneral sale 一般発売: 2027-01-14 10:00 (phone and internet)\nPri
+ ces 料金: Part 1 ¥9\,000\; Part 2 ¥9\,000\; Part 3 ¥6\,000\; All seat
+ s reserved\, 1st floor only\nWhere to book 購入先: National Theatre Tic
+ ket Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式: http
+ s://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.i
+ o/tokyo-performing-arts/#listing-BUN-2027-02-02\nDetails last checked 2026
+ -12-19. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-19。発売日は変更されることがあります。公
+ 式ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: National Theatre Bunraku\, February and March 202
  7 (KAAT Yokohama)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-02-01-general-2027-01-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+DTSTART:20270114T010000Z
+DTEND:20270114T013000Z
 SUMMARY:General sale: Saruwaka Festival February Grand Kabuki ｜ 一般発
  売：猿若祭二月大歌舞伎
 DESCRIPTION:Saruwaka Festival February Grand Kabuki / 猿若祭二月大歌
  舞伎\nPerformance 公演日: 2027-02-02 to 2027-02-26\nVenue 会場: Kab
- uki-za / 歌舞伎座\nGeneral sale 一般発売: 2027-01-14\nPrices 料
- 金: Special ¥20\,000\; 1st class ¥18\,000\; 2nd class A ¥15\,000\; 2nd
-  class B ¥14\,000\; 2nd class C ¥9\,000\; 3rd floor A ¥6\,500\; 3rd flo
- or B ¥5\,000\; 1st floor box ¥20\,000 (no tea service)\nWhere to book 
- 購入先: Ticket Web Shochiku (web)\, Ticket Phone Shochiku 0570-000-489.
-  Web and phone from 14 Jan 10:00\; counter sales from 16 Jan 10:00.\nOffic
- ial booking page 公式: http://www1.ticket-web-shochiku.com/t/\nFull list
- ing 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-KAB
- -2027-02-01\nDetails last checked 2026-12-19. Sale dates can change\, so c
- onfirm on the official page. 最終確認日 2026-12-19。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ uki-za / 歌舞伎座\nGeneral sale 一般発売: 2027-01-14 10:00 (web an
+ d phone\; counter from 16 Jan 10:00)\nPrices 料金: Special ¥20\,000\; 1
+ st class ¥18\,000\; 2nd class A ¥15\,000\; 2nd class B ¥14\,000\; 2nd c
+ lass C ¥9\,000\; 3rd floor A ¥6\,500\; 3rd floor B ¥5\,000\; 1st floor 
+ box ¥20\,000 (no tea service)\nWhere to book 購入先: Ticket Web Shochi
+ ku (web)\, Ticket Phone Shochiku 0570-000-489. Web and phone from 14 Jan 1
+ 0:00\; counter sales from 16 Jan 10:00.\nOfficial booking page 公式: htt
+ p://www1.ticket-web-shochiku.com/t/\nFull listing 詳細: https://charper2
+ 5.github.io/tokyo-performing-arts/#listing-KAB-2027-02-01\nDetails last ch
+ ecked 2026-12-19. Sale dates can change\, so confirm on the official page.
+  最終確認日 2026-12-19。発売日は変更されることがあり
+ ます。公式ページでご確認ください。
 URL:http://www1.ticket-web-shochiku.com/t/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Saruwaka Festival February Grand Kabuki
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2515,12 +2579,12 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WRK-2027-03-01-lottery-2027-01-15@tokyo-performing-arts
+UID:WRK-2027-03-01-presale-2027-01-15@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20270115T010000Z
 DTEND:20270115T013000Z
-SUMMARY:Lottery entry opens: Children's Performing Arts Experience Day in K
- iyose ｜ 抽選受付開始：こども芸能体験ひろば in きよせ
+SUMMARY:Applications open: Children's Performing Arts Experience Day in Kiy
+ ose ｜ 申込受付開始：こども芸能体験ひろば in きよせ
 DESCRIPTION:Children's Performing Arts Experience Day in Kiyose / こども
  芸能体験ひろば in きよせ\nPerformance 公演日: 2027-03-20\nVen
  ue 会場: Kiyose Keyaki Hall / 清瀬けやきホール\nPresale and lott
@@ -2539,71 +2603,73 @@ URL:https://edotokyo-dentogeinosai.jp/program/kodomogeinotaikenhiroba2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Children's Performing Arts Experience Day 
- in Kiyose
+DESCRIPTION:Applications open: Children's Performing Arts Experience Day in
+  Kiyose
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-18-general-2027-01-16@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270116T030000Z
+DTEND:20270116T033000Z
 SUMMARY:General sale: Yokohama Noh Theatre: Barrier-Free Noh ｜ 一般発
  売：横浜能楽堂 普及公演「バリアフリー能」
 DESCRIPTION:Yokohama Noh Theatre: Barrier-Free Noh / 横浜能楽堂 普及
  公演「バリアフリー能」\nPerformance 公演日: 2027-03-22\nVenu
  e 会場: Yokohama Noh Theatre / 横浜能楽堂\nGeneral sale 一般発
- 売: 2027-01-16\nPrices 料金: S ¥5\,000\; A ¥4\,000\; B ¥3\,500\nWher
- e to book 購入先: Yokohama Noh Theatre (phone 045-263-3055\, fax\, web\
- , email)\; counter from 17 Jan\nOfficial booking page 公式: https://yoko
- hama-nohgakudou.org/schedule/3175169.html\nFull listing 詳細: https://ch
- arper25.github.io/tokyo-performing-arts/#listing-NOH-2027-03-18\nDetails l
- ast checked 2026-12-21. Sale dates can change\, so confirm on the official
-  page. 最終確認日 2026-12-21。発売日は変更されることが
- あります。公式ページでご確認ください。
+ 売: 2027-01-16 12:00 (phone\, fax\, web\, email\; counter from 17 Jan 9:0
+ 0)\nPrices 料金: S ¥5\,000\; A ¥4\,000\; B ¥3\,500\nWhere to book 購
+ 入先: Yokohama Noh Theatre (phone 045-263-3055\, fax\, web\, email)\; co
+ unter from 17 Jan\nOfficial booking page 公式: https://yokohama-nohgakud
+ ou.org/schedule/3175169.html\nFull listing 詳細: https://charper25.githu
+ b.io/tokyo-performing-arts/#listing-NOH-2027-03-18\nDetails last checked 2
+ 026-12-21. Sale dates can change\, so confirm on the official page. 最終
+ 確認日 2026-12-21。発売日は変更されることがあります。
+ 公式ページでご確認ください。
 URL:https://yokohama-nohgakudou.org/schedule/3175169.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Yokohama Noh Theatre: Barrier-Free Noh
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-presale-2027-01-16@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+DTSTART:20270116T010000Z
+DTEND:20270116T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Falstaff ｜ 先行販
  売開始：新国立劇場オペラ『ファルスタッフ』
 DESCRIPTION:New National Theatre Opera: Falstaff / 新国立劇場オペラ
  『ファルスタッフ』\nPerformance 公演日: 2027-04-21 to 2027-04-
  29\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国立
  劇場 オペラパレス\nPresale and lottery 先行・抽選: Atre membe
- rs 16 to 26 Jan 2027\; NNT Members 17 to 26 Jan 2027\nGeneral sale 一般
- 発売: 2027-01-31\nPrices 料金: S ¥28\,600\; A ¥24\,200\; B ¥17\,050
- \; C ¥10\,450\; D ¥7\,150\; Z ¥1\,980 (same day\, restricted view)\nWhe
- re to book 購入先: New National Theatre Box Office (web\, phone 03-5352
- -9999)\; agencies to be confirmed\nOfficial booking page 公式: https://w
- ww.nntt.jac.go.jp/opera/falstaff/\nFull listing 詳細: https://charper25.
- github.io/tokyo-performing-arts/#listing-OPE-2027-04-04\nDetails last chec
- ked 2026-12-21. Sale dates can change\, so confirm on the official page. 
- 最終確認日 2026-12-21。発売日は変更されることがありま
- す。公式ページでご確認ください。
+ rs 16 Jan 2027 10:00 to 26 Jan 2027\; NNT Members 17 Jan 2027 10:00 to 26 
+ Jan 2027\nGeneral sale 一般発売: 2027-01-31 10:00\nPrices 料金: S ¥
+ 28\,600\; A ¥24\,200\; B ¥17\,050\; C ¥10\,450\; D ¥7\,150\; Z ¥1\,98
+ 0 (same day\, restricted view)\nWhere to book 購入先: New National Thea
+ tre Box Office (web\, phone 03-5352-9999)\; agencies to be confirmed\nOffi
+ cial booking page 公式: https://www.nntt.jac.go.jp/opera/falstaff/\nFull
+  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
+ g-OPE-2027-04-04\nDetails last checked 2026-12-21. Sale dates can change\,
+  so confirm on the official page. 最終確認日 2026-12-21。発売日
+ は変更されることがあります。公式ページでご確認く
+ ださい。
 URL:https://www.nntt.jac.go.jp/opera/falstaff/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Falstaff
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-03-01-general-2027-01-17@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART:20270117T010000Z
+DTEND:20270117T013000Z
 SUMMARY:General sale: lal banshees / Yokoyama Ayano: Ghost Matter (provisio
  nal title) ｜ 一般発売：lal banshees／横山彰乃『Ghost Matter
  』（仮）
@@ -2611,57 +2677,58 @@ DESCRIPTION:lal banshees / Yokoyama Ayano: Ghost Matter (provisional title)
   / lal banshees／横山彰乃『Ghost Matter』（仮）\nPerformance 公
  演日: 2027-03-26 to 2027-03-28\nVenue 会場: Saitama Arts Theater\, Sma
  ll Hall / 彩の国さいたま芸術劇場 小ホール\nGeneral sale 一
- 般発売: 2027-01-17\nPrices 料金: General ¥4\,500 (¥500 more on the 
- day)\nWhere to book 購入先: SAF Online Ticket\, SAF Ticket Center (0570
- -064-939)\, theatre box office\nOfficial booking page 公式: https://www.
- saf.or.jp/t/\nFull listing 詳細: https://charper25.github.io/tokyo-perfo
- rming-arts/#listing-DAN-2027-03-01\nDetails last checked 2026-12-21. Sale 
- dates can change\, so confirm on the official page. 最終確認日 2026-1
- 2-21。発売日は変更されることがあります。公式ページ
- でご確認ください。
+ 般発売: 2027-01-17 10:00\nPrices 料金: General ¥4\,500 (¥500 more o
+ n the day)\nWhere to book 購入先: SAF Online Ticket\, SAF Ticket Center
+  (0570-064-939)\, theatre box office\nOfficial booking page 公式: https:
+ //www.saf.or.jp/t/\nFull listing 詳細: https://charper25.github.io/tokyo
+ -performing-arts/#listing-DAN-2027-03-01\nDetails last checked 2026-12-21.
+  Sale dates can change\, so confirm on the official page. 最終確認日 
+ 2026-12-21。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://www.saf.or.jp/t/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: lal banshees / Yokoyama Ayano: Ghost Matter (prov
  isional title)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-presale-2027-01-17@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART:20270117T010000Z
+DTEND:20270117T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Falstaff ｜ 先行販
  売開始：新国立劇場オペラ『ファルスタッフ』
 DESCRIPTION:New National Theatre Opera: Falstaff / 新国立劇場オペラ
  『ファルスタッフ』\nPerformance 公演日: 2027-04-21 to 2027-04-
  29\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国立
  劇場 オペラパレス\nPresale and lottery 先行・抽選: Atre membe
- rs 16 to 26 Jan 2027\; NNT Members 17 to 26 Jan 2027\nGeneral sale 一般
- 発売: 2027-01-31\nPrices 料金: S ¥28\,600\; A ¥24\,200\; B ¥17\,050
- \; C ¥10\,450\; D ¥7\,150\; Z ¥1\,980 (same day\, restricted view)\nWhe
- re to book 購入先: New National Theatre Box Office (web\, phone 03-5352
- -9999)\; agencies to be confirmed\nOfficial booking page 公式: https://w
- ww.nntt.jac.go.jp/opera/falstaff/\nFull listing 詳細: https://charper25.
- github.io/tokyo-performing-arts/#listing-OPE-2027-04-04\nDetails last chec
- ked 2026-12-21. Sale dates can change\, so confirm on the official page. 
- 最終確認日 2026-12-21。発売日は変更されることがありま
- す。公式ページでご確認ください。
+ rs 16 Jan 2027 10:00 to 26 Jan 2027\; NNT Members 17 Jan 2027 10:00 to 26 
+ Jan 2027\nGeneral sale 一般発売: 2027-01-31 10:00\nPrices 料金: S ¥
+ 28\,600\; A ¥24\,200\; B ¥17\,050\; C ¥10\,450\; D ¥7\,150\; Z ¥1\,98
+ 0 (same day\, restricted view)\nWhere to book 購入先: New National Thea
+ tre Box Office (web\, phone 03-5352-9999)\; agencies to be confirmed\nOffi
+ cial booking page 公式: https://www.nntt.jac.go.jp/opera/falstaff/\nFull
+  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
+ g-OPE-2027-04-04\nDetails last checked 2026-12-21. Sale dates can change\,
+  so confirm on the official page. 最終確認日 2026-12-21。発売日
+ は変更されることがあります。公式ページでご確認く
+ ださい。
 URL:https://www.nntt.jac.go.jp/opera/falstaff/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Falstaff
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:TAK-2027-02-03-general-2027-01-17@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART:20270117T010000Z
+DTEND:20270117T013000Z
 SUMMARY:General sale: Artemis of the Heavens / Belle Epoque (Moon Troupe) 
  ｜ 一般発売：月組公演 ルナティック・シアター『天穹
  のアルテミス』／レヴュー ロマン『Belle Époque（ベル 
@@ -2670,23 +2737,24 @@ DESCRIPTION:Artemis of the Heavens / Belle Epoque (Moon Troupe) / 月組公
  演 ルナティック・シアター『天穹のアルテミス』／レ
  ヴュー ロマン『Belle Époque（ベル エポック）』\nPerforman
  ce 公演日: 2027-02-13 to 2027-03-28\nVenue 会場: Tokyo Takarazuka The
- ater / 東京宝塚劇場\nGeneral sale 一般発売: 2027-01-17\nPrices 
- 料金: SS ¥14\,000\; S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; Standing ¥
- 1\,500\; Newcomers' performance: SS ¥6\,500\, S ¥5\,000\, A ¥3\,000\, B
-  ¥2\,000\, standing ¥1\,000\nWhere to book 購入先: Takarazuka web tic
- ket service\; English ticket site\nOfficial booking page 公式: https://a
- rs-takarazuka.triplabo.jp/home?lang=en\nFull listing 詳細: https://charp
- er25.github.io/tokyo-performing-arts/#listing-TAK-2027-02-03\nDetails last
-  checked 2026-12-21. Sale dates can change\, so confirm on the official pa
- ge. 最終確認日 2026-12-21。発売日は変更されることがあ
- ります。公式ページでご確認ください。
+ ater / 東京宝塚劇場\nGeneral sale 一般発売: 2027-01-17 10:00 (we
+ b ticket service\; phone from 24 Jan 10:00)\nPrices 料金: SS ¥14\,000\;
+  S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; Standing ¥1\,500\; Newcomers' pe
+ rformance: SS ¥6\,500\, S ¥5\,000\, A ¥3\,000\, B ¥2\,000\, standing 
+ ¥1\,000\nWhere to book 購入先: Takarazuka web ticket service\; English
+  ticket site\nOfficial booking page 公式: https://ars-takarazuka.triplab
+ o.jp/home?lang=en\nFull listing 詳細: https://charper25.github.io/tokyo-
+ performing-arts/#listing-TAK-2027-02-03\nDetails last checked 2026-12-21. 
+ Sale dates can change\, so confirm on the official page. 最終確認日 2
+ 026-12-21。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://ars-takarazuka.triplabo.jp/home?lang=en
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Artemis of the Heavens / Belle Epoque (Moon Troup
  e)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2822,53 +2890,53 @@ END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-22-general-2027-01-23@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTART:20270123T040000Z
+DTEND:20270123T043000Z
 SUMMARY:General sale: Araiso GINZA Noh ｜ 一般発売：荒磯GINZA能
 DESCRIPTION:Araiso GINZA Noh / 荒磯GINZA能\nPerformance 公演日: 2027-
  03-27\nVenue 会場: Kanze Noh Theatre / 観世能楽堂\nGeneral sale 一
- 般発売: 2027-01-23\nPrices 料金: S ¥7\,000\; A ¥5\,500\; B ¥4\,000
- \; Last-play-only ticket ¥3\,000 on the day if seats remain\nWhere to boo
- k 購入先: Kanze Noh Theatre online tickets\, office 03-6274-6579\nOffic
- ial booking page 公式: https://kanze.net/publics/index/35/\nFull listing
-  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NOH-20
- 27-03-22\nDetails last checked 2026-12-21. Sale dates can change\, so conf
- irm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ 般発売: 2027-01-23 13:00\nPrices 料金: S ¥7\,000\; A ¥5\,500\; B ¥
+ 4\,000\; Last-play-only ticket ¥3\,000 on the day if seats remain\nWhere 
+ to book 購入先: Kanze Noh Theatre online tickets\, office 03-6274-6579\
+ nOfficial booking page 公式: https://kanze.net/publics/index/35/\nFull l
+ isting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-
+ NOH-2027-03-22\nDetails last checked 2026-12-21. Sale dates can change\, s
+ o confirm on the official page. 最終確認日 2026-12-21。発売日は
+ 変更されることがあります。公式ページでご確認くだ
+ さい。
 URL:https://kanze.net/publics/index/35/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Araiso GINZA Noh
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-general-2027-01-23@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+DTSTART:20270123T010000Z
+DTEND:20270123T013000Z
 SUMMARY:General sale: Nachtland ｜ 一般発売：ナハトラント～ず
  っと夜の国～
 DESCRIPTION:Nachtland / ナハトラント～ずっと夜の国～\nPerform
  ance 公演日: 2027-03-09 to 2027-03-22\nVenue 会場: New National Theat
  re\, Tokyo\, The Pit (small theatre) / 新国立劇場 小劇場\nGeneral 
- sale 一般発売: 2027-01-23\nPrices 料金: A ¥7\,700\; B ¥3\,300\; Z 
- (same-day) ¥1\,980\nWhere to book 購入先: New National Theatre web box
-  office\; 03-5352-9999\; Ticket Pia (P-code 543-821)\; e+\; Lawson Ticket 
- (L-code 31905)\nOfficial booking page 公式: https://nntt.pia.jp/event.do
- ?eventCd=2625929\nFull listing 詳細: https://charper25.github.io/tokyo-p
- erforming-arts/#listing-THE-2027-03-01\nDetails last checked 2026-12-21. S
- ale dates can change\, so confirm on the official page. 最終確認日 20
- 26-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ sale 一般発売: 2027-01-23 10:00\nPrices 料金: A ¥7\,700\; B ¥3\,30
+ 0\; Z (same-day) ¥1\,980\nWhere to book 購入先: New National Theatre w
+ eb box office\; 03-5352-9999\; Ticket Pia (P-code 543-821)\; e+\; Lawson T
+ icket (L-code 31905)\nOfficial booking page 公式: https://nntt.pia.jp/ev
+ ent.do?eventCd=2625929\nFull listing 詳細: https://charper25.github.io/t
+ okyo-performing-arts/#listing-THE-2027-03-01\nDetails last checked 2026-12
+ -21. Sale dates can change\, so confirm on the official page. 最終確認
+ 日 2026-12-21。発売日は変更されることがあります。公式
+ ページでご確認ください。
 URL:https://nntt.pia.jp/event.do?eventCd=2625929
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Nachtland
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2882,13 +2950,14 @@ DESCRIPTION:Wicked (Shiki Theatre Company) / 劇団四季 ミュージカ
  ル『ウィキッド』\nPerformance 公演日: 2027-05-08 to 2027-11-30\
  nVenue 会場: JR-EAST Shiki Theatre HARU / JR東日本四季劇場［春
  ］\nPresale and lottery 先行・抽選: Shiki no Kai members from 24 Jan
-  2027\, 10:00\nGeneral sale 一般発売: 2027-01-31\nPrices 料金: Not c
- aptured\nWhere to book 購入先: Shiki online tickets\nOfficial booking p
- age 公式: https://www.shiki.jp/applause/wicked/\nFull listing 詳細: ht
- tps://charper25.github.io/tokyo-performing-arts/#listing-MUS-2027-05-02\nD
- etails last checked 2026-12-22. Sale dates can change\, so confirm on the 
- official page. 最終確認日 2026-12-22。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
+  2027\, 10:00\nGeneral sale 一般発売: 2027-01-31 10:00 (the page's not
+ e says the first day of sales starts at 10:00)\nPrices 料金: Not capture
+ d\nWhere to book 購入先: Shiki online tickets\nOfficial booking page 
+ 公式: https://www.shiki.jp/applause/wicked/\nFull listing 詳細: https:
+ //charper25.github.io/tokyo-performing-arts/#listing-MUS-2027-05-02\nDetai
+ ls last checked 2026-12-22. Sale dates can change\, so confirm on the offi
+ cial page. 最終確認日 2026-12-22。発売日は変更されること
+ があります。公式ページでご確認ください。
 URL:https://www.shiki.jp/applause/wicked/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2928,28 +2997,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-13-general-2027-01-25@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
+DTSTART:20270125T010000Z
+DTEND:20270125T013000Z
 SUMMARY:General sale: Kan no Kai 10th Performance: Sotoba Komachi ｜ 一
  般発売：觀ノ会 第十回公演「卒都婆小町」
 DESCRIPTION:Kan no Kai 10th Performance: Sotoba Komachi / 觀ノ会 第十
  回公演「卒都婆小町」\nPerformance 公演日: 2027-04-24\nVenue 
  会場: Cerulean Tower Noh Theatre / セルリアンタワー能楽堂\nGe
- neral sale 一般発売: 2027-01-25\nPrices 料金: Sukiya (tea-room speci
- al seat) ¥15\,000\; SS (front rows 1 and 2) ¥12\,000\; S (front) ¥10\,0
- 00\; A (side and corner) ¥8\,000\; B (corner) ¥6\,000\; Floor seating ¥
- 4\,000\nWhere to book 購入先: Organiser's site\nOfficial booking page 
- 公式: https://tomoeda-kai.com/ticket/\nFull listing 詳細: https://char
- per25.github.io/tokyo-performing-arts/#listing-NOH-2027-04-13\nDetails las
- t checked 2026-12-21. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-21。発売日は変更されることがあ
- ります。公式ページでご確認ください。
+ neral sale 一般発売: 2027-01-25 10:00\nPrices 料金: Sukiya (tea-room
+  special seat) ¥15\,000\; SS (front rows 1 and 2) ¥12\,000\; S (front) 
+ ¥10\,000\; A (side and corner) ¥8\,000\; B (corner) ¥6\,000\; Floor sea
+ ting ¥4\,000\nWhere to book 購入先: Organiser's site\nOfficial booking
+  page 公式: https://tomoeda-kai.com/ticket/\nFull listing 詳細: https:
+ //charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-04-13\nDetai
+ ls last checked 2026-12-21. Sale dates can change\, so confirm on the offi
+ cial page. 最終確認日 2026-12-21。発売日は変更されること
+ があります。公式ページでご確認ください。
 URL:https://tomoeda-kai.com/ticket/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kan no Kai 10th Performance: Sotoba Komachi
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2982,8 +3051,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-04-01-general-2027-01-30@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
+DTSTART:20270130T010000Z
+DTEND:20270130T013000Z
 SUMMARY:General sale: Kuroda Ikuyo\, Saien-tan vol. 4: Nami to Kurashite / 
  Last Pie ｜ 一般発売：黒田育世 再演譚 vol.4『波と暮らし
  て』『ラストパイ』
@@ -2991,74 +3060,75 @@ DESCRIPTION:Kuroda Ikuyo\, Saien-tan vol. 4: Nami to Kurashite / Last Pie /
   黒田育世 再演譚 vol.4『波と暮らして』『ラストパイ』
  \nPerformance 公演日: 2027-04-11 to 2027-04-25\nVenue 会場: Saitama A
  rts Theater\, Main Hall / 彩の国さいたま芸術劇場 大ホール\n
- General sale 一般発売: 2027-01-30\nPrices 料金: S ¥10\,500\; A ¥6\
- ,000\nWhere to book 購入先: SAF Online Ticket (web only)\, Ticket Pia\,
-  e+\, Lawson Ticket\nOfficial booking page 公式: https://www.saf.or.jp/t
- /\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/
- #listing-DAN-2027-04-01\nDetails last checked 2026-12-21. Sale dates can c
- hange\, so confirm on the official page. 最終確認日 2026-12-21。発
- 売日は変更されることがあります。公式ページでご確
- 認ください。
+ General sale 一般発売: 2027-01-30 10:00\nPrices 料金: S ¥10\,500\; 
+ A ¥6\,000\nWhere to book 購入先: SAF Online Ticket (web only)\, Ticket
+  Pia\, e+\, Lawson Ticket\nOfficial booking page 公式: https://www.saf.o
+ r.jp/t/\nFull listing 詳細: https://charper25.github.io/tokyo-performing
+ -arts/#listing-DAN-2027-04-01\nDetails last checked 2026-12-21. Sale dates
+  can change\, so confirm on the official page. 最終確認日 2026-12-21
+ 。発売日は変更されることがあります。公式ページで
+ ご確認ください。
 URL:https://www.saf.or.jp/t/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kuroda Ikuyo\, Saien-tan vol. 4: Nami to Kurashit
  e / Last Pie
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MUS-2027-05-02-general-2027-01-31@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART:20270131T010000Z
+DTEND:20270131T013000Z
 SUMMARY:General sale: Wicked (Shiki Theatre Company) ｜ 一般発売：劇
  団四季 ミュージカル『ウィキッド』
 DESCRIPTION:Wicked (Shiki Theatre Company) / 劇団四季 ミュージカ
  ル『ウィキッド』\nPerformance 公演日: 2027-05-08 to 2027-11-30\
  nVenue 会場: JR-EAST Shiki Theatre HARU / JR東日本四季劇場［春
- ］\nGeneral sale 一般発売: 2027-01-31\nPrices 料金: Not captured\nW
- here to book 購入先: Shiki online tickets\nOfficial booking page 公式
- : https://www.shiki.jp/applause/wicked/\nFull listing 詳細: https://char
- per25.github.io/tokyo-performing-arts/#listing-MUS-2027-05-02\nDetails las
- t checked 2026-12-22. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-22。発売日は変更されることがあ
- ります。公式ページでご確認ください。
+ ］\nGeneral sale 一般発売: 2027-01-31 10:00 (the page's note says the
+  first day of sales starts at 10:00)\nPrices 料金: Not captured\nWhere t
+ o book 購入先: Shiki online tickets\nOfficial booking page 公式: http
+ s://www.shiki.jp/applause/wicked/\nFull listing 詳細: https://charper25.
+ github.io/tokyo-performing-arts/#listing-MUS-2027-05-02\nDetails last chec
+ ked 2026-12-22. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-22。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://www.shiki.jp/applause/wicked/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Wicked (Shiki Theatre Company)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-general-2027-01-31@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART:20270131T010000Z
+DTEND:20270131T013000Z
 SUMMARY:General sale: New National Theatre Opera: Falstaff ｜ 一般発売
  ：新国立劇場オペラ『ファルスタッフ』
 DESCRIPTION:New National Theatre Opera: Falstaff / 新国立劇場オペラ
  『ファルスタッフ』\nPerformance 公演日: 2027-04-21 to 2027-04-
  29\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 新国立
- 劇場 オペラパレス\nGeneral sale 一般発売: 2027-01-31\nPrices 
- 料金: S ¥28\,600\; A ¥24\,200\; B ¥17\,050\; C ¥10\,450\; D ¥7\,150
- \; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: New N
- ational Theatre Box Office (web\, phone 03-5352-9999)\; agencies to be con
- firmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp/opera/fal
- staff/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
- arts/#listing-OPE-2027-04-04\nDetails last checked 2026-12-21. Sale dates 
- can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
+ 劇場 オペラパレス\nGeneral sale 一般発売: 2027-01-31 10:00\nPr
+ ices 料金: S ¥28\,600\; A ¥24\,200\; B ¥17\,050\; C ¥10\,450\; D ¥7
+ \,150\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: 
+ New National Theatre Box Office (web\, phone 03-5352-9999)\; agencies to b
+ e confirmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp/oper
+ a/falstaff/\nFull listing 詳細: https://charper25.github.io/tokyo-perfor
+ ming-arts/#listing-OPE-2027-04-04\nDetails last checked 2026-12-21. Sale d
+ ates can change\, so confirm on the official page. 最終確認日 2026-12
+ -21。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/falstaff/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: New National Theatre Opera: Falstaff
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3089,8 +3159,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-08-01-presale-2027-02-05@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
+DTSTART:20270204T150000Z
+DTEND:20270204T153000Z
 SUMMARY:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
  (Kawasaki) ｜ 先行販売開始：東京二期会オペラ劇場『フ
  ィガロの結婚』（川崎公演）
@@ -3098,30 +3168,31 @@ DESCRIPTION:Tokyo Nikikai Opera Theatre: The Marriage of Figaro (Kawasaki)
  / 東京二期会オペラ劇場『フィガロの結婚』（川崎公演
  ）\nPerformance 公演日: 2027-08-29\nVenue 会場: Culttz Kawasaki / 
  カルッツかわさき\nPresale and lottery 先行・抽選: Nikikai fan
-  club from 5 Feb 2027\nGeneral sale 一般発売: 2027-03-05\nPrices 料
- 金: S ¥18\,000\; A ¥15\,000\; B ¥12\,000\; C ¥9\,000\; D ¥5\,000\nWh
- ere to book 購入先: Nikikai Ticket Center (03-3796-1831\, web)\, Ticket
-  Space (03-3234-9999)\, e+\, Ticket Pia\, Lawson Ticket\, teket\nOfficial 
- booking page 公式: https://nikikai.jp/lineup/figaro2027_kawasaki/\nFull 
- listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listing
- -OPE-2027-08-01\nDetails last checked 2026-12-21. Sale dates can change\, 
- so confirm on the official page. 最終確認日 2026-12-21。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
+  club from 5 Feb 2027 00:00 (online\; phone from 10:00)\nGeneral sale 一
+ 般発売: 2027-03-05 00:00 (online\; phone from 10:00)\nPrices 料金: S 
+ ¥18\,000\; A ¥15\,000\; B ¥12\,000\; C ¥9\,000\; D ¥5\,000\nWhere to 
+ book 購入先: Nikikai Ticket Center (03-3796-1831\, web)\, Ticket Space 
+ (03-3234-9999)\, e+\, Ticket Pia\, Lawson Ticket\, teket\nOfficial booking
+  page 公式: https://nikikai.jp/lineup/figaro2027_kawasaki/\nFull listing
+  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-20
+ 27-08-01\nDetails last checked 2026-12-21. Sale dates can change\, so conf
+ irm on the official page. 最終確認日 2026-12-21。発売日は変更
+ されることがあります。公式ページでご確認ください
+ 。
 URL:https://nikikai.jp/lineup/figaro2027_kawasaki/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Fig
  aro (Kawasaki)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-09-01-presale-2027-02-05@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
+DTSTART:20270204T150000Z
+DTEND:20270204T153000Z
 SUMMARY:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
  ｜ 先行販売開始：東京二期会オペラ劇場『フィガロの
  結婚』
@@ -3129,59 +3200,59 @@ DESCRIPTION:Tokyo Nikikai Opera Theatre: The Marriage of Figaro / 東京二
  期会オペラ劇場『フィガロの結婚』\nPerformance 公演日: 2
  027-09-03 to 2027-09-05\nVenue 会場: New National Theatre\, Tokyo\, Oper
  a Palace / 新国立劇場 オペラパレス\nPresale and lottery 先行
- ・抽選: Nikikai fan club from 5 Feb 2027 (online 0:00\, phone 10:00)\nG
- eneral sale 一般発売: 2027-03-05\nPrices 料金: S ¥25\,000\; A ¥18\
- ,000\; B ¥15\,000\; C ¥10\,000\; D ¥6\,000\nWhere to book 購入先: Ni
- kikai Ticket Center (03-3796-1831\, web)\, Ticket Space (03-3234-9999)\, e
- +\, Ticket Pia\, Lawson Ticket\, teket\; NNTT box office counter (cash)\nO
- fficial booking page 公式: https://nikikai.jp/lineup/figaro2027/\nFull l
- isting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-
- OPE-2027-09-01\nDetails last checked 2026-12-21. Sale dates can change\, s
- o confirm on the official page. 最終確認日 2026-12-21。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
+ ・抽選: Nikikai fan club from 5 Feb 2027 00:00 (online\; phone from 10:
+ 00)\nGeneral sale 一般発売: 2027-03-05 00:00 (online\; phone from 10:0
+ 0)\nPrices 料金: S ¥25\,000\; A ¥18\,000\; B ¥15\,000\; C ¥10\,000\;
+  D ¥6\,000\nWhere to book 購入先: Nikikai Ticket Center (03-3796-1831\
+ , web)\, Ticket Space (03-3234-9999)\, e+\, Ticket Pia\, Lawson Ticket\, t
+ eket\; NNTT box office counter (cash)\nOfficial booking page 公式: https
+ ://nikikai.jp/lineup/figaro2027/\nFull listing 詳細: https://charper25.g
+ ithub.io/tokyo-performing-arts/#listing-OPE-2027-09-01\nDetails last check
+ ed 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://nikikai.jp/lineup/figaro2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Fig
  aro
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-presale-2027-02-06@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART:20270206T010000Z
+DTEND:20270206T013000Z
 SUMMARY:Presale opens: The Invisible Hand ｜ 先行販売開始：見え
  ざる手
 DESCRIPTION:The Invisible Hand / 見えざる手\nPerformance 公演日: 20
  27-04-02 to 2027-04-29\nVenue 会場: New National Theatre\, Tokyo\, The P
  it (small theatre) / 新国立劇場 小劇場\nPresale and lottery 先行
- ・抽選: Atre members 6 to 15 Feb 2027\; Shinkoku Members 7 to 15 Feb 20
- 27\nGeneral sale 一般発売: 2027-02-23\nPrices 料金: A ¥9\,900\; B 
- ¥4\,400\; Z (same-day) ¥1\,980\nWhere to book 購入先: New National Th
- eatre web box office\; 03-5352-9999\; Ticket Pia (P-code 546-471)\; e+\; L
- awson Ticket\nOfficial booking page 公式: https://nntt.pia.jp/event.do?e
- ventCd=2642536\nFull listing 詳細: https://charper25.github.io/tokyo-per
- forming-arts/#listing-THE-2027-04-01\nDetails last checked 2026-12-21. Sal
- e dates can change\, so confirm on the official page. 最終確認日 2026
- -12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ ・抽選: Atre members 6 Feb 2027 10:00 to 15 Feb 2027\; Shinkoku Members
+  7 Feb 2027 10:00 to 15 Feb 2027\nGeneral sale 一般発売: 2027-02-23 10
+ :00\nPrices 料金: A ¥9\,900\; B ¥4\,400\; Z (same-day) ¥1\,980\nWhere
+  to book 購入先: New National Theatre web box office\; 03-5352-9999\; T
+ icket Pia (P-code 546-471)\; e+\; Lawson Ticket\nOfficial booking page 公
+ 式: https://nntt.pia.jp/event.do?eventCd=2642536\nFull listing 詳細: ht
+ tps://charper25.github.io/tokyo-performing-arts/#listing-THE-2027-04-01\nD
+ etails last checked 2026-12-21. Sale dates can change\, so confirm on the 
+ official page. 最終確認日 2026-12-21。発売日は変更されるこ
+ とがあります。公式ページでご確認ください。
 URL:https://nntt.pia.jp/event.do?eventCd=2642536
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The Invisible Hand
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-01-presale-2027-02-07@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
+DTSTART:20270207T032000Z
+DTEND:20270207T035000Z
 SUMMARY:Presale opens: Kanze Noh Theatre 10th Anniversary Performances\, Sp
  ring ｜ 先行販売開始：観世能楽堂開場十周年記念公演 
  春
@@ -3189,22 +3260,23 @@ DESCRIPTION:Kanze Noh Theatre 10th Anniversary Performances\, Spring / 観
  世能楽堂開場十周年記念公演 春\nPerformance 公演日: 2027-0
  4-03 to 2027-04-04\nVenue 会場: Kanze Noh Theatre / 観世能楽堂\nPre
  sale and lottery 先行・抽選: Sale limited to people attending the Feb
- ruary regular Noh: 7 Feb 2027 from 12:20\nGeneral sale 一般発売: 2027-
- 02-09\nPrices 料金: Special ¥23\,000\; SS ¥20\,000\; S ¥17\,000\; A 
- ¥13\,000\; B ¥10\,000\; C ¥8\,000\nWhere to book 購入先: Kanze Noh T
- heatre online tickets\, office 03-6274-6579\nOfficial booking page 公式:
-  https://kanze.net/publics/index/35/\nFull listing 詳細: https://charper
- 25.github.io/tokyo-performing-arts/#listing-NOH-2027-04-01\nDetails last c
- hecked 2026-12-21. Sale dates can change\, so confirm on the official page
- . 最終確認日 2026-12-21。発売日は変更されることがあり
- ます。公式ページでご確認ください。
+ ruary regular Noh: 7 Feb 2027 12:20\nGeneral sale 一般発売: 2027-02-09
+  10:00 (phone and internet only on the first day)\nPrices 料金: Special 
+ ¥23\,000\; SS ¥20\,000\; S ¥17\,000\; A ¥13\,000\; B ¥10\,000\; C ¥8
+ \,000\nWhere to book 購入先: Kanze Noh Theatre online tickets\, office 
+ 03-6274-6579\nOfficial booking page 公式: https://kanze.net/publics/inde
+ x/35/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-a
+ rts/#listing-NOH-2027-04-01\nDetails last checked 2026-12-21. Sale dates c
+ an change\, so confirm on the official page. 最終確認日 2026-12-21。
+ 発売日は変更されることがあります。公式ページでご
+ 確認ください。
 URL:https://kanze.net/publics/index/35/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Kanze Noh Theatre 10th Anniversary Performances\
  , Spring
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3238,177 +3310,177 @@ END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-presale-2027-02-07@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
+DTSTART:20270207T010000Z
+DTEND:20270207T013000Z
 SUMMARY:Presale opens: The Invisible Hand ｜ 先行販売開始：見え
  ざる手
 DESCRIPTION:The Invisible Hand / 見えざる手\nPerformance 公演日: 20
  27-04-02 to 2027-04-29\nVenue 会場: New National Theatre\, Tokyo\, The P
  it (small theatre) / 新国立劇場 小劇場\nPresale and lottery 先行
- ・抽選: Atre members 6 to 15 Feb 2027\; Shinkoku Members 7 to 15 Feb 20
- 27\nGeneral sale 一般発売: 2027-02-23\nPrices 料金: A ¥9\,900\; B 
- ¥4\,400\; Z (same-day) ¥1\,980\nWhere to book 購入先: New National Th
- eatre web box office\; 03-5352-9999\; Ticket Pia (P-code 546-471)\; e+\; L
- awson Ticket\nOfficial booking page 公式: https://nntt.pia.jp/event.do?e
- ventCd=2642536\nFull listing 詳細: https://charper25.github.io/tokyo-per
- forming-arts/#listing-THE-2027-04-01\nDetails last checked 2026-12-21. Sal
- e dates can change\, so confirm on the official page. 最終確認日 2026
- -12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ ・抽選: Atre members 6 Feb 2027 10:00 to 15 Feb 2027\; Shinkoku Members
+  7 Feb 2027 10:00 to 15 Feb 2027\nGeneral sale 一般発売: 2027-02-23 10
+ :00\nPrices 料金: A ¥9\,900\; B ¥4\,400\; Z (same-day) ¥1\,980\nWhere
+  to book 購入先: New National Theatre web box office\; 03-5352-9999\; T
+ icket Pia (P-code 546-471)\; e+\; Lawson Ticket\nOfficial booking page 公
+ 式: https://nntt.pia.jp/event.do?eventCd=2642536\nFull listing 詳細: ht
+ tps://charper25.github.io/tokyo-performing-arts/#listing-THE-2027-04-01\nD
+ etails last checked 2026-12-21. Sale dates can change\, so confirm on the 
+ official page. 最終確認日 2026-12-21。発売日は変更されるこ
+ とがあります。公式ページでご確認ください。
 URL:https://nntt.pia.jp/event.do?eventCd=2642536
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The Invisible Hand
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-01-general-2027-02-09@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
+DTSTART:20270209T010000Z
+DTEND:20270209T013000Z
 SUMMARY:General sale: Kanze Noh Theatre 10th Anniversary Performances\, Spr
  ing ｜ 一般発売：観世能楽堂開場十周年記念公演 春
 DESCRIPTION:Kanze Noh Theatre 10th Anniversary Performances\, Spring / 観
  世能楽堂開場十周年記念公演 春\nPerformance 公演日: 2027-0
  4-03 to 2027-04-04\nVenue 会場: Kanze Noh Theatre / 観世能楽堂\nGen
- eral sale 一般発売: 2027-02-09\nPrices 料金: Special ¥23\,000\; SS 
- ¥20\,000\; S ¥17\,000\; A ¥13\,000\; B ¥10\,000\; C ¥8\,000\nWhere to
-  book 購入先: Kanze Noh Theatre online tickets\, office 03-6274-6579\nO
- fficial booking page 公式: https://kanze.net/publics/index/35/\nFull lis
- ting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NO
- H-2027-04-01\nDetails last checked 2026-12-21. Sale dates can change\, so 
- confirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ eral sale 一般発売: 2027-02-09 10:00 (phone and internet only on the f
+ irst day)\nPrices 料金: Special ¥23\,000\; SS ¥20\,000\; S ¥17\,000\;
+  A ¥13\,000\; B ¥10\,000\; C ¥8\,000\nWhere to book 購入先: Kanze No
+ h Theatre online tickets\, office 03-6274-6579\nOfficial booking page 公
+ 式: https://kanze.net/publics/index/35/\nFull listing 詳細: https://cha
+ rper25.github.io/tokyo-performing-arts/#listing-NOH-2027-04-01\nDetails la
+ st checked 2026-12-21. Sale dates can change\, so confirm on the official 
+ page. 最終確認日 2026-12-21。発売日は変更されることがあ
+ ります。公式ページでご確認ください。
 URL:https://kanze.net/publics/index/35/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kanze Noh Theatre 10th Anniversary Performances\,
   Spring
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-01-general-2027-02-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
 SUMMARY:General sale: March Regular Performance: Sado-gitsune\, Saigyo-zaku
  ra ｜ 一般発売：3月定例公演 佐渡狐・西行桜
 DESCRIPTION:March Regular Performance: Sado-gitsune\, Saigyo-zakura / 3月
  定例公演 佐渡狐・西行桜\nPerformance 公演日: 2027-03-03\nVen
  ue 会場: National Noh Theatre / 国立能楽堂\nGeneral sale 一般発
- 売: 2027-02-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥
- 3\,500\nWhere to book 購入先: National Theatre Ticket Centre: phone and
-  internet from 10 Feb 2027 10:00 (050-3641-2810)\; theatre window on its o
- wn performance days\nOfficial booking page 公式: https://ticket.ntj.jac.
- go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
- arts/#listing-NOH-2027-03-01\nDetails last checked 2026-12-21. Sale dates 
- can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
+ 売: 2027-02-10 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\
+ ; Side ¥4\,000\; Corner ¥3\,500\nWhere to book 購入先: National Theat
+ re Ticket Centre: phone and internet from 10 Feb 2027 10:00 (050-3641-2810
+ )\; theatre window on its own performance days\nOfficial booking page 公
+ 式: https://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25
+ .github.io/tokyo-performing-arts/#listing-NOH-2027-03-01\nDetails last che
+ cked 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: March Regular Performance: Sado-gitsune\, Saigyo-
  zakura
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-11-general-2027-02-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
 SUMMARY:General sale: March Introductory Performance: Kanazu\, Sakuragawa 
  ｜ 一般発売：3月普及公演 金津・桜川
 DESCRIPTION:March Introductory Performance: Kanazu\, Sakuragawa / 3月普
  及公演 金津・桜川\nPerformance 公演日: 2027-03-13\nVenue 会場
  : National Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-
- 02-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWh
- ere to book 購入先: National Theatre Ticket Centre: phone and internet 
- from 10 Feb 2027 10:00 (050-3641-2810)\; theatre window on its own perform
- ance days\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFu
- ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
- ing-NOH-2027-03-11\nDetails last checked 2026-12-21. Sale dates can change
- \, so confirm on the official page. 最終確認日 2026-12-21。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
+ 02-10 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\; Side ¥4
+ \,000\; Corner ¥3\,500\nWhere to book 購入先: National Theatre Ticket 
+ Centre: phone and internet from 10 Feb 2027 10:00 (050-3641-2810)\; theatr
+ e window on its own performance days\nOfficial booking page 公式: https:
+ //ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/
+ tokyo-performing-arts/#listing-NOH-2027-03-11\nDetails last checked 2026-1
+ 2-21. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-21。発売日は変更されることがあります。公
+ 式ページでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: March Introductory Performance: Kanazu\, Sakuraga
  wa
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-15-general-2027-02-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
 SUMMARY:General sale: March Regular Performance: Sohachi\, Arashiyama ｜ 
  一般発売：3月定例公演 宗八・嵐山
 DESCRIPTION:March Regular Performance: Sohachi\, Arashiyama / 3月定例公
  演 宗八・嵐山\nPerformance 公演日: 2027-03-19\nVenue 会場: Nati
- onal Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-02-10\
- nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWhere to
-  book 購入先: National Theatre Ticket Centre: phone and internet from 1
- 0 Feb 2027 10:00 (050-3641-2810)\; theatre window on its own performance d
- ays\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull lis
- ting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NO
- H-2027-03-15\nDetails last checked 2026-12-21. Sale dates can change\, so 
- confirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
+ onal Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-02-10 
+ 10:00 (phone and internet)\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\
+ ; Corner ¥3\,500\nWhere to book 購入先: National Theatre Ticket Centre
+ : phone and internet from 10 Feb 2027 10:00 (050-3641-2810)\; theatre wind
+ ow on its own performance days\nOfficial booking page 公式: https://tick
+ et.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-
+ performing-arts/#listing-NOH-2027-03-15\nDetails last checked 2026-12-21. 
+ Sale dates can change\, so confirm on the official page. 最終確認日 2
+ 026-12-21。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: March Regular Performance: Sohachi\, Arashiyama
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-19-general-2027-02-10@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
+DTSTART:20270210T010000Z
+DTEND:20270210T013000Z
 SUMMARY:General sale: March Special Programme: revived Kyogen Wakana and re
  vived Noh Maiguruma ｜ 一般発売：3月特別企画公演 復曲狂言
   若菜・復曲能 舞車
 DESCRIPTION:March Special Programme: revived Kyogen Wakana and revived Noh 
  Maiguruma / 3月特別企画公演 復曲狂言 若菜・復曲能 舞車\
  nPerformance 公演日: 2027-03-26 to 2027-03-27\nVenue 会場: National N
- oh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-02-10\nPrice
- s 料金: Front ¥7\,800\; Side ¥6\,600\; Corner ¥5\,400\nWhere to book 
- 購入先: National Theatre Ticket Centre: phone and internet from 10 Feb 
- 2027 10:00 (050-3641-2810)\; theatre window on its own performance days\nO
- fficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NOH-202
- 7-03-19\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ oh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2027-02-10 10:00 
+ (phone and internet)\nPrices 料金: Front ¥7\,800\; Side ¥6\,600\; Corn
+ er ¥5\,400\nWhere to book 購入先: National Theatre Ticket Centre: phon
+ e and internet from 10 Feb 2027 10:00 (050-3641-2810)\; theatre window on 
+ its own performance days\nOfficial booking page 公式: https://ticket.ntj
+ .jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-perfor
+ ming-arts/#listing-NOH-2027-03-19\nDetails last checked 2026-12-21. Sale d
+ ates can change\, so confirm on the official page. 最終確認日 2026-12
+ -21。発売日は変更されることがあります。公式ページ
+ でご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: March Special Programme: revived Kyogen Wakana an
  d revived Noh Maiguruma
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-presale-2027-02-13@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
+DTSTART:20270213T010000Z
+DTEND:20270213T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Kenneth MacMillan's Ro
  meo and Juliet ｜ 先行販売開始：新国立劇場バレエ団『ロ
  メオとジュリエット』
@@ -3416,31 +3488,31 @@ DESCRIPTION:The National Ballet of Japan: Kenneth MacMillan's Romeo and Jul
  iet / 新国立劇場バレエ団『ロメオとジュリエット』\nPer
  formance 公演日: 2027-05-01 to 2027-05-09\nVenue 会場: New National T
  heatre\, Tokyo\, Opera Palace / 新国立劇場 オペラパレス\nPresal
- e and lottery 先行・抽選: Atre members 13 to 22 Feb 2027\; NNTT Membe
- rs 14 to 22 Feb 2027\nGeneral sale 一般発売: 2027-02-27\nPrices 料金
- : S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1
- \,980 (same day\, restricted view)\nWhere to book 購入先: New National 
- Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\nOfficia
- l booking page 公式: https://www.nntt.jac.go.jp/ballet/romeoandjuliet/\n
- Full listing 詳細: https://charper25.github.io/tokyo-performing-arts/#li
- sting-BAL-2027-05-01\nDetails last checked 2026-12-21. Sale dates can chan
- ge\, so confirm on the official page. 最終確認日 2026-12-21。発売
- 日は変更されることがあります。公式ページでご確認
- ください。
+ e and lottery 先行・抽選: Atre members 13 Feb 2027 10:00 to 22 Feb 20
+ 27\; NNTT Members 14 Feb 2027 10:00 to 22 Feb 2027\nGeneral sale 一般発
+ 売: 2027-02-27 10:00\nPrices 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,9
+ 00\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, restricted view)\nWh
+ ere to book 購入先: New National Theatre Box Office (web\, phone 03-535
+ 2-9999) and ticket agencies\nOfficial booking page 公式: https://www.nnt
+ t.jac.go.jp/ballet/romeoandjuliet/\nFull listing 詳細: https://charper25
+ .github.io/tokyo-performing-arts/#listing-BAL-2027-05-01\nDetails last che
+ cked 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/romeoandjuliet/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The National Ballet of Japan: Kenneth MacMillan'
  s Romeo and Juliet
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-presale-2027-02-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
+DTSTART:20270214T010000Z
+DTEND:20270214T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Kenneth MacMillan's Ro
  meo and Juliet ｜ 先行販売開始：新国立劇場バレエ団『ロ
  メオとジュリエット』
@@ -3448,31 +3520,31 @@ DESCRIPTION:The National Ballet of Japan: Kenneth MacMillan's Romeo and Jul
  iet / 新国立劇場バレエ団『ロメオとジュリエット』\nPer
  formance 公演日: 2027-05-01 to 2027-05-09\nVenue 会場: New National T
  heatre\, Tokyo\, Opera Palace / 新国立劇場 オペラパレス\nPresal
- e and lottery 先行・抽選: Atre members 13 to 22 Feb 2027\; NNTT Membe
- rs 14 to 22 Feb 2027\nGeneral sale 一般発売: 2027-02-27\nPrices 料金
- : S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1
- \,980 (same day\, restricted view)\nWhere to book 購入先: New National 
- Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\nOfficia
- l booking page 公式: https://www.nntt.jac.go.jp/ballet/romeoandjuliet/\n
- Full listing 詳細: https://charper25.github.io/tokyo-performing-arts/#li
- sting-BAL-2027-05-01\nDetails last checked 2026-12-21. Sale dates can chan
- ge\, so confirm on the official page. 最終確認日 2026-12-21。発売
- 日は変更されることがあります。公式ページでご確認
- ください。
+ e and lottery 先行・抽選: Atre members 13 Feb 2027 10:00 to 22 Feb 20
+ 27\; NNTT Members 14 Feb 2027 10:00 to 22 Feb 2027\nGeneral sale 一般発
+ 売: 2027-02-27 10:00\nPrices 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,9
+ 00\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, restricted view)\nWh
+ ere to book 購入先: New National Theatre Box Office (web\, phone 03-535
+ 2-9999) and ticket agencies\nOfficial booking page 公式: https://www.nnt
+ t.jac.go.jp/ballet/romeoandjuliet/\nFull listing 詳細: https://charper25
+ .github.io/tokyo-performing-arts/#listing-BAL-2027-05-01\nDetails last che
+ cked 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/romeoandjuliet/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The National Ballet of Japan: Kenneth MacMillan'
  s Romeo and Juliet
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-presale-2027-02-20@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART:20270220T010000Z
+DTEND:20270220T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Eugene Onegin ｜ 先行
  販売開始：新国立劇場オペラ『エフゲニー・オネーギ
  ン』
@@ -3480,23 +3552,23 @@ DESCRIPTION:New National Theatre Opera: Eugene Onegin / 新国立劇場オ
  ペラ『エフゲニー・オネーギン』\nPerformance 公演日: 2027
  -05-16 to 2027-05-23\nVenue 会場: New National Theatre\, Tokyo\, Opera P
  alace / 新国立劇場 オペラパレス\nPresale and lottery 先行・
- 抽選: Atre members 20 Feb to 1 Mar 2027\; NNT Members 21 Feb to 1 Mar 20
- 27\nGeneral sale 一般発売: 2027-03-06\nPrices 料金: S ¥31\,900\; A 
- ¥26\,400\; B ¥19\,250\; C ¥12\,100\; D ¥8\,250\; Z ¥1\,980 (same day\
- , restricted view)\nWhere to book 購入先: New National Theatre Box Offi
- ce (web\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking
-  page 公式: https://www.nntt.jac.go.jp/opera/eugeneonegin/\nFull listing
-  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-20
- 27-05-01\nDetails last checked 2026-12-21. Sale dates can change\, so conf
- irm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ 抽選: Atre members 20 Feb 2027 10:00 to 1 Mar 2027\; NNT Members 21 Feb 
+ 2027 10:00 to 1 Mar 2027\nGeneral sale 一般発売: 2027-03-06 10:00\nPri
+ ces 料金: S ¥31\,900\; A ¥26\,400\; B ¥19\,250\; C ¥12\,100\; D ¥8\
+ ,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: N
+ ew National Theatre Box Office (web\, phone 03-5352-9999)\; agencies to be
+  confirmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp/opera
+ /eugeneonegin/\nFull listing 詳細: https://charper25.github.io/tokyo-per
+ forming-arts/#listing-OPE-2027-05-01\nDetails last checked 2026-12-21. Sal
+ e dates can change\, so confirm on the official page. 最終確認日 2026
+ -12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/eugeneonegin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Eugene Onegin
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3533,36 +3605,37 @@ END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-04-01-general-2027-02-21@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTART:20270221T010000Z
+DTEND:20270221T013000Z
 SUMMARY:General sale: Nissay Theatre April Spring Kabuki (Shigatsu Yoshun K
  abuki) ｜ 一般発売：日生劇場 四月陽春歌舞伎
 DESCRIPTION:Nissay Theatre April Spring Kabuki (Shigatsu Yoshun Kabuki) / 
  日生劇場 四月陽春歌舞伎\nPerformance 公演日: 2027-04-07 to 2
  027-04-25\nVenue 会場: Nissay Theatre / 日生劇場\nGeneral sale 一
- 般発売: 2027-02-21\nPrices 料金: 1st class ¥16\,000\; 2nd class ¥8\
- ,000\; 3rd class ¥5\,000\nWhere to book 購入先: Ticket Web Shochiku (w
- eb)\, Ticket Phone Shochiku 0570-000-489. Web and phone from 21 Feb 10:00\
- ; counter sales from 23 Feb 10:00.\nOfficial booking page 公式: http://w
- ww1.ticket-web-shochiku.com/t/\nFull listing 詳細: https://charper25.git
- hub.io/tokyo-performing-arts/#listing-KAB-2027-04-01\nDetails last checked
-  2026-12-19. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-19。発売日は変更されることがあります
- 。公式ページでご確認ください。
+ 般発売: 2027-02-21 10:00 (web and phone\; counter from 23 Feb 10:00)\nP
+ rices 料金: 1st class ¥16\,000\; 2nd class ¥8\,000\; 3rd class ¥5\,00
+ 0\nWhere to book 購入先: Ticket Web Shochiku (web)\, Ticket Phone Shoch
+ iku 0570-000-489. Web and phone from 21 Feb 10:00\; counter sales from 23 
+ Feb 10:00.\nOfficial booking page 公式: http://www1.ticket-web-shochiku.
+ com/t/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
+ arts/#listing-KAB-2027-04-01\nDetails last checked 2026-12-19. Sale dates 
+ can change\, so confirm on the official page. 最終確認日 2026-12-19
+ 。発売日は変更されることがあります。公式ページで
+ ご確認ください。
 URL:http://www1.ticket-web-shochiku.com/t/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Nissay Theatre April Spring Kabuki (Shigatsu Yosh
  un Kabuki)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-presale-2027-02-21@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
+DTSTART:20270221T010000Z
+DTEND:20270221T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Eugene Onegin ｜ 先行
  販売開始：新国立劇場オペラ『エフゲニー・オネーギ
  ン』
@@ -3570,84 +3643,85 @@ DESCRIPTION:New National Theatre Opera: Eugene Onegin / 新国立劇場オ
  ペラ『エフゲニー・オネーギン』\nPerformance 公演日: 2027
  -05-16 to 2027-05-23\nVenue 会場: New National Theatre\, Tokyo\, Opera P
  alace / 新国立劇場 オペラパレス\nPresale and lottery 先行・
- 抽選: Atre members 20 Feb to 1 Mar 2027\; NNT Members 21 Feb to 1 Mar 20
- 27\nGeneral sale 一般発売: 2027-03-06\nPrices 料金: S ¥31\,900\; A 
- ¥26\,400\; B ¥19\,250\; C ¥12\,100\; D ¥8\,250\; Z ¥1\,980 (same day\
- , restricted view)\nWhere to book 購入先: New National Theatre Box Offi
- ce (web\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking
-  page 公式: https://www.nntt.jac.go.jp/opera/eugeneonegin/\nFull listing
-  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-20
- 27-05-01\nDetails last checked 2026-12-21. Sale dates can change\, so conf
- irm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+ 抽選: Atre members 20 Feb 2027 10:00 to 1 Mar 2027\; NNT Members 21 Feb 
+ 2027 10:00 to 1 Mar 2027\nGeneral sale 一般発売: 2027-03-06 10:00\nPri
+ ces 料金: S ¥31\,900\; A ¥26\,400\; B ¥19\,250\; C ¥12\,100\; D ¥8\
+ ,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: N
+ ew National Theatre Box Office (web\, phone 03-5352-9999)\; agencies to be
+  confirmed\nOfficial booking page 公式: https://www.nntt.jac.go.jp/opera
+ /eugeneonegin/\nFull listing 詳細: https://charper25.github.io/tokyo-per
+ forming-arts/#listing-OPE-2027-05-01\nDetails last checked 2026-12-21. Sal
+ e dates can change\, so confirm on the official page. 最終確認日 2026
+ -12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/eugeneonegin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Eugene Onegin
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-general-2027-02-23@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
+DTSTART:20270223T010000Z
+DTEND:20270223T013000Z
 SUMMARY:General sale: The Invisible Hand ｜ 一般発売：見えざる手
 DESCRIPTION:The Invisible Hand / 見えざる手\nPerformance 公演日: 20
  27-04-02 to 2027-04-29\nVenue 会場: New National Theatre\, Tokyo\, The P
  it (small theatre) / 新国立劇場 小劇場\nGeneral sale 一般発売:
-  2027-02-23\nPrices 料金: A ¥9\,900\; B ¥4\,400\; Z (same-day) ¥1\,98
- 0\nWhere to book 購入先: New National Theatre web box office\; 03-5352-
- 9999\; Ticket Pia (P-code 546-471)\; e+\; Lawson Ticket\nOfficial booking 
- page 公式: https://nntt.pia.jp/event.do?eventCd=2642536\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-THE-202
- 7-04-01\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
+  2027-02-23 10:00\nPrices 料金: A ¥9\,900\; B ¥4\,400\; Z (same-day) 
+ ¥1\,980\nWhere to book 購入先: New National Theatre web box office\; 0
+ 3-5352-9999\; Ticket Pia (P-code 546-471)\; e+\; Lawson Ticket\nOfficial b
+ ooking page 公式: https://nntt.pia.jp/event.do?eventCd=2642536\nFull lis
+ ting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-TH
+ E-2027-04-01\nDetails last checked 2026-12-21. Sale dates can change\, so 
+ confirm on the official page. 最終確認日 2026-12-21。発売日は変
+ 更されることがあります。公式ページでご確認くださ
+ い。
 URL:https://nntt.pia.jp/event.do?eventCd=2642536
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: The Invisible Hand
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-03-09-general-2027-02-25@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270225
-DTEND;VALUE=DATE:20270226
+DTSTART:20270225T010000Z
+DTEND:20270225T013000Z
 SUMMARY:General sale: Scramble Kabuki: Cells at Work! (Hataraku Saibo) ｜ 
  一般発売：スクランブル歌舞伎 はたらく細胞
 DESCRIPTION:Scramble Kabuki: Cells at Work! (Hataraku Saibo) / スクラン
  ブル歌舞伎 はたらく細胞\nPerformance 公演日: 2027-03-31 to 2
  027-04-24\nVenue 会場: Shinbashi Enbujo / 新橋演舞場\nGeneral sale 
- 一般発売: 2027-02-25\nPrices 料金: 1st class ¥16\,000\; 2nd class A
-  ¥9\,500\; 2nd class B ¥5\,500\; 3rd floor A ¥5\,500\; 3rd floor B ¥3\
- ,500\; Box ¥17\,000\nWhere to book 購入先: Ticket Web Shochiku (web)\,
-  Ticket Phone Shochiku 0570-000-489. Web and phone from 25 Feb 10:00\; cou
- nter sales from 27 Feb 10:00.\nOfficial booking page 公式: http://www1.t
- icket-web-shochiku.com/t/\nFull listing 詳細: https://charper25.github.i
- o/tokyo-performing-arts/#listing-KAB-2027-03-09\nDetails last checked 2026
- -12-19. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-19。発売日は変更されることがあります。公
- 式ページでご確認ください。
+ 一般発売: 2027-02-25 10:00 (web and phone\; counter from 27 Feb 10:00)
+ \nPrices 料金: 1st class ¥16\,000\; 2nd class A ¥9\,500\; 2nd class B 
+ ¥5\,500\; 3rd floor A ¥5\,500\; 3rd floor B ¥3\,500\; Box ¥17\,000\nWh
+ ere to book 購入先: Ticket Web Shochiku (web)\, Ticket Phone Shochiku 0
+ 570-000-489. Web and phone from 25 Feb 10:00\; counter sales from 27 Feb 1
+ 0:00.\nOfficial booking page 公式: http://www1.ticket-web-shochiku.com/t
+ /\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/
+ #listing-KAB-2027-03-09\nDetails last checked 2026-12-19. Sale dates can c
+ hange\, so confirm on the official page. 最終確認日 2026-12-19。発
+ 売日は変更されることがあります。公式ページでご確
+ 認ください。
 URL:http://www1.ticket-web-shochiku.com/t/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Scramble Kabuki: Cells at Work! (Hataraku Saibo)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-general-2027-02-27@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
+DTSTART:20270227T010000Z
+DTEND:20270227T013000Z
 SUMMARY:General sale: The National Ballet of Japan: Kenneth MacMillan's Rom
  eo and Juliet ｜ 一般発売：新国立劇場バレエ団『ロメオ
  とジュリエット』
@@ -3655,22 +3729,22 @@ DESCRIPTION:The National Ballet of Japan: Kenneth MacMillan's Romeo and Jul
  iet / 新国立劇場バレエ団『ロメオとジュリエット』\nPer
  formance 公演日: 2027-05-01 to 2027-05-09\nVenue 会場: New National T
  heatre\, Tokyo\, Opera Palace / 新国立劇場 オペラパレス\nGenera
- l sale 一般発売: 2027-02-27\nPrices 料金: S ¥16\,500\; A ¥13\,750\
- ; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, restricted
-  view)\nWhere to book 購入先: New National Theatre Box Office (web\, ph
- one 03-5352-9999) and ticket agencies\nOfficial booking page 公式: https
- ://www.nntt.jac.go.jp/ballet/romeoandjuliet/\nFull listing 詳細: https:/
- /charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-05-01\nDetail
- s last checked 2026-12-21. Sale dates can change\, so confirm on the offic
- ial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
+ l sale 一般発売: 2027-02-27 10:00\nPrices 料金: S ¥16\,500\; A ¥13
+ \,750\; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, rest
+ ricted view)\nWhere to book 購入先: New National Theatre Box Office (we
+ b\, phone 03-5352-9999) and ticket agencies\nOfficial booking page 公式:
+  https://www.nntt.jac.go.jp/ballet/romeoandjuliet/\nFull listing 詳細: h
+ ttps://charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-05-01\n
+ Details last checked 2026-12-21. Sale dates can change\, so confirm on the
+  official page. 最終確認日 2026-12-21。発売日は変更される
+ ことがあります。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/romeoandjuliet/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: The National Ballet of Japan: Kenneth MacMillan's
   Romeo and Juliet
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3732,38 +3806,38 @@ END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-08-01-general-2027-03-05@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTSTART:20270304T150000Z
+DTEND:20270304T153000Z
 SUMMARY:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figaro (
  Kawasaki) ｜ 一般発売：東京二期会オペラ劇場『フィガロ
  の結婚』（川崎公演）
 DESCRIPTION:Tokyo Nikikai Opera Theatre: The Marriage of Figaro (Kawasaki) 
  / 東京二期会オペラ劇場『フィガロの結婚』（川崎公演
  ）\nPerformance 公演日: 2027-08-29\nVenue 会場: Culttz Kawasaki / 
- カルッツかわさき\nGeneral sale 一般発売: 2027-03-05\nPrices 
- 料金: S ¥18\,000\; A ¥15\,000\; B ¥12\,000\; C ¥9\,000\; D ¥5\,000\
- nWhere to book 購入先: Nikikai Ticket Center (03-3796-1831\, web)\, Tic
- ket Space (03-3234-9999)\, e+\, Ticket Pia\, Lawson Ticket\, teket\nOffici
- al booking page 公式: https://nikikai.jp/lineup/figaro2027_kawasaki/\nFu
- ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
- ing-OPE-2027-08-01\nDetails last checked 2026-12-21. Sale dates can change
- \, so confirm on the official page. 最終確認日 2026-12-21。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
+ カルッツかわさき\nGeneral sale 一般発売: 2027-03-05 00:00 (onl
+ ine\; phone from 10:00)\nPrices 料金: S ¥18\,000\; A ¥15\,000\; B ¥12
+ \,000\; C ¥9\,000\; D ¥5\,000\nWhere to book 購入先: Nikikai Ticket C
+ enter (03-3796-1831\, web)\, Ticket Space (03-3234-9999)\, e+\, Ticket Pia
+ \, Lawson Ticket\, teket\nOfficial booking page 公式: https://nikikai.jp
+ /lineup/figaro2027_kawasaki/\nFull listing 詳細: https://charper25.githu
+ b.io/tokyo-performing-arts/#listing-OPE-2027-08-01\nDetails last checked 2
+ 026-12-21. Sale dates can change\, so confirm on the official page. 最終
+ 確認日 2026-12-21。発売日は変更されることがあります。
+ 公式ページでご確認ください。
 URL:https://nikikai.jp/lineup/figaro2027_kawasaki/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figa
  ro (Kawasaki)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-09-01-general-2027-03-05@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270306
+DTSTART:20270304T150000Z
+DTEND:20270304T153000Z
 SUMMARY:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
  ｜ 一般発売：東京二期会オペラ劇場『フィガロの結婚
  』
@@ -3771,50 +3845,51 @@ DESCRIPTION:Tokyo Nikikai Opera Theatre: The Marriage of Figaro / 東京二
  期会オペラ劇場『フィガロの結婚』\nPerformance 公演日: 2
  027-09-03 to 2027-09-05\nVenue 会場: New National Theatre\, Tokyo\, Oper
  a Palace / 新国立劇場 オペラパレス\nGeneral sale 一般発売: 
- 2027-03-05\nPrices 料金: S ¥25\,000\; A ¥18\,000\; B ¥15\,000\; C ¥1
- 0\,000\; D ¥6\,000\nWhere to book 購入先: Nikikai Ticket Center (03-37
- 96-1831\, web)\, Ticket Space (03-3234-9999)\, e+\, Ticket Pia\, Lawson Ti
- cket\, teket\; NNTT box office counter (cash)\nOfficial booking page 公
- 式: https://nikikai.jp/lineup/figaro2027/\nFull listing 詳細: https://c
- harper25.github.io/tokyo-performing-arts/#listing-OPE-2027-09-01\nDetails 
- last checked 2026-12-21. Sale dates can change\, so confirm on the officia
- l page. 最終確認日 2026-12-21。発売日は変更されることが
- あります。公式ページでご確認ください。
+ 2027-03-05 00:00 (online\; phone from 10:00)\nPrices 料金: S ¥25\,000\;
+  A ¥18\,000\; B ¥15\,000\; C ¥10\,000\; D ¥6\,000\nWhere to book 購
+ 入先: Nikikai Ticket Center (03-3796-1831\, web)\, Ticket Space (03-3234
+ -9999)\, e+\, Ticket Pia\, Lawson Ticket\, teket\; NNTT box office counter
+  (cash)\nOfficial booking page 公式: https://nikikai.jp/lineup/figaro202
+ 7/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts
+ /#listing-OPE-2027-09-01\nDetails last checked 2026-12-21. Sale dates can 
+ change\, so confirm on the official page. 最終確認日 2026-12-21。発
+ 売日は変更されることがあります。公式ページでご確
+ 認ください。
 URL:https://nikikai.jp/lineup/figaro2027/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figa
  ro
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-general-2027-03-06@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
+DTSTART:20270306T010000Z
+DTEND:20270306T013000Z
 SUMMARY:General sale: New National Theatre Opera: Eugene Onegin ｜ 一般
  発売：新国立劇場オペラ『エフゲニー・オネーギン』
 DESCRIPTION:New National Theatre Opera: Eugene Onegin / 新国立劇場オ
  ペラ『エフゲニー・オネーギン』\nPerformance 公演日: 2027
  -05-16 to 2027-05-23\nVenue 会場: New National Theatre\, Tokyo\, Opera P
  alace / 新国立劇場 オペラパレス\nGeneral sale 一般発売: 202
- 7-03-06\nPrices 料金: S ¥31\,900\; A ¥26\,400\; B ¥19\,250\; C ¥12\,
- 100\; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 
- 購入先: New National Theatre Box Office (web\, phone 03-5352-9999)\; ag
- encies to be confirmed\nOfficial booking page 公式: https://www.nntt.jac
- .go.jp/opera/eugeneonegin/\nFull listing 詳細: https://charper25.github.
- io/tokyo-performing-arts/#listing-OPE-2027-05-01\nDetails last checked 202
- 6-12-21. Sale dates can change\, so confirm on the official page. 最終
- 確認日 2026-12-21。発売日は変更されることがあります。
- 公式ページでご確認ください。
+ 7-03-06 10:00\nPrices 料金: S ¥31\,900\; A ¥26\,400\; B ¥19\,250\; C 
+ ¥12\,100\; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to
+  book 購入先: New National Theatre Box Office (web\, phone 03-5352-9999
+ )\; agencies to be confirmed\nOfficial booking page 公式: https://www.nn
+ tt.jac.go.jp/opera/eugeneonegin/\nFull listing 詳細: https://charper25.g
+ ithub.io/tokyo-performing-arts/#listing-OPE-2027-05-01\nDetails last check
+ ed 2026-12-21. Sale dates can change\, so confirm on the official page. 
+ 最終確認日 2026-12-21。発売日は変更されることがありま
+ す。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/eugeneonegin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: New National Theatre Opera: Eugene Onegin
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -3876,12 +3951,12 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:UNI-2027-03-04-lottery-2027-03-08@tokyo-performing-arts
+UID:UNI-2027-03-04-presale-2027-03-08@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Lottery entry opens: Geidai Morning Concert 2026\, No. 13 ｜ 抽
- 選受付開始：2026年度 モーニング・コンサート 第13回
+SUMMARY:Presale opens: Geidai Morning Concert 2026\, No. 13 ｜ 先行販
+ 売開始：2026年度 モーニング・コンサート 第13回
 DESCRIPTION:Geidai Morning Concert 2026\, No. 13 / 2026年度 モーニン
  グ・コンサート 第13回\nPerformance 公演日: 2027-03-18\nVenue 
  会場: Tokyo University of the Arts\, Faculty of Music\, Hall 6 (on campu
@@ -3901,7 +3976,7 @@ URL:https://www.geidai.ac.jp/container/sogakudo/163006.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Geidai Morning Concert 2026\, No. 13
+DESCRIPTION:Presale opens: Geidai Morning Concert 2026\, No. 13
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -3964,59 +4039,61 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-presale-2027-03-13@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+DTSTART:20270313T010000Z
+DTEND:20270313T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Don Quixote ｜ 先行
  販売開始：新国立劇場バレエ団『ドン・キホーテ』
 DESCRIPTION:The National Ballet of Japan: Don Quixote / 新国立劇場バ
  レエ団『ドン・キホーテ』\nPerformance 公演日: 2027-06-05 to
   2027-06-13\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 
  新国立劇場 オペラパレス\nPresale and lottery 先行・抽選: A
- tre members 13 to 22 Mar 2027\; NNTT Members 14 to 22 Mar 2027\nGeneral sa
- le 一般発売: 2027-04-03\nPrices 料金: S ¥16\,500\; A ¥13\,750\; B 
- ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, restricted vie
- w)\nWhere to book 購入先: New National Theatre Box Office (web\, phone 
- 03-5352-9999) and ticket agencies\nOfficial booking page 公式: https://w
- ww.nntt.jac.go.jp/ballet/donquixote/\nFull listing 詳細: https://charper
- 25.github.io/tokyo-performing-arts/#listing-BAL-2027-06-01\nDetails last c
- hecked 2026-12-21. Sale dates can change\, so confirm on the official page
- . 最終確認日 2026-12-21。発売日は変更されることがあり
- ます。公式ページでご確認ください。
+ tre members 13 Mar 2027 10:00 to 22 Mar 2027\; NNTT Members 14 Mar 2027 10
+ :00 to 22 Mar 2027\nGeneral sale 一般発売: 2027-04-03 10:00\nPrices 
+ 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\;
+  Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: New Nat
+ ional Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\nO
+ fficial booking page 公式: https://www.nntt.jac.go.jp/ballet/donquixote/
+ \nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#
+ listing-BAL-2027-06-01\nDetails last checked 2026-12-21. Sale dates can ch
+ ange\, so confirm on the official page. 最終確認日 2026-12-21。発
+ 売日は変更されることがあります。公式ページでご確
+ 認ください。
 URL:https://www.nntt.jac.go.jp/ballet/donquixote/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The National Ballet of Japan: Don Quixote
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-presale-2027-03-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
+DTSTART:20270314T010000Z
+DTEND:20270314T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Don Quixote ｜ 先行
  販売開始：新国立劇場バレエ団『ドン・キホーテ』
 DESCRIPTION:The National Ballet of Japan: Don Quixote / 新国立劇場バ
  レエ団『ドン・キホーテ』\nPerformance 公演日: 2027-06-05 to
   2027-06-13\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 
  新国立劇場 オペラパレス\nPresale and lottery 先行・抽選: A
- tre members 13 to 22 Mar 2027\; NNTT Members 14 to 22 Mar 2027\nGeneral sa
- le 一般発売: 2027-04-03\nPrices 料金: S ¥16\,500\; A ¥13\,750\; B 
- ¥9\,900\; C ¥6\,600\; D ¥5\,500\; Z ¥1\,980 (same day\, restricted vie
- w)\nWhere to book 購入先: New National Theatre Box Office (web\, phone 
- 03-5352-9999) and ticket agencies\nOfficial booking page 公式: https://w
- ww.nntt.jac.go.jp/ballet/donquixote/\nFull listing 詳細: https://charper
- 25.github.io/tokyo-performing-arts/#listing-BAL-2027-06-01\nDetails last c
- hecked 2026-12-21. Sale dates can change\, so confirm on the official page
- . 最終確認日 2026-12-21。発売日は変更されることがあり
- ます。公式ページでご確認ください。
+ tre members 13 Mar 2027 10:00 to 22 Mar 2027\; NNTT Members 14 Mar 2027 10
+ :00 to 22 Mar 2027\nGeneral sale 一般発売: 2027-04-03 10:00\nPrices 
+ 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\; D ¥5\,500\;
+  Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先: New Nat
+ ional Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\nO
+ fficial booking page 公式: https://www.nntt.jac.go.jp/ballet/donquixote/
+ \nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#
+ listing-BAL-2027-06-01\nDetails last checked 2026-12-21. Sale dates can ch
+ ange\, so confirm on the official page. 最終確認日 2026-12-21。発
+ 売日は変更されることがあります。公式ページでご確
+ 認ください。
 URL:https://www.nntt.jac.go.jp/ballet/donquixote/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The National Ballet of Japan: Don Quixote
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4050,58 +4127,58 @@ END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-03-general-2027-03-15@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
+DTSTART:20270315T010000Z
+DTEND:20270315T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (June) ｜ 一般発売
  ：銕仙会 定期公演〈6月〉
 DESCRIPTION:Tessenkai Regular Performance (June) / 銕仙会 定期公演
  〈6月〉\nPerformance 公演日: 2027-06-11\nVenue 会場: Kanze Noh The
- atre / 観世能楽堂\nGeneral sale 一般発売: 2027-03-15\nPrices 料
- 金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,500\nWhere to book 購
- 入先: Tessenkai 03-3401-2285\nOfficial booking page 公式: https://www.
- tessen.org/schedule/regular/\nFull listing 詳細: https://charper25.githu
- b.io/tokyo-performing-arts/#listing-NOH-2027-06-03\nDetails last checked 2
- 026-12-21. Sale dates can change\, so confirm on the official page. 最終
- 確認日 2026-12-21。発売日は変更されることがあります。
- 公式ページでご確認ください。
+ atre / 観世能楽堂\nGeneral sale 一般発売: 2027-03-15 10:00 (web a
+ nd phone)\nPrices 料金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,50
+ 0\nWhere to book 購入先: Tessenkai 03-3401-2285\nOfficial booking page 
+ 公式: https://www.tessen.org/schedule/regular/\nFull listing 詳細: htt
+ ps://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-06-03\nDe
+ tails last checked 2026-12-21. Sale dates can change\, so confirm on the o
+ fficial page. 最終確認日 2026-12-21。発売日は変更されるこ
+ とがあります。公式ページでご確認ください。
 URL:https://www.tessen.org/schedule/regular/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Tessenkai Regular Performance (June)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-10-general-2027-03-15@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
+DTSTART:20270315T010000Z
+DTEND:20270315T013000Z
 SUMMARY:General sale: Aoyama Noh (June) ｜ 一般発売：青山能（6月
  ）
 DESCRIPTION:Aoyama Noh (June) / 青山能（6月）\nPerformance 公演日:
   2027-06-27\nVenue 会場: Tessenkai Noh Theatre / 銕仙会能楽研修
- 所\nGeneral sale 一般発売: 2027-03-15\nPrices 料金: ¥5\,000 (unres
- erved)\; Bench seat (10 only) ¥5\,500\nWhere to book 購入先: Tessenkai
-  03-3401-2285\nOfficial booking page 公式: http://www.tessen.org/\nFull 
- listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listing
- -NOH-2027-06-10\nDetails last checked 2026-12-21. Sale dates can change\, 
- so confirm on the official page. 最終確認日 2026-12-21。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
+ 所\nGeneral sale 一般発売: 2027-03-15 10:00 (web and phone)\nPrices 
+ 料金: ¥5\,000 (unreserved)\; Bench seat (10 only) ¥5\,500\nWhere to bo
+ ok 購入先: Tessenkai 03-3401-2285\nOfficial booking page 公式: http:/
+ /www.tessen.org/\nFull listing 詳細: https://charper25.github.io/tokyo-p
+ erforming-arts/#listing-NOH-2027-06-10\nDetails last checked 2026-12-21. S
+ ale dates can change\, so confirm on the official page. 最終確認日 20
+ 26-12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:http://www.tessen.org/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Aoyama Noh (June)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-presale-2027-03-21@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
+DTSTART:20270321T010000Z
+DTEND:20270321T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Macbeth (new production)
   ｜ 先行販売開始：新国立劇場オペラ『マクベス』＜新
  制作＞
@@ -4109,30 +4186,31 @@ DESCRIPTION:New National Theatre Opera: Macbeth (new production) / 新国
  立劇場オペラ『マクベス』＜新制作＞\nPerformance 公演日
  : 2027-06-30 to 2027-07-18\nVenue 会場: New National Theatre\, Tokyo\, O
  pera Palace / 新国立劇場 オペラパレス\nPresale and lottery 先
- 行・抽選: Atre members 21 to 31 Mar 2027\; NNT Members 22 to 31 Mar 20
- 27\nGeneral sale 一般発売: 2027-04-04\nPrices 料金: S ¥34\,100\; A 
- ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\
- , restricted view)\nWhere to book 購入先: New National Theatre Box Offi
- ce (web\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking
-  page 公式: https://www.nntt.jac.go.jp/opera/macbeth/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-2027-0
- 6-01\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
+ 行・抽選: Atre members 21 Mar 2027 10:00 to 31 Mar 2027\; NNT Members 
+ 22 Mar 2027 10:00 to 31 Mar 2027\nGeneral sale 一般発売: 2027-04-04 10
+ :00\nPrices 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\
+ ; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購
+ 入先: New National Theatre Box Office (web\, phone 03-5352-9999)\; agenc
+ ies to be confirmed\nOfficial booking page 公式: https://www.nntt.jac.go
+ .jp/opera/macbeth/\nFull listing 詳細: https://charper25.github.io/tokyo
+ -performing-arts/#listing-OPE-2027-06-01\nDetails last checked 2026-12-21.
+  Sale dates can change\, so confirm on the official page. 最終確認日 
+ 2026-12-21。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/macbeth/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Macbeth (new product
  ion)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-presale-2027-03-22@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270322
-DTEND;VALUE=DATE:20270323
+DTSTART:20270322T010000Z
+DTEND:20270322T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Macbeth (new production)
   ｜ 先行販売開始：新国立劇場オペラ『マクベス』＜新
  制作＞
@@ -4140,23 +4218,24 @@ DESCRIPTION:New National Theatre Opera: Macbeth (new production) / 新国
  立劇場オペラ『マクベス』＜新制作＞\nPerformance 公演日
  : 2027-06-30 to 2027-07-18\nVenue 会場: New National Theatre\, Tokyo\, O
  pera Palace / 新国立劇場 オペラパレス\nPresale and lottery 先
- 行・抽選: Atre members 21 to 31 Mar 2027\; NNT Members 22 to 31 Mar 20
- 27\nGeneral sale 一般発売: 2027-04-04\nPrices 料金: S ¥34\,100\; A 
- ¥28\,600\; B ¥20\,900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\
- , restricted view)\nWhere to book 購入先: New National Theatre Box Offi
- ce (web\, phone 03-5352-9999)\; agencies to be confirmed\nOfficial booking
-  page 公式: https://www.nntt.jac.go.jp/opera/macbeth/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-OPE-2027-0
- 6-01\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
+ 行・抽選: Atre members 21 Mar 2027 10:00 to 31 Mar 2027\; NNT Members 
+ 22 Mar 2027 10:00 to 31 Mar 2027\nGeneral sale 一般発売: 2027-04-04 10
+ :00\nPrices 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,900\; C ¥14\,300\
+ ; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購
+ 入先: New National Theatre Box Office (web\, phone 03-5352-9999)\; agenc
+ ies to be confirmed\nOfficial booking page 公式: https://www.nntt.jac.go
+ .jp/opera/macbeth/\nFull listing 詳細: https://charper25.github.io/tokyo
+ -performing-arts/#listing-OPE-2027-06-01\nDetails last checked 2026-12-21.
+  Sale dates can change\, so confirm on the official page. 最終確認日 
+ 2026-12-21。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/macbeth/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Macbeth (new product
  ion)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4188,29 +4267,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-general-2027-04-03@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
+DTSTART:20270403T010000Z
+DTEND:20270403T013000Z
 SUMMARY:General sale: The National Ballet of Japan: Don Quixote ｜ 一般
  発売：新国立劇場バレエ団『ドン・キホーテ』
 DESCRIPTION:The National Ballet of Japan: Don Quixote / 新国立劇場バ
  レエ団『ドン・キホーテ』\nPerformance 公演日: 2027-06-05 to
   2027-06-13\nVenue 会場: New National Theatre\, Tokyo\, Opera Palace / 
- 新国立劇場 オペラパレス\nGeneral sale 一般発売: 2027-04-03\
- nPrices 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\; D ¥
- 5\,500\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購入先:
-  New National Theatre Box Office (web\, phone 03-5352-9999) and ticket age
- ncies\nOfficial booking page 公式: https://www.nntt.jac.go.jp/ballet/don
- quixote/\nFull listing 詳細: https://charper25.github.io/tokyo-performin
- g-arts/#listing-BAL-2027-06-01\nDetails last checked 2026-12-21. Sale date
- s can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
+ 新国立劇場 オペラパレス\nGeneral sale 一般発売: 2027-04-03 
+ 10:00\nPrices 料金: S ¥16\,500\; A ¥13\,750\; B ¥9\,900\; C ¥6\,600\
+ ; D ¥5\,500\; Z ¥1\,980 (same day\, restricted view)\nWhere to book 購
+ 入先: New National Theatre Box Office (web\, phone 03-5352-9999) and tic
+ ket agencies\nOfficial booking page 公式: https://www.nntt.jac.go.jp/bal
+ let/donquixote/\nFull listing 詳細: https://charper25.github.io/tokyo-pe
+ rforming-arts/#listing-BAL-2027-06-01\nDetails last checked 2026-12-21. Sa
+ le dates can change\, so confirm on the official page. 最終確認日 202
+ 6-12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/donquixote/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: The National Ballet of Japan: Don Quixote
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4272,8 +4351,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-general-2027-04-04@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
+DTSTART:20270404T010000Z
+DTEND:20270404T013000Z
 SUMMARY:General sale: New National Theatre Opera: Macbeth (new production) 
  ｜ 一般発売：新国立劇場オペラ『マクベス』＜新制作
  ＞
@@ -4281,98 +4360,98 @@ DESCRIPTION:New National Theatre Opera: Macbeth (new production) / 新国
  立劇場オペラ『マクベス』＜新制作＞\nPerformance 公演日
  : 2027-06-30 to 2027-07-18\nVenue 会場: New National Theatre\, Tokyo\, O
  pera Palace / 新国立劇場 オペラパレス\nGeneral sale 一般発
- 売: 2027-04-04\nPrices 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,900\; 
- C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\nWhere 
- to book 購入先: New National Theatre Box Office (web\, phone 03-5352-99
- 99)\; agencies to be confirmed\nOfficial booking page 公式: https://www.
- nntt.jac.go.jp/opera/macbeth/\nFull listing 詳細: https://charper25.gith
- ub.io/tokyo-performing-arts/#listing-OPE-2027-06-01\nDetails last checked 
- 2026-12-21. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-21。発売日は変更されることがあります
- 。公式ページでご確認ください。
+ 売: 2027-04-04 10:00\nPrices 料金: S ¥34\,100\; A ¥28\,600\; B ¥20\,
+ 900\; C ¥14\,300\; D ¥8\,250\; Z ¥1\,980 (same day\, restricted view)\n
+ Where to book 購入先: New National Theatre Box Office (web\, phone 03-5
+ 352-9999)\; agencies to be confirmed\nOfficial booking page 公式: https:
+ //www.nntt.jac.go.jp/opera/macbeth/\nFull listing 詳細: https://charper2
+ 5.github.io/tokyo-performing-arts/#listing-OPE-2027-06-01\nDetails last ch
+ ecked 2026-12-21. Sale dates can change\, so confirm on the official page.
+  最終確認日 2026-12-21。発売日は変更されることがあり
+ ます。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/opera/macbeth/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: New National Theatre Opera: Macbeth (new producti
  on)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-02-general-2027-04-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270413
+DTSTART:20270412T010000Z
+DTEND:20270412T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (September) ｜ 一般
  発売：銕仙会 定期公演〈9月〉
 DESCRIPTION:Tessenkai Regular Performance (September) / 銕仙会 定期公
  演〈9月〉\nPerformance 公演日: 2027-09-10\nVenue 会場: Kanze Noh 
- Theatre / 観世能楽堂\nGeneral sale 一般発売: 2027-04-12\nPrices 
- 料金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,500\nWhere to book 
- 購入先: Tessenkai 03-3401-2285\nOfficial booking page 公式: https://w
- ww.tessen.org/schedule/regular/\nFull listing 詳細: https://charper25.gi
- thub.io/tokyo-performing-arts/#listing-NOH-2027-09-02\nDetails last checke
- d 2026-12-21. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-21。発売日は変更されることがあります
- 。公式ページでご確認ください。
+ Theatre / 観世能楽堂\nGeneral sale 一般発売: 2027-04-12 10:00 (we
+ b and phone)\nPrices 料金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\
+ ,500\nWhere to book 購入先: Tessenkai 03-3401-2285\nOfficial booking pa
+ ge 公式: https://www.tessen.org/schedule/regular/\nFull listing 詳細: 
+ https://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-09-02\
+ nDetails last checked 2026-12-21. Sale dates can change\, so confirm on th
+ e official page. 最終確認日 2026-12-21。発売日は変更される
+ ことがあります。公式ページでご確認ください。
 URL:https://www.tessen.org/schedule/regular/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Tessenkai Regular Performance (September)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-08-general-2027-04-12@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270412
-DTEND;VALUE=DATE:20270413
+DTSTART:20270412T010000Z
+DTEND:20270412T013000Z
 SUMMARY:General sale: Aoyama Noh (September) ｜ 一般発売：青山能
  （9月）
 DESCRIPTION:Aoyama Noh (September) / 青山能（9月）\nPerformance 公
  演日: 2027-09-26\nVenue 会場: Tessenkai Noh Theatre / 銕仙会能楽
- 研修所\nGeneral sale 一般発売: 2027-04-12\nPrices 料金: ¥5\,000 
- (unreserved)\; Bench seat (10 only) ¥5\,500\nWhere to book 購入先: Tes
- senkai 03-3401-2285\nOfficial booking page 公式: http://www.tessen.org/\
- nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#l
- isting-NOH-2027-09-08\nDetails last checked 2026-12-21. Sale dates can cha
- nge\, so confirm on the official page. 最終確認日 2026-12-21。発売
- 日は変更されることがあります。公式ページでご確認
- ください。
+ 研修所\nGeneral sale 一般発売: 2027-04-12 10:00 (web and phone)\nPr
+ ices 料金: ¥5\,000 (unreserved)\; Bench seat (10 only) ¥5\,500\nWhere 
+ to book 購入先: Tessenkai 03-3401-2285\nOfficial booking page 公式: h
+ ttp://www.tessen.org/\nFull listing 詳細: https://charper25.github.io/to
+ kyo-performing-arts/#listing-NOH-2027-09-08\nDetails last checked 2026-12-
+ 21. Sale dates can change\, so confirm on the official page. 最終確認
+ 日 2026-12-21。発売日は変更されることがあります。公式
+ ページでご確認ください。
 URL:http://www.tessen.org/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Aoyama Noh (September)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-05-01-general-2027-04-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
+DTSTART:20270414T010000Z
+DTEND:20270414T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, May 2027 ｜ 一般発売
  ：令和9年5月文楽公演
 DESCRIPTION:National Theatre Bunraku\, May 2027 / 令和9年5月文楽公
  演\nPerformance 公演日: 2027-05-11 to 2027-05-30\nVenue 会場: Theatr
- e 1010 / シアター1010\nGeneral sale 一般発売: 2027-04-14\nPrices 
- 料金: ¥9\,000 for each part\; All seats reserved\, 1st floor only\nWher
- e to book 購入先: National Theatre Ticket Centre (web)\, phone 050-3641
- -2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull l
- isting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-
- BUN-2027-05-01\nDetails last checked 2026-12-19. Sale dates can change\, s
- o confirm on the official page. 最終確認日 2026-12-19。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
+ e 1010 / シアター1010\nGeneral sale 一般発売: 2027-04-14 10:00 (ph
+ one and internet)\nPrices 料金: ¥9\,000 for each part\; All seats reser
+ ved\, 1st floor only\nWhere to book 購入先: National Theatre Ticket Cen
+ tre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://tic
+ ket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo
+ -performing-arts/#listing-BUN-2027-05-01\nDetails last checked 2026-12-19.
+  Sale dates can change\, so confirm on the official page. 最終確認日 
+ 2026-12-19。発売日は変更されることがあります。公式ペ
+ ージでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: National Theatre Bunraku\, May 2027
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4405,8 +4484,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-07-01-presale-2027-04-24@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
+DTSTART:20270424T010000Z
+DTEND:20270424T013000Z
 SUMMARY:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle Princ
  ess ｜ 先行販売開始：新国立劇場 こどものためのバレ
  エ劇場 2027『竜宮 りゅうぐう～亀の姫と季（とき）の
@@ -4416,31 +4495,31 @@ DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
  ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
  027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
  a Palace / 新国立劇場 オペラパレス\nPresale and lottery 先行
- ・抽選: Atre members 24 Apr to 3 May 2027\; NNTT Members 25 Apr to 3 Ma
- y 2027\nGeneral sale 一般発売: 2027-05-15\nPrices 料金: Adult (junio
- r high and over): 1st floor ¥6\,600\, 2nd floor ¥5\,500\, 3rd floor ¥4\
- ,400\; Child (age 4 to primary school): ¥3\,300\, ¥2\,750\, ¥2\,200\nWh
- ere to book 購入先: New National Theatre Box Office (web\, phone 03-535
- 2-9999)\nOfficial booking page 公式: https://www.nntt.jac.go.jp/ballet/t
- urtle-princess/\nFull listing 詳細: https://charper25.github.io/tokyo-pe
- rforming-arts/#listing-BAL-2027-07-01\nDetails last checked 2026-12-21. Sa
- le dates can change\, so confirm on the official page. 最終確認日 202
- 6-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ ・抽選: Atre members 24 Apr 2027 10:00 to 3 May 2027\; NNTT Members 25 
+ Apr 2027 10:00 to 3 May 2027\nGeneral sale 一般発売: 2027-05-15 10:00\
+ nPrices 料金: Adult (junior high and over): 1st floor ¥6\,600\, 2nd flo
+ or ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to primary school): ¥3\,3
+ 00\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New National Theatre Bo
+ x Office (web\, phone 03-5352-9999)\nOfficial booking page 公式: https:/
+ /www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listing 詳細: https://
+ charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-07-01\nDetails
+  last checked 2026-12-21. Sale dates can change\, so confirm on the offici
+ al page. 最終確認日 2026-12-21。発売日は変更されることが
+ あります。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle P
  rincess
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-07-01-presale-2027-04-25@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
+DTSTART:20270425T010000Z
+DTEND:20270425T013000Z
 SUMMARY:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle Princ
  ess ｜ 先行販売開始：新国立劇場 こどものためのバレ
  エ劇場 2027『竜宮 りゅうぐう～亀の姫と季（とき）の
@@ -4450,24 +4529,24 @@ DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
  ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
  027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
  a Palace / 新国立劇場 オペラパレス\nPresale and lottery 先行
- ・抽選: Atre members 24 Apr to 3 May 2027\; NNTT Members 25 Apr to 3 Ma
- y 2027\nGeneral sale 一般発売: 2027-05-15\nPrices 料金: Adult (junio
- r high and over): 1st floor ¥6\,600\, 2nd floor ¥5\,500\, 3rd floor ¥4\
- ,400\; Child (age 4 to primary school): ¥3\,300\, ¥2\,750\, ¥2\,200\nWh
- ere to book 購入先: New National Theatre Box Office (web\, phone 03-535
- 2-9999)\nOfficial booking page 公式: https://www.nntt.jac.go.jp/ballet/t
- urtle-princess/\nFull listing 詳細: https://charper25.github.io/tokyo-pe
- rforming-arts/#listing-BAL-2027-07-01\nDetails last checked 2026-12-21. Sa
- le dates can change\, so confirm on the official page. 最終確認日 202
- 6-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
+ ・抽選: Atre members 24 Apr 2027 10:00 to 3 May 2027\; NNTT Members 25 
+ Apr 2027 10:00 to 3 May 2027\nGeneral sale 一般発売: 2027-05-15 10:00\
+ nPrices 料金: Adult (junior high and over): 1st floor ¥6\,600\, 2nd flo
+ or ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to primary school): ¥3\,3
+ 00\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New National Theatre Bo
+ x Office (web\, phone 03-5352-9999)\nOfficial booking page 公式: https:/
+ /www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listing 詳細: https://
+ charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-07-01\nDetails
+  last checked 2026-12-21. Sale dates can change\, so confirm on the offici
+ al page. 最終確認日 2026-12-21。発売日は変更されることが
+ あります。公式ページでご確認ください。
 URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle P
  rincess
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4689,8 +4768,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-07-01-general-2027-05-15@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
+DTSTART:20270515T010000Z
+DTEND:20270515T013000Z
 SUMMARY:General sale: Ballet for Children 2027: RYUUGUU\, The Turtle Prince
  ss ｜ 一般発売：新国立劇場 こどものためのバレエ劇場
   2027『竜宮 りゅうぐう～亀の姫と季（とき）の庭～』
@@ -4699,22 +4778,23 @@ DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
  ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
  027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
  a Palace / 新国立劇場 オペラパレス\nGeneral sale 一般発売: 
- 2027-05-15\nPrices 料金: Adult (junior high and over): 1st floor ¥6\,60
- 0\, 2nd floor ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to primary scho
- ol): ¥3\,300\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New National
-  Theatre Box Office (web\, phone 03-5352-9999)\nOfficial booking page 公
- 式: https://www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-0
- 7-01\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
+ 2027-05-15 10:00\nPrices 料金: Adult (junior high and over): 1st floor 
+ ¥6\,600\, 2nd floor ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to prima
+ ry school): ¥3\,300\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New N
+ ational Theatre Box Office (web\, phone 03-5352-9999)\nOfficial booking pa
+ ge 公式: https://www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listin
+ g 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-BAL-2
+ 027-07-01\nDetails last checked 2026-12-21. Sale dates can change\, so con
+ firm on the official page. 最終確認日 2026-12-21。発売日は変更
+ されることがあります。公式ページでご確認ください
+ 。
 URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Ballet for Children 2027: RYUUGUU\, The Turtle Pr
  incess
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4745,8 +4825,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-presale-2027-05-29@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
+DTSTART:20270529T010000Z
+DTEND:20270529T013000Z
 SUMMARY:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New National
   Theatre commission\, world premiere) ｜ 先行販売開始：伊藤郁
  女『喧嘩（仲直り）』＜新国立劇場委嘱作品・世界初
@@ -4756,29 +4836,30 @@ DESCRIPTION:Ito Kaori: KENKA (Battle to be solved) (New National Theatre co
  国立劇場委嘱作品・世界初演＞\nPerformance 公演日: 2027-08
  -06 to 2027-08-08\nVenue 会場: New National Theatre\, Tokyo\, The Pit / 
  新国立劇場 小劇場\nPresale and lottery 先行・抽選: Atre membe
- rs 29 May to 7 Jun 2027\; NNTT Members 30 May to 7 Jun 2027\nGeneral sale 
- 一般発売: 2027-06-13\nPrices 料金: A ¥6\,600\; B ¥4\,400\; Z ¥1\,
- 980 (same day)\nWhere to book 購入先: New National Theatre Box Office (
- web\, phone 03-5352-9999) and ticket agencies\nOfficial booking page 公
- 式: https://www.nntt.jac.go.jp/dance/kenka/\nFull listing 詳細: https:/
- /charper25.github.io/tokyo-performing-arts/#listing-DAN-2027-08-01\nDetail
- s last checked 2026-12-21. Sale dates can change\, so confirm on the offic
- ial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
+ rs 29 May 2027 10:00 to 7 Jun 2027\; NNTT Members 30 May 2027 10:00 to 7 J
+ un 2027\nGeneral sale 一般発売: 2027-06-13 10:00\nPrices 料金: A ¥6
+ \,600\; B ¥4\,400\; Z ¥1\,980 (same day)\nWhere to book 購入先: New N
+ ational Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\
+ nOfficial booking page 公式: https://www.nntt.jac.go.jp/dance/kenka/\nFu
+ ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
+ ing-DAN-2027-08-01\nDetails last checked 2026-12-21. Sale dates can change
+ \, so confirm on the official page. 最終確認日 2026-12-21。発売日
+ は変更されることがあります。公式ページでご確認く
+ ださい。
 URL:https://www.nntt.jac.go.jp/dance/kenka/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New Nati
  onal Theatre commission\, world premiere)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-presale-2027-05-30@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270530
-DTEND;VALUE=DATE:20270531
+DTSTART:20270530T010000Z
+DTEND:20270530T013000Z
 SUMMARY:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New National
   Theatre commission\, world premiere) ｜ 先行販売開始：伊藤郁
  女『喧嘩（仲直り）』＜新国立劇場委嘱作品・世界初
@@ -4788,22 +4869,23 @@ DESCRIPTION:Ito Kaori: KENKA (Battle to be solved) (New National Theatre co
  国立劇場委嘱作品・世界初演＞\nPerformance 公演日: 2027-08
  -06 to 2027-08-08\nVenue 会場: New National Theatre\, Tokyo\, The Pit / 
  新国立劇場 小劇場\nPresale and lottery 先行・抽選: Atre membe
- rs 29 May to 7 Jun 2027\; NNTT Members 30 May to 7 Jun 2027\nGeneral sale 
- 一般発売: 2027-06-13\nPrices 料金: A ¥6\,600\; B ¥4\,400\; Z ¥1\,
- 980 (same day)\nWhere to book 購入先: New National Theatre Box Office (
- web\, phone 03-5352-9999) and ticket agencies\nOfficial booking page 公
- 式: https://www.nntt.jac.go.jp/dance/kenka/\nFull listing 詳細: https:/
- /charper25.github.io/tokyo-performing-arts/#listing-DAN-2027-08-01\nDetail
- s last checked 2026-12-21. Sale dates can change\, so confirm on the offic
- ial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
+ rs 29 May 2027 10:00 to 7 Jun 2027\; NNTT Members 30 May 2027 10:00 to 7 J
+ un 2027\nGeneral sale 一般発売: 2027-06-13 10:00\nPrices 料金: A ¥6
+ \,600\; B ¥4\,400\; Z ¥1\,980 (same day)\nWhere to book 購入先: New N
+ ational Theatre Box Office (web\, phone 03-5352-9999) and ticket agencies\
+ nOfficial booking page 公式: https://www.nntt.jac.go.jp/dance/kenka/\nFu
+ ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
+ ing-DAN-2027-08-01\nDetails last checked 2026-12-21. Sale dates can change
+ \, so confirm on the official page. 最終確認日 2026-12-21。発売日
+ は変更されることがあります。公式ページでご確認く
+ ださい。
 URL:https://www.nntt.jac.go.jp/dance/kenka/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New Nati
  onal Theatre commission\, world premiere)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4862,8 +4944,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-general-2027-06-13@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
+DTSTART:20270613T010000Z
+DTEND:20270613T013000Z
 SUMMARY:General sale: Ito Kaori: KENKA (Battle to be solved) (New National 
  Theatre commission\, world premiere) ｜ 一般発売：伊藤郁女『喧
  嘩（仲直り）』＜新国立劇場委嘱作品・世界初演＞
@@ -4871,22 +4953,22 @@ DESCRIPTION:Ito Kaori: KENKA (Battle to be solved) (New National Theatre co
  mmission\, world premiere) / 伊藤郁女『喧嘩（仲直り）』＜新
  国立劇場委嘱作品・世界初演＞\nPerformance 公演日: 2027-08
  -06 to 2027-08-08\nVenue 会場: New National Theatre\, Tokyo\, The Pit / 
- 新国立劇場 小劇場\nGeneral sale 一般発売: 2027-06-13\nPrices 
- 料金: A ¥6\,600\; B ¥4\,400\; Z ¥1\,980 (same day)\nWhere to book 購
- 入先: New National Theatre Box Office (web\, phone 03-5352-9999) and tic
- ket agencies\nOfficial booking page 公式: https://www.nntt.jac.go.jp/dan
- ce/kenka/\nFull listing 詳細: https://charper25.github.io/tokyo-performi
- ng-arts/#listing-DAN-2027-08-01\nDetails last checked 2026-12-21. Sale dat
- es can change\, so confirm on the official page. 最終確認日 2026-12-2
- 1。発売日は変更されることがあります。公式ページで
- ご確認ください。
+ 新国立劇場 小劇場\nGeneral sale 一般発売: 2027-06-13 10:00\nPr
+ ices 料金: A ¥6\,600\; B ¥4\,400\; Z ¥1\,980 (same day)\nWhere to boo
+ k 購入先: New National Theatre Box Office (web\, phone 03-5352-9999) an
+ d ticket agencies\nOfficial booking page 公式: https://www.nntt.jac.go.j
+ p/dance/kenka/\nFull listing 詳細: https://charper25.github.io/tokyo-per
+ forming-arts/#listing-DAN-2027-08-01\nDetails last checked 2026-12-21. Sal
+ e dates can change\, so confirm on the official page. 最終確認日 2026
+ -12-21。発売日は変更されることがあります。公式ペー
+ ジでご確認ください。
 URL:https://www.nntt.jac.go.jp/dance/kenka/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Ito Kaori: KENKA (Battle to be solved) (New Natio
  nal Theatre commission\, world premiere)
-TRIGGER:-PT15H
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

@@ -99,6 +99,75 @@ function badge(l) { const s = STATUS[statusOf(l)] || ['b-ann', statusOf(l), stat
 // Calendar feed of sale dates, written by build/ics.py at each publish.
 const FEED = 'charper25.github.io/tokyo-performing-arts/sale-dates.ics';
 const KIND = { presale: ['Presale', '先行販売'], lottery: ['Lottery', '抽選'], general: ['General sale', '一般発売'] };
+// ---------- one sale opening: its time, and a button that puts it in the visitor's own calendar ----------
+const OPENS = { presale: ['Presale opens', '先行販売開始'], lottery: ['Lottery entry opens', '抽選受付開始'], general: ['General sale opens', '一般発売'] };
+const SITE = 'https://charper25.github.io/tokyo-performing-arts/';
+// "10:00 Tokyo time", or a plain statement that our source gives no time. Never a guess.
+// Sellers whose own pages show the same opening time sale after sale. Used ONLY as a labelled hint when a sale's
+// own page gives no time; it is never shown as a confirmed time. Each entry names the official page it was seen on.
+// Add a seller here only after reading the time on at least two of its own sale pages.
+const USUAL_OPEN = [
+  { re: /nntt\.jac\.go\.jp/, time: '10:00', en: 'the New National Theatre box office', ja: '新国立劇場ボックスオフィス', src: 'https://www.nntt.jac.go.jp/opera/derrosenkavalier/' },
+  { re: /ntj\.jac\.go\.jp/, time: '10:00', en: 'the National Theatre ticket centre', ja: '国立劇場チケットセンター', src: 'https://www.ntj.jac.go.jp/schedule/kokuritsu_s/2026/0903/' },
+  { re: /ceruleantower-noh\.com|my\.bunkamura\.co\.jp/, time: '10:00', en: 'Cerulean Tower Noh Theatre (MY Bunkamura)', ja: 'セルリアンタワー能楽堂（MY Bunkamura）', src: 'https://www.ceruleantower-noh.com/lineup/2027/20270403.html' },
+  // These two are the seller's own stated rule, read on its guide page.
+  { re: /kageki\.hankyu\.co\.jp/, time: '10:00', en: 'the Takarazuka web ticket service (general sale)', ja: '宝塚歌劇Webチケットサービス（一般前売）', src: 'https://kageki.hankyu.co.jp/sp/guide/guide_purchase_general.html' },
+  { re: /bluenote\.co\.jp/, time: '12:00', en: 'Blue Note Tokyo', ja: 'ブルーノート東京', src: 'https://www.bluenote.co.jp/jp/faq/' }];
+const usualOpen = l => USUAL_OPEN.find(u => u.re.test(`${l.source || ''} ${l.bookUrl || ''}`));
+const saleTime = (s, l) => {
+  if (s.time) return T(`${s.time} Tokyo time`, `${s.time}（日本時間）`);
+  const u = l && usualOpen(l);
+  return u ? T(`time not published; ${u.en} usually opens sales at ${u.time} (not confirmed for this one)`, `時刻未掲載（${u.ja}は通常${u.time}発売開始・この公演については未確認）`)
+    : T('opening time not listed', '開始時刻は未掲載');
+};
+const saleTimeHtml = (s, l) => `<span class="saletime${s.time ? '' : l && usualOpen(l) ? ' usual' : ' none'}">${esc(saleTime(s, l))}</span>`;
+const pad2 = n => String(n).padStart(2, '0');
+// Start and end of the calendar entry. With a time: 30 minutes at that Tokyo time, written in UTC (Japan is UTC+9 all year).
+// Without one: an all-day entry on the sale date.
+function saleSpan(s) {
+  if (!s.time) return { allDay: true, a: s.date.replace(/-/g, ''), b: addDays(s.date, 1).replace(/-/g, '') };
+  const t0 = Date.parse(`${s.date}T${s.time}:00+09:00`), z = t => new Date(t).toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z';
+  return { allDay: false, a: z(t0), b: z(t0 + 30 * 60e3) };
+}
+function saleEvent(l, s) {
+  const o = OPENS[s.kind], u = usualOpen(l), hint = !s.time && u ? ` (usually ${u.time}, unconfirmed)` : '', lines = [`${l.en} / ${l.ja}`,
+    s.time ? `Sale opens 発売開始: ${s.date} ${s.time} (Tokyo time 日本時間)` : `Sale opens 発売開始: ${s.date}. Opening time not published for this sale; check the official page. 開始時刻は公式ページでご確認ください。`,
+    !s.time && u ? `Usual time (NOT confirmed for this sale): ${u.en} usually opens sales at ${u.time} Tokyo time, as seen on ${u.src} 通常の発売開始時刻（未確認）: ${u.time}` : '',
+    `Performance 公演日: ${l.start}${l.end && l.end !== l.start ? ' to ' + l.end : ''}`,
+    `Venue 会場: ${l.venueEn} / ${l.venueJa}`,
+    s.text ? `Presale and lottery 先行・抽選: ${s.text}` : '', l.where ? `Where to book 購入先: ${l.where}` : '',
+    /^https?:/.test(l.bookUrl || '') ? `Official page 公式: ${l.bookUrl}` : '', `Full listing 詳細: ${SITE}#listing-${l.id}`,
+    `Checked ${l.checked}. Sale dates can change, so confirm on the official page. 最終確認日 ${l.checked}。発売日は変更されることがあります。`].filter(Boolean);
+  return { title: `${o[0]}${hint}: ${l.en} ｜ ${o[1]}：${l.ja}`, body: lines.join('\n'), span: saleSpan(s) };
+}
+function googleCalUrl(l, s) {
+  const e = saleEvent(l, s);
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(e.title) + `&dates=${e.span.a}/${e.span.b}&details=` + encodeURIComponent(e.body);
+}
+// The same event as a one-entry .ics file, which Apple Calendar, Outlook and most other calendar apps open.
+function saleIcs(l, s) {
+  const e = saleEvent(l, s), x = t => t.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+  const fold = line => { const out = []; let cur = '', n = 0; for (const ch of line) { const b = new Blob([ch]).size; if (n + b > (out.length ? 74 : 75)) { out.push(cur); cur = ''; n = 0; } cur += ch; n += b; } out.push(cur); return out.join('\r\n '); };
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Tokyo Stage Guide//Ticket sale dates//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+    `UID:${l.id}-${s.kind}-${s.date}@tokyo-performing-arts`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+    e.span.allDay ? `DTSTART;VALUE=DATE:${e.span.a}` : `DTSTART:${e.span.a}`, e.span.allDay ? `DTEND;VALUE=DATE:${e.span.b}` : `DTEND:${e.span.b}`,
+    `SUMMARY:${x(e.title)}`, `DESCRIPTION:${x(e.body)}`, `URL:${/^https?:/.test(l.bookUrl || '') ? l.bookUrl : SITE + '#listing-' + l.id}`, 'TRANSP:TRANSPARENT',
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${x(e.title)}`, e.span.allDay ? 'TRIGGER:-PT15H' : 'TRIGGER:-PT1H', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}
+function downloadSaleIcs(id, i) {
+  const l = D.listingBy[id], s = l && l.sales[i]; if (!s) return;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([saleIcs(l, s)], { type: 'text/calendar;charset=utf-8' }));
+  a.download = `${l.id}-${s.kind}-${s.date}.ics`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+// Offered only for a sale that has not opened yet; a past date has nothing to be reminded of.
+function addCal(l, s) {
+  if (!okDate(s.date) || s.date < TODAY) return '';
+  return `<details class="addcal"><summary>＋ ${T('Add to my calendar', 'カレンダーに追加')}</summary><div class="addcal-menu">
+    <a class="chip" href="${esc(googleCalUrl(l, s))}" target="_blank" rel="noopener">Google Calendar</a>
+    <button type="button" class="chip" data-act="ics" data-id="${l.id}" data-i="${l.sales.indexOf(s)}">${T('Apple Calendar or Outlook (.ics)', 'Appleカレンダー・Outlook (.ics)')}</button>
+    <small>${s.time ? T('Reminder one hour before.', '1時間前に通知します。') : T('All-day entry, because no opening time is published for this sale.', '開始時刻が未掲載のため終日の予定になります。')}${!s.time && usualOpen(l) ? ` <a href="${esc(usualOpen(l).src)}" target="_blank" rel="noopener">${T('Where the usual time comes from', '通常時刻の出典')} ↗</a>` : ''}</small></div></details>`;
+}
 function inDays(n) {
   if (n === 0) return T('today', '本日');
   if (n === 1) return T('tomorrow', '明日');
@@ -145,7 +214,7 @@ function card(l) {
       <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(l.station) : ''}</div>
       <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}
         ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
-      ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}</div>` : ''}
+      ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}${s.date >= TODAY && s.time ? ' · ' + esc(saleTime(s)) : ''}</div>` : ''}
     </div></a>`;
 }
 const cards = (list, empty) => (list.length ? `<div class="cards">${list.map(card).join('')}</div>` : `<p class="empty">${esc(empty || T('Nothing matches these filters.', '条件に合う公演はありません。'))}</p>`);
@@ -392,7 +461,7 @@ V.calendar = () => {
       const ev = on(d), sl = salesOn(d);
       if (!ev.length && !sl.length && !showEmpty) continue;
       out += `<div class="agenda-day" id="d-${d}"><div class="agenda-date">${esc(fmt(d))}${d === TODAY ? `<small>${T('Today', '本日')}</small>` : ''}</div><div class="agenda-items">
-        ${sl.map(x => `<a class="salerow" href="#listing-${x.l.id}"><b>◆ ${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b><span>${esc(title(x.l))} (${esc(fmtRange(x.l))})</span></a>`).join('')}
+        ${sl.map(x => `<a class="salerow" href="#listing-${x.l.id}"><b>◆ ${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b><span>${esc(title(x.l))} (${esc(fmtRange(x.l))})</span>${saleTimeHtml(x.s, x.l)}</a>`).join('')}
         ${ev.map(card).join('') || (sl.length ? '' : `<span class="empty">${T('No listings', '掲載なし')}</span>`)}</div></div>`;
     }
     return out ? `<div class="agenda">${out}</div>` : `<p class="empty">${T('No listings in this period with these filters.', 'この期間・条件の公演はありません。')}</p>`;
@@ -431,7 +500,8 @@ V['book-soon'] = () => {
   const list = visible().filter(upcoming);
   const ev = list.flatMap(l => l.sales.filter(s => okDate(s.date) && (s.end || s.date) >= TODAY).map(s => ({ l, s, n: Math.max(0, diffDays(TODAY, s.date)) }))).sort((a, b) => a.s.date.localeCompare(b.s.date));
   const row = x => `<div class="soon"><div class="count${x.n > 14 ? ' later' : ''}"><b>${x.n === 0 ? (x.s.date < TODAY ? T('Open', '受付中') : T('Today', '本日')) : x.n}</b><span>${x.n === 0 ? '' : T(x.n === 1 ? 'day' : 'days', '日後')}</span>
-      <span>${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</span><span>${esc(fmt(x.s.date))}</span></div>${card(x.l)}</div>`;
+      <span>${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</span><span>${esc(fmt(x.s.date))}</span></div>
+      <div class="soon-main">${card(x.l)}<div class="salebar"><span><b>◆ ${esc(x.s.date < TODAY ? T(KIND[x.s.kind][0] + ' opened', KIND[x.s.kind][1] + '受付開始') : T(OPENS[x.s.kind][0], OPENS[x.s.kind][1]))}</b> ${esc(fmt(x.s.date))}${x.s.end ? ' – ' + esc(fmt(x.s.end)) : ''} · ${saleTimeHtml(x.s, x.l)}</span>${addCal(x.l, x.s)}</div></div></div>`;
   const near = ev.filter(x => x.n <= 14), later = ev.filter(x => x.n > 14);
   const unknown = list.filter(l => statusOf(l) === 'Announced' && !l.sales.some(s => (s.end || s.date) >= TODAY));
   return `<div class="sec"><h1>${T('Book soon', 'まもなく発売')}</h1>
@@ -459,9 +529,9 @@ V['this-week'] = () => {
   const end = addDays(TODAY, 14), mon = weekStart();
   const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled');
   const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
-  const row = (l, when, extra) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
+  const row = (l, when, extra, act) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
-      <span class="act">${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
+      <span class="act">${act || ''}${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
   const rows = (items, empty) => (items.length ? `<div class="wklist">${items.join('')}</div>` : `<p class="empty">${esc(empty)}</p>`);
   const picks = weekPicks();
   const opening = list.filter(l => l.start >= TODAY && l.start <= end).sort((a, b) => a.start.localeCompare(b.start));
@@ -472,7 +542,7 @@ V['this-week'] = () => {
     <p class="lead">${T(`Week of ${fmt(mon, true)}. A five-minute read on the next 14 days: what opens, which tickets go on sale, and what is about to close.`, `${fmt(mon, true)}の週。今後14日間に初日を迎える公演、チケット発売、まもなく終了する公演を5分でまとめます。`)}</p>
     <p class="note">${T(`Only listings confirmed on an official page are shown. The lists are worked out from today's date (${fmt(TODAY)}, Tokyo time); the picks are chosen by hand each Monday. Data checked up to ${D.built}. Always confirm on the official page before you book.`, `公式ページで確認できた公演のみ掲載しています。一覧は本日（${fmt(TODAY)}・日本時間）を基準に自動で作成し、おすすめは毎週月曜に選んでいます。データ確認日：${D.built}。予約の前に必ず公式ページでご確認ください。`)}</p></div>
   ${picks.length ? section(T('Picks', 'おすすめ'), (picks[0].week !== mon ? `<p class="note">${T(`Chosen in the week of ${fmt(picks[0].week)} and still to come.`, `${fmt(picks[0].week)}の週に選んだ公演のうち、これから観られるものです。`)}</p>` : '') + pickList(picks)) : ''}
-  ${section(T('Tickets going on sale', 'チケット発売') + ` (${sales.length})`, rows(sales.map(x => row(x.l, toDay(x.s.date) + (x.s.time ? ' ' + x.s.time : ''), ` · <b class="salekind">${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b> · ${T('performance', '公演日')} ${esc(fmtRange(x.l))}`)), T('No sale dates in the next 14 days.', '14日以内の発売はありません。')), `<a class="more" href="#book-soon">${T('All sale dates and reminders', '発売日一覧と通知')}</a>`)}
+  ${section(T('Tickets going on sale', 'チケット発売') + ` (${sales.length})`, rows(sales.map(x => row(x.l, toDay(x.s.date) + (x.s.time ? ' ' + x.s.time : ''), ` · <b class="salekind">${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b> · ${saleTimeHtml(x.s, x.l)} · ${T('performance', '公演日')} ${esc(fmtRange(x.l))}`, addCal(x.l, x.s))), T('No sale dates in the next 14 days.', '14日以内の発売はありません。')), `<a class="more" href="#book-soon">${T('All sale dates and reminders', '発売日一覧と通知')}</a>`)}
   ${section(T('Opening in the next two weeks', '今後2週間に始まる公演') + ` (${opening.length})`, rows(opening.map(l => row(l, toDay(l.start), l.end !== l.start ? ` · ${T('until ', '')}${esc(fmt(l.end))}${T('', 'まで')}` : '')), T('Nothing opens in the next two weeks.', '今後2週間に始まる公演はありません。')), `<a class="more" href="#calendar">${T('Open the calendar', 'カレンダーを開く')}</a>`)}
   ${section(T('Last chances', 'まもなく終了') + ` (${last.length})`, `<p class="note">${T('Already running and closing within 14 days. The date is the final day.', '上演中で、14日以内に終了する公演です。日付は最終日です。')}</p>` + rows(last.map(l => row(l, T('Ends ', '') + (l.end === TODAY ? T('today', '本日') : fmt(l.end)) + T('', 'まで'))), T('Nothing closes in the next two weeks.', '今後2週間に終了する公演はありません。')))}`;
 };
@@ -900,10 +970,10 @@ function followBox(l) {
 V.listing = id => {
   const l = D.listingBy[id]; if (!l || (!l.verified && !S.preview)) return V.missing();
   const f = l.forms[0], v = D.venueBy[l.venue];
-  const tl = l.sales.slice().sort((a, b) => a.date.localeCompare(b.date)).map(s => ({ d: s.date, t: `${T(KIND[s.kind][0], KIND[s.kind][1])}: ${fmt(s.date, true)}${s.end ? ' – ' + fmt(s.end) : ''}` }))
+  const tl = l.sales.slice().sort((a, b) => a.date.localeCompare(b.date)).map(s => ({ d: s.date, s, t: `${T(KIND[s.kind][0], KIND[s.kind][1])}: ${fmt(s.date, true)}${s.end ? ' – ' + fmt(s.end) : ''}` }))
     .concat([{ d: l.start, t: `${T('Performance', '公演日')}: ${fmtRange(l)}`, show: true }]);
   let nextDone = false;
-  const timeline = `<div class="timeline">${tl.map(x => { const past = x.d < TODAY, nx = !past && !nextDone && !x.show; if (nx) nextDone = true; return `<div class="${past ? 'past' : nx ? 'next' : x.show ? 'now' : ''}">${esc(x.t)}${past ? ' ✓' : nx ? ' · ' + inDays(diffDays(TODAY, x.d)) : ''}</div>`; }).join('')}</div>`;
+  const timeline = `<div class="timeline">${tl.map(x => { const past = x.d < TODAY, nx = !past && !nextDone && !x.show; if (nx) nextDone = true; return `<div class="${past ? 'past' : nx ? 'next' : x.show ? 'now' : ''}">${esc(x.t)}${x.s && (!past || x.s.time) ? ' · ' + saleTimeHtml(x.s, l) : ''}${past ? ' ✓' : nx ? ' · ' + inDays(diffDays(TODAY, x.d)) : ''}${x.s ? addCal(l, x.s) : ''}</div>`; }).join('')}</div>`;
   const people = l.people.map(pid => D.personBy[pid]).filter(Boolean);
   return `<div class="sec f-${f}">${crumb([T('Calendar', 'カレンダー'), 'calendar'], [l.id])}
     <div class="hero">${thumb(f)}<div class="hgroup">
@@ -1129,6 +1199,7 @@ document.addEventListener('click', e => {
   if (S.fpOpen && !e.target.closest('details.multi')) { S.fpOpen = ''; document.querySelectorAll('details.multi[open]').forEach(d => { d.open = false; }); }
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act, c = S.cal;
+  if (a === 'ics') { downloadSaleIcs(el.dataset.id, +el.dataset.i); return; }
   if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; if (h === location.hash) { CUR = h; render(); } else location.hash = h; return; }
   if (a === 'lang') { S.lang = S.lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('tsg-lang', S.lang); } catch (x) {} }
   else if (a === 'lens') { S.lens.has(el.dataset.k) ? S.lens.delete(el.dataset.k) : S.lens.add(el.dataset.k); }
