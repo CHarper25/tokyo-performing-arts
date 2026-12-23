@@ -109,7 +109,10 @@ const SITE = 'https://charper25.github.io/tokyo-performing-arts/';
 const USUAL_OPEN = [
   { re: /nntt\.jac\.go\.jp/, time: '10:00', en: 'the New National Theatre box office', ja: '新国立劇場ボックスオフィス', src: 'https://www.nntt.jac.go.jp/opera/derrosenkavalier/' },
   { re: /ntj\.jac\.go\.jp/, time: '10:00', en: 'the National Theatre ticket centre', ja: '国立劇場チケットセンター', src: 'https://www.ntj.jac.go.jp/schedule/kokuritsu_s/2026/0903/' },
-  { re: /ceruleantower-noh\.com|my\.bunkamura\.co\.jp/, time: '10:00', en: 'Cerulean Tower Noh Theatre (MY Bunkamura)', ja: 'セルリアンタワー能楽堂（MY Bunkamura）', src: 'https://www.ceruleantower-noh.com/lineup/2027/20270403.html' }];
+  { re: /ceruleantower-noh\.com|my\.bunkamura\.co\.jp/, time: '10:00', en: 'Cerulean Tower Noh Theatre (MY Bunkamura)', ja: 'セルリアンタワー能楽堂（MY Bunkamura）', src: 'https://www.ceruleantower-noh.com/lineup/2027/20270403.html' },
+  // These two are the seller's own stated rule, read on its guide page.
+  { re: /kageki\.hankyu\.co\.jp/, time: '10:00', en: 'the Takarazuka web ticket service (general sale)', ja: '宝塚歌劇Webチケットサービス（一般前売）', src: 'https://kageki.hankyu.co.jp/sp/guide/guide_purchase_general.html' },
+  { re: /bluenote\.co\.jp/, time: '12:00', en: 'Blue Note Tokyo', ja: 'ブルーノート東京', src: 'https://www.bluenote.co.jp/jp/faq/' }];
 const usualOpen = l => USUAL_OPEN.find(u => u.re.test(`${l.source || ''} ${l.bookUrl || ''}`));
 const saleTime = (s, l) => {
   if (s.time) return T(`${s.time} Tokyo time`, `${s.time}（日本時間）`);

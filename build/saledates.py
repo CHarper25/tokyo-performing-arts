@@ -87,8 +87,12 @@ def general_date(text):
 
 def sales_for(presale_text, general_text):
     """The list build.py stores on each listing as "sales"."""
-    kind = "lottery" if "lotter" in (presale_text or "").lower() or "抽選" in (presale_text or "") else "presale"
-    sales = [dict(d, kind=kind, text=presale_text) for d in presale_dates(presale_text)]
+    # A cell can hold several windows separated by ";" (a lottery, then a first-come presale),
+    # so each part is labelled on its own words.
+    sales = []
+    for part in (presale_text or "").split(";"):
+        kind = "lottery" if "lotter" in part.lower() or "抽選" in part else "presale"
+        sales += [dict(d, kind=kind, text=presale_text) for d in presale_dates(part)]
     g = general_date(general_text)
     if g:
         sales.append({"date": g["date"], "end": "", "time": g["time"], "kind": "general", "text": ""})
