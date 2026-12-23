@@ -36,6 +36,8 @@ PUBLIC_TABS = {
     "Learn": "learn",
     "Weekly Picks": "weekly_picks",
     "Play Links": "play_links",
+    "Authors": "authors",
+    "Source Works": "source_works",
     "English Lookup": "english_lookup",
     "Visitor Guides": "visitor_guides",
     "Field Guide": "field_guide",

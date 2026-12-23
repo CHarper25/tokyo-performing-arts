@@ -266,9 +266,16 @@ function gloss(text, form, opt = {}) {
   text = String(text == null ? '' : text);
   const held = [], want = GLOSS_OF[form]; let out = '', at = 0;
   const ms = (S.lang === 'ja' ? jaMentions(text, form, opt.self) : enMentions(text, opt.ja || '', form, opt.self)).sort((a, b) => a.index - b.index);
+  // authors and source works: the first mention of each in this passage becomes a link (never to the page we are on)
+  const seenRef = new Set([opt.ref]);
+  for (const r of refMentions(text).sort((a, b) => a.index - b.index)) {
+    if (seenRef.has(r.ref.id) || ms.some(m => r.index < m.index + m.length && m.index < r.index + r.length)) continue;
+    seenRef.add(r.ref.id); ms.push(r);
+  }
+  ms.sort((a, b) => a.index - b.index);
   for (const m of ms) {
-    const end = m.index + m.length, own = text.slice(end).match(/^([」』》]?)\s*[（(]((?:PLAY|REP)-[A-Z]{3}-\d{4})[）)]/);
-    held.push(`<a class="pl" href="#play-${m.play.id}">${esc(text.slice(m.index, end))}</a>`);
+    const end = m.index + m.length, own = m.ref ? null : text.slice(end).match(/^([」』》]?)\s*[（(]((?:PLAY|REP)-[A-Z]{3}-\d{4})[）)]/);
+    held.push(`<a class="pl" href="${m.ref ? m.ref.href : '#play-' + m.play.id}">${esc(text.slice(m.index, end))}</a>`);
     out += esc(text.slice(at, m.index)) + `\u0000${held.length - 1}\u0000`; at = end;
     if (own && own[2] === m.play.id) { out += esc(own[1]); at = end + own[0].length; } // the title is the link now; drop the "(ID)" after it
   }
@@ -284,6 +291,68 @@ function gloss(text, form, opt = {}) {
 
 // ---------- views ----------
 const V = {};
+
+// ---------- authors and source works ----------
+// The Sheet's "Authors" and "Source Works" tabs give each playwright and each major source (The Tale of Genji, The Tale
+// of the Heike...) a page of its own. Each row lists its "link words": the spellings that stand for it. The same words do
+// two jobs: they connect plays to the page (through a play's own author and source fields) and they turn the name into
+// a link wherever it appears in a text.
+const GEN_BEFORE = /(?:初|[二三四五六七八九十]+)(?:世|代目?)$/, KANJI = /[\u3400-\u9fff]/;
+let REFS = null;
+function refs() {
+  if (REFS) return REFS;
+  const mk = (kind, x) => ({ ...x, kind, href: `#${kind}-${x.id}` });
+  const all = [...(D.authors || []).map(x => mk('author', x)), ...(D.works || []).map(x => mk('work', x))];
+  const words = all.flatMap(r => r.words.map(w => [w, r])).sort((a, b) => b[0].length - a[0].length);
+  return (REFS = { all, words, by: Object.fromEntries(all.map(r => [r.id, r])) });
+}
+// Every place a link word stands in a text: [{ index, length, ref }], longest word first, never overlapping.
+// A word is passed over when it is part of something else: a longer Latin word, a different holder of a stage name
+// ("Tsuruya Nanboku V", 五世鶴屋南北) or, for a work, a longer title (碁太平記白石噺 is not the Taiheiki).
+function refMentions(text) {
+  const out = [], free = (i, n) => !out.some(t => i < t.index + t.length && t.index < i + n);
+  for (const [w, ref] of refs().words) {
+    const latin = /^[\x00-\u024f]+$/.test(w); let i = -1;
+    while ((i = text.indexOf(w, i + 1)) >= 0) {
+      const b = text.slice(Math.max(0, i - 4), i), a = text.slice(i + w.length, i + w.length + 5);
+      if (latin ? /[A-Za-z\u00c0-\u024f-]$/.test(b) || /^[A-Za-z\u00c0-\u024f]/.test(a) || /^ [IVX]+\b/.test(a) : GEN_BEFORE.test(b) || (ref.kind === 'work' && KANJI.test(b.slice(-1)))) continue;
+      if (free(i, w.length)) out.push({ index: i, length: w.length, ref });
+    }
+  }
+  return out;
+}
+const refPlays = r => D.plays.filter(p => refMentions(String((r.kind === 'author' ? p.author : p.material) || '')).some(m => m.ref === r));
+const refName = r => T(r.en, r.ja);
+const refCard = r => { const n = refPlays(r).length; return `<a class="pcard" href="${r.href}"><span class="avatar sq" aria-hidden="true">${esc(r.ja[0])}</span><span><b>${esc(refName(r))}</b><small>${esc([S.lang === 'en' ? r.ja : r.kana, r.kind === 'author' ? r.dates : T(r.byEn, r.byJa), n + T(n === 1 ? ' play' : ' plays', '曲')].filter(Boolean).join(' · '))} →</small></span></a>`; };
+V.authors = () => {
+  const R = refs().all, a = R.filter(r => r.kind === 'author'), w = R.filter(r => r.kind === 'work');
+  return `<div class="sec">${crumb([T('Repertoire', '演目'), 'plays'], [T('Playwrights and sources', '作者と典拠')])}<h1>${T('Playwrights and sources', '作者と典拠')}</h1>
+    <p class="lead">${T('Who wrote the plays, and the older books the plays draw on. Each page has a short account and the plays in this guide that connect to it.', '演目の作者と、演目のもとになった古典の紹介です。各ページに短い解説と、この案内に載っている関連演目の一覧があります。')}</p></div>
+  ${section(T('Playwrights', '作者') + ` (${a.length})`, `<div class="proglist">${a.map(refCard).join('')}</div>`)}
+  ${section(T('Source works', '典拠となる作品') + ` (${w.length})`, `<div class="proglist">${w.map(refCard).join('')}</div>`)}`;
+};
+function refPage(r) {
+  if (!r) return V.missing();
+  const au = r.kind === 'author', ps = refPlays(r), m = soonByPlay(), text = au ? T(r.bioEn, r.bioJa) : T(r.sumEn, r.sumJa);
+  const forms = ['noh', 'kyogen', 'bunraku', 'kabuki'].filter(f => ps.some(p => p.form === f));
+  // each play is shown with its own author or source line, word for word, so "attributed to" and "by tradition" stay visible
+  const item = p => `<a class="pcard f-${p.form}" href="#play-${p.id}"><span class="avatar sq" aria-hidden="true">${GLYPH[p.form] || '演'}</span><span><b>${esc(playTitle(p))}</b><small>${esc([S.lang === 'en' ? p.ja : p.kana, m[p.id] ? T('on stage soon', '上演予定あり') : ''].filter(Boolean).join(' · '))} →</small></span></a>
+    <p class="meta relnote">${T(au ? 'Author as recorded for this play: ' : 'Source as recorded for this play: ', au ? 'この曲の作者欄：' : 'この曲の典拠欄：')}${esc(au ? p.author : p.material)}${p.unverified ? T(' (not yet verified)', '（未確認）') : ''}</p>`;
+  return `<div class="sec">${crumb([T('Repertoire', '演目'), 'plays'], [T('Playwrights and sources', '作者と典拠'), 'authors'], [refName(r)])}<h1>${esc(refName(r))}</h1>
+    <p class="jatitle ja" lang="ja" style="font-family:var(--display);color:var(--muted)">${esc(r.ja)}${r.kana ? '（' + esc(r.kana) + '）' : ''}</p></div>
+  <div class="detail"><div>
+    ${section(au ? T('Biography', '略歴') : T('About this work', '作品について'), `<p class="prose">${gloss(text, '', { ja: au ? r.bioJa : r.sumJa, ref: r.id })}</p>`)}
+    ${section(T(au ? 'Plays in this guide' : 'Plays in this guide that draw on it', au ? 'この案内に載っている作品' : 'この作品に取材した演目') + ` (${ps.length})`, ps.length ? forms.map(f => `<h3 class="parthead">${esc(formName(f))} (${ps.filter(p => p.form === f).length})</h3><div class="proglist">${ps.filter(p => p.form === f).map(item).join('')}</div>`).join('')
+      + `<p class="meta">${T(au ? 'The list is made from the author recorded on each play page. Where that record says "attributed to" or "by tradition", the play is listed here with the same wording.' : 'The list is made from the source recorded on each play page, so plays whose page does not name a source yet are missing.', au ? '各演目のページに記録された作者をもとにした一覧です。「伝」「推定」などとある曲は、その表記のまま掲げています。' : '各演目のページに記録された典拠をもとにした一覧です。典拠が未記入の演目は含まれません。')}</p>` : `<p class="empty">${T('No play in the catalogue names this yet.', '該当する演目はまだありません。')}</p>`)}
+  </div><div>
+    <div class="facts-box">${kv(au ? [[T('Name in Japanese', '日本語名'), r.ja], [T('Reading', '読み'), r.kana], [T('Dates', '生没年'), r.dates], [T('Art forms', '種別'), r.forms]] : [[T('Title in Japanese', '日本語題'), r.ja], [T('Reading', '読み'), r.kana], [T('Author and date', '作者・成立'), T(r.byEn, r.byJa)]])}</div>
+    ${r.learn ? section(T('Read more', 'さらに読む'), `<ul class="linklist"><li><b>${T('Encyclopedia entries (in Japanese)', '事典の項目')}:</b> ${linkify(r.learn)}</li></ul>`) : ''}
+    <p class="trust">${T('Source: ', '出典：')}${esc(r.src)}</p>
+  </div></div>`;
+}
+V.author = id => refPage(refs().by[id] && refs().by[id].kind === 'author' ? refs().by[id] : null);
+V.work = id => refPage(refs().by[id] && refs().by[id].kind === 'work' ? refs().by[id] : null);
+
 
 V.home = () => {
   const list = visible().filter(upcoming);
@@ -419,6 +488,7 @@ V.explore = () => {
     ${tile('learn', 'Introductions', '入門ガイド', 'Noh, Bunraku and Kabuki for first-timers: history, performers, stage, music and your first visit.', '能・文楽・歌舞伎の入門。歴史・演者・舞台・音楽・初めての鑑賞。', D.learn.length + T(' chapters', '章'))}
     ${tile('art-forms', 'Art forms guide', '芸能ガイド', 'New to Noh or Kyogen? Start here.', 'はじめての方はこちらから。', D.forms.length + T(' forms', '種'))}
     ${tile('plays', 'Repertoire', '演目', 'Noh, Kyogen, Bunraku and Kabuki plays, with deep dives and upcoming performances.', '能・狂言・文楽・歌舞伎の演目。解説と上演予定つき。', D.plays.length + T(' plays', '曲'))}
+    ${tile('authors', 'Playwrights and sources', '作者と典拠', 'Zeami, Chikamatsu, Mokuami and the books the plays come from, such as The Tale of Genji.', '世阿弥・近松・黙阿弥などの作者と、源氏物語など演目のもとになった作品。', (D.authors || []).length + (D.works || []).length + T(' pages', 'ページ'))}
     ${tile('performers', 'Performers', '演者', 'Profiles, schools and where they perform next.', '流儀・経歴と出演予定。', D.performers.length + T(' people', '名'))}
     ${tile('venues', 'Venues', '会場', 'Theatres, temples and halls, with access and booking routes.', '能楽堂・寺社・ホールの情報。', D.venues.length + T(' venues', '会場'))}
     ${tile('glossary', 'Glossary', '用語集', 'Shite, waki, tayu, kashira and other stage words explained.', 'シテ、ワキ、太夫、かしらなど舞台の言葉。', D.glossary.length + T(' terms', '語'))}
@@ -588,6 +658,7 @@ V.plays = () => {
   return `<div class="sec"><h1>${T('Repertoire', '演目')}</h1>
     <p class="lead">${T(`All ${D.plays.length} plays in the catalogue: the Noh and Kyogen repertoire, plus the Bunraku and Kabuki plays staged in the listings. ${nDive} have a full deep dive so far (story, background and what to watch for); every play page shows its category, season, schools and upcoming performances.`, `カタログに登録された全${D.plays.length}作品（能・狂言の演目と、公演情報に出てくる文楽・歌舞伎の演目）です。現在${nDive}曲に詳しい解説（あらすじ・背景・見どころ）があります。各曲のページで分類・季節・流儀・上演予定を確認できます。`)}</p></div>
   ${learnBanner()}
+  <p class="sec"><a class="more" href="#authors">${T('Playwrights and source works: who wrote the plays and what they draw on', '作者と典拠：だれが書き、何をもとにしたか')} →</a></p>
   ${section(T('Noh: five kinds of story', '能：五つの分類'), `<div class="tiles f-noh">${kinds}</div>`, `<a class="more" href="#themes">${T('Seasons and Kyogen types', '季節・狂言の分類')}</a>`)}
   <div class="sec"><h2>${T('Find a play', '演目をさがす')}</h2><p class="meta">${T('Search in English, romaji, kana or kanji.', '漢字・かな・ローマ字・英語で検索できます。')}</p>
     <div class="filters"><input type="search" id="p-q" data-input="plays.q" value="${esc(f.q)}" placeholder="${T('Search plays', '演目を検索')}" aria-label="${T('Search plays', '演目を検索')}">
@@ -876,10 +947,11 @@ V.search = () => {
   // Every word typed must appear somewhere in the text, in any order (so "noh shibuya" works).
   const words = q.split(/\s+/), has = (...xs) => { const t = xs.join(' ').toLowerCase(); return words.every(w => t.includes(w)); }, m = soonByPlay();
   const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' '))).sort((a, b) => upcoming(b) - upcoming(a)); // upcoming first, ended last
-  const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana));
+  const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana)), rs = refs().all.filter(r => has(r.ja, r.kana, r.en, r.words.join(' ')));
   return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1></div>
     ${section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし')))}
     ${ps.length ? section(T('Plays', '演目') + ` (${ps.length})`, `<div class="rows">${ps.slice(0, 15).map(p => playRow(p, m)).join('')}</div>`) : ''}
+    ${rs.length ? section(T('Playwrights and sources', '作者と典拠') + ` (${rs.length})`, `<div class="chips">${rs.map(r => `<a class="chip" href="${r.href}">${esc(refName(r))}</a>`).join('')}</div>`) : ''}
     ${pe.length ? section(T('Performers', '演者') + ` (${pe.length})`, `<div class="chips">${pe.slice(0, 30).map(p => `<a class="chip" href="#performer-${p.id}">${esc(personName(p))}</a>`).join('')}</div>`) : ''}
     ${gs.length ? section(T('Glossary', '用語集') + ` (${gs.length})`, `<div class="chips">${gs.map(g => `<a class="chip" href="#term-${g.id}">${esc(S.lang === 'ja' ? g.ja : g.term)}</a>`).join('')}</div>`) : ''}
     ${vs.length ? section(T('Venues', '会場') + ` (${vs.length})`, `<div class="chips">${vs.map(v => `<a class="chip" href="#venue-${v.slug}">${esc(venueName(v))}</a>`).join('')}</div>`) : ''}`;
@@ -971,8 +1043,8 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
-const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for'];
-const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
+const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work'];
+const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
 function parse() {
   const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
   if (h === 'glossary' || h === 'learn') return [h, ''];
