@@ -667,3 +667,22 @@ img.avatar { object-fit: cover; padding: 0; }
 .follow-box.guide { border-left-style: dashed; }
 .follow-box .follow-box { border-left: 0; padding-left: 0; }
 .follow-box .lead-in { font-weight: 600; }
+
+/* Sale openings: the opening time and the "Add to my calendar" button */
+.saletime { font-weight: 700; white-space: nowrap; }
+.saletime.none { font-weight: 400; color: var(--muted); font-style: italic; }
+.soon-main { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.salebar { display: flex; gap: 6px 14px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; font-size: .92rem; padding: 0 2px; }
+.salebar b { color: var(--warn); }
+.addcal { position: relative; display: inline-block; font-size: .9rem; }
+.addcal summary { cursor: pointer; list-style: none; display: inline-block; padding: 5px 12px; border: 1px solid var(--pine); border-radius: 999px; background: var(--surface); color: var(--pine); font-weight: 700; white-space: nowrap; }
+.addcal summary::-webkit-details-marker { display: none; }
+.addcal summary:hover, .addcal[open] summary { background: var(--pine-soft); }
+.addcal-menu { position: absolute; right: 0; z-index: 5; margin-top: 4px; padding: 10px; display: flex; flex-direction: column; gap: 6px; align-items: stretch; min-width: 15rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 18px rgba(0, 0, 0, .14); }
+.addcal-menu .chip { text-align: center; text-decoration: none; cursor: pointer; font: inherit; color: var(--ink); }
+.addcal-menu small { color: var(--muted); }
+.timeline .addcal { display: block; margin-top: 4px; }
+.timeline .addcal-menu { position: absolute; padding: 10px; right: auto; left: 0; }
+.timeline .addcal-menu::before { display: none; }
+[data-look="print"] .addcal summary { border-radius: 2px; }
+@media (max-width: 720px) { .wk .act .addcal-menu { right: auto; left: 0; } }
