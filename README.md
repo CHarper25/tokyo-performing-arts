@@ -59,6 +59,28 @@ the ID of one play, the kind of relation, the ID of the other play, a short note
 - Relations: `adapted-from`, `draws-on`, `scene-of`, `version-of`, `same-work` (the same work in Kabuki and Bunraku, where no source has yet been checked for which came first) and `same-legend`.
 - A row needs a source. `build/build.py` leaves out, with a warning, any row whose IDs are not in the catalogue.
 
+Plays named inside a text are linked too. In Japanese a title is linked only when it stands in quotation brackets
+(「鉄輪」『勧進帳』), which is how the texts mark a play, so a character or place of the same name is left alone. In English a
+title is linked when the Japanese version of the same passage names that play, or when it follows words such as "the Noh play".
+
+## Playwrights and source works
+
+The Sheet's "Authors" and "Source Works" tabs (copied to `data/authors.csv` and `data/source_works.csv`) give each main
+playwright and each major source, such as The Tale of Genji, a page of its own with a short biography or summary in both
+languages and a link to an outside reference.
+
+- Each row has a "Link words" cell: the spellings that stand for that person or work, separated by `|`
+  (for example `Tale of the Heike|Heike Monogatari|平家物語`). The site uses them twice. A play is listed on an author's
+  page when its own author field holds one of the words (on a work's page, its source field), and the first mention of
+  the name in any text becomes a link to the page.
+- Nothing is copied: the plays stay in the repertoire tabs and the pages are worked out from them, so a correction to a
+  play's author shows up on the author's page at the next publish. Each play is listed with its own author or source line,
+  word for word, so "attributed to" and "by tradition" stay visible.
+- To add a person or a work, add a row with the next ID (`AUT-0017`, `SRC-0013`), both texts, the link words and the source.
+  A row without both texts is left out of the site.
+- A word is not linked when it belongs to someone else of the same stage name (`五世鶴屋南北`, "Tsuruya Nanboku V") or sits
+  inside a longer title (`碁太平記白石噺`).
+
 Record IDs written inside a note (for example "see YOS-2027-01-01") are shown on the site as a link carrying the title, never as the bare ID.
 
 ## Accuracy

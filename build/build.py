@@ -357,6 +357,21 @@ for r in tab("Play Links"):
         continue
     links.append({"from": f, "to": t, "rel": rel, "en": r["Note (EN)"], "ja": r["Note (JA)"], "src": r["Source"]})
 
+# ---------- authors and source works (Authors and Source Works tabs) ----------
+# A page each for the main playwrights and for the older books the plays draw on. "Link words" are the spellings that
+# stand for the person or work; the site uses them to connect plays and to link the name inside texts.
+def split_words(v):
+    return [w.strip() for w in v.split("|") if w.strip()]
+authors = [{"id": r["Author ID"], "ja": r["Name (JA)"], "kana": r["Reading (kana)"], "en": r["Name (EN)"], "dates": r["Dates"],
+            "forms": r["Art forms"], "words": split_words(r["Link words (text the site turns into a link, separated by |)"]),
+            "bioEn": r["Biography (EN)"], "bioJa": r["Biography (JA)"], "learn": r["Learn more link"], "src": r["Source"]}
+           for r in tab("Authors") if r["Author ID"] and r["Biography (EN)"] and r["Biography (JA)"]]
+works = [{"id": r["Work ID"], "ja": r["Title (JA)"], "kana": r["Reading (kana)"], "en": r["Title (EN)"],
+          "byEn": r["Author and date (EN)"], "byJa": r["Author and date (JA)"],
+          "words": split_words(r["Link words (text the site turns into a link, separated by |)"]),
+          "sumEn": r["Summary (EN)"], "sumJa": r["Summary (JA)"], "learn": r["Learn more link"], "src": r["Source"]}
+         for r in tab("Source Works") if r["Work ID"] and r["Summary (EN)"] and r["Summary (JA)"]]
+
 # Weekly picks for the site's "This week" page (Weekly Picks tab): hand-chosen listings with a line on why.
 # A pick is left out, with a warning, if its week is not a date, its listing ID is unknown, or the listing is not verified.
 by_id = {l["id"]: l for l in listings}
@@ -391,7 +406,7 @@ for g in tab("Visitor Guides"):
                   "sources": re.findall(r"https?://\S+", g.get("Sources (official pages)", "")),
                   "read": g.get("Sources read on", ""), "by": by, "on": g.get("Checked on", "")}
 
-data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -402,6 +417,7 @@ open(OUT, "w", encoding="utf-8").write(blob)
 # ---------- report ----------
 c = collections.Counter
 print("play links", len(links))
+print("authors", len(authors), "source works", len(works))
 print("weekly picks", len(picks), "latest week", max((p["week"] for p in picks), default="none"))
 print("listings", len(listings), "verified", sum(l["verified"] for l in listings), "bytes", len(blob.encode()))
 print("prog linked", sum(1 for l in listings for p in l["prog"] if p["play"]), "unlinked", sum(1 for l in listings for p in l["prog"] if not p["play"]))
