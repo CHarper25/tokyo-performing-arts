@@ -59,6 +59,10 @@ the ID of one play, the kind of relation, the ID of the other play, a short note
 - Relations: `adapted-from`, `draws-on`, `scene-of`, `version-of`, `same-work` (the same work in Kabuki and Bunraku, where no source has yet been checked for which came first) and `same-legend`.
 - A row needs a source. `build/build.py` leaves out, with a warning, any row whose IDs are not in the catalogue.
 
+Plays named inside a text are linked too. In Japanese a title is linked only when it stands in quotation brackets
+(「鉄輪」『勧進帳』), which is how the texts mark a play, so a character or place of the same name is left alone. In English a
+title is linked when the Japanese version of the same passage names that play, or when it follows words such as "the Noh play".
+
 Record IDs written inside a note (for example "see YOS-2027-01-01") are shown on the site as a link carrying the title, never as the bare ID.
 
 ## Accuracy

@@ -188,8 +188,91 @@ const crumb = (...parts) => `<div class="crumb">${parts.map(p => (p[1] ? `<a hre
 
 // Glossary links: escape the text, then turn the first mention of each glossary term into a link.
 const GLOSS_OF = { noh: 'noh', kyogen: 'noh', bunraku: 'bunraku', kabuki: 'kabuki' };
-function gloss(text, form) {
-  let out = esc(text); const held = [], want = GLOSS_OF[form];
+// Plays named inside a text become links to that play's page.
+// Japanese: a title is linked only when it stands alone inside quotation brackets (「鉄輪」『勧進帳』《石橋》), which is
+// how the texts mark a play; a bare word is never linked, so character names and place names are left alone.
+// English has no such marker, so a title is linked only (a) when the Japanese version of the same passage names that play
+// in brackets, or (b) right after the words "Noh play", "kyogen", "kabuki dance" and the like.
+const FORM_CUE = { noh: /(?:能|謡曲)$/, kyogen: /狂言$/, kabuki: /(?:歌舞伎|歌舞伎舞踊|長唄|常磐津|清元)$/, bunraku: /(?:文楽|人形浄瑠璃|浄瑠璃|義太夫)$/ };
+const flat = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+let TITLES = null;
+function titleIndex() {
+  if (TITLES) return TITLES;
+  const ja = {}, en = {}, put = (m, k, p) => { if (k && k.length > 1) (m[k] = m[k] || []).includes(p) || m[k].push(p); };
+  for (const p of D.plays) {
+    const parts = p.ja.split(/[\s　]+/);
+    [p.ja, ...p.ja.split('・'), ...(p.form === 'kabuki' || p.form === 'bunraku' ? parts : [])].forEach(t => put(ja, t.replace(/[（(].*?[）)]/g, '').trim(), p));
+    p.romaji.split(/\s*\/\s*/).forEach(t => put(en, flat(t), p));
+  }
+  // a whole title wins over a part of a longer one: 「義経千本桜」 is the full play, not its Yoshinoyama scene
+  for (const k in ja) { const whole = ja[k].filter(p => p.ja === k || p.ja.split('・').includes(k)); if (whole.length) ja[k] = whole; }
+  return (TITLES = { ja, en });
+}
+function pickPlay(cands, form, before) {
+  if (!cands) return null;
+  const cued = Object.keys(FORM_CUE).find(f => FORM_CUE[f].test(before));
+  const want = cued || form, same = cands.filter(p => p.form === want || (want === 'noh' && p.form === 'kyogen' && !cued));
+  return same.length === 1 ? same[0] : null; // another art form's play needs its cue word in front: 能「安宅」, 狂言「花子」
+}
+// every bracketed play title in a Japanese text: [{ index, length, play }]
+function jaMentions(text, form, selfId) {
+  const out = [], re = /[「『《]([^「『《」』》\n]{2,24})[」』》]/g, ix = titleIndex().ja; let m;
+  while ((m = re.exec(text || ''))) {
+    if (/遺産$/.test(text.slice(Math.max(0, m.index - 4), m.index)) || /^の面/.test(text.slice(m.index + m[0].length, m.index + m[0].length + 2))) continue; // a place or a mask of that name
+    if (/^(?:の|之)?[巻段場]/.test(text.slice(m.index + m[0].length, m.index + m[0].length + 2))) continue; // a chapter or scene name, not a play
+    const p = pickPlay(ix[m[1].trim()], form, text.slice(Math.max(0, m.index - 6), m.index));
+    if (p && p.id !== selfId) out.push({ index: m.index + 1, length: m[1].length, play: p });
+  }
+  return out;
+}
+const EN_CUE = /\b(Noh|N[oō]|[Kk]y[oō]gen|[Kk]abuki|[Bb]unraku|puppet)(?: (?:play|plays|dance|dance drama|piece|version of|comedy))?s? $/;
+const CUE_FORM = { n: 'noh', k: 'kyogen', b: 'bunraku', p: 'bunraku' };
+function enMentions(text, jaText, form, selfId) {
+  const out = [], taken = [], f = flat(text), free = (i, n) => !taken.some(t => i < t[0] + t[1] && t[0] < i + n);
+  const add = (i, n, play) => { if (free(i, n)) { taken.push([i, n]); out.push({ index: i, length: n, play }); } };
+  const find = (name, from) => { // whole-word, capitalised occurrence of a title
+    const n = flat(name); let i = from - 1;
+    while ((i = f.indexOf(n, i + 1)) >= 0) if (!/[a-z]/.test(f[i - 1] || '') && !/[a-z]/.test(f[i + n.length] || '') && /[A-ZĀ-Ž]/.test(text[i])) return i;
+    return -1;
+  };
+  if (f.length !== text.length) return out; // positions would not line up; leave the text unlinked
+  // (b) "the Noh play Ataka": a title straight after a cue word
+  const ix = titleIndex().en, cue = /\b(?:Noh|[Kk]y[oō]gen|[Kk]abuki|[Bb]unraku|puppet)(?: (?:play|plays|dance|dance drama|piece|comedy))? (?=[A-ZĀ-Ž])/g; let m;
+  while ((m = cue.exec(text))) {
+    const start = m.index + m[0].length, words = text.slice(start, start + 60).match(/^(?:[A-ZĀ-Ž][\wĀ-ž'’-]*|no|ga|to|wa)(?: (?:[A-ZĀ-Ž][\wĀ-ž'’-]*|no|ga|to|wa))*/);
+    if (!words) continue;
+    const ws = words[0].split(' '), key = m[0][0].toLowerCase(), want = key === 'k' ? (/^k[yY]/i.test(m[0]) && /^.y/.test(m[0]) ? 'kyogen' : 'kabuki') : CUE_FORM[key];
+    for (let n = Math.min(ws.length, 5); n > 0; n--) {
+      const name = ws.slice(0, n).join(' '), c = (ix[flat(name)] || []).filter(p => p.form === want && p.id !== selfId);
+      if (c.length === 1) { add(start, name.length, c[0]); break; }
+    }
+  }
+  // (a) plays the Japanese version of this passage names in brackets
+  const seen = new Set();
+  for (const j of jaMentions(jaText, form, selfId)) {
+    if (seen.has(j.play.id)) continue; seen.add(j.play.id);
+    if (out.some(o => o.play === j.play)) continue;
+    const r = j.play.romaji.split(/\s*\/\s*/)[0].split(':').pop().trim();
+    for (const name of [j.play.romaji.split(/\s*\/\s*/)[0], r, r.replace(/ /g, ''), r.replace(/ /g, '-'), j.play.en].filter(Boolean)) {
+      let i = -1, hit = -1; while ((i = find(name, i + 1)) >= 0) if (free(i, name.length)) { hit = i; break; }
+      if (hit >= 0) { add(hit, name.length, j.play); break; }
+    }
+  }
+  return out;
+}
+// gloss(text, form, { ja, self }): `ja` is the Japanese version of the same passage (used to find play titles in English),
+// `self` is the play whose own page this is, so a play never links to itself.
+function gloss(text, form, opt = {}) {
+  text = String(text == null ? '' : text);
+  const held = [], want = GLOSS_OF[form]; let out = '', at = 0;
+  const ms = (S.lang === 'ja' ? jaMentions(text, form, opt.self) : enMentions(text, opt.ja || '', form, opt.self)).sort((a, b) => a.index - b.index);
+  for (const m of ms) {
+    const end = m.index + m.length, own = text.slice(end).match(/^([」』》]?)\s*[（(]((?:PLAY|REP)-[A-Z]{3}-\d{4})[）)]/);
+    held.push(`<a class="pl" href="#play-${m.play.id}">${esc(text.slice(m.index, end))}</a>`);
+    out += esc(text.slice(at, m.index)) + `\u0000${held.length - 1}\u0000`; at = end;
+    if (own && own[2] === m.play.id) { out += esc(own[1]); at = end + own[0].length; } // the title is the link now; drop the "(ID)" after it
+  }
+  out += esc(text.slice(at));
   const words = D.glossary.filter(g => !want || g.form === want).flatMap(g => g.words.map(w => [w, g])).sort((a, b) => b[0].length - a[0].length);
   for (const [w, g] of words) {
     const latin = /^[\x00-\u024f]+$/.test(w), safe = esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -546,16 +629,16 @@ function relatedPlays(p) {
 }
 function deepDive(p, syn) {
   const parts = [
-    [T('The story', 'あらすじ'), syn],
+    [T('The story', 'あらすじ'), syn, p.synJa],
     [T('Characters', '登場人物'), (p.roles || '').replace(/;\s*/g, '\n')],
     [T('Author and sources', '作者と典拠') + (p.unverified && p.author ? T(' (not yet verified)', '（未確認）') : ''), [p.author, p.material].filter(Boolean).join('\n')],
     [T('Setting', '場所'), p.setting],
-    [T('What to watch for', '見どころ'), T(p.watchEn || '', p.watchJa || '')],
-    [T('Background and history', '背景と歴史'), T(p.bgEn || '', p.bgJa || '')],
+    [T('What to watch for', '見どころ'), T(p.watchEn || '', p.watchJa || ''), p.watchJa],
+    [T('Background and history', '背景と歴史'), T(p.bgEn || '', p.bgJa || ''), p.bgJa],
     [p.form === 'noh' || p.form === 'kyogen' ? T('Masks, props and running time', '面・作り物・上演時間') : T('Props and running time', '道具・上演時間'), [[T('Masks', '面'), p.masks], [T('Stage props', p.form === 'noh' ? '作り物' : '道具'), p.props], [T('Running time', '上演時間'), p.time]].filter(x => x[1]).map(x => x[0] + T(': ', '：') + x[1]).join('\n')]];
   const done = parts.filter(x => x[1]).length;
   return `<div class="dive"><div class="dive-head"><h2>${T('Deep dive', '作品を深く知る')}</h2><span class="meta">${T(`${done} of ${parts.length} sections written`, `${parts.length}項目中${done}項目を掲載`)}</span></div>
-    ${parts.map(x => `<section><h3>${x[0]}</h3>${x[1] ? `<p class="prose">${gloss(x[1], p.form)}</p>` : `<p class="empty">${T('Not written yet.', '準備中です。')}</p>`}</section>`).join('')}
+    ${parts.map(x => `<section><h3>${x[0]}</h3>${x[1] ? `<p class="prose">${gloss(x[1], p.form, { ja: x[2], self: p.id })}</p>` : `<p class="empty">${T('Not written yet.', '準備中です。')}</p>`}</section>`).join('')}
     <p class="meta">${T('Underlined words open the ', '下線の語は')}<a href="#glossary">${T('glossary', '用語集')}</a>${T('.', 'に移動します。')}</p></div>`;
 }
 const avatar = (p, big) => p.mask ? `<img class="avatar${big ? ' big' : ''}" src="placeholder-noh-mask.svg" alt="">` : `<span class="avatar${big ? ' big' : ''}" aria-hidden="true">${esc((p.ja || '?').trim()[0])}</span>`;
@@ -636,7 +719,7 @@ V.art = key => {
   const hasPlays = D.plays.some(p => p.form === key);
   return `<div class="sec f-${key}">${crumb([T('Art forms guide', '芸能ガイド'), 'art-forms'], [T(f.en, f.ja)])}<h1>${esc(T(f.en, f.ja))} <span lang="ja" style="color:var(--muted);font-size:1.1rem">${esc(T(f.ja, ''))}</span></h1>
     ${FORM_IMG[key] ? `<figure class="formfig${FORM_IMG[key].contain ? ' icon' : ''}"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
-    <p class="prose">${gloss(T(f.synEn, f.synJa), key)}</p>
+    <p class="prose">${gloss(T(f.synEn, f.synJa), key, { ja: f.synJa })}</p>
     ${f.easyEn ? section(T('Enjoying it without Japanese', '日本語がわからなくても楽しむには'), easyBox(f)) : ''}
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
@@ -763,7 +846,7 @@ V.listing = id => {
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(l.city)}${l.station ? ' · ' + esc(l.station) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
       [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Group booking', '団体予約'), l.group],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
-    ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0])}</p>`) : ''}
+    ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0], { ja: l.noteJa })}</p>`) : ''}
     ${followBox(l)}
     ${l.prog.length ? section(T('Programme', '番組'), '<div class="proglist">' + l.prog.map((p, i) => { const pl = D.playBy[p.play], head = p.part && (i === 0 || l.prog[i - 1].part !== p.part) ? `<h3 class="parthead">${enPair(p.part)}</h3>` : '';
       const sub = [p.kind && S.lang === 'en' && p.kind !== 'Not stated' ? p.kind : '', pl ? (S.lang === 'en' ? pl.en || pl.romaji : pl.kana) : ''].filter(Boolean).join(' · ');
@@ -844,7 +927,7 @@ V.learn = arg => {
   const plays = c.plays.map(id => D.playBy[id]).filter(Boolean);
   return `<article class="chapter f-${form}"><div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], home, [T(`Chapter ${c.n}`, `第${c.n}章`)])}
     <p class="meta">${T(`Chapter ${c.n} of ${cs.length}`, `全${cs.length}章の第${c.n}章`)}</p><h1>${esc(T(c.en, c.ja))}</h1><p class="lead">${esc(T(c.sumEn, c.sumJa))}</p></div>
-    <div class="sec">${T(c.bodyEn, c.bodyJa).split(/\n\s*\n/).map(x => `<p class="prose">${gloss(x.trim(), form)}</p>`).join('')}</div>
+    <div class="sec">${T(c.bodyEn, c.bodyJa).split(/\n\s*\n/).map(x => `<p class="prose">${gloss(x.trim(), form, { ja: c.bodyJa })}</p>`).join('')}</div>
     ${plays.length ? section(T('Plays to read about next', '関連する演目'), `<div class="rows">${plays.map(p => playRow(p, m)).join('')}</div>`) : ''}
     ${c.pages.length ? section(T('Go further in the app', 'さらにさがす'), `<div class="chips">${c.pages.map(x => `<a class="chip" href="#${esc(x.to)}">${esc(T(x.en, x.ja))}</a>`).join('')}</div>`) : ''}
     <nav class="prevnext" aria-label="${T('Chapters', '章')}">${prev ? `<a href="${chapHref(prev)}"><small>${T('Previous', '前の章')}</small><b>${esc(T(prev.en, prev.ja))}</b></a>` : '<span></span>'}${next ? `<a class="nx" href="${chapHref(next)}"><small>${T('Next', '次の章')}</small><b>${esc(T(next.en, next.ja))}</b></a>` : `<a class="nx" href="#plays"><small>${T('Finished', '読み終えたら')}</small><b>${T('Browse the repertoire', '演目をさがす')}</b></a>`}</nav>
