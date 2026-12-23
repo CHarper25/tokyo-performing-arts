@@ -671,6 +671,8 @@ img.avatar { object-fit: cover; padding: 0; }
 /* Sale openings: the opening time and the "Add to my calendar" button */
 .saletime { font-weight: 700; white-space: nowrap; }
 .saletime.none { font-weight: 400; color: var(--muted); font-style: italic; }
+.saletime.usual { font-weight: 400; white-space: normal; }
+.saletime.none, .saletime.usual { white-space: normal; }
 .soon-main { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .salebar { display: flex; gap: 6px 14px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; font-size: .92rem; padding: 0 2px; }
 .salebar b { color: var(--warn); }
