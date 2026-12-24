@@ -69,6 +69,11 @@ The Sheet's "Authors" and "Source Works" tabs (copied to `data/authors.csv` and 
 playwright and each major source, such as The Tale of Genji, a page of its own with a short biography or summary in both
 languages and a link to an outside reference.
 
+The Sheet's "Famous Stages" tab (copied to `data/famous_stages.csv`) holds profiles of historic stages and theatres
+anywhere in Japan, such as the Noh stage over the sea at Itsukushima Shrine. Each profile is written only from the pages
+named in its "Sources (pages read)" column; "Notes and conflicts" records where sources disagree. A stage that is also
+one of our venues carries that venue's ID, and the two pages link to each other.
+
 - Each row has a "Link words" cell: the spellings that stand for that person or work, separated by `|`
   (for example `Tale of the Heike|Heike Monogatari|平家物語`). The site uses them twice. A play is listed on an author's
   page when its own author field holds one of the words (on a work's page, its source field), and the first mention of

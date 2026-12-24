@@ -384,6 +384,24 @@ works = [{"id": r["Work ID"], "ja": r["Title (JA)"], "kana": r["Reading (kana)"]
           "sumEn": r["Summary (EN)"], "sumJa": r["Summary (JA)"], "learn": r["Learn more link"], "src": r["Source"]}
          for r in tab("Source Works") if r["Work ID"] and r["Summary (EN)"] and r["Summary (JA)"]]
 
+# ---------- famous stages (Famous Stages tab) ----------
+# Profiles of historic stages and theatres anywhere in Japan, not only where we list performances. A row is shown only
+# when both profile texts are written. "Venue ID" ties a stage to one of our venues; an unknown ID is dropped with a warning.
+stages = []
+for r in tab("Famous Stages"):
+    if not (r["Stage ID"] and r["Profile (EN)"] and r["Profile (JA)"]):
+        continue
+    vid = r.get("Venue ID (if the stage is in the Venues tab)", "")
+    if vid and vid not in venues:
+        print("WARNING: famous stage", r["Stage ID"], "names a venue with no listings or no row:", vid)
+        vid = ""
+    stages.append({"id": r["Stage ID"], "ja": r["Name (JA)"], "kana": r["Reading (kana)"], "en": r["Name (EN)"], "kind": r["Kind of stage"],
+                   "forms": split_words(r["Art forms"]), "placeEn": r["Place (EN)"], "placeJa": r["Place (JA)"], "venue": vid,
+                   "built": r["Built"], "desigEn": r["Designation (EN)"], "desigJa": r["Designation (JA)"],
+                   "profEn": r["Profile (EN)"], "profJa": r["Profile (JA)"],
+                   "seeEn": r["Seeing a performance there (EN)"], "seeJa": r["Seeing a performance there (JA)"],
+                   "site": r["Official or organiser page"], "src": r["Sources (pages read)"], "read": r["Sources read on"]})
+
 # Weekly picks for the site's "This week" page (Weekly Picks tab): hand-chosen listings with a line on why.
 # A pick is left out, with a warning, if its week is not a date, its listing ID is unknown, or the listing is not verified.
 by_id = {l["id"]: l for l in listings}
@@ -418,7 +436,7 @@ for g in tab("Visitor Guides"):
                   "sources": re.findall(r"https?://\S+", g.get("Sources (official pages)", "")),
                   "read": g.get("Sources read on", ""), "by": by, "on": g.get("Checked on", "")}
 
-data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "stages": stages, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -429,7 +447,7 @@ open(OUT, "w", encoding="utf-8").write(blob)
 # ---------- report ----------
 c = collections.Counter
 print("play links", len(links))
-print("authors", len(authors), "source works", len(works))
+print("authors", len(authors), "source works", len(works), "famous stages", len(stages))
 print("weekly picks", len(picks), "latest week", max((p["week"] for p in picks), default="none"))
 print("listings", len(listings), "verified", sum(l["verified"] for l in listings), "bytes", len(blob.encode()))
 print("prog linked", sum(1 for l in listings for p in l["prog"] if p["play"]), "unlinked", sum(1 for l in listings for p in l["prog"] if not p["play"]))
