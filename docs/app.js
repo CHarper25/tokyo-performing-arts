@@ -561,11 +561,45 @@ V.explore = () => {
     ${tile('authors', 'Playwrights and sources', '作者と典拠', 'Zeami, Chikamatsu, Mokuami and the books the plays come from, such as The Tale of Genji.', '世阿弥・近松・黙阿弥などの作者と、源氏物語など演目のもとになった作品。', (D.authors || []).length + (D.works || []).length + T(' pages', 'ページ'))}
     ${tile('performers', 'Performers', '演者', 'Profiles, schools and where they perform next.', '流儀・経歴と出演予定。', D.performers.length + T(' people', '名'))}
     ${tile('venues', 'Venues', '会場', 'Theatres, temples and halls, with access and booking routes.', '能楽堂・寺社・ホールの情報。', D.venues.length + T(' venues', '会場'))}
+    ${tile('stages', 'Famous stages', '名舞台・名劇場', 'Historic stages and theatres across Japan, from the Noh stage over the sea at Itsukushima to the oldest Kabuki playhouse.', '嚴島神社の海上の能舞台から現存最古の芝居小屋まで、全国の名高い舞台と劇場。', (D.stages || []).length + T(' stages', '件'))}
     ${tile('glossary', 'Glossary', '用語集', 'Shite, waki, tayu, kashira and other stage words explained.', 'シテ、ワキ、太夫、かしらなど舞台の言葉。', D.glossary.length + T(' terms', '語'))}
     ${tile('themes', 'Seasons and themes', '季節とテーマ', 'Browse by season or by the kind of story.', '季節や物語の種類からさがす。', '')}
   </div></div>
   ${section(T('For you', '目的からさがす'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${pool().filter(l => upcoming(l) && l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a>${Object.entries(LENSES).map(([k, x]) => `<a class="tile" href="#for-${k}"><b>${esc(T(x.en, x.ja))}</b><span>${pool().filter(l => upcoming(l) && x.test(l)).length} ${T('upcoming listings', '件の公演')}</span></a>`).join('')}</div>`)}
   <p><a href="#about">${T('About this guide', 'このサイトについて')}</a></p>`;
+};
+
+// ---------- famous stages (Famous Stages tab) ----------
+// Profiles of historic stages and theatres anywhere in Japan. A stage that is also one of our venues links both ways.
+const stageName = s => T(s.en, s.ja);
+const stageForms = s => s.forms.map(f => f.toLowerCase()).filter(f => FORMS[f]);
+V.stages = () => {
+  const all = D.stages || [], groups = [['noh', T('Noh and Kyogen stages', '能・狂言の舞台')], ['kabuki', T('Kabuki theatres', '歌舞伎の劇場')], ['bunraku', T('Bunraku theatres', '文楽の劇場')]];
+  const card = s => `<a class="pcard f-${stageForms(s)[0] || 'other'}" href="#stage-${s.id}"><span class="avatar sq" aria-hidden="true">${GLYPH[stageForms(s)[0]] || '舞'}</span><span><b>${esc(stageName(s))}</b><small>${esc([S.lang === 'en' ? s.ja : s.kana, T(s.placeEn, s.placeJa), s.built, T(s.desigEn, s.desigJa)].filter(Boolean).join(' · '))} →</small></span></a>`;
+  const used = new Set(), blocks = groups.map(([f, head]) => { const xs = all.filter(s => !used.has(s.id) && stageForms(s).includes(f)); xs.forEach(s => used.add(s.id)); return xs.length ? section(head + ` (${xs.length})`, `<div class="proglist">${xs.map(card).join('')}</div>`) : ''; });
+  const rest = all.filter(s => !used.has(s.id));
+  return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Famous stages', '名舞台・名劇場')])}<h1>${T('Famous stages', '名舞台・名劇場')}</h1>
+    <p class="lead">${T('Historic stages and theatres across Japan: what makes each one special, and when you can see a performance there. Many are far from Tokyo. Stages where this guide lists performances link to their venue page.', '全国の名高い舞台と劇場を紹介します。それぞれの見どころと、公演を観られる機会をまとめました。東京から離れた場所も多く含みます。当サイトに公演情報がある舞台は、会場ページにリンクしています。')}</p></div>
+  ${blocks.join('')}${rest.length ? section(T('Other stages', 'そのほか'), `<div class="proglist">${rest.map(card).join('')}</div>`) : ''}`;
+};
+V.stage = id => {
+  const s = (D.stages || []).find(x => x.id === id); if (!s) return V.missing();
+  const v = s.venue && D.venueBy[s.venue], fs = stageForms(s);
+  const lines = t => t.split('\n').filter(Boolean).map(p => { const i = p.search(/[:：]/); return `<p>${i > 0 && i < 60 ? `<b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}` : esc(p)}</p>`; }).join('');
+  return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Famous stages', '名舞台・名劇場'), 'stages'], [stageName(s)])}<h1>${esc(stageName(s))}</h1>
+    <p class="jatitle ja" lang="ja" style="font-family:var(--display);color:var(--muted)">${esc(s.ja)}${s.kana ? '（' + esc(s.kana) + '）' : ''}</p></div>
+  <div class="detail"><div>
+    ${section(T('About this stage', 'この舞台について'), T(s.profEn, s.profJa).split(/\n\s*\n/).map(p => `<p class="prose">${esc(p)}</p>`).join(''))}
+    ${section(T('Seeing a performance there', 'ここで公演を観るには'), `<div class="follow-box">${lines(T(s.seeEn, s.seeJa))}${v ? `<p><a class="more" href="#venue-${v.slug}">${T('Performances listed at ', '会場ページ：')}${esc(venueName(v))} →</a></p>` : ''}
+      <p class="meta">${T('Dates and prices change from year to year. Confirm on the official page before you travel.', '日程や料金は年によって変わります。お出かけ前に必ず公式ページでご確認ください。')}</p></div>`)}
+  </div><div>
+    <div class="facts-box">${kv([[T('Name in Japanese', '日本語名'), s.ja], [T('Reading', '読み'), s.kana], [T('Kind of stage', '種類'), s.kind], [T('Art forms', '芸能'), fs.map(f => `<a href="#art-${f}">${esc(formName(f))}</a>`).join(' · '), true],
+      [T('Place', '所在地'), T(s.placeEn, s.placeJa)], [T('Built', '建築'), s.built], [T('Designation', '文化財指定'), T(s.desigEn, s.desigJa)],
+      [T('Map', '地図'), mapLink(s.ja.replace(/（.*?）/g, ''), s.placeJa), true],
+      [T('Official page', '公式ページ'), /^https?:/.test(s.site) ? linkify(s.site) : '', true]])}</div>
+    <p class="trust">${T('Written from these pages, read ', '下記のページをもとに作成（確認日 ')}${esc(s.read)}${T(': ', '）：')}${linkify(s.src)}</p>
+    <p class="meta">${T('Spotted a mistake? ', '誤りに気づいたら ')}${reportLink(s.id, s.ja, T('Tell us', 'お知らせください'))}</p>
+  </div></div>`;
 };
 
 V.venues = () => {
@@ -583,6 +617,7 @@ V.venue = slug => {
     [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps.replace(/[^!-~]/g, encodeURIComponent))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(' · '), true]])}</div>
   ${v.addrJa || v.addrEn ? '' : `<p class="note">${T('The street address has not been checked on the venue’s own page yet. The map link searches on the venue’s name.', '住所は公式ページで未確認です。地図リンクは会場名で検索します。')}</p>`}
+  ${(D.stages || []).filter(s => s.venue === v.slug).map(s => `<p class="sec"><a class="more" href="#stage-${s.id}">${T('The story of this stage: ', 'この舞台の歴史：')}${esc(stageName(s))} →</a></p>`).join('')}
   ${v.guide ? section(T('Visiting without Japanese', '日本語がわからない方へ'), guideBox(v)) : ''}
   ${section(T('Upcoming here', 'この会場の今後の公演') + ` (${up.length})`, cards(up, T('No upcoming listings recorded.', '今後の公演は未登録です。')))}`;
 };
@@ -1124,8 +1159,8 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
-const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work'];
-const GROUP = { venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
+const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
+const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
 function parse() {
   const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
   if (h === 'glossary' || h === 'learn') return [h, ''];

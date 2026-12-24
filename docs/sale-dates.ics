@@ -656,33 +656,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:YOS-2027-01-10-general-2026-12-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:General sale: National Engei Hall Yose\, first January run ｜ 一
- 般発売：1月前半国立演芸場寄席
-DESCRIPTION:National Engei Hall Yose\, first January run / 1月前半国立
- 演芸場寄席\nPerformance 公演日: 2027-01-13 to 2027-01-17\nVenue 
- 会場: Fukagawa Edo Museum\, Small Theatre / 江東区深川江戸資料
- 館 小劇場\nGeneral sale 一般発売: 2026-12-18\nPrices 料金: Gener
- al ¥2\,300\; Senior (65 and over\, advance only) ¥1\,800\; After the int
- erval (on the day only) ¥1\,610\nWhere to book 購入先: National Theatr
- e Ticket Centre 050-3641-2810\; ticket.ntj.jac.go.jp\nOfficial booking pag
- e 公式: https://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://char
- per25.github.io/tokyo-performing-arts/#listing-YOS-2027-01-10\nDetails las
- t checked 2026-12-22. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-22。発売日は変更されることがあ
- ります。公式ページでご確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: National Engei Hall Yose\, first January run
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BAL-2027-03-02-general-2026-12-20@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -1113,37 +1086,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: New National Theatre Opera: Der Rosenkavalier
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:YOS-2027-01-06-general-2026-12-26@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20261226T040000Z
-DTEND:20261226T043000Z
-SUMMARY:General sale: Suzumoto Engeijo: New Year Second Programme (Ninoseki
- ) ｜ 一般発売：鈴本演芸場 正月二之席
-DESCRIPTION:Suzumoto Engeijo: New Year Second Programme (Ninoseki) / 鈴本
- 演芸場 正月二之席\nPerformance 公演日: 2027-01-11 to 2027-01-20
- \nVenue 会場: Suzumoto Engeijo / 鈴本演芸場\nGeneral sale 一般発
- 売: Advance sales for 11\, 16 and 17 Jan open 26 Dec 2026 13:00 and close
-  three days before each show. Other days: same-day sale only (day from 12:
- 00\, night from 16:30).\nPrices 料金: 11\, 16\, 17 Jan: all seats reserv
- ed\, ¥4\,000 flat\; 12-15 and 18-20 Jan: unreserved\, general ¥3\,500\, 
- child ¥1\,500\; Cash only. Preschool children not admitted.\nWhere to boo
- k 購入先: 鈴本チケット online only for 11\, 16\, 17 Jan (pay and 
- collect at Seven-Eleven within two days). Other days: box office on the da
- y.\nOfficial booking page 公式: https://rakugo.or.jp/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-YOS-2027-0
- 1-06\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
-URL:https://rakugo.or.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Suzumoto Engeijo: New Year Second Programme (Nino
- seki)
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -2268,68 +2210,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: The Pleasures of Nihon Buyo: Many Hearts Seen in 
  Cherry Blossoms (National Theatre March Dance Performance)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:YOS-2027-02-01-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270118T010000Z
-DTEND:20270118T013000Z
-SUMMARY:General sale: Engei O-nigiwai: Variety Arts from East and West (Feb
- ruary special) ｜ 一般発売：2月特別企画公演「演芸大にぎ
- わい～東から西から～」
-DESCRIPTION:Engei O-nigiwai: Variety Arts from East and West (February spec
- ial) / 2月特別企画公演「演芸大にぎわい～東から西から
- ～」\nPerformance 公演日: 2027-02-05 to 2027-02-06\nVenue 会場: Den
- sho Hall\, 6F Shibuya Cultural Center Owada / 渋谷区文化総合セン
- ター大和田 6階 伝承ホール\nGeneral sale 一般発売: Phone and
-  internet booking opens 18 Jan 2027 10:00\; any seats left are sold at the
-  venue on the day\nPrices 料金: All seats reserved. General ¥3\,500\, d
- isabled ¥2\,800. Entry after the interval ¥2\,450 (on the day only).\nWh
- ere to book 購入先: National Theatre Ticket Centre: online or phone 057
- 0-07-9900\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFu
- ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
- ing-YOS-2027-02-01\nDetails last checked 2026-12-21. Sale dates can change
- \, so confirm on the official page. 最終確認日 2026-12-21。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Engei O-nigiwai: Variety Arts from East and West 
- (February special)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:YOS-2027-02-02-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270118T010000Z
-DTEND:20270118T013000Z
-SUMMARY:General sale: Hanagata Engeikai No. 575 (rising stars showcase\, Fe
- bruary) ｜ 一般発売：2月花形演芸会（第575回）
-DESCRIPTION:Hanagata Engeikai No. 575 (rising stars showcase\, February) / 
- 2月花形演芸会（第575回）\nPerformance 公演日: 2027-02-28\nVen
- ue 会場: Densho Hall\, 6F Shibuya Cultural Center Owada / 渋谷区文
- 化総合センター大和田 6階 伝承ホール\nGeneral sale 一般
- 発売: Phone and internet booking opens 18 Jan 2027 10:00\nPrices 料金:
-  All seats reserved. General ¥2\,200\, senior (65+\, advance only) ¥1\,7
- 00\, disabled ¥1\,430. Entry after the interval ¥1\,540 (on the day only
- ).\nWhere to book 購入先: National Theatre Ticket Centre: online or pho
- ne 0570-07-9900\nOfficial booking page 公式: https://ticket.ntj.jac.go.j
- p/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts
- /#listing-YOS-2027-02-02\nDetails last checked 2026-12-21. Sale dates can 
- change\, so confirm on the official page. 最終確認日 2026-12-21。発
- 売日は変更されることがあります。公式ページでご確
- 認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Hanagata Engeikai No. 575 (rising stars showcase\
- , February)
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
