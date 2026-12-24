@@ -40,6 +40,7 @@ PUBLIC_TABS = {
     "Source Works": "source_works",
     "English Lookup": "english_lookup",
     "Visitor Guides": "visitor_guides",
+    "Famous Stages": "famous_stages",
     "Field Guide": "field_guide",
 }
 # Left out on purpose: Changelog, Validation, Refresh Sources, Lookup the-noh,
