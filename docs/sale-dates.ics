@@ -11,258 +11,6 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:BUN-2027-03-02-presale-2026-12-09@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Presale opens: Bunraku with commentary and subtitles\, two shows (M
- arch 2027 regional tour) ｜ 先行販売開始：人形浄瑠璃 文楽 
- ～解説・字幕付き～ 昼夜2回公演（2027年3月地方公演）
-DESCRIPTION:Bunraku with commentary and subtitles\, two shows (March 2027 r
- egional tour) / 人形浄瑠璃 文楽 ～解説・字幕付き～ 昼夜2
- 回公演（2027年3月地方公演）\nPerformance 公演日: 2027-03-13\
- nVenue 会場: Fuchu no Mori Art Theatre\, Furusato Hall / 府中の森芸
- 術劇場 ふるさとホール\nPresale and lottery 先行・抽選: Fivo
-  Plus members from 4 Dec 2026\; Fivo Free members (web only) from 9 Dec 20
- 26\nGeneral sale 一般発売: 2026-12-11\nPrices 料金: ¥5\,500 per sho
- w\, all seats reserved\nWhere to book 購入先: Fivo (theatre's web membe
- rship service)\, Ticket Fuchu 042-333-9999 (10:00 to 17:00)\, theatre tick
- et centre\nOfficial booking page 公式: https://www.fuchu-cpf.or.jp/theat
- er/1000331/recommend/1008202.html\nFull listing 詳細: https://charper25.
- github.io/tokyo-performing-arts/#listing-BUN-2027-03-02\nDetails last chec
- ked 2026-12-19. Sale dates can change\, so confirm on the official page. 
- 最終確認日 2026-12-19。発売日は変更されることがありま
- す。公式ページでご確認ください。
-URL:https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008202.html
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: Bunraku with commentary and subtitles\, two show
- s (March 2027 regional tour)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:JAZ-2027-02-05-general-2026-12-09@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:General sale: MAKOTO OZONE trio TRiNFiNiTY ｜ 一般発売：小
- 曽根真トリオ TRiNFiNiTY
-DESCRIPTION:MAKOTO OZONE trio TRiNFiNiTY / 小曽根真トリオ TRiNFiNiTY
- \nPerformance 公演日: 2027-02-09 to 2027-02-10\nVenue 会場: Blue Note
-  Tokyo / ブルーノート東京\nGeneral sale 一般発売: 2026-12-09\n
- Prices 料金: Music charge ¥9\,500 (entry only\; food and drink are extr
- a and each guest must order at least one item)\nWhere to book 購入先: B
- lue Note Tokyo web reservation (web only for this show\; phone only for gi
- ft card holders)\nOfficial booking page 公式: https://reserve.bluenote.c
- o.jp/reserve/schedule/exec/4033\nFull listing 詳細: https://charper25.gi
- thub.io/tokyo-performing-arts/#listing-JAZ-2027-02-05\nDetails last checke
- d 2026-12-21. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-21。発売日は変更されることがあります
- 。公式ページでご確認ください。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4033
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: MAKOTO OZONE trio TRiNFiNiTY
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:BUY-2027-01-01-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20261210T010000Z
-DTEND:20261210T013000Z
-SUMMARY:General sale: 2027 Joint New Year Dance Competition of All Schools:
-  Final ｜ 一般発売：令和9年各流派合同新春舞踊大会 最
- 終本選
-DESCRIPTION:2027 Joint New Year Dance Competition of All Schools: Final / 
- 令和9年各流派合同新春舞踊大会 最終本選\nPerformance 公
- 演日: 2027-01-10\nVenue 会場: Nihonbashi Kokaido (Nihonbashi Theatre) 
- / 中央区立日本橋公会堂（日本橋劇場）\nGeneral sale 一般
- 発売: 2026-12-10 10:00 (advance sales until 9 Jan 2027)\nPrices 料金: 
- ¥3\,000\, all unreserved (price from the hall's page)\nWhere to book 購
- 入先: Ticket Pia (event code 2640363)\nOfficial booking page 公式: htt
- ps://nihonbuyou.or.jp/performances/detail/546\nFull listing 詳細: https:
- //charper25.github.io/tokyo-performing-arts/#listing-BUY-2027-01-01\nDetai
- ls last checked 2026-12-21. Sale dates can change\, so confirm on the offi
- cial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
-URL:https://nihonbuyou.or.jp/performances/detail/546
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: 2027 Joint New Year Dance Competition of All Scho
- ols: Final
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:JAZ-2027-02-02-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: TYREEK McDOLE ｜ 一般発売：タイリーク・
- マクドール
-DESCRIPTION:TYREEK McDOLE / タイリーク・マクドール\nPerformance 
- 公演日: 2027-02-04 to 2027-02-06\nVenue 会場: Blue Note Tokyo / ブ
- ルーノート東京\nGeneral sale 一般発売: 2026-12-10\nPrices 料
- 金: Music charge ¥8\,800 (entry only\; food and drink are extra and each
-  guest must order at least one item)\nWhere to book 購入先: Blue Note T
- okyo web reservation (web only for this show\; phone only for gift card ho
- lders)\nOfficial booking page 公式: https://reserve.bluenote.co.jp/reser
- ve/schedule/exec/4045\nFull listing 詳細: https://charper25.github.io/to
- kyo-performing-arts/#listing-JAZ-2027-02-02\nDetails last checked 2026-12-
- 21. Sale dates can change\, so confirm on the official page. 最終確認
- 日 2026-12-21。発売日は変更されることがあります。公式
- ページでご確認ください。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4045
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: TYREEK McDOLE
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:KYO-2027-01-02-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: January Kyogen Evening: Shimizu Zato\, Sainome\, Maku
- ra Monogurui ｜ 一般発売：1月狂言の会 清水座頭・賽の目
- ・枕物狂
-DESCRIPTION:January Kyogen Evening: Shimizu Zato\, Sainome\, Makura Monogur
- ui / 1月狂言の会 清水座頭・賽の目・枕物狂\nPerformance 
- 公演日: 2027-01-29\nVenue 会場: National Noh Theatre / 国立能楽
- 堂\nGeneral sale 一般発売: 2026-12-10\nPrices 料金: Front ¥5\,500\
- ; Side ¥4\,000\; Corner ¥3\,500\nWhere to book 購入先: National Theat
- re Ticket Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式
- : https://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.gi
- thub.io/tokyo-performing-arts/#listing-KYO-2027-01-02\nDetails last checke
- d 2026-12-19. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-19。発売日は変更されることがあります
- 。公式ページでご確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: January Kyogen Evening: Shimizu Zato\, Sainome\, 
- Makura Monogurui
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-01-02-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: January Regular Performance: Kamiuta\, Bunzo\, Kantan
-  ｜ 一般発売：1月定例公演 神歌・文蔵・邯鄲
-DESCRIPTION:January Regular Performance: Kamiuta\, Bunzo\, Kantan / 1月定
- 例公演 神歌・文蔵・邯鄲\nPerformance 公演日: 2027-01-06\nVen
- ue 会場: National Noh Theatre / 国立能楽堂\nGeneral sale 一般発
- 売: 2026-12-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥
- 3\,500\nWhere to book 購入先: National Theatre Ticket Centre (web)\, ph
- one 050-3641-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go
- .jp/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-ar
- ts/#listing-NOH-2027-01-02\nDetails last checked 2026-12-19. Sale dates ca
- n change\, so confirm on the official page. 最終確認日 2026-12-19。
- 発売日は変更されることがあります。公式ページでご
- 確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: January Regular Performance: Kamiuta\, Bunzo\, Ka
- ntan
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-01-03-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: January Introductory Performance: Kamabara\, Tomonaga
-  ｜ 一般発売：1月普及公演 鎌腹・朝長
-DESCRIPTION:January Introductory Performance: Kamabara\, Tomonaga / 1月普
- 及公演 鎌腹・朝長\nPerformance 公演日: 2027-01-09\nVenue 会場
- : National Noh Theatre / 国立能楽堂\nGeneral sale 一般発売: 2026-
- 12-10\nPrices 料金: Front ¥5\,800\; Side ¥4\,000\; Corner ¥3\,500\nWh
- ere to book 購入先: National Theatre Ticket Centre (web)\, phone 050-36
- 41-2810\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFull
-  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
- g-NOH-2027-01-03\nDetails last checked 2026-12-19. Sale dates can change\,
-  so confirm on the official page. 最終確認日 2026-12-19。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: January Introductory Performance: Kamabara\, Tomo
- naga
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-01-06-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: National Noh Theatre Showcase\, January: Shibiri\, Ko
- cho ｜ 一般発売：1月国立能楽堂ショーケース しびり・
- 胡蝶
-DESCRIPTION:National Noh Theatre Showcase\, January: Shibiri\, Kocho / 1月
- 国立能楽堂ショーケース しびり・胡蝶\nPerformance 公演
- 日: 2027-01-15\nVenue 会場: National Noh Theatre / 国立能楽堂\nGen
- eral sale 一般発売: 2026-12-10\nPrices 料金: Front ¥4\,000\; Side 
- ¥3\,400\; Corner ¥2\,800\nWhere to book 購入先: National Theatre Tick
- et Centre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https
- ://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io
- /tokyo-performing-arts/#listing-NOH-2027-01-06\nDetails last checked 2026-
- 12-19. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-19。発売日は変更されることがあります。公
- 式ページでご確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: National Noh Theatre Showcase\, January: Shibiri\
- , Kocho
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-01-08-general-2026-12-10@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:General sale: January Special Performance: Zenji Soga\, Uozeppo\, M
- iwa ｜ 一般発売：1月特別公演 禅師曽我・魚説法・三輪
-DESCRIPTION:January Special Performance: Zenji Soga\, Uozeppo\, Miwa / 1月
- 特別公演 禅師曽我・魚説法・三輪\nPerformance 公演日: 202
- 7-01-23\nVenue 会場: National Noh Theatre / 国立能楽堂\nGeneral sal
- e 一般発売: 2026-12-10\nPrices 料金: Front ¥9\,500\; Side ¥7\,500\
- ; Corner ¥6\,500\nWhere to book 購入先: National Theatre Ticket Centre
-  (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://ticket
- .ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-pe
- rforming-arts/#listing-NOH-2027-01-08\nDetails last checked 2026-12-19. Sa
- le dates can change\, so confirm on the official page. 最終確認日 202
- 6-12-19。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: January Special Performance: Zenji Soga\, Uozeppo
- \, Miwa
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BUN-2027-03-02-general-2026-12-11@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -322,33 +70,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Tokyo Fire Department New Year Review 2027 (kiya
  ri procession and ladder acrobatics)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:JAZ-2027-01-14-general-2026-12-12@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:General sale: BOBBY SPARKS II ｜ 一般発売：ボビー・スパ
- ークス II
-DESCRIPTION:BOBBY SPARKS II / ボビー・スパークス II\nPerformance 
- 公演日: 2027-01-22 to 2027-01-23\nVenue 会場: Blue Note Tokyo / ブ
- ルーノート東京\nGeneral sale 一般発売: 2026-12-12\nPrices 料
- 金: Music charge ¥8\,800 (entry only\; food and drink are extra and each
-  guest must order at least one item)\nWhere to book 購入先: Blue Note T
- okyo web reservation (web only for this show\; phone only for gift card ho
- lders)\nOfficial booking page 公式: https://reserve.bluenote.co.jp/reser
- ve/schedule/exec/4050\nFull listing 詳細: https://charper25.github.io/to
- kyo-performing-arts/#listing-JAZ-2027-01-14\nDetails last checked 2026-12-
- 21. Sale dates can change\, so confirm on the official page. 最終確認
- 日 2026-12-21。発売日は変更されることがあります。公式
- ページでご確認ください。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4050
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: BOBBY SPARKS II
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -490,33 +211,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: National Theatre New Year Kabuki 2027: Kiichi Hog
  en Sanryaku no Maki (full-length)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAK-2027-02-01-general-2026-12-13@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:General sale: Ooku: The Inner Chambers (Star Troupe) ｜ 一般発
- 売：星組公演 ステージプレイ『大奥』
-DESCRIPTION:Ooku: The Inner Chambers (Star Troupe) / 星組公演 ステー
- ジプレイ『大奥』\nPerformance 公演日: 2027-02-07 to 2027-02-19\
- nVenue 会場: Tokyo International Forum\, Hall C / 東京国際フォー
- ラム ホールC\nGeneral sale 一般発売: 2026-12-13\nPrices 料金: S
- S ¥14\,000\; S ¥11\,000\; A ¥6\,500\; B ¥3\,500\nWhere to book 購入
- 先: Takarazuka web ticket service\; English ticket site\nOfficial booking
-  page 公式: https://ars-takarazuka.triplabo.jp/home?lang=en\nFull listin
- g 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-TAK-2
- 027-02-01\nDetails last checked 2026-12-21. Sale dates can change\, so con
- firm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Ooku: The Inner Chambers (Star Troupe)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -709,34 +403,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Applications open: Johanna related event: backstage tour
 TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:JAZ-2027-03-03-general-2026-12-15@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:General sale: KURT ROSENWINKEL "COVER ZONE" ｜ 一般発売：カ
- ート・ローゼンウィンケル “カバー・ゾーン”
-DESCRIPTION:KURT ROSENWINKEL "COVER ZONE" / カート・ローゼンウィ
- ンケル “カバー・ゾーン”\nPerformance 公演日: 2027-03-11 t
- o 2027-03-13\nVenue 会場: Blue Note Tokyo / ブルーノート東京\nGe
- neral sale 一般発売: 2026-12-15\nPrices 料金: Music charge ¥9\,500 
- (entry only\; food and drink are extra and each guest must order at least 
- one item)\nWhere to book 購入先: Blue Note Tokyo web reservation (web o
- nly for this show\; phone only for gift card holders)\nOfficial booking pa
- ge 公式: https://reserve.bluenote.co.jp/reserve/schedule/exec/4047\nFull
-  listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listin
- g-JAZ-2027-03-03\nDetails last checked 2026-12-21. Sale dates can change\,
-  so confirm on the official page. 最終確認日 2026-12-21。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4047
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: KURT ROSENWINKEL "COVER ZONE"
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -990,33 +656,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:YOS-2027-01-10-general-2026-12-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:General sale: National Engei Hall Yose\, first January run ｜ 一
- 般発売：1月前半国立演芸場寄席
-DESCRIPTION:National Engei Hall Yose\, first January run / 1月前半国立
- 演芸場寄席\nPerformance 公演日: 2027-01-13 to 2027-01-17\nVenue 
- 会場: Fukagawa Edo Museum\, Small Theatre / 江東区深川江戸資料
- 館 小劇場\nGeneral sale 一般発売: 2026-12-18\nPrices 料金: Gener
- al ¥2\,300\; Senior (65 and over\, advance only) ¥1\,800\; After the int
- erval (on the day only) ¥1\,610\nWhere to book 購入先: National Theatr
- e Ticket Centre 050-3641-2810\; ticket.ntj.jac.go.jp\nOfficial booking pag
- e 公式: https://ticket.ntj.jac.go.jp/\nFull listing 詳細: https://char
- per25.github.io/tokyo-performing-arts/#listing-YOS-2027-01-10\nDetails las
- t checked 2026-12-22. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-22。発売日は変更されることがあ
- ります。公式ページでご確認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: National Engei Hall Yose\, first January run
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BAL-2027-03-02-general-2026-12-20@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261220
@@ -1164,44 +803,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JAZ-2027-04-01-general-2026-12-21@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:General sale: BILL EVANS & THE VANSBAND ALLSTARS with special guest
-  ROBBEN FORD "Voices in the Room" featuring Steve Weingart\, James Genus &
-  Dave Weckl ｜ 一般発売：ビル・エヴァンス & ザ・ヴァン
- スバンド・オールスターズ with special guest ロベン・フォ
- ード "Voices in the Room" featuring スティーヴ・ウェインガー
- ト、ジェームス・ジーナス＆デイヴ・ウェックル
-DESCRIPTION:BILL EVANS & THE VANSBAND ALLSTARS with special guest ROBBEN FO
- RD "Voices in the Room" featuring Steve Weingart\, James Genus & Dave Weck
- l / ビル・エヴァンス & ザ・ヴァンスバンド・オールス
- ターズ with special guest ロベン・フォード "Voices in the Room"
-  featuring スティーヴ・ウェインガート、ジェームス・ジ
- ーナス＆デイヴ・ウェックル\nPerformance 公演日: 2027-04-08
-  to 2027-04-11\nVenue 会場: Blue Note Tokyo / ブルーノート東京\n
- General sale 一般発売: 2026-12-21\nPrices 料金: Music charge ¥11\,8
- 00 (entry only\; food and drink are extra and each guest must order at lea
- st one item)\nWhere to book 購入先: Blue Note Tokyo web reservation (we
- b only for this show\; phone only for gift card holders)\nOfficial booking
-  page 公式: https://reserve.bluenote.co.jp/reserve/schedule/exec/4049\nF
- ull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#lis
- ting-JAZ-2027-04-01\nDetails last checked 2026-12-21. Sale dates can chang
- e\, so confirm on the official page. 最終確認日 2026-12-21。発売
- 日は変更されることがあります。公式ページでご確認
- ください。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4049
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: BILL EVANS & THE VANSBAND ALLSTARS with special g
- uest ROBBEN FORD "Voices in the Room" featuring Steve Weingart\, James Gen
- us & Dave Weckl
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:MUS-2027-01-01-presale-2026-12-22@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261222
@@ -1262,34 +863,6 @@ ACTION:DISPLAY
 DESCRIPTION:Presale opens: Cerulean Tower Noh Theatre 25th Anniversary: Mar
  ch Regular Noh (Kongo school)
 TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:JAZ-2027-02-14-general-2026-12-23@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:General sale: TERUMASA HINO QUINTET feat. TAKEO MORIYAMA ｜ 一般
- 発売：日野皓正クインテット feat. 森山威男
-DESCRIPTION:TERUMASA HINO QUINTET feat. TAKEO MORIYAMA / 日野皓正クイ
- ンテット feat. 森山威男\nPerformance 公演日: 2027-02-24 to 2027
- -02-25\nVenue 会場: Blue Note Tokyo / ブルーノート東京\nGeneral 
- sale 一般発売: 2026-12-23\nPrices 料金: Music charge ¥10\,000 (entr
- y only\; food and drink are extra and each guest must order at least one i
- tem)\nWhere to book 購入先: Blue Note Tokyo web reservation (web only f
- or this show\; phone only for gift card holders)\nOfficial booking page 
- 公式: https://reserve.bluenote.co.jp/reserve/schedule/exec/4051\nFull li
- sting 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-J
- AZ-2027-02-14\nDetails last checked 2026-12-21. Sale dates can change\, so
-  confirm on the official page. 最終確認日 2026-12-21。発売日は
- 変更されることがあります。公式ページでご確認くだ
- さい。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4051
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: TERUMASA HINO QUINTET feat. TAKEO MORIYAMA
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1406,33 +979,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JAZ-2027-03-01-general-2026-12-24@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:General sale: JOSCHO STEPHAN TRIO ｜ 一般発売：ジョショ
- ・シュテファン・トリオ
-DESCRIPTION:JOSCHO STEPHAN TRIO / ジョショ・シュテファン・ト
- リオ\nPerformance 公演日: 2027-03-02 to 2027-03-03\nVenue 会場: Blu
- e Note Tokyo / ブルーノート東京\nGeneral sale 一般発売: 2026-1
- 2-24\nPrices 料金: Music charge ¥8\,500 (entry only\; food and drink ar
- e extra and each guest must order at least one item)\nWhere to book 購入
- 先: Blue Note Tokyo web reservation (web only for this show\; phone only 
- for gift card holders)\nOfficial booking page 公式: https://reserve.blue
- note.co.jp/reserve/schedule/exec/4052\nFull listing 詳細: https://charpe
- r25.github.io/tokyo-performing-arts/#listing-JAZ-2027-03-01\nDetails last 
- checked 2026-12-21. Sale dates can change\, so confirm on the official pag
- e. 最終確認日 2026-12-21。発売日は変更されることがあり
- ます。公式ページでご確認ください。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4052
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: JOSCHO STEPHAN TRIO
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:KYO-2027-03-02-presale-2026-12-24@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20261224T010000Z
@@ -1544,37 +1090,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:YOS-2027-01-06-general-2026-12-26@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20261226T040000Z
-DTEND:20261226T043000Z
-SUMMARY:General sale: Suzumoto Engeijo: New Year Second Programme (Ninoseki
- ) ｜ 一般発売：鈴本演芸場 正月二之席
-DESCRIPTION:Suzumoto Engeijo: New Year Second Programme (Ninoseki) / 鈴本
- 演芸場 正月二之席\nPerformance 公演日: 2027-01-11 to 2027-01-20
- \nVenue 会場: Suzumoto Engeijo / 鈴本演芸場\nGeneral sale 一般発
- 売: Advance sales for 11\, 16 and 17 Jan open 26 Dec 2026 13:00 and close
-  three days before each show. Other days: same-day sale only (day from 12:
- 00\, night from 16:30).\nPrices 料金: 11\, 16\, 17 Jan: all seats reserv
- ed\, ¥4\,000 flat\; 12-15 and 18-20 Jan: unreserved\, general ¥3\,500\, 
- child ¥1\,500\; Cash only. Preschool children not admitted.\nWhere to boo
- k 購入先: 鈴本チケット online only for 11\, 16\, 17 Jan (pay and 
- collect at Seven-Eleven within two days). Other days: box office on the da
- y.\nOfficial booking page 公式: https://rakugo.or.jp/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-YOS-2027-0
- 1-06\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
-URL:https://rakugo.or.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Suzumoto Engeijo: New Year Second Programme (Nino
- seki)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:OPE-2027-04-01-presale-2026-12-27@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20261227T010000Z
@@ -1634,34 +1149,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JAZ-2027-02-11-general-2026-12-30@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:General sale: RON CARTER FOURSIGHT QUARTET ｜ 一般発売：ロ
- ン・カーター・フォーサイト・カルテット
-DESCRIPTION:RON CARTER FOURSIGHT QUARTET / ロン・カーター・フォ
- ーサイト・カルテット\nPerformance 公演日: 2027-02-21 to 2027-
- 02-22\nVenue 会場: Blue Note Tokyo / ブルーノート東京\nGeneral s
- ale 一般発売: 2026-12-30\nPrices 料金: Music charge ¥13\,500 (entry
-  only\; food and drink are extra and each guest must order at least one it
- em)\nWhere to book 購入先: Blue Note Tokyo web reservation (web only fo
- r this show\; phone only for gift card holders)\nOfficial booking page 公
- 式: https://reserve.bluenote.co.jp/reserve/schedule/exec/4053\nFull listi
- ng 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-JAZ-
- 2027-02-11\nDetails last checked 2026-12-21. Sale dates can change\, so co
- nfirm on the official page. 最終確認日 2026-12-21。発売日は変
- 更されることがあります。公式ページでご確認くださ
- い。
-URL:https://reserve.bluenote.co.jp/reserve/schedule/exec/4053
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: RON CARTER FOURSIGHT QUARTET
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:KYO-2027-03-02-close-2027-01-03@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270103
@@ -1714,36 +1201,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Kanze-kai Regular Noh (March)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAK-2027-02-02-general-2027-01-03@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:General sale: I am Heathcliff\, from Emily Bronte's Wuthering Heigh
- ts (Star Troupe) ｜ 一般発売：星組公演 ミュージカル・ロ
- マン『I am Heathcliff』～E・ブロンテ作「嵐が丘」より～
-DESCRIPTION:I am Heathcliff\, from Emily Bronte's Wuthering Heights (Star T
- roupe) / 星組公演 ミュージカル・ロマン『I am Heathcliff』
- ～E・ブロンテ作「嵐が丘」より～\nPerformance 公演日: 202
- 7-02-09 to 2027-02-18\nVenue 会場: Tokyo Tatemono Brillia Hall (Toshima 
- Arts and Culture Theatre) / 東京建物 Brillia HALL（豊島区立芸術
- 文化劇場）\nGeneral sale 一般発売: 2027-01-03\nPrices 料金: S 
- ¥10\,000\; A ¥6\,000\nWhere to book 購入先: Takarazuka web ticket ser
- vice\; English ticket site\nOfficial booking page 公式: https://ars-taka
- razuka.triplabo.jp/home?lang=en\nFull listing 詳細: https://charper25.gi
- thub.io/tokyo-performing-arts/#listing-TAK-2027-02-02\nDetails last checke
- d 2026-12-21. Sale dates can change\, so confirm on the official page. 最
- 終確認日 2026-12-21。発売日は変更されることがあります
- 。公式ページでご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: I am Heathcliff\, from Emily Bronte's Wuthering H
- eights (Star Troupe)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -2725,39 +2182,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:TAK-2027-02-03-general-2027-01-17@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270117T010000Z
-DTEND:20270117T013000Z
-SUMMARY:General sale: Artemis of the Heavens / Belle Epoque (Moon Troupe) 
- ｜ 一般発売：月組公演 ルナティック・シアター『天穹
- のアルテミス』／レヴュー ロマン『Belle Époque（ベル 
- エポック）』
-DESCRIPTION:Artemis of the Heavens / Belle Epoque (Moon Troupe) / 月組公
- 演 ルナティック・シアター『天穹のアルテミス』／レ
- ヴュー ロマン『Belle Époque（ベル エポック）』\nPerforman
- ce 公演日: 2027-02-13 to 2027-03-28\nVenue 会場: Tokyo Takarazuka The
- ater / 東京宝塚劇場\nGeneral sale 一般発売: 2027-01-17 10:00 (we
- b ticket service\; phone from 24 Jan 10:00)\nPrices 料金: SS ¥14\,000\;
-  S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; Standing ¥1\,500\; Newcomers' pe
- rformance: SS ¥6\,500\, S ¥5\,000\, A ¥3\,000\, B ¥2\,000\, standing 
- ¥1\,000\nWhere to book 購入先: Takarazuka web ticket service\; English
-  ticket site\nOfficial booking page 公式: https://ars-takarazuka.triplab
- o.jp/home?lang=en\nFull listing 詳細: https://charper25.github.io/tokyo-
- performing-arts/#listing-TAK-2027-02-03\nDetails last checked 2026-12-21. 
- Sale dates can change\, so confirm on the official page. 最終確認日 2
- 026-12-21。発売日は変更されることがあります。公式ペ
- ージでご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Artemis of the Heavens / Belle Epoque (Moon Troup
- e)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BUY-2027-03-03-general-2027-01-18@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20270118T010000Z
@@ -2786,68 +2210,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: The Pleasures of Nihon Buyo: Many Hearts Seen in 
  Cherry Blossoms (National Theatre March Dance Performance)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:YOS-2027-02-01-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270118T010000Z
-DTEND:20270118T013000Z
-SUMMARY:General sale: Engei O-nigiwai: Variety Arts from East and West (Feb
- ruary special) ｜ 一般発売：2月特別企画公演「演芸大にぎ
- わい～東から西から～」
-DESCRIPTION:Engei O-nigiwai: Variety Arts from East and West (February spec
- ial) / 2月特別企画公演「演芸大にぎわい～東から西から
- ～」\nPerformance 公演日: 2027-02-05 to 2027-02-06\nVenue 会場: Den
- sho Hall\, 6F Shibuya Cultural Center Owada / 渋谷区文化総合セン
- ター大和田 6階 伝承ホール\nGeneral sale 一般発売: Phone and
-  internet booking opens 18 Jan 2027 10:00\; any seats left are sold at the
-  venue on the day\nPrices 料金: All seats reserved. General ¥3\,500\, d
- isabled ¥2\,800. Entry after the interval ¥2\,450 (on the day only).\nWh
- ere to book 購入先: National Theatre Ticket Centre: online or phone 057
- 0-07-9900\nOfficial booking page 公式: https://ticket.ntj.jac.go.jp/\nFu
- ll listing 詳細: https://charper25.github.io/tokyo-performing-arts/#list
- ing-YOS-2027-02-01\nDetails last checked 2026-12-21. Sale dates can change
- \, so confirm on the official page. 最終確認日 2026-12-21。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Engei O-nigiwai: Variety Arts from East and West 
- (February special)
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:YOS-2027-02-02-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270118T010000Z
-DTEND:20270118T013000Z
-SUMMARY:General sale: Hanagata Engeikai No. 575 (rising stars showcase\, Fe
- bruary) ｜ 一般発売：2月花形演芸会（第575回）
-DESCRIPTION:Hanagata Engeikai No. 575 (rising stars showcase\, February) / 
- 2月花形演芸会（第575回）\nPerformance 公演日: 2027-02-28\nVen
- ue 会場: Densho Hall\, 6F Shibuya Cultural Center Owada / 渋谷区文
- 化総合センター大和田 6階 伝承ホール\nGeneral sale 一般
- 発売: Phone and internet booking opens 18 Jan 2027 10:00\nPrices 料金:
-  All seats reserved. General ¥2\,200\, senior (65+\, advance only) ¥1\,7
- 00\, disabled ¥1\,430. Entry after the interval ¥1\,540 (on the day only
- ).\nWhere to book 購入先: National Theatre Ticket Centre: online or pho
- ne 0570-07-9900\nOfficial booking page 公式: https://ticket.ntj.jac.go.j
- p/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts
- /#listing-YOS-2027-02-02\nDetails last checked 2026-12-21. Sale dates can 
- change\, so confirm on the official page. 最終確認日 2026-12-21。発
- 売日は変更されることがあります。公式ページでご確
- 認ください。
-URL:https://ticket.ntj.jac.go.jp/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Hanagata Engeikai No. 575 (rising stars showcase\
- , February)
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -3776,34 +3138,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:TAK-2027-04-02-general-2027-02-28@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:General sale: The Moon Rises over the Sea at Nigitatsu (Flower Trou
- pe) ｜ 一般発売：花組公演 幻想秘抄『にぎたつの海に
- 月出づ』
-DESCRIPTION:The Moon Rises over the Sea at Nigitatsu (Flower Troupe) / 花
- 組公演 幻想秘抄『にぎたつの海に月出づ』\nPerformance 
- 公演日: 2027-04-05 to 2027-04-14\nVenue 会場: Nippon Seinenkan Hall /
-  日本青年館ホール\nGeneral sale 一般発売: 2027-02-28\nPrices 
- 料金: S ¥10\,000\; A ¥6\,000\nWhere to book 購入先: Takarazuka web 
- ticket service\; English ticket site\nOfficial booking page 公式: https:
- //ars-takarazuka.triplabo.jp/home?lang=en\nFull listing 詳細: https://ch
- arper25.github.io/tokyo-performing-arts/#listing-TAK-2027-04-02\nDetails l
- ast checked 2026-12-21. Sale dates can change\, so confirm on the official
-  page. 最終確認日 2026-12-21。発売日は変更されることが
- あります。公式ページでご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: The Moon Rises over the Sea at Nigitatsu (Flower 
- Troupe)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:OPE-2027-08-01-general-2027-03-05@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20270304T150000Z
@@ -3916,37 +3250,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: Kanze-kai Regular Noh (May)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAK-2027-04-01-general-2027-03-07@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:General sale: The London Way / Ivresse Vague (Cosmos Troupe) ｜ 
- 一般発売：宙組公演 ミュージカル・タペストリー『The 
- London Way』／アヴァンチュール・ショー『Ivresse Vague（イ
- ヴレス ヴァーグ）』
-DESCRIPTION:The London Way / Ivresse Vague (Cosmos Troupe) / 宙組公演 
- ミュージカル・タペストリー『The London Way』／アヴァン
- チュール・ショー『Ivresse Vague（イヴレス ヴァーグ）』
- \nPerformance 公演日: 2027-04-03 to 2027-05-16\nVenue 会場: Tokyo Tak
- arazuka Theater / 東京宝塚劇場\nGeneral sale 一般発売: 2027-03-0
- 7\nPrices 料金: SS ¥14\,000\; S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; S
- tanding ¥1\,500\; Newcomers' performance: SS ¥6\,500\, S ¥5\,000\, A ¥
- 3\,000\, B ¥2\,000\, standing ¥1\,000\nWhere to book 購入先: Takarazu
- ka web ticket service\; English ticket site\nOfficial booking page 公式:
-  https://ars-takarazuka.triplabo.jp/home?lang=en\nFull listing 詳細: htt
- ps://charper25.github.io/tokyo-performing-arts/#listing-TAK-2027-04-01\nDe
- tails last checked 2026-12-21. Sale dates can change\, so confirm on the o
- fficial page. 最終確認日 2026-12-21。発売日は変更されるこ
- とがあります。公式ページでご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: The London Way / Ivresse Vague (Cosmos Troupe)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
@@ -4094,34 +3397,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Presale opens: The National Ballet of Japan: Don Quixote
 TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAK-2027-04-03-general-2027-03-14@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:General sale: Ave Mare! (Flower Troupe concert) ｜ 一般発売：
- 花組公演 ブリリアンス・コンサート『Ave Mare（アヴェ 
- マーレ）!』－SEA（セア）からの輝き－
-DESCRIPTION:Ave Mare! (Flower Troupe concert) / 花組公演 ブリリア
- ンス・コンサート『Ave Mare（アヴェ マーレ）!』－SEA（
- セア）からの輝き－\nPerformance 公演日: 2027-04-11 to 2027-04-
- 17\nVenue 会場: Kanadevia Hall / Kanadevia Hall\nGeneral sale 一般発
- 売: 2027-03-14\nPrices 料金: SS ¥14\,000\; S ¥11\,000\; A ¥6\,500\nW
- here to book 購入先: Takarazuka web ticket service\; English ticket sit
- e\nOfficial booking page 公式: https://ars-takarazuka.triplabo.jp/home?l
- ang=en\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
- arts/#listing-TAK-2027-04-03\nDetails last checked 2026-12-21. Sale dates 
- can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Ave Mare! (Flower Troupe concert)
-TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -4550,39 +3825,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:TAK-2027-05-01-general-2027-04-25@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:General sale: Like a Heat Haze: A Choshu Youth Chronicle / Buena Vi
- sta!! (Snow Troupe) ｜ 一般発売：雪組公演 ロマン・エレジ
- ー『陽炎（かげろう）のごとく』－長州青春譜－／フ
- ィエスタ・アルディエンテ『Buena Vista（ブエナ ビスタ
- ）!!』
-DESCRIPTION:Like a Heat Haze: A Choshu Youth Chronicle / Buena Vista!! (Sno
- w Troupe) / 雪組公演 ロマン・エレジー『陽炎（かげろう
- ）のごとく』－長州青春譜－／フィエスタ・アルディ
- エンテ『Buena Vista（ブエナ ビスタ）!!』\nPerformance 公演
- 日: 2027-05-22 to 2027-07-04\nVenue 会場: Tokyo Takarazuka Theater / 
- 東京宝塚劇場\nGeneral sale 一般発売: 2027-04-25\nPrices 料金: 
- SS ¥14\,000\; S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; Standing ¥1\,500\n
- Where to book 購入先: Takarazuka web ticket service\; English ticket si
- te\nOfficial booking page 公式: https://ars-takarazuka.triplabo.jp/home?
- lang=en\nFull listing 詳細: https://charper25.github.io/tokyo-performing
- -arts/#listing-TAK-2027-05-01\nDetails last checked 2026-12-21. Sale dates
-  can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Like a Heat Haze: A Choshu Youth Chronicle / Buen
- a Vista!! (Snow Troupe)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:NOH-2027-07-08-presale-2027-05-02@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270502
@@ -4972,37 +4214,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:TAK-2027-07-01-general-2027-06-13@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270613
-DTEND;VALUE=DATE:20270614
-SUMMARY:General sale: Abunai Deka (Dangerous Detectives) / PURE LOVE!! (Sta
- r Troupe) ｜ 一般発売：星組公演 YOKOHAMA CITY MEMORY『あぶな
- い刑事』／鴨川清作メモリーズ・オブ・ドリームス『PU
- RE LOVE!!』－清らかなる愛の軌跡－
-DESCRIPTION:Abunai Deka (Dangerous Detectives) / PURE LOVE!! (Star Troupe) 
- / 星組公演 YOKOHAMA CITY MEMORY『あぶない刑事』／鴨川清作
- メモリーズ・オブ・ドリームス『PURE LOVE!!』－清らかな
- る愛の軌跡－\nPerformance 公演日: 2027-07-10 to 2027-08-22\nVenue
-  会場: Tokyo Takarazuka Theater / 東京宝塚劇場\nGeneral sale 一
- 般発売: 2027-06-13\nPrices 料金: SS ¥14\,000\; S ¥11\,000\; A ¥5\,
- 500\; B ¥3\,500\; Standing ¥1\,500\nWhere to book 購入先: Takarazuka 
- web ticket service\; English ticket site\nOfficial booking page 公式: ht
- tps://ars-takarazuka.triplabo.jp/home?lang=en\nFull listing 詳細: https:
- //charper25.github.io/tokyo-performing-arts/#listing-TAK-2027-07-01\nDetai
- ls last checked 2026-12-21. Sale dates can change\, so confirm on the offi
- cial page. 最終確認日 2026-12-21。発売日は変更されること
- があります。公式ページでご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Abunai Deka (Dangerous Detectives) / PURE LOVE!! 
- (Star Troupe)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:NOH-2027-09-01-presale-2027-07-04@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270704
@@ -5347,37 +4558,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Japan Philharmonic Orchestra\, 433rd Yokohama Sub
  scription Concert (Beethoven's Ninth)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAK-2027-08-01-general-2027-08-01@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270801
-DTEND;VALUE=DATE:20270802
-SUMMARY:General sale: My Happy Marriage / MANHATTAN FOLLIES (Flower Troupe)
-  ｜ 一般発売：花組公演 ミュージカル奇譚『わたしの
- 幸せな結婚』／TAKARAZUKA SPECTACULAR『MANHATTAN FOLLIES』－Seize
-  The Day－
-DESCRIPTION:My Happy Marriage / MANHATTAN FOLLIES (Flower Troupe) / 花組
- 公演 ミュージカル奇譚『わたしの幸せな結婚』／TAKARAZ
- UKA SPECTACULAR『MANHATTAN FOLLIES』－Seize The Day－\nPerformance 公
- 演日: 2027-08-28 to 2027-10-10\nVenue 会場: Tokyo Takarazuka Theater /
-  東京宝塚劇場\nGeneral sale 一般発売: 2027-08-01\nPrices 料金:
-  SS ¥14\,000\; S ¥11\,000\; A ¥5\,500\; B ¥3\,500\; Standing ¥1\,500\
- nWhere to book 購入先: Takarazuka web ticket service\; English ticket s
- ite\nOfficial booking page 公式: https://ars-takarazuka.triplabo.jp/home
- ?lang=en\nFull listing 詳細: https://charper25.github.io/tokyo-performin
- g-arts/#listing-TAK-2027-08-01\nDetails last checked 2026-12-21. Sale date
- s can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
-URL:https://ars-takarazuka.triplabo.jp/home?lang=en
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: My Happy Marriage / MANHATTAN FOLLIES (Flower Tro
- upe)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
