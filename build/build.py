@@ -176,6 +176,7 @@ name_index = [(bare(p["ja"]), p["id"]) for p in performers if len(bare(p["ja"]))
 # ---------- venues: built from the listings, enriched from the Venues tab ----------
 def area_of(city):
     c = city.lower()
+    if "(nationwide)" in c: return "nationwide"  # beyond the day-trip area; the site keeps these out of the Tokyo-area date views
     if "day trip" in c: return "daytrip"
     if "kanagawa" in c or "yokohama" in c: return "kanagawa"
     if "saitama" in c: return "saitama"

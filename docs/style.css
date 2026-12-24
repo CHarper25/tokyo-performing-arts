@@ -117,6 +117,7 @@ main:focus { outline: none; }
 .b-sold, .b-can { background: var(--bad-bg); color: var(--bad); }
 .b-end { background: var(--paper); color: var(--muted); border-color: var(--line); text-decoration: line-through; }
 .b-unv { background: var(--warn-bg); color: var(--warn); border: 1px dashed var(--warn); }
+.b-far { background: none; color: var(--ink); border: 1px solid currentColor; }
 .sale { font-size: .84rem; color: var(--warn); font-weight: 700; }
 .sale::before { content: "◆ "; }
 .f-noh { --fc: var(--f-noh); } .f-kyogen { --fc: var(--f-kyogen); } .f-bunraku { --fc: var(--f-bunraku); }
@@ -460,6 +461,12 @@ img.avatar { object-fit: cover; padding: 0; }
 :root[data-look="print"] {
   --paper: #f1e9d6; --surface: #f9f3e3; --ink: #1c2233; --muted: #655d4e; --line: #d3c7a9;
   --pine: #23395d; --pine-soft: #e3dcc6; --on-pine: #f9f3e3; --shu: #c23b22; --radius: 2px;
+  /* This look is always light paper, so it must also pin the status and art-form colours. Without this a phone in
+     dark mode keeps the dark-mode boxes (sale rows, badges) under this look's dark ink, which cannot be read. */
+  color-scheme: light;
+  --good: #1d6b3c; --good-bg: #e0f0e5; --warn: #8a5a00; --warn-bg: #f7ecd2; --bad: #a3362a; --bad-bg: #f6e1de;
+  --f-noh: #1f6b4f; --f-kyogen: #b57f0c; --f-bunraku: #b8402f; --f-gagaku: #6b4a9c;
+  --f-hogaku: #2c5f96; --f-butoh: #5f6672; --f-english: #0e7f80; --f-kabuki: #8a4b2d; --f-other: #5f6672;
 }
 /* Washi paper: the fibres are drawn by an SVG noise filter written here in the stylesheet (our own drawing, no photo). */
 [data-look="print"] body { background-color: var(--paper);
