@@ -54,7 +54,11 @@ const GLYPH = { noh: '能', kyogen: '狂', bunraku: '文', gagaku: '雅', hogaku
 const formName = k => T(FORMS[k][0], FORMS[k][1]);
 const formLabel = l => (S.lang === 'ja' ? l.forms.map(k => FORMS[k][1]).join('・') : l.formText);
 const AREAS = { central: ['Central Tokyo (23 wards)', '東京23区'], tama: ['Tama area', '多摩地域'], kanagawa: ['Kanagawa', '神奈川'],
-  saitama: ['Saitama', '埼玉'], chiba: ['Chiba', '千葉'], daytrip: ['Day trips', '日帰り圏'] };
+  saitama: ['Saitama', '埼玉'], chiba: ['Chiba', '千葉'], daytrip: ['Day trips', '日帰り圏'], nationwide: ['Elsewhere in Japan', '首都圏外（全国）'] };
+// Listings outside the Tokyo area and its day trips (city ends in "(nationwide)" in the Sheet). They stay out of the date views
+// unless the Area filter asks for them, so "this weekend" never offers a show on another island.
+const isFar = l => (D.venueBy[l.venue] || {}).area === 'nationwide';
+const farTag = l => (isFar(l) ? `<span class="badge b-far">${esc(T('Outside the Tokyo area', '首都圏外'))} · ${esc(l.city.replace(/\s*\(nationwide\)/i, ''))}</span>` : '');
 const LENSES = {
   english: { en: 'English support', ja: '英語サポート', test: l => l.english || l.forms.includes('english'),
     whyEn: 'Listings whose language notes mention English subtitles, an English earphone guide, English commentary, or performance in English.',
@@ -86,7 +90,7 @@ const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin ===
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
   if (S.forms.size && !l.forms.some(k => S.forms.has(k))) return false;
-  if (S.area && D.venueBy[l.venue].area !== S.area) return false;
+  if (S.area ? D.venueBy[l.venue].area !== S.area : isFar(l) && !S.follow) return false;
   if (S.band && !inBand(l, S.band)) return false;
   for (const k of S.lens) if (!o.skipLens && !LENSES[k].test(l)) return false;
   return true;
@@ -212,7 +216,7 @@ function card(l) {
       <h3>${esc(title(l))}</h3>
       ${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
       <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(l.station) : ''}</div>
-      <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}
+      <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}${farTag(l)}
         ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
       ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}${s.date >= TODAY && s.time ? ' · ' + esc(saleTime(s)) : ''}</div>` : ''}
     </div></a>`;
@@ -247,7 +251,7 @@ function filterBar() {
   const opt = (v, label, cur) => `<option value="${v}"${String(cur) === String(v) ? ' selected' : ''}>${esc(label)}</option>`;
   return followBanner() + `<div class="filters">
     ${formPicker('main', formsIn, S.forms)}
-    <select id="f-area" data-change="area" aria-label="${T('Area', 'エリア')}">${opt('', T('All areas', 'すべてのエリア'), S.area)}${Object.entries(AREAS).map(([k, a]) => opt(k, T(a[0], a[1]), S.area)).join('')}</select>
+    <select id="f-area" data-change="area" aria-label="${T('Area', 'エリア')}">${opt('', T('Tokyo area and day trips', '首都圏と日帰り圏'), S.area)}${Object.entries(AREAS).map(([k, a]) => opt(k, T(a[0], a[1]), S.area)).join('')}</select>
     <select id="f-price" data-change="band" aria-label="${T('Price point', '価格帯')}">${opt('', T('Any price (cheapest seat)', '価格帯指定なし（最安席）'), S.band)}${Object.entries(BANDS).map(([k, b]) => opt(k, T(b[0], b[1]), S.band)).join('')}</select>
   </div>${lensChips()}`;
 }
@@ -527,7 +531,7 @@ const pickList = picks => `<div class="picks">${picks.map(p => `<div class="pick
 const weekBanner = () => `<a class="learnbar weekbar" href="#this-week"><span class="ico" aria-hidden="true">週</span><span><b>${T('This week: a five-minute digest', '今週のダイジェスト（5分で読めます）')}</b><small>${T('What opens, which tickets go on sale, last chances and a few picks.', '初日を迎える公演、チケット発売、まもなく終了の公演、おすすめをまとめました。')}</small></span></a>`;
 V['this-week'] = () => {
   const end = addDays(TODAY, 14), mon = weekStart();
-  const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled');
+  const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled' && !isFar(l));
   const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
   const row = (l, when, extra, act) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
