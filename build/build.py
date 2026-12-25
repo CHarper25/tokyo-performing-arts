@@ -454,7 +454,10 @@ for g in tab("Visitor Guides"):
                   "sources": re.findall(r"https?://\S+", g.get("Sources (official pages)", "")),
                   "read": g.get("Sources read on", ""), "by": by, "on": g.get("Checked on", "")}
 
-data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "stages": stages, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+# Freshness limits for the site, in days since "Last checked". Past "label" an upcoming listing shows "Please confirm";
+# past "hide" it is left out of the lists until it is rechecked. Ended listings are never affected. Change them here only.
+STALE_DAYS = {"label": 45, "hide": 60}
+data = {"stale": STALE_DAYS, "enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "stages": stages, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

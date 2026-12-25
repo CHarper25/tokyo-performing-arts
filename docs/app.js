@@ -85,8 +85,18 @@ const THEMES = {
   'noh-demons': ['Demons and spectacle', '鬼・霊験 (五番目物)', 'Fifth-category Noh. Fast finales with demons, goblins and other supernatural beings, traditionally closing a programme.', '五番目物（切能）。鬼や天狗などが登場する、番組の最後を飾るテンポの速い曲です。'] };
 
 // ---------- data access ----------
-const pool = () => D.listings.filter(l => S.preview || l.verified);
+const pool = () => D.listings.filter(l => S.preview || shown(l));
 const upcoming = l => l.end >= TODAY;
+// Freshness. Every listing carries the date it was last checked against its source. An upcoming listing that has
+// gone too long without a recheck first gets a "Please confirm" label, then drops out of the lists. Nothing is
+// deleted: the row stays in the data, its own page still opens (with a warning), and it comes back by itself as
+// soon as it is rechecked. The two limits, in days, come from the data file and are set in build/build.py.
+const STALE = () => D.stale || { label: 45, hide: 60 };
+const checkAge = l => (/^\d{4}-\d{2}-\d{2}/.test(l.checked || '') ? Math.round((Date.parse(TODAY) - Date.parse(l.checked.slice(0, 10))) / 864e5) : null);
+// '' = fresh, 'confirm' = labelled, 'hidden' = left out of the lists. A listing with no readable check date is labelled, never hidden.
+const staleState = l => { if (!upcoming(l)) return ''; const a = checkAge(l); return a == null ? 'confirm' : a > STALE().hide ? 'hidden' : a > STALE().label ? 'confirm' : ''; };
+const shown = l => l.verified && staleState(l) !== 'hidden';
+const staleBadge = l => (staleState(l) ? `<span class="badge b-stale">${T('Please confirm', '要確認')}</span>` : '');
 // Price points: bands on the cheapest full-price seat of each listing.
 const BANDS = { u3: ['Under ¥3,000', '3,000円未満', 0, 2999], b35: ['¥3,000 to ¥4,999', '3,000〜4,999円', 3000, 4999], b58: ['¥5,000 to ¥7,999', '5,000〜7,999円', 5000, 7999], o8: ['¥8,000 and up', '8,000円以上', 8000, Infinity], na: ['Price not announced', '料金未発表'] };
 const inBand = (l, k) => (k === 'na' ? l.minPrice == null : l.minPrice != null && l.minPrice >= BANDS[k][2] && l.minPrice <= BANDS[k][3]);
@@ -116,7 +126,7 @@ const visible = () => pool().filter(l => passes(l));
 const statusOf = l => (l.end < TODAY ? 'Ended' : l.status);
 const STATUS = { 'Announced': ['b-ann', 'Announced', '発表済'], 'On sale': ['b-on', 'On sale', '発売中'], 'Limited availability': ['b-lim', 'Limited', '残りわずか'],
   'Sold out': ['b-sold', 'Sold out', '完売'], 'Ended': ['b-end', 'Ended', '終了'], 'Running': ['b-on', 'Running now', '上演中'], 'Cancelled': ['b-can', 'Cancelled', '中止'] };
-function badge(l) { const s = STATUS[statusOf(l)] || ['b-ann', statusOf(l), statusOf(l)]; return `<span class="badge ${s[0]}">${esc(T(s[1], s[2]))}</span>`; }
+function badge(l) { const s = STATUS[statusOf(l)] || ['b-ann', statusOf(l), statusOf(l)]; return `<span class="badge ${s[0]}">${esc(T(s[1], s[2]))}</span>` + staleBadge(l); }
 // Calendar feed of sale dates, written by build/ics.py at each publish.
 const FEED = 'charper25.github.io/tokyo-performing-arts/sale-dates.ics';
 const KIND = { presale: ['Presale', '先行販売'], lottery: ['Lottery', '抽選'], general: ['General sale', '一般発売'] };
@@ -558,7 +568,7 @@ V['book-soon'] = () => {
 // right between weekly updates. Picks are hand-written (Weekly Picks tab of the Sheet). Verified listings only.
 const weekStart = () => addDays(TODAY, -dow(TODAY)); // this week's Monday, Japan time
 function weekPicks() {
-  const live = (D.picks || []).map(p => Object.assign({ l: D.listingBy[p.id] }, p)).filter(p => p.l && p.l.verified && p.week <= weekStart() && upcoming(p.l) && statusOf(p.l) !== 'Cancelled');
+  const live = (D.picks || []).map(p => Object.assign({ l: D.listingBy[p.id] }, p)).filter(p => p.l && shown(p.l) && p.week <= weekStart() && upcoming(p.l) && statusOf(p.l) !== 'Cancelled');
   const week = live.map(p => p.week).sort().pop();
   return live.filter(p => p.week === week);
 }
@@ -566,7 +576,7 @@ const pickList = picks => `<div class="picks">${picks.map(p => `<div class="pick
 const weekBanner = () => `<a class="learnbar weekbar" href="#this-week"><span class="ico" aria-hidden="true">週</span><span><b>${T('This week: a five-minute digest', '今週のダイジェスト（5分で読めます）')}</b><small>${T('What opens, which tickets go on sale, last chances and a few picks.', '初日を迎える公演、チケット発売、まもなく終了の公演、おすすめをまとめました。')}</small></span></a>`;
 V['this-week'] = () => {
   const end = addDays(TODAY, 14), mon = weekStart();
-  const list = D.listings.filter(l => l.verified && upcoming(l) && statusOf(l) !== 'Cancelled' && !isFar(l));
+  const list = D.listings.filter(l => shown(l) && upcoming(l) && statusOf(l) !== 'Cancelled' && !isFar(l));
   const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
   const row = (l, when, extra, act) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
@@ -819,8 +829,8 @@ V.plays = () => {
 // The deep dive: fixed sections, each filled from its own column in the sheet, or marked as not written yet.
 // Tells the reader when unverified listings exist but are hidden from the public view.
 function hiddenNote(test) {
-  const n = S.preview ? 0 : D.listings.filter(l => !l.verified && upcoming(l) && test(l)).length;
-  return n ? `<p class="note">${T(`${n} more unverified ${n === 1 ? 'listing is' : 'listings are'} hidden. Tick the preview box at the top of the page to see ${n === 1 ? 'it' : 'them'}.`, `未確認の公演が${n}件あります。上部のスイッチで表示できます。`)}</p>` : '';
+  const n = S.preview ? 0 : D.listings.filter(l => !shown(l) && upcoming(l) && test(l)).length;
+  return n ? `<p class="note">${T(`${n} more ${n === 1 ? 'listing is' : 'listings are'} hidden, either not yet confirmed or waiting for a recheck. Tick the preview box at the top of the page to see ${n === 1 ? 'it' : 'them'}.`, `未確認または再確認待ちの公演が${n}件あります。上部のスイッチで表示できます。`)}</p>` : '';
 }
 // Related plays (the Sheet's "Play Links" tab). A link is stored once, from one play to another, and shown on both pages:
 // the first label is used on the "from" play's page, the second on the "to" play's page.
@@ -1099,6 +1109,8 @@ V.listing = id => {
       ${!/^\d{4}/.test(l.general) && l.general ? `<p class="meta">${T('General sale: ', '一般発売：')}${esc(J(l, 'general'))}</p>` : ''}
     </div>
     <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${enField(l.credit)}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
+    ${staleState(l) === 'hidden' ? `<p class="note stale-note">${T(`We have not been able to recheck this listing since ${fmt(l.checked, true)}, so it has been left out of the lists. Confirm every detail on the official page.`, `${fmt(l.checked, true)}以降、この公演を再確認できていないため、一覧から外しています。内容は必ず公式ページでご確認ください。`)}</p>`
+      : staleState(l) === 'confirm' ? `<p class="note stale-note">${T('It has been a while since we last checked this listing. Details may have changed, so please confirm on the official page.', '最終確認から時間が経っています。内容が変わっている可能性がありますので、公式ページでご確認ください。')}</p>` : ''}
     <p class="trust">${T('Last checked ', '最終確認日 ')}${esc(fmt(l.checked, true))}${l.source ? ` · ${T('Source', '出典')}: <a href="${esc(l.source)}" rel="noopener">${esc(host(l.source))}</a>` : ''}</p>
     <p class="trust">${T('Is a date, price or link wrong? ', '日程・料金・リンクに誤りがありましたら ')}${reportLink(l.id, l.ja, T('Report a mistake in this listing', 'この公演の誤りを報告'))}</p>
   </div></div>`;
@@ -1191,10 +1203,10 @@ It is an independent guide. It does not sell tickets and is not connected to any
 
 当サイトは独立したガイドです。チケットの販売は行っておらず、劇場・団体・プレイガイドとの関係はありません。`))}
   ${part(T('How listings are checked', '掲載内容の確認方法'), T(
-`A listing appears here once its details have been confirmed on the organiser's, the venue's or an official ticketing page. Every listing page shows that source and the date it was last checked. The data is refreshed every week; this copy was made on ${fmt(D.built, true)}. ${ver} listings are confirmed at present.
+`A listing appears here once its details have been confirmed on the organiser's, the venue's or an official ticketing page. Every listing page shows that source and the date it was last checked. The data is refreshed every week; this copy was made on ${fmt(D.built, true)}. ${ver} listings are confirmed at present. An upcoming listing that we have not rechecked for more than ${STALE().label} days carries a "Please confirm" label, and after ${STALE().hide} days it is left out of the lists until it has been checked again.
 
 Dates, casts and prices change, and popular performances sell out. Always confirm on the official page before you book or travel.`,
-`主催者・会場・公式チケットサイトのいずれかで内容を確認できた公演を掲載しています。各公演ページに、確認に使ったページと最終確認日を記しています。データは毎週更新しており、現在の内容は${fmt(D.built, true)}時点のものです。確認済みの公演は現在${ver}件です。
+`主催者・会場・公式チケットサイトのいずれかで内容を確認できた公演を掲載しています。各公演ページに、確認に使ったページと最終確認日を記しています。データは毎週更新しており、現在の内容は${fmt(D.built, true)}時点のものです。確認済みの公演は現在${ver}件です。${STALE().label}日を超えて再確認できていない今後の公演には「要確認」のラベルを付け、${STALE().hide}日を超えると、再確認できるまで一覧から外します。
 
 日程・出演者・料金は変更されることがあり、人気公演は売り切れることもあります。ご予約やお出かけの前に、必ず公式ページでご確認ください。`))}
   ${part(T('Listings not yet confirmed', '未確認の公演'), T(
@@ -1238,7 +1250,7 @@ function chrome(view) {
   document.documentElement.dataset.look = S.look; $('app').dataset.view = view;
   const ver = D.listings.filter(l => l.verified).length, un = D.listings.length - ver;
   $('proto').innerHTML = `<span>${T(`<b>${ver} listings</b> confirmed on official pages`, `公式ページで確認済みの公演 <b>${ver}件</b>`)}</span>
-    <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also show ${un} not yet confirmed`, `未確認の${un}件も表示`)}</label>
+    <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also show ${D.listings.filter(l => !shown(l)).length} not yet confirmed or waiting for a recheck`, `未確認・再確認待ちの${D.listings.filter(l => !shown(l)).length}件も表示`)}</label>
     <a href="#about">${T('About this guide', 'このサイトについて')}</a>`;
   const here = (location.hash.match(/^#listing-(.+)$/) || [])[1], hl = here && D.listings.find(l => l.id === decodeURIComponent(here));
   $('foot').innerHTML = T(`Data snapshot ${D.built}. Always confirm details on the official booking page.`, `データ取得日 ${D.built}。詳細は必ず公式ページでご確認ください。`)
