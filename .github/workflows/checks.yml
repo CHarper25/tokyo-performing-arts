@@ -1,0 +1,43 @@
+# Runs the checks before publishing on every pull request, and again on every change to main.
+# On a pull request a red cross here means: do not merge. The checks themselves are in scripts/check_site.py.
+name: Checks before publishing
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # the drop check compares with the last published version, so it needs the history
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the test browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+      - name: Work out which version to compare with
+        id: base
+        env:
+          EVENT: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then ref="$PR_BASE"
+          elif [ "$EVENT" = "push" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then ref="$BEFORE"
+          else ref="HEAD~1"; fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - name: Run the checks
+        env:
+          BASE: ${{ steps.base.outputs.ref }}
+        run: python3 scripts/check_site.py --base "$BASE"
