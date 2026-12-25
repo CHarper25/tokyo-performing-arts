@@ -118,6 +118,8 @@ main:focus { outline: none; }
 .b-end { background: var(--paper); color: var(--muted); border-color: var(--line); text-decoration: line-through; }
 .b-unv { background: var(--warn-bg); color: var(--warn); border: 1px dashed var(--warn); }
 .b-far { background: none; color: var(--ink); border: 1px solid currentColor; }
+.b-stale { background: none; color: var(--warn); border: 1px dashed var(--warn); }
+.stale-note { border-left: 3px solid var(--warn); padding-left: 10px; }
 .sale { font-size: .84rem; color: var(--warn); font-weight: 700; }
 .sale::before { content: "◆ "; }
 .f-noh { --fc: var(--f-noh); } .f-kyogen { --fc: var(--f-kyogen); } .f-bunraku { --fc: var(--f-bunraku); }

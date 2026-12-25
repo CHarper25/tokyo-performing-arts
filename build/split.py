@@ -11,7 +11,7 @@ build.py calls write_split() itself. To split a data.json made before this scrip
 """
 import json, os, sys
 
-FIRST = ("built", "listings", "venues", "forms", "picks", "enMap")
+FIRST = ("built", "stale", "listings", "venues", "forms", "picks", "enMap")
 MORE_NAME = "data-more.json"
 
 
