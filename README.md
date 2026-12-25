@@ -25,6 +25,45 @@ Every Monday morning (Tokyo time), and whenever asked, a scheduled run reads the
 removes the private columns, rebuilds `data/` and `docs/data.json`, and saves the result as one commit.
 The commit history is therefore a week-by-week record of how the listings changed.
 
+## Checks before publishing
+
+Nothing reaches the public site without passing one script, `scripts/check_site.py`. It looks for the three
+things that would do real harm, and stops with a list of `FAIL` lines if it finds any.
+
+| Group | What it catches |
+|---|---|
+| Files and data | A missing or unreadable file, a listing with no ID, title, date, art form or venue, the same ID twice |
+| Privacy | A private column, a raw dump of the Sheet, a picture that is not in `scripts/cleared_images.json`, or a site that shows unverified listings by default |
+| Sudden drops | A count (listings, listings per art form, plays, performers, venues and so on) that falls by more than 10% and by 3 or more, or falls to zero, since the last published version |
+| Pages | Every kind of page is drawn in a real browser, in English, Japanese and at phone width (about 300 pages); a page that is empty, shows "Page not found" or throws an error fails |
+
+It runs in two places:
+
+- **On every pull request** (GitHub runs it; see the "Checks before publishing" line at the bottom of the pull request).
+  A red cross means the change must not be merged.
+- **In every copy from the Sheet**, after the files are built and before they are committed:
+  `python3 scripts/check_site.py --dump <raw dump>`. With the raw dump at hand it also searches the public
+  files for the actual text of every private cell. If it fails, nothing is committed.
+
+GitHub runs it once more after each change to `main`, as an alarm in case a step was skipped.
+
+### When a drop is intended
+
+Counts sometimes fall on purpose, for example when an art form is archived. Write the drop down in
+`scripts/expected_drops.json`, in the same pull request or copy, and the check lets exactly that drop through:
+
+```json
+[
+  { "count": "listings: jazz", "lowest": 0,
+    "reason": "Jazz listings archived", "asked_by": "Cole, 25 Dec 2026", "expires": "2027-01-08" }
+]
+```
+
+`count` is the name printed in the `FAIL` line, `lowest` is how far it may fall, and after `expires` the entry
+stops working, so an old permission can never excuse a new accident. One entry is needed for each count that
+fails (an archived art form can also pull down `listings: all`). Only a person's request is a reason; "the
+check was in the way" is not.
+
 ## Sale-date calendar feed
 
 `docs/sale-dates.ics` is a calendar anyone can subscribe to, so ticket sale dates show up in their own calendar app:
