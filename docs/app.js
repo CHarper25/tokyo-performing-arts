@@ -1255,6 +1255,7 @@ const pageHtml = (view, arg) => (D.partial && !FIRST_VIEWS.includes(view)
   ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : V[view](arg));
 function render(keepScroll) {
   if (!keepScroll) S.fpOpen = '';
+  saveFilters();
   const [view, arg] = parse();
   chrome(view);
   const back = view === 'home' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
@@ -1337,6 +1338,37 @@ function adopt(d) {
   TITLES = null; REFS = null; // lookups made from plays, authors and works are rebuilt when next needed
   enPrepare(d);
 }
+// Chosen filters go into the address (?art=noh,kyogen&area=...&price=...&show=english), so a filtered view can be
+// bookmarked or sent to someone, and into the browser's memory for this visit, so they survive a reload.
+const FILTER_KEYS = ['art', 'area', 'price', 'show'];
+let LAST_Q = null;
+function filterQuery() {
+  const q = [];
+  if (S.forms.size) q.push('art=' + [...S.forms].join(','));
+  if (S.area) q.push('area=' + S.area);
+  if (S.band) q.push('price=' + S.band);
+  if (S.lens.size) q.push('show=' + [...S.lens].join(','));
+  return q.join('&');
+}
+function saveFilters() {
+  const q = filterQuery(); if (q === LAST_Q) return; LAST_Q = q;
+  try { sessionStorage.setItem('tsg-filters', q); } catch (e) {}
+  try {
+    const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
+    const all = rest.concat(q ? [q] : []).join('&');
+    history.replaceState(history.state, '', location.pathname + (all ? '?' + all : '') + location.hash);
+  } catch (e) {} // some embedded pages may not change their address; the visit memory above still works
+}
+function loadFilters() {
+  let q = new URLSearchParams(location.search);
+  if (!FILTER_KEYS.some(k => q.has(k))) { try { q = new URLSearchParams(sessionStorage.getItem('tsg-filters') || ''); } catch (e) {} }
+  const list = k => (q.get(k) || '').split(',').filter(Boolean);
+  S.forms = new Set(list('art').filter(k => FORMS[k]));
+  S.lens = new Set(list('show').filter(k => LENSES[k]));
+  if (AREAS[q.get('area')]) S.area = q.get('area');
+  if (BANDS[q.get('price')]) S.band = q.get('price');
+}
+loadFilters();
 const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
 getJson('data.json').then(d => {
   const more = d.more; delete d.more;
