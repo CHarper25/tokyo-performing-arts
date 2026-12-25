@@ -901,6 +901,7 @@ V.art = key => {
     ${FORM_IMG[key] ? `<figure class="formfig${FORM_IMG[key].contain ? ' icon' : ''}"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
     <p class="prose">${gloss(T(f.synEn, f.synJa), key, { ja: f.synJa })}</p>
     ${f.easyEn ? section(T('Enjoying it without Japanese', '日本語がわからなくても楽しむには'), easyBox(f)) : ''}
+    ${f.etqEn ? section(T('Etiquette and dress code', '鑑賞マナーと服装'), etqBox(f)) : ''}
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
 };
@@ -987,6 +988,13 @@ function easyBox(f, short) {
   const senses = paras.filter(p => /^<p><b>(What to (watch|listen)|How it works|見どころ|聴きどころ|しくみ)/.test(p));
   if (short) return (senses.length ? senses.join('') : paras[0]) + `<p><a href="#art-${f.key}">${esc(T('How to enjoy ' + f.en + ' without Japanese', f.ja + 'を日本語なしで楽しむには'))} →</a></p>`;
   return `<div class="follow-box"><p class="lead-in">${LOOK_BEYOND()}</p>${paras.join('')}${(f.easySrc || []).length ? `<p class="meta">${T('Drawn from, read ', '参考（確認日 ')}${esc(f.easyRead || '')}${T(': ', '）：')}${f.easySrc.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>` : ''}</div>`;
+}
+
+// Etiquette and dress code for an art form (Art Forms tab), one "Label: sentence" per line, with its sources.
+function etqBox(f) {
+  const t = f && T(f.etqEn, f.etqJa || f.etqEn); if (!t) return '';
+  const paras = t.split('\n').filter(Boolean).map(p => { const i = p.search(/[:：]/); return `<p>${i > 0 && i < 60 ? `<b>${esc(p.slice(0, i + 1))}</b>${esc(p.slice(i + 1))}` : esc(p)}</p>`; });
+  return `<div class="follow-box"><p class="lead-in">${T('House rules differ from venue to venue. These are what the pages named below say, so check your ticket and the venue as well.', '決まりは会場によって異なります。以下は下記のページに書かれている内容です。チケットや会場の案内もあわせて確認してください。')}</p>${paras.join('')}${(f.etqSrc || []).length ? `<p class="meta">${T('Drawn from, read ', '参考（確認日 ')}${esc(f.etqRead || '')}${T(': ', '）：')}${f.etqSrc.map(u => `<a href="${esc(u)}" rel="noopener">${esc(host(u))}</a>`).join(' · ')}</p>` : ''}</div>`;
 }
 
 // "Following the show without Japanese": what the organiser states about language, plus links to our story summaries.
