@@ -247,6 +247,11 @@ def lead_date(text):
 def date_note(text):
     m = re.match(r"\d{4}-\d{2}-\d{2}\s*\(?(.*?)\)?$", text or "", re.S)
     return m.group(1).strip() if m else ""
+# Practical details that have a Japanese twin column in the Sheet: site field name -> English column header.
+JA_DETAIL = {"city": "City / ward", "station": "Nearest station", "times": "Performance times", "runtime": "Running time",
+             "prices": "Ticket prices by seat class", "student": "Student / under-25 prices",
+             "presale": "Presale and lottery windows", "general": "General sale date", "where": "Where to book",
+             "lang": "Language access", "group": "Group booking"}
 listings = []
 for l in listings_raw:
     notes = l.get("Source conflicts / open questions", "")
@@ -296,6 +301,9 @@ for l in listings_raw:
         "runtime": l["Running time"], "prices": l["Ticket prices by seat class"], "student": student_text,
         "presale": presale, "general": l["General sale date"], "where": l["Where to book"],
         "bookUrl": l["Official booking link"] if l["Official booking link"].startswith("http") else "",
+        # Japanese wording of the practical details, from the "... (JA)" columns at the end of each listings tab.
+        # An empty cell is left empty here; the site then shows the English text instead.
+        **{key + "Ja": l.get(col + " (JA)", "") for key, col in JA_DETAIL.items()},
         "lang": lang, "group": group, "family": "family" in l["Audience flags"].lower(),
         "status": "Running" if l["Status"].startswith("Running") else l["Status"], "source": l["Source link"] if l["Source link"].startswith("http") else "",
         "checked": l["Last checked"], "noteEn": l["Note (EN)"], "noteJa": l["Note (JA)"],
@@ -316,6 +324,12 @@ for l in listings_raw:
     assert not PRIVATE & set(rec), "private column leaked"
     if ISO.match(rec["start"]):
         listings.append(rec)
+# The Venues tab holds the area and station in English only, so a venue borrows the Japanese wording
+# from one of its listings whose English text is the same.
+ja_place = {(col, l[col]): l.get(col + " (JA)", "") for l in listings_raw for col in ("City / ward", "Nearest station") if l.get(col + " (JA)")}
+for v in venues.values():
+    v["cityJa"] = ja_place.get(("City / ward", v["city"]), "")
+    v["stationJa"] = ja_place.get(("Nearest station", v["station"]), "")
 listings.sort(key=lambda r: (r["start"], r["id"]))
 
 forms = [{"key": form_keys(f["Art form (EN)"])[0], "en": f["Art form (EN)"], "ja": f["Art form (JA)"],
