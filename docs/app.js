@@ -15,6 +15,9 @@ try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorag
 
 // ---------- small helpers ----------
 const T = (en, ja) => (S.lang === 'ja' ? ja : en);
+// A practical detail of a listing or venue (station, times, prices...). In Japanese view it is the Japanese text from
+// the Sheet's "(JA)" column (field name + 'Ja'); where that is empty, the English text is shown rather than nothing.
+const J = (o, k) => (S.lang === 'ja' && o[k + 'Ja']) || o[k];
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = id => document.getElementById(id);
 const PHONE = () => innerWidth < 720; // same width at which the style sheet switches to the phone layout
@@ -59,7 +62,7 @@ const AREAS = { central: ['Central Tokyo (23 wards)', '東京23区'], tama: ['Ta
 // Listings outside the Tokyo area and its day trips (city ends in "(nationwide)" in the Sheet). They stay out of the date views
 // unless the Area filter asks for them, so "this weekend" never offers a show on another island.
 const isFar = l => (D.venueBy[l.venue] || {}).area === 'nationwide';
-const farTag = l => (isFar(l) ? `<span class="badge b-far">${esc(T('Outside the Tokyo area', '首都圏外'))} · ${esc(l.city.replace(/\s*\(nationwide\)/i, ''))}</span>` : '');
+const farTag = l => (isFar(l) ? `<span class="badge b-far">${esc(T('Outside the Tokyo area', '首都圏外'))} · ${esc(J(l, 'city').replace(/\s*(\(nationwide\)|（全国）)/i, ''))}</span>` : '');
 const LENSES = {
   english: { en: 'English support', ja: '英語サポート', test: l => l.english || l.forms.includes('english'),
     whyEn: 'Listings whose language notes mention English subtitles, an English earphone guide, English commentary, or performance in English.',
@@ -87,6 +90,19 @@ const upcoming = l => l.end >= TODAY;
 // Price points: bands on the cheapest full-price seat of each listing.
 const BANDS = { u3: ['Under ¥3,000', '3,000円未満', 0, 2999], b35: ['¥3,000 to ¥4,999', '3,000〜4,999円', 3000, 4999], b58: ['¥5,000 to ¥7,999', '5,000〜7,999円', 5000, 7999], o8: ['¥8,000 and up', '8,000円以上', 8000, Infinity], na: ['Price not announced', '料金未発表'] };
 const inBand = (l, k) => (k === 'na' ? l.minPrice == null : l.minPrice != null && l.minPrice >= BANDS[k][2] && l.minPrice <= BANDS[k][3]);
+const runDays = l => Math.round((Date.parse(l.end || l.start) - Date.parse(l.start)) / 864e5);
+// Where the booking button goes. Some rows only have a ticket seller's or organiser's front page as the booking link.
+// The button then goes to the event's own official page (the page the listing was checked against), which says how to book,
+// and the front page is offered as a second link. With neither, the button says plainly that it is a front page.
+const isFront = u => { try { const x = new URL(u); return x.pathname.length < 2 && !x.search && !/\.peatix\.com$/.test(x.hostname); } catch (e) { return false; } };
+function bookTarget(l) {
+  if (!l.bookUrl) return null;
+  if (!isFront(l.bookUrl)) return { url: l.bookUrl, label: T('Book on the official site', '公式サイトで予約') };
+  if ((l.verified || l.partly) && l.source && !isFront(l.source) && !/fan\.coocan\.jp|prtimes\.jp|instagram\.com/.test(l.source))
+    return { url: l.source, label: T('How to book: official event page', '公式の公演ページで予約方法を見る'), front: l.bookUrl };
+  return { url: l.bookUrl, label: T('Official site (front page)', '公式サイト（トップページ）'), frontOnly: true };
+}
+const bookBtn = l => { const b = bookTarget(l); return b ? `<a class="btn primary" href="${esc(b.url)}" rel="noopener">${b.label} ↗</a>` : ''; };
 const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin === 0;
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
@@ -216,7 +232,7 @@ function card(l) {
       <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span></div>
       <h3>${esc(title(l))}</h3>
       ${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
-      <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(l.station) : ''}</div>
+      <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}</div>
       <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}${farTag(l)}
         ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
       ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}${s.date >= TODAY && s.time ? ' · ' + esc(saleTime(s)) : ''}</div>` : ''}
@@ -437,7 +453,8 @@ V.home = () => {
   const list = visible().filter(upcoming);
   const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
   const wkStart = dow(TODAY) === 6 ? TODAY : sat, wkEnd = dow(TODAY) === 6 ? TODAY : sun;
-  const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart);
+  // One-off events first, months-long runs last: a visitor asking about this weekend wants what is only on this weekend.
+  const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start));
   const two = addDays(TODAY, 14);
   const soon = list.filter(l => l.start <= two);
   const picks = weekPicks();
@@ -549,7 +566,7 @@ V['this-week'] = () => {
   const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
   const row = (l, when, extra, act) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
-      <span class="act">${act || ''}${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
+      <span class="act">${act || ''}${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(bookTarget(l).url)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
   const rows = (items, empty) => (items.length ? `<div class="wklist">${items.join('')}</div>` : `<p class="empty">${esc(empty)}</p>`);
   const picks = weekPicks();
   const opening = list.filter(l => l.start >= TODAY && l.start <= end).sort((a, b) => a.start.localeCompare(b.start));
@@ -624,14 +641,14 @@ V.venues = () => {
   const up = pool().filter(upcoming), n = s => up.filter(l => l.venue === s).length;
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Venues', '会場')])}<h1>${T('Venues', '会場')}</h1><p class="lead">${T('Theatres, temples and halls by area. Each venue page has a Google Maps link.', 'エリア別の会場一覧です。各会場ページにGoogleマップへのリンクがあります。')}</p></div>` +
     Object.entries(AREAS).map(([k, a]) => { const vs = D.venues.filter(v => v.area === k); return vs.length ? section(T(a[0], a[1]), `<div class="rows">${vs.map(v =>
-      `<a class="row" href="#venue-${v.slug}"><span class="t">${esc(venueName(v))}${S.lang === 'en' ? `<small lang="ja">${esc(v.ja)}</small>` : ''}</span><span class="m">${esc(v.city)}${v.station ? ' · ' + esc(v.station) : ''}</span><span class="r">${n(v.slug)} ${T('upcoming', '件')}</span></a>`).join('')}</div>`) : ''; }).join('');
+      `<a class="row" href="#venue-${v.slug}"><span class="t">${esc(venueName(v))}${S.lang === 'en' ? `<small lang="ja">${esc(v.ja)}</small>` : ''}</span><span class="m">${esc(J(v, 'city'))}${v.station ? ' · ' + esc(J(v, 'station')) : ''}</span><span class="r">${n(v.slug)} ${T('upcoming', '件')}</span></a>`).join('')}</div>`) : ''; }).join('');
 };
 V.venue = slug => {
   const v = D.venueBy[slug]; if (!v) return V.missing();
   const ls = pool().filter(l => l.venue === slug), up = ls.filter(upcoming);
   const links = [[T('Official site', '公式サイト'), v.site], [T('Schedule', '公演スケジュール'), v.schedule], [T('Tickets', 'チケット'), v.ticketing]].filter(x => /^https?:/.test(x[1]));
   return `<div class="sec">${crumb([T('Venues', '会場'), 'venues'], [venueName(v)])}<h1>${esc(venueName(v))}</h1>${S.lang === 'en' ? `<p class="jatitle ja" lang="ja">${esc(v.ja)}</p>` : ''}</div>
-  <div class="facts-box">${kv([[T('Area', 'エリア'), v.city], [T('Nearest station', '最寄り駅'), v.station], [T('Address', '住所'), [v.postal ? '〒' + v.postal : '', T(v.addrEn || v.addrJa, v.addrJa || v.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && v.addrJa && v.addrEn ? '\n' + v.addrJa : '')],
+  <div class="facts-box">${kv([[T('Area', 'エリア'), J(v, 'city')], [T('Nearest station', '最寄り駅'), J(v, 'station')], [T('Address', '住所'), [v.postal ? '〒' + v.postal : '', T(v.addrEn || v.addrJa, v.addrJa || v.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && v.addrJa && v.addrEn ? '\n' + v.addrJa : '')],
     [T('Map', '地図'), v.maps ? `<a href="${esc(v.maps.replace(/[^!-~]/g, encodeURIComponent))}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : mapLink(v.ja, v.city), true],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(' · '), true]])}</div>
   ${v.addrJa || v.addrEn ? '' : `<p class="note">${T('The street address has not been checked on the venue’s own page yet. The map link searches on the venue’s name.', '住所は公式ページで未確認です。地図リンクは会場名で検索します。')}</p>`}
@@ -952,10 +969,10 @@ V.students = () => {
   const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
     <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
-    <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(l.station) : ''}</div>
-    <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(l.student)}</b>` : T('None recorded', '記録なし')}</dd>
+    <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
+    <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(J(l, 'student'))}</b>` : T('None recorded', '記録なし')}</dd>
       <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(fromPrice(l.minPrice)) : T('not announced', '未発表')}</dd>
-      <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(l.lang) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
+      <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(J(l, 'lang')) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
     <h1>${T('For students in Japan', '留学生・学生の方へ')}</h1>
     <p class="lead">${T('Studying abroad in Japan, or a student here? These upcoming performances list a student or youth price. Each one shows the reduced price next to the full price, and what the organiser says about English or other language support.', '日本に留学中の方、学生の方へ。学生料金・若者向け料金のある今後の公演を集めました。一般料金と並べて表示し、英語などの言語サポートについて主催者の記載も載せています。')}</p>
@@ -1050,12 +1067,12 @@ V.listing = id => {
       <div class="meta"><span class="tag">${esc(formLabel(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified: not yet confirmed on an official page', '未確認：公式ページで未確認')}</span>`}</div>
       <h1>${esc(title(l))}</h1>
       ${S.lang === 'en' ? `<div class="jatitle ja" lang="ja">${esc(l.ja)}</div>${l.en && !l.enOfficial ? `<div class="meta">${T('English title is our own translation, not an official one.', '')}</div>` : ''}` : ''}
-      ${l.bookUrl ? `<div><a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a></div>` : ''}
+      ${l.bookUrl ? `<div>${bookBtn(l)}</div>` : ''}
     </div></div></div>
   <div class="detail"><div>
-    <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), l.times], [T('Running time', '上演時間'), l.runtime],
-      [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(l.city)}${l.station ? ' · ' + esc(l.station) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
-      [T('Prices', '料金'), l.prices], [T('Student and under-25', '学生・U25'), l.student], [T('Group booking', '団体予約'), l.group],
+    <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
+      [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(J(l, 'city'))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
+      [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), J(l, 'student')], [T('Group booking', '団体予約'), J(l, 'group')],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
     ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0], { ja: l.noteJa })}</p>`) : ''}
     ${followBox(l)}
@@ -1070,11 +1087,12 @@ V.listing = id => {
       <p class="note">${T('Who plays which role is shown only where the organiser has published it and we have recorded it. Names without a link have no profile in the database yet.', '配役は主催者が発表し、当データベースに記録済みのもののみ表示します。リンクのない名前はプロフィール未登録です。')}${S.lang === 'en' && (l.cast || []).concat(...l.prog.map(p => p.cast || [])).some(c => JA_RE.test(c.name) && !(D.personBy[c.id] || {}).romaji && !en(c.name).any) ? ' A name shown only in Japanese is one whose reading we have not yet confirmed from an official source, so we do not guess it.' : ''}</p>`) : ''}
   </div><div>
     <div class="panel">
-      ${l.bookUrl ? `<a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a>` : `<span class="empty">${T('No official booking link recorded yet.', '公式予約リンクは未登録です。')}</span>`}
-      ${l.where ? `<p class="meta">${esc(l.where)}</p>` : ''}
+      ${l.bookUrl ? bookBtn(l) : l.minPrice === 0 ? `<p><b>${T('This event is free.', 'この催しは無料です。')}</b>${l.source ? ` <a href="${esc(l.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</p>` : `<span class="empty">${T('No official booking link recorded yet.', '公式予約リンクは未登録です。')}</span>`}
+      ${(b => b && b.front ? `<p class="meta">${T('Tickets are sold through ', 'チケット販売：')}<a href="${esc(b.front)}" rel="noopener">${esc(new URL(b.front).hostname.replace(/^www\./, ''))} ↗</a></p>` : b && b.frontOnly ? `<p class="meta">${T('We have no page for this event yet, so this link opens the organiser’s or seller’s front page.', 'この公演の個別ページは未登録のため、主催者または販売サイトのトップページが開きます。')}</p>` : '')(bookTarget(l))}
+      ${l.where ? `<p class="meta">${esc(J(l, 'where'))}</p>` : ''}
       <h3>${T('Sale timeline', '発売スケジュール')}</h3>${timeline}
-      ${l.presale && !/^(none|not )/i.test(l.presale) ? `<p class="meta">${esc(l.presale)}</p>` : ''}
-      ${!/^\d{4}/.test(l.general) && l.general ? `<p class="meta">${T('General sale: ', '一般発売：')}${esc(l.general)}</p>` : ''}
+      ${l.presale && !/^(none|not )/i.test(l.presale) ? `<p class="meta">${esc(J(l, 'presale'))}</p>` : ''}
+      ${!/^\d{4}/.test(l.general) && l.general ? `<p class="meta">${T('General sale: ', '一般発売：')}${esc(J(l, 'general'))}</p>` : ''}
     </div>
     <div class="panel"><h3>${T('Flyer', 'チラシ')}</h3>${l.img ? `<p><a href="${esc(l.img)}" rel="noopener">${T('View the flyer on the organiser’s site', '主催者サイトでチラシを見る')} ↗</a></p><p class="meta">${T('Image credit: ', '画像提供：')}${enField(l.credit)}</p>` : `<p class="empty">${T('No flyer recorded.', 'チラシは未登録です。')}</p>`}</div>
     <p class="trust">${T('Last checked ', '最終確認日 ')}${esc(fmt(l.checked, true))}${l.source ? ` · ${T('Source', '出典')}: <a href="${esc(l.source)}" rel="noopener">${esc(host(l.source))}</a>` : ''}</p>
@@ -1087,7 +1105,7 @@ V.search = () => {
   // Every word typed must appear somewhere in the text, in any order (so "noh shibuya" works).
   const words = q.split(/\s+/), has = (...xs) => { const t = xs.join(' ').toLowerCase(); return words.every(w => t.includes(w)); }, m = soonByPlay();
   const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' '))).sort((a, b) => upcoming(b) - upcoming(a)); // upcoming first, ended last
-  const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana)), rs = refs().all.filter(r => has(r.ja, r.kana, r.en, r.words.join(' ')));
+  const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city, v.cityJa)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana)), rs = refs().all.filter(r => has(r.ja, r.kana, r.en, r.words.join(' ')));
   return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1></div>
     ${section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし')))}
     ${ps.length ? section(T('Plays', '演目') + ` (${ps.length})`, `<div class="rows">${ps.slice(0, 15).map(p => playRow(p, m)).join('')}</div>`) : ''}
@@ -1180,7 +1198,7 @@ Dates, casts and prices change, and popular performances sell out. Always confir
 `ファンサイトの公演カレンダーや報道などで見つけたものの、公式ページではまだ確認できていない公演が${un}件あります。ページ上部のチェックボックスを入れると表示され、「未確認」のラベルが付きます。確定情報ではなく、手がかりとしてご利用ください。`))}
   ${part(T('Titles and translations', '題名と翻訳'), T(
 `Japanese titles, company names and venue names are kept exactly as the organiser writes them, because that is what you need in order to search and book. Where no official English title exists we give our own translation and say so on the listing page.`,
-`公演名・団体名・会場名は、検索や予約に必要なため、主催者の表記のまま掲載しています。公式の英語題名がない場合は当サイトで訳し、その旨を公演ページに記しています。料金や時間などの実用情報は、現在のところ英語のみで掲載している項目があります。`))}
+`公演名・団体名・会場名は、検索や予約に必要なため、主催者の表記のまま掲載しています。公式の英語題名がない場合は当サイトで訳し、その旨を公演ページに記しています。`))}
   ${part(T('Pictures', '画像について'), T(
 `The picture for each art form is openly licensed or in the public domain, and its maker and licence are credited on that art form's page. Flyers are not copied to this site; listing pages link to the organiser's own image.`,
 `各芸能の紹介画像は、オープンライセンスまたはパブリックドメインのものを使用し、作者とライセンスをその芸能のページに明記しています。公演チラシは当サイトに転載せず、主催者の画像へのリンクを掲載しています。`))}
