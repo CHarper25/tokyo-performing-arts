@@ -1,0 +1,51 @@
+name: Suggest a show / 公演を提案
+description: Tell us about a live performance in the Tokyo area that is missing from the guide. / 掲載されていない首都圏の公演をお知らせください。
+title: "Show suggestion: "
+labels: ["show suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Every suggestion is checked against the organiser's official page before it is added, usually in the next Monday update. Shows only for children are not listed.
+
+        ありがとうございます。ご提案は主催者の公式ページで確認したうえで掲載します（通常は次の月曜の更新時）。お子さま限定の公演は掲載していません。
+  - type: input
+    id: show
+    attributes:
+      label: Show title / 公演名
+      description: The official title, in Japanese if it has one. / 正式な公演名（日本語名があれば日本語で）
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official page / 公式ページ
+      description: A link to the organiser's, venue's or ticket seller's page for this show. We cannot add a show without one. / 主催者・会場・チケット販売元のページ。リンクがない公演は掲載できません。
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates / 日程
+  - type: input
+    id: venue
+    attributes:
+      label: Venue / 会場
+  - type: input
+    id: form
+    attributes:
+      label: Art form / 芸能の種類
+      description: For example Noh, Kyogen, Kabuki, Bunraku, dance, theatre. / 例：能、狂言、歌舞伎、文楽、舞踊、演劇
+  - type: dropdown
+    id: who
+    attributes:
+      label: I am / ご自身について
+      options:
+        - A visitor or fan / 観客・ファン
+        - A student / 学生
+        - The organiser, venue or a performer / 主催者・会場・出演者
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else / そのほか
+      description: Student prices, English support, sale dates, or why it is worth seeing. / 学生料金、英語対応、発売日、おすすめの理由など

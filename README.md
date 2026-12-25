@@ -128,11 +128,13 @@ The art form pictures in `docs/img/` come from Wikimedia Commons and were approv
 | Drag and cabaret | `docs/img/drag.jpg` | Rob Young | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Tokyo_2013_Rainbow_Pride_(9409312304).jpg) |
 | Behind the scenes | `docs/img/backstage.jpg` | Asturio Cantabrio | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons page](https://commons.wikimedia.org/wiki/File:Yachiyoza_backyard_ac_(3).jpg) |
 
-## "Report a mistake" links
+## "Report a mistake" and "Suggest a show" links
 
-Every listing page and the footer of every page carry a "Report a mistake" link (English and Japanese). The link passes along the listing ID and the page address, so a report says exactly which record it is about.
+Every listing page and the footer of every page carry a "Report a mistake" link, and the footer and the About page carry a "Suggest a show" link (English and Japanese). A mistake report passes along the listing ID and the page address, so it says exactly which record it is about.
 
-Where reports go is set by `REPORT_FORM` near the top of `app.js` (edit the preview copy, then run `scripts/sync_site.py`):
+By default each link opens a new GitHub issue using a form in `.github/ISSUE_TEMPLATE/`. The form asks the right questions and adds a label: `mistake report` or `show suggestion`. The visitor needs a GitHub account. The Monday refresh reads the open issues with those labels; a suggested show is checked against the organiser's official page before it is added to the Sheet.
 
-- Empty (the default): the link opens a new GitHub issue on this repository with the details filled in. The visitor needs a GitHub account.
-- A Google Form "pre-filled link": the link opens the form instead, with no account needed. Make the pre-filled link by typing `LISTING_ID` in the form's "Listing ID" question and `PAGE_URL` in its "Page address" question; the site swaps those two words for the real values.
+To take reports without a GitHub account, set a Google Form link near the top of `app.js` (edit the preview copy, then run `scripts/sync_site.py`):
+
+- `REPORT_FORM`: the form's "pre-filled link", made by typing `LISTING_ID` in its "Listing ID" question and `PAGE_URL` in its "Page address" question; the site swaps those two words for the real values.
+- `SUGGEST_FORM`: the plain link to a suggestion form.
