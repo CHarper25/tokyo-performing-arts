@@ -1,0 +1,29 @@
+name: Report a mistake / 誤りを報告
+description: A date, price, link or anything else on the site is wrong. / 日程・料金・リンクなどの誤りをお知らせください。
+title: "Mistake report: "
+labels: ["mistake report"]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Listing ID / 公演ID
+      description: Filled in for you when you come from a listing page. Leave it empty otherwise. / 公演ページから開いた場合は自動で入ります。
+  - type: input
+    id: page
+    attributes:
+      label: Page address / ページのアドレス
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong? / 誤っている内容
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say? / 正しい内容
+  - type: input
+    id: check
+    attributes:
+      label: Where can we check it? / 確認できる公式ページ
+      description: A link to the official page, if you have one. / 公式ページのリンク（あれば）
