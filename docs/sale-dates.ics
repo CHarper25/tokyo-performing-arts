@@ -459,37 +459,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WRK-2027-01-02-presale-2026-12-15@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Applications open: Music Experience: Come\, See and Touch 2027 ｜ 
- 申込受付開始：音楽体験 きて、みて、さわって 2027
-DESCRIPTION:Music Experience: Come\, See and Touch 2027 / 音楽体験 き
- て、みて、さわって 2027\nPerformance 公演日: 2027-01-31 to 202
- 7-03-07\nVenue 会場: Suginami Higashida Junior High School music room (f
- inal presentation: Kinro Fukushi Kaikan hall\, Momoi) / 杉並区立東田
- 中学校 音楽室（発表会：勤労福祉会館ホール）\nPresale 
- and lottery 先行・抽選: Applications 15 Dec 2026 to 15 Jan 2027\, fir
- st come first served\, 20 places\nGeneral sale 一般発売: not applicabl
- e (by application)\nPrices 料金: ¥3\,000 for the six-session course (co
- vers insurance and lunch on presentation day)\nWhere to book 購入先: Em
- ail to the organiser (address on the Suginami City page) or the form on th
- e organiser's site\nOfficial booking page 公式: https://moto.lomo.jp/kok
- osugi/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
- arts/#listing-WRK-2027-01-02\nDetails last checked 2026-12-21. Sale dates 
- can change\, so confirm on the official page. 最終確認日 2026-12-21
- 。発売日は変更されることがあります。公式ページで
- ご確認ください。
-URL:https://moto.lomo.jp/kokosugi/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Applications open: Music Experience: Come\, See and Touch 2027
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:NOH-2027-02-06-general-2026-12-16@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261216
@@ -710,39 +679,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Last day to apply: 2nd Shoen no Kai (First Performances)
 TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:OPN-2027-01-03-presale-2026-12-20@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T013000Z
-SUMMARY:Presale opens: Open Rehearsal for School Students (Kanagawa Philhar
- monic\, Ongakudo Series 'Classic Modern' No. 38) ｜ 先行販売開始：
- 小中高校生のための公開リハーサル（神奈川フィル 音
- 楽堂シリーズ〈Classic Modern〉第38回）
-DESCRIPTION:Open Rehearsal for School Students (Kanagawa Philharmonic\, Ong
- akudo Series 'Classic Modern' No. 38) / 小中高校生のための公開
- リハーサル（神奈川フィル 音楽堂シリーズ〈Classic Moder
- n〉第38回）\nPerformance 公演日: 2027-01-30\nVenue 会場: Kanagawa
-  Prefectural Music Hall / 神奈川県立音楽堂 ホール\nPresale and 
- lottery 先行・抽選: Web form\, first come\, from 20 Dec 2026 10:00\; 
- or reply-paid postcard lottery\, to arrive by 13 Jan 2027\nGeneral sale 
- 一般発売: not applicable\nPrices 料金: Free\nWhere to book 購入先
- : Web form krs.bz/kanagawaaf/m/rehearsal-oubo\, or postcard to the hall\nO
- fficial booking page 公式: https://www.kanagawa-ongakudo.com/d/rehearsal
- 2701\nFull listing 詳細: https://charper25.github.io/tokyo-performing-ar
- ts/#listing-OPN-2027-01-03\nDetails last checked 2026-12-21. Sale dates ca
- n change\, so confirm on the official page. 最終確認日 2026-12-21。
- 発売日は変更されることがあります。公式ページでご
- 確認ください。
-URL:https://www.kanagawa-ongakudo.com/d/rehearsal2701
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: Open Rehearsal for School Students (Kanagawa Phi
- lharmonic\, Ongakudo Series 'Classic Modern' No. 38)
-TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1823,39 +1759,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OPN-2027-01-03-lottery-2027-01-13@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Lottery entry opens: Open Rehearsal for School Students (Kanagawa P
- hilharmonic\, Ongakudo Series 'Classic Modern' No. 38) ｜ 抽選受付開
- 始：小中高校生のための公開リハーサル（神奈川フィ
- ル 音楽堂シリーズ〈Classic Modern〉第38回）
-DESCRIPTION:Open Rehearsal for School Students (Kanagawa Philharmonic\, Ong
- akudo Series 'Classic Modern' No. 38) / 小中高校生のための公開
- リハーサル（神奈川フィル 音楽堂シリーズ〈Classic Moder
- n〉第38回）\nPerformance 公演日: 2027-01-30\nVenue 会場: Kanagawa
-  Prefectural Music Hall / 神奈川県立音楽堂 ホール\nPresale and 
- lottery 先行・抽選: Web form\, first come\, from 20 Dec 2026 10:00\; 
- or reply-paid postcard lottery\, to arrive by 13 Jan 2027\nGeneral sale 
- 一般発売: not applicable\nPrices 料金: Free\nWhere to book 購入先
- : Web form krs.bz/kanagawaaf/m/rehearsal-oubo\, or postcard to the hall\nO
- fficial booking page 公式: https://www.kanagawa-ongakudo.com/d/rehearsal
- 2701\nFull listing 詳細: https://charper25.github.io/tokyo-performing-ar
- ts/#listing-OPN-2027-01-03\nDetails last checked 2026-12-21. Sale dates ca
- n change\, so confirm on the official page. 最終確認日 2026-12-21。
- 発売日は変更されることがあります。公式ページでご
- 確認ください。
-URL:https://www.kanagawa-ongakudo.com/d/rehearsal2701
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lottery entry opens: Open Rehearsal for School Students (Kanaga
- wa Philharmonic\, Ongakudo Series 'Classic Modern' No. 38)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BUN-2027-02-01-general-2027-01-14@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20270114T010000Z
@@ -2002,67 +1905,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Last day to apply: Johanna related event: backstage tour
 TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:WRK-2027-01-02-close-2027-01-15@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Last day to apply: Music Experience: Come\, See and Touch 2027 ｜ 
- 申込締切：音楽体験 きて、みて、さわって 2027
-DESCRIPTION:Music Experience: Come\, See and Touch 2027 / 音楽体験 き
- て、みて、さわって 2027\nPerformance 公演日: 2027-01-31 to 202
- 7-03-07\nVenue 会場: Suginami Higashida Junior High School music room (f
- inal presentation: Kinro Fukushi Kaikan hall\, Momoi) / 杉並区立東田
- 中学校 音楽室（発表会：勤労福祉会館ホール）\nWindow 
- 受付期間: 2026-12-15 to 2027-01-15\nPresale and lottery 先行・抽
- 選: Applications 15 Dec 2026 to 15 Jan 2027\, first come first served\, 2
- 0 places\nGeneral sale 一般発売: not applicable (by application)\nPric
- es 料金: ¥3\,000 for the six-session course (covers insurance and lunch
-  on presentation day)\nWhere to book 購入先: Email to the organiser (ad
- dress on the Suginami City page) or the form on the organiser's site\nOffi
- cial booking page 公式: https://moto.lomo.jp/kokosugi/\nFull listing 詳
- 細: https://charper25.github.io/tokyo-performing-arts/#listing-WRK-2027-0
- 1-02\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
- れることがあります。公式ページでご確認ください。
-URL:https://moto.lomo.jp/kokosugi/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Last day to apply: Music Experience: Come\, See and Touch 2027
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:WRK-2027-03-01-presale-2027-01-15@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270115T010000Z
-DTEND:20270115T013000Z
-SUMMARY:Applications open: Children's Performing Arts Experience Day in Kiy
- ose ｜ 申込受付開始：こども芸能体験ひろば in きよせ
-DESCRIPTION:Children's Performing Arts Experience Day in Kiyose / こども
- 芸能体験ひろば in きよせ\nPerformance 公演日: 2027-03-20\nVen
- ue 会場: Kiyose Keyaki Hall / 清瀬けやきホール\nPresale and lott
- ery 先行・抽選: Applications 15 Jan 2027 10:00 to 20 Feb 2027 23:59\;
-  lottery if oversubscribed\; results by email around 1 Mar\nGeneral sale 
- 一般発売: not applicable (free\, by application)\nPrices 料金: Free 
- (advance application required)\nWhere to book 購入先: Online form on th
- e Geidankyo website or by email (subject 3/20参加申込)\nOfficial booki
- ng page 公式: https://edotokyo-dentogeinosai.jp/program/kodomogeinotaike
- nhiroba2027/\nFull listing 詳細: https://charper25.github.io/tokyo-perfo
- rming-arts/#listing-WRK-2027-03-01\nDetails last checked 2026-12-21. Sale 
- dates can change\, so confirm on the official page. 最終確認日 2026-1
- 2-21。発売日は変更されることがあります。公式ページ
- でご確認ください。
-URL:https://edotokyo-dentogeinosai.jp/program/kodomogeinotaikenhiroba2027/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Applications open: Children's Performing Arts Experience Day in
-  Kiyose
-TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -2934,37 +2776,6 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:WRK-2027-03-01-close-2027-02-20@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Last day to apply: Children's Performing Arts Experience Day in Kiy
- ose ｜ 申込締切：こども芸能体験ひろば in きよせ
-DESCRIPTION:Children's Performing Arts Experience Day in Kiyose / こども
- 芸能体験ひろば in きよせ\nPerformance 公演日: 2027-03-20\nVen
- ue 会場: Kiyose Keyaki Hall / 清瀬けやきホール\nWindow 受付期
- 間: 2027-01-15 to 2027-02-20\nPresale and lottery 先行・抽選: Applic
- ations 15 Jan 2027 10:00 to 20 Feb 2027 23:59\; lottery if oversubscribed\
- ; results by email around 1 Mar\nGeneral sale 一般発売: not applicable
-  (free\, by application)\nPrices 料金: Free (advance application require
- d)\nWhere to book 購入先: Online form on the Geidankyo website or by em
- ail (subject 3/20参加申込)\nOfficial booking page 公式: https://edot
- okyo-dentogeinosai.jp/program/kodomogeinotaikenhiroba2027/\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-WRK-202
- 7-03-01\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
-URL:https://edotokyo-dentogeinosai.jp/program/kodomogeinotaikenhiroba2027/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Last day to apply: Children's Performing Arts Experience Day in
-  Kiyose
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:KAB-2027-04-01-general-2027-02-21@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART:20270221T010000Z
@@ -3757,74 +3568,6 @@ TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:BAL-2027-07-01-presale-2027-04-24@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270424T010000Z
-DTEND:20270424T013000Z
-SUMMARY:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle Princ
- ess ｜ 先行販売開始：新国立劇場 こどものためのバレ
- エ劇場 2027『竜宮 りゅうぐう～亀の姫と季（とき）の
- 庭～』
-DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
- 国立劇場 こどものためのバレエ劇場 2027『竜宮 りゅう
- ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
- 027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
- a Palace / 新国立劇場 オペラパレス\nPresale and lottery 先行
- ・抽選: Atre members 24 Apr 2027 10:00 to 3 May 2027\; NNTT Members 25 
- Apr 2027 10:00 to 3 May 2027\nGeneral sale 一般発売: 2027-05-15 10:00\
- nPrices 料金: Adult (junior high and over): 1st floor ¥6\,600\, 2nd flo
- or ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to primary school): ¥3\,3
- 00\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New National Theatre Bo
- x Office (web\, phone 03-5352-9999)\nOfficial booking page 公式: https:/
- /www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listing 詳細: https://
- charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-07-01\nDetails
-  last checked 2026-12-21. Sale dates can change\, so confirm on the offici
- al page. 最終確認日 2026-12-21。発売日は変更されることが
- あります。公式ページでご確認ください。
-URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle P
- rincess
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:BAL-2027-07-01-presale-2027-04-25@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270425T010000Z
-DTEND:20270425T013000Z
-SUMMARY:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle Princ
- ess ｜ 先行販売開始：新国立劇場 こどものためのバレ
- エ劇場 2027『竜宮 りゅうぐう～亀の姫と季（とき）の
- 庭～』
-DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
- 国立劇場 こどものためのバレエ劇場 2027『竜宮 りゅう
- ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
- 027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
- a Palace / 新国立劇場 オペラパレス\nPresale and lottery 先行
- ・抽選: Atre members 24 Apr 2027 10:00 to 3 May 2027\; NNTT Members 25 
- Apr 2027 10:00 to 3 May 2027\nGeneral sale 一般発売: 2027-05-15 10:00\
- nPrices 料金: Adult (junior high and over): 1st floor ¥6\,600\, 2nd flo
- or ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to primary school): ¥3\,3
- 00\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New National Theatre Bo
- x Office (web\, phone 03-5352-9999)\nOfficial booking page 公式: https:/
- /www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listing 詳細: https://
- charper25.github.io/tokyo-performing-arts/#listing-BAL-2027-07-01\nDetails
-  last checked 2026-12-21. Sale dates can change\, so confirm on the offici
- al page. 最終確認日 2026-12-21。発売日は変更されることが
- あります。公式ページでご確認ください。
-URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: Ballet for Children 2027: RYUUGUU\, The Turtle P
- rincess
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:NOH-2027-07-08-presale-2027-05-02@tokyo-performing-arts
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270502
@@ -4005,38 +3748,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:General sale: Kanze Kyukokai Regular Performance (December)
 TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:BAL-2027-07-01-general-2027-05-15@tokyo-performing-arts
-DTSTAMP:20261222T000000Z
-DTSTART:20270515T010000Z
-DTEND:20270515T013000Z
-SUMMARY:General sale: Ballet for Children 2027: RYUUGUU\, The Turtle Prince
- ss ｜ 一般発売：新国立劇場 こどものためのバレエ劇場
-  2027『竜宮 りゅうぐう～亀の姫と季（とき）の庭～』
-DESCRIPTION:Ballet for Children 2027: RYUUGUU\, The Turtle Princess / 新
- 国立劇場 こどものためのバレエ劇場 2027『竜宮 りゅう
- ぐう～亀の姫と季（とき）の庭～』\nPerformance 公演日: 2
- 027-07-24 to 2027-07-27\nVenue 会場: New National Theatre\, Tokyo\, Oper
- a Palace / 新国立劇場 オペラパレス\nGeneral sale 一般発売: 
- 2027-05-15 10:00\nPrices 料金: Adult (junior high and over): 1st floor 
- ¥6\,600\, 2nd floor ¥5\,500\, 3rd floor ¥4\,400\; Child (age 4 to prima
- ry school): ¥3\,300\, ¥2\,750\, ¥2\,200\nWhere to book 購入先: New N
- ational Theatre Box Office (web\, phone 03-5352-9999)\nOfficial booking pa
- ge 公式: https://www.nntt.jac.go.jp/ballet/turtle-princess/\nFull listin
- g 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-BAL-2
- 027-07-01\nDetails last checked 2026-12-21. Sale dates can change\, so con
- firm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
-URL:https://www.nntt.jac.go.jp/ballet/turtle-princess/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Ballet for Children 2027: RYUUGUU\, The Turtle Pr
- incess
-TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

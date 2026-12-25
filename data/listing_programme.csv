@@ -420,7 +420,6 @@ NOH-2027-02-26-P07,NOH-2027-02-26,Listings,,7,能,Noh,黒塚,,REP-NOH-0077,ID wr
 NOH-2027-02-11-P01,NOH-2027-02-11,Listings,,1,狂言,Kyogen,因幡堂,,REP-KYO-0012,ID written in the listing,Full,
 NOH-2027-02-11-P02,NOH-2027-02-11,Listings,,2,能,Noh,大江山,替之型,REP-NOH-0039,ID written in the listing,Full,
 NOH-2027-02-21-P01,NOH-2027-02-21,Listings,,1,能,Noh,隅田川,,REP-NOH-0120,ID written in the listing,Full,
-KYO-2027-02-04-P01,KYO-2027-02-04,Listings,,1,狂言,Kyogen,棒縛,,REP-KYO-0237,ID written in the listing,Full,
 NOH-2027-02-06-P01,NOH-2027-02-06,Listings,,1,能,Noh,花筐,筺之伝 大返,REP-NOH-0189,ID written in the listing,Full,
 NOH-2027-02-06-P02,NOH-2027-02-06,Listings,,2,能,Noh,小鍛冶,,REP-NOH-0089,ID written in the listing,Full,
 NOH-2027-02-06-P03,NOH-2027-02-06,Listings,,3,仕舞,Shimai (dance excerpt),,,,No title given,Excerpt,(short dance excerpts)
@@ -848,7 +847,6 @@ BAL-2027-05-02-P01,BAL-2027-05-02,Other Forms Listings,,1,バレエ,Ballet,ジ�
 BAL-2027-06-01-P01,BAL-2027-06-01,Other Forms Listings,,1,バレエ,Ballet,ドン・キホーテ,,,No repertoire tab for this form,Full,
 BAL-2027-06-02-P01,BAL-2027-06-02,Other Forms Listings,Aプロ,1,バレエ,Ballet,パ・ド・ドゥ集（サタネラ、海賊、ドン・キホーテ、白鳥の湖 ほか）,,,No repertoire tab for this form,Excerpt,
 BAL-2027-06-02-P02,BAL-2027-06-02,Other Forms Listings,Bプロ,1,バレエ,Ballet,パ・ド・ドゥ集（タリスマン、ラ・シルフィード、くるみ割り人形、ドン・キホーテ ほか）,,,No repertoire tab for this form,Excerpt,
-BAL-2027-07-01-P01,BAL-2027-07-01,Other Forms Listings,,1,バレエ,Ballet,竜宮 りゅうぐう～亀の姫と季の庭～,,,No repertoire tab for this form,Full,
 BAL-2027-07-02-P01,BAL-2027-07-02,Other Forms Listings,全幕特別プロ,1,バレエ,Ballet,演目未発表,,,No repertoire tab for this form,,Programmes not announced as of 18 Dec 2026
 DAN-2027-01-01-P01,DAN-2027-01-01,Other Forms Listings,1/30,1,ダンス,Contemporary dance,コンペティション アンダー25,,,No repertoire tab for this form,,
 DAN-2027-01-01-P02,DAN-2027-01-01,Other Forms Listings,1/31,2,ダンス,Contemporary dance,コンペティション プロフェッショナル,,,No repertoire tab for this form,,
@@ -874,12 +872,6 @@ WRK-2026-12-01-P01,WRK-2026-12-01,Other Forms Listings,Mini-concert,1,演奏,Per
 WRK-2026-12-01-P02,WRK-2026-12-01,Other Forms Listings,Hands-on,2,体験,Workshop,"Hands-on koto and shakuhachi, then a group performance",,,No catalogue for this form,,
 WRK-2027-01-01-P01,WRK-2027-01-01,Other Forms Listings,Workshop (15:00),1,体験,Workshop,尺八ワークショップ,,,No catalogue for this form,,Free for concert ticket holders; 20 places
 WRK-2027-01-01-P02,WRK-2027-01-01,Other Forms Listings,Concert (16:30),2,尺八,Shakuhachi,暁天,,,No catalogue for this form,Full,New piece by 田野村聡 written for the workshop; played by participants from their seats. Rest of the concert programme not announced.
-WRK-2027-03-01-P01,WRK-2027-03-01,Other Forms Listings,Workshops (13:00),1,体験,Workshop,落語・和妻・狂言・清元三味線・日本舞踊（一つを選択）,,,No catalogue for this form,,Primary-school children only
-WRK-2027-03-01-P02,WRK-2027-03-01,Other Forms Listings,Performance (14:30),2,和妻,Wazuma (Japanese magic),和妻,,,No catalogue for this form,,
-WRK-2027-03-01-P03,WRK-2027-03-01,Other Forms Listings,Performance (14:30),3,清元,Kiyomoto,玉うさぎ,,,No catalogue for this form,,
-WRK-2027-03-01-P04,WRK-2027-03-01,Other Forms Listings,Performance (14:30),4,日本舞踊,Nihon buyo,玉屋,,,No catalogue for this form,,
-WRK-2027-03-01-P05,WRK-2027-03-01,Other Forms Listings,Performance (14:30),5,狂言,Kyogen,柿山伏,,,Not linked (digest performance; Repertoire ID not looked up),Excerpt or digest (to confirm),
-WRK-2027-03-01-P06,WRK-2027-03-01,Other Forms Listings,Performance (14:30),6,落語,Rakugo,落語（演目未発表）,,,No catalogue for this form,,
 NOH-2027-04-04-P03,NOH-2027-04-04,Listings,,3,狂言,Kyogen,犬山伏,,REP-KYO-0013,Exact title,Full,Added 2026-12-21 from the official page
 NOH-2027-05-05-P03,NOH-2027-05-05,Listings,,3,狂言,Kyogen,鳴子遣子,,REP-KYO-0181,Exact title,Full,Added 2026-12-21 from the official page
 NOH-2027-06-03-P03,NOH-2027-06-03,Listings,,3,狂言,Kyogen,磁石,,REP-KYO-0111,Exact title,Full,Added 2026-12-21 from the official page
@@ -907,7 +899,6 @@ OPE-2027-05-01-P01,OPE-2027-05-01,Other Forms Listings,,1,オペラ,Opera,エフ
 OPE-2027-05-02-P01,OPE-2027-05-02,Other Forms Listings,,1,オペラ,Opera,蝶々夫人（プッチーニ）,,,No Repertoire tab for opera yet,Full,
 OPE-2027-05-03-P01,OPE-2027-05-03,Other Forms Listings,,1,オペラ,Opera,蝶々夫人（プッチーニ）,,,No Repertoire tab for opera yet,Full,
 OPE-2027-06-01-P01,OPE-2027-06-01,Other Forms Listings,,1,オペラ,Opera,マクベス（ヴェルディ）,,,No Repertoire tab for opera yet,Full,
-OPE-2027-07-01-P01,OPE-2027-07-01,Other Forms Listings,,1,オペラ,Opera,マクベス（ヴェルディ）,,,No Repertoire tab for opera yet,Full,
 OPE-2027-08-01-P01,OPE-2027-08-01,Other Forms Listings,,1,オペラ,Opera,フィガロの結婚（モーツァルト）,,,No Repertoire tab for opera yet,Full,
 OPE-2027-09-01-P01,OPE-2027-09-01,Other Forms Listings,,1,オペラ,Opera,フィガロの結婚（モーツァルト）,,,No Repertoire tab for opera yet,Full,
 CLA-2027-01-01-P01,CLA-2027-01-01,Other Forms Listings,,1,管弦楽・声楽,Orchestral and vocal,ウィンナ・ワルツ、ポルカ、オペレッタ名曲集（J.シュトラウスII、スッペ、レハール、カールマンほか）,,,No Repertoire tab for classical music yet,Selection,Individual pieces not transcribed
@@ -989,8 +980,6 @@ NOH-2027-11-06-P01,NOH-2027-11-06,Listings,,1,能,Noh,田村,,REP-NOH-0145,Exact
 NOH-2027-11-06-P02,NOH-2027-11-06,Listings,,2,能,Noh,井筒,,REP-NOH-0017,Exact title,Full,
 NOH-2027-11-06-P03,NOH-2027-11-06,Listings,,3,能,Noh,車僧,,REP-NOH-0075,Exact title,Full,
 PUP-2026-12-01-P01,PUP-2026-12-01,Other Forms Listings,,1,人形劇,Puppet play,12の月のたき火,,,No catalogue for this form,Full,
-PUP-2027-01-01-P01,PUP-2027-01-01,Other Forms Listings,,1,人形劇,Puppet play,ぼちぼちいこか,,,No catalogue for this form,Full,About 30 min; played first
-PUP-2027-01-01-P02,PUP-2027-01-01,Other Forms Listings,,2,人形劇,Puppet play,三びきのやぎのがらがらどん,,,No catalogue for this form,Full,About 35 min
 PUP-2027-01-02-P01,PUP-2027-01-02,Other Forms Listings,,1,糸あやつり人形芝居,String-puppet play,美女と野獣,,,No catalogue for this form,Full,
 PUP-2027-02-01-P01,PUP-2027-02-01,Other Forms Listings,,1,人形劇,Puppet play,もりのへなそうる,,,No catalogue for this form,Full,Order of the two pieces not stated
 PUP-2027-02-01-P02,PUP-2027-02-01,Other Forms Listings,,2,オブジェクトシアター,Object theatre,ふしぎな箱,,,No catalogue for this form,Full,

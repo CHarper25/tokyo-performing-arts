@@ -89,6 +89,19 @@ const upcoming = l => l.end >= TODAY;
 // Price points: bands on the cheapest full-price seat of each listing.
 const BANDS = { u3: ['Under ¥3,000', '3,000円未満', 0, 2999], b35: ['¥3,000 to ¥4,999', '3,000〜4,999円', 3000, 4999], b58: ['¥5,000 to ¥7,999', '5,000〜7,999円', 5000, 7999], o8: ['¥8,000 and up', '8,000円以上', 8000, Infinity], na: ['Price not announced', '料金未発表'] };
 const inBand = (l, k) => (k === 'na' ? l.minPrice == null : l.minPrice != null && l.minPrice >= BANDS[k][2] && l.minPrice <= BANDS[k][3]);
+const runDays = l => Math.round((Date.parse(l.end || l.start) - Date.parse(l.start)) / 864e5);
+// Where the booking button goes. Some rows only have a ticket seller's or organiser's front page as the booking link.
+// The button then goes to the event's own official page (the page the listing was checked against), which says how to book,
+// and the front page is offered as a second link. With neither, the button says plainly that it is a front page.
+const isFront = u => { try { const x = new URL(u); return x.pathname.length < 2 && !x.search && !/\.peatix\.com$/.test(x.hostname); } catch (e) { return false; } };
+function bookTarget(l) {
+  if (!l.bookUrl) return null;
+  if (!isFront(l.bookUrl)) return { url: l.bookUrl, label: T('Book on the official site', '公式サイトで予約') };
+  if ((l.verified || l.partly) && l.source && !isFront(l.source) && !/fan\.coocan\.jp|prtimes\.jp|instagram\.com/.test(l.source))
+    return { url: l.source, label: T('How to book: official event page', '公式の公演ページで予約方法を見る'), front: l.bookUrl };
+  return { url: l.bookUrl, label: T('Official site (front page)', '公式サイト（トップページ）'), frontOnly: true };
+}
+const bookBtn = l => { const b = bookTarget(l); return b ? `<a class="btn primary" href="${esc(b.url)}" rel="noopener">${b.label} ↗</a>` : ''; };
 const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin === 0;
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
@@ -434,7 +447,8 @@ V.home = () => {
   const list = visible().filter(upcoming);
   const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
   const wkStart = dow(TODAY) === 6 ? TODAY : sat, wkEnd = dow(TODAY) === 6 ? TODAY : sun;
-  const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart);
+  // One-off events first, months-long runs last: a visitor asking about this weekend wants what is only on this weekend.
+  const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start));
   const two = addDays(TODAY, 14);
   const soon = list.filter(l => l.start <= two);
   const picks = weekPicks();
@@ -538,7 +552,7 @@ V['this-week'] = () => {
   const price = l => (l.minPrice != null ? fromPrice(l.minPrice) : '');
   const row = (l, when, extra, act) => `<div class="wk f-${l.forms[0]}"><span class="when">${esc(when)}</span><span class="what"><a href="#listing-${l.id}"><b>${esc(title(l))}</b></a>
       <small>${esc([formLabel(l), venueName(D.venueBy[l.venue]), price(l)].filter(Boolean).join(' · '))}${extra || ''}</small></span>
-      <span class="act">${act || ''}${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(l.bookUrl)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
+      <span class="act">${act || ''}${badge(l)}${l.bookUrl ? `<a class="chip" href="${esc(bookTarget(l).url)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</span></div>`;
   const rows = (items, empty) => (items.length ? `<div class="wklist">${items.join('')}</div>` : `<p class="empty">${esc(empty)}</p>`);
   const picks = weekPicks();
   const opening = list.filter(l => l.start >= TODAY && l.start <= end).sort((a, b) => a.start.localeCompare(b.start));
@@ -1030,7 +1044,7 @@ V.listing = id => {
       <div class="meta"><span class="tag">${esc(formLabel(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified: not yet confirmed on an official page', '未確認：公式ページで未確認')}</span>`}</div>
       <h1>${esc(title(l))}</h1>
       ${S.lang === 'en' ? `<div class="jatitle ja" lang="ja">${esc(l.ja)}</div>${l.en && !l.enOfficial ? `<div class="meta">${T('English title is our own translation, not an official one.', '')}</div>` : ''}` : ''}
-      ${l.bookUrl ? `<div><a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a></div>` : ''}
+      ${l.bookUrl ? `<div>${bookBtn(l)}</div>` : ''}
     </div></div></div>
   <div class="detail"><div>
     <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
@@ -1050,7 +1064,8 @@ V.listing = id => {
       <p class="note">${T('Who plays which role is shown only where the organiser has published it and we have recorded it. Names without a link have no profile in the database yet.', '配役は主催者が発表し、当データベースに記録済みのもののみ表示します。リンクのない名前はプロフィール未登録です。')}${S.lang === 'en' && (l.cast || []).concat(...l.prog.map(p => p.cast || [])).some(c => JA_RE.test(c.name) && !(D.personBy[c.id] || {}).romaji && !en(c.name).any) ? ' A name shown only in Japanese is one whose reading we have not yet confirmed from an official source, so we do not guess it.' : ''}</p>`) : ''}
   </div><div>
     <div class="panel">
-      ${l.bookUrl ? `<a class="btn primary" href="${esc(l.bookUrl)}" rel="noopener">${T('Book on the official site', '公式サイトで予約')} ↗</a>` : `<span class="empty">${T('No official booking link recorded yet.', '公式予約リンクは未登録です。')}</span>`}
+      ${l.bookUrl ? bookBtn(l) : l.minPrice === 0 ? `<p><b>${T('This event is free.', 'この催しは無料です。')}</b>${l.source ? ` <a href="${esc(l.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</p>` : `<span class="empty">${T('No official booking link recorded yet.', '公式予約リンクは未登録です。')}</span>`}
+      ${(b => b && b.front ? `<p class="meta">${T('Tickets are sold through ', 'チケット販売：')}<a href="${esc(b.front)}" rel="noopener">${esc(new URL(b.front).hostname.replace(/^www\./, ''))} ↗</a></p>` : b && b.frontOnly ? `<p class="meta">${T('We have no page for this event yet, so this link opens the organiser’s or seller’s front page.', 'この公演の個別ページは未登録のため、主催者または販売サイトのトップページが開きます。')}</p>` : '')(bookTarget(l))}
       ${l.where ? `<p class="meta">${esc(J(l, 'where'))}</p>` : ''}
       <h3>${T('Sale timeline', '発売スケジュール')}</h3>${timeline}
       ${l.presale && !/^(none|not )/i.test(l.presale) ? `<p class="meta">${esc(J(l, 'presale'))}</p>` : ''}
