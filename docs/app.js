@@ -1044,7 +1044,7 @@ function followBox(l) {
   if (!en && !D.forms.some(x => easyText(x) && l.forms.includes(x.key))) return '';
   return section(T('Following the show without Japanese', '言葉が聞き取れなくても'), `<div class="follow-box">
     ${en ? `<h3>What the organiser says about language</h3>
-    <p>${said ? esc(l.lang) : 'The organiser’s page does not mention English subtitles, an English guide or other language help.'}</p>` : ''}
+    <p>${said ? esc(J(l, 'lang')) : 'The organiser’s page does not mention English subtitles, an English guide or other language help.'}</p>` : ''}
     <h3>${T('Look and listen beyond the words', '言葉以外にも目と耳を')}</h3><p>${LOOK_BEYOND()}</p>
     ${(() => { const f = D.forms.find(x => easyText(x) && l.forms.includes(x.key)); return f ? easyBox(f, true) : ''; })()}
     ${plays.length ? `<h3>${T('Read the story first', '先にあらすじを読む')}</h3>

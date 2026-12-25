@@ -1,4 +1,4 @@
-ID,Art form,Title (JA),Title (EN),EN title official?,Company / artists (JA),Company / artists (EN),Venue (JA),Venue (EN),City / ward,Nearest station,Run start,Run end,Performance times,Running time,Ticket prices by seat class,Student / under-25 prices,Presale and lottery windows,General sale date,Where to book,Official booking link,Language access,Group booking,Audience flags,Status,Source link,Last checked,Note (EN),Note (JA),Source conflicts / open questions,"Programme (Play IDs and titles, one per line)",Flyer/poster image URL,Image credit,Venue ID,Verified on an official page?,What it was checked against,Presale start (date),Presale end (date),Lowest full price (¥),Highest full price (¥),Lowest student or youth price (¥)
+ID,Art form,Title (JA),Title (EN),EN title official?,Company / artists (JA),Company / artists (EN),Venue (JA),Venue (EN),City / ward,Nearest station,Run start,Run end,Performance times,Running time,Ticket prices by seat class,Student / under-25 prices,Presale and lottery windows,General sale date,Where to book,Official booking link,Language access,Group booking,Audience flags,Status,Source link,Last checked,Note (EN),Note (JA),Source conflicts / open questions,"Programme (Play IDs and titles, one per line)",Flyer/poster image URL,Image credit,Venue ID,Verified on an official page?,What it was checked against,Presale start (date),Presale end (date),Lowest full price (¥),Highest full price (¥),Lowest student or youth price (¥),City / ward (JA),Nearest station (JA),Performance times (JA),Running time (JA),Ticket prices by seat class (JA),Student / under-25 prices (JA),Presale and lottery windows (JA),General sale date (JA),Where to book (JA),Language access (JA),Group booking (JA)
 BUN-2026-12-01,Bunraku,令和8年12月文楽公演（三代吉田簑助三回忌追善）,"National Theatre Bunraku, December 2026 (memorial for Yoshida Minosuke III)","No, unofficial",国立劇場／人形浄瑠璃文楽座,National Theatre / Ningyo Joruri Bunraku-za,東京芸術劇場 プレイハウス,"Tokyo Metropolitan Theatre, Playhouse","Toshima-ku, Tokyo",Ikebukuro,2026-12-06,2026-12-19,"Part 1 11:00 (ends about 13:45)
 Part 2 14:30 (ends about 18:15)
 Part 3 19:00 (ends about 20:40)
@@ -8,7 +8,11 @@ REP-BUN-0037 加賀見山旧錦絵（草履打の段／廊下の段／長局の�
 Part 2:
 REP-BUN-0171 義経千本桜（椎の木の段／小金吾討死の段／すしやの段／道行初音旅）
 Part 3:
-REP-BUN-0102 曾根崎心中（生玉社前の段／天満屋の段／天神森の段）",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2026/bunraku_12/0812bunraku_hon_h1.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0058,Yes,"Organiser, venue or official ticketing page (the Source link)",,,2000,9000,6300
+REP-BUN-0102 曾根崎心中（生玉社前の段／天満屋の段／天神森の段）",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2026/bunraku_12/0812bunraku_hon_h1.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0058,Yes,"Organiser, venue or official ticketing page (the Source link)",,,2000,9000,6300,東京都豊島区,池袋,"第1部 11:00（終演 13:45頃）
+第2部 14:30（終演 18:15頃）
+第3部 19:00（終演 20:40頃）
+休演日：12月10日",第1部 約2時間45分、第2部 約3時間45分、第3部 約1時間40分,"各部 9,000円（全席指定）
+幕見席：A 2,000円、B 7,000円（第1部）、C 3,000円、D 6,000円、E 2,000円（第2部）","学生：各部 6,300円",10名以上の団体は一般発売に先立って予約可（受付終了）,2026年11月14日,国立劇場チケットセンター（ウェブ）、電話 050-3641-2810,"自分のスマートフォンのEG-Gアプリで英語・日本語字幕（舞台上の字幕表示なし）。音声ガイド：貸出 1,000円またはアプリ 500円。日英2か国語のプログラム 1,000円。",あり（10名以上）。一般発売に先立って予約可
 BUN-2027-02-01,Bunraku,令和9年2・3月文楽公演（きゅりあん 大ホール）,"National Theatre Bunraku, February and March 2027 (Curian)","No, unofficial",国立劇場／人形浄瑠璃文楽座,National Theatre / Ningyo Joruri Bunraku-za,きゅりあん 大ホール（品川区立総合区民会館）,Curian Large Hall (Shinagawa Citizens' Hall),"Shinagawa-ku, Tokyo",Oimachi,2027-02-05,2027-02-14,"Part 1 11:30 (ends 14:35)
 Part 2 15:15 (ends 18:05)
 Part 3 18:45 (ends 19:55)
@@ -22,10 +26,18 @@ Part 2:
 REP-BUN-0003 鎌倉三代記（局使者の段／米洗いの段／三浦之助母別れの段／高綱物語の段）
 REP-BUN-0004 龍虎
 Part 3:
-REP-BUN-0005 傾城反魂香 土佐将監閑居の段",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2026/bunraku_02-03/0902-03bunraku_hon_h1.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0028,Yes,"Organiser, venue or official ticketing page (the Source link)",,,6000,9000,4200
+REP-BUN-0005 傾城反魂香 土佐将監閑居の段",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2026/bunraku_02-03/0902-03bunraku_hon_h1.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0028,Yes,"Organiser, venue or official ticketing page (the Source link)",,,6000,9000,4200,東京都品川区,大井町,"第1部 11:30（終演 14:35）
+第2部 15:15（終演 18:05）
+第3部 18:45（終演 19:55）
+休演日：2月10日",第1部 約3時間5分、第2部 約2時間50分、第3部 約1時間10分,"第1部 9,000円
+第2部 9,000円
+第3部 6,000円
+全席指定、各部とも均一料金","学生：第1部 6,300円、第2部 6,300円、第3部 4,200円",10名以上の団体は一般発売に先立って予約可,2027年1月14日 10:00（電話・インターネット）,国立劇場チケットセンター（ウェブ）、電話 050-3641-2810,"自分のスマートフォンのEG-Gアプリで英語字幕（舞台上の字幕表示なし）。英語イヤホンガイド（有料）。日英2か国語のプログラム 1,000円。",あり（10名以上）。一般発売に先立って予約可。国立劇場の団体観劇ページを参照。
 BUN-2027-02-03,"Bunraku (su-joruri: chant and shamisen, no puppets)",義太夫節聞いたことある？ 良弁杉由来 二月堂の段,Have You Ever Heard Gidayu? Roben Sugi no Yurai: Nigatsudo scene,"No, unofficial",乙亥の会／浄瑠璃：竹本碩太夫、三味線：鶴澤清公、事前解説：桂紋四郎（落語家）,"Kinotoi no Kai (reading to confirm) / chanter Takemoto Hirotayu, shamisen Tsuruzawa Seiko, pre-show talk by rakugo performer Katsura Monshiro",日本橋社会教育会館 ホール,Nihonbashi Social Education Hall,"Chuo-ku, Tokyo",Ningyocho,2027-02-16,2027-02-16,"Start 18:30, doors 17:45",1 hr 45 min,"Advance ¥4,500
 On the day ¥5,000
-Unreserved seating","Under 25: ¥1,500 (limited number, bring ID showing date of birth)",not announced,On sale as of 1 Dec 2026 (start date not stated),Confetti (web),http://confetti-web.com/@/kinotoinokai,"No English support stated. A booklet with the text and modern-Japanese notes is handed out, and a rakugo performer explains the piece in Japanese beforehand.",not announced,General,On sale,https://www.atpress.ne.jp/news/3989130,2026-12-19,"Not a puppet show: one chanter and one shamisen player from the Bunraku troupe perform a single scene as pure storytelling, after a comic explanation by a rakugo performer. A good way to hear what the voice and shamisen do on their own, at a low under-25 price, but it needs Japanese.",人形を使わない素浄瑠璃の会です。文楽座の太夫と三味線が一段を語り、その前に落語家がわかりやすく解説します。語りと三味線だけの魅力を味わえる機会で、25歳以下の料金も手頃です。,Source is the organiser's press release (1 Dec 2026); the Confetti booking page could not be opened to confirm. Organiser name reading (乙亥の会) not confirmed.,REP-BUN-0010 良弁杉由来 二月堂の段,https://newscast.jp/attachments/NHaAtneOOPazvZLjrQSY.jpg,乙亥の会 (press release image via @Press),VEN-0053,Yes,"Organiser, venue or official ticketing page (the Source link)",,,4500,5000,1500
+Unreserved seating","Under 25: ¥1,500 (limited number, bring ID showing date of birth)",not announced,On sale as of 1 Dec 2026 (start date not stated),Confetti (web),http://confetti-web.com/@/kinotoinokai,"No English support stated. A booklet with the text and modern-Japanese notes is handed out, and a rakugo performer explains the piece in Japanese beforehand.",not announced,General,On sale,https://www.atpress.ne.jp/news/3989130,2026-12-19,"Not a puppet show: one chanter and one shamisen player from the Bunraku troupe perform a single scene as pure storytelling, after a comic explanation by a rakugo performer. A good way to hear what the voice and shamisen do on their own, at a low under-25 price, but it needs Japanese.",人形を使わない素浄瑠璃の会です。文楽座の太夫と三味線が一段を語り、その前に落語家がわかりやすく解説します。語りと三味線だけの魅力を味わえる機会で、25歳以下の料金も手頃です。,Source is the organiser's press release (1 Dec 2026); the Confetti booking page could not be opened to confirm. Organiser name reading (乙亥の会) not confirmed.,REP-BUN-0010 良弁杉由来 二月堂の段,https://newscast.jp/attachments/NHaAtneOOPazvZLjrQSY.jpg,乙亥の会 (press release image via @Press),VEN-0053,Yes,"Organiser, venue or official ticketing page (the Source link)",,,4500,5000,1500,東京都中央区,人形町,開演 18:30、開場 17:45,1時間45分,"前売 4,500円
+当日 5,000円
+自由席","25歳未満：1,500円（枚数限定、生年月日のわかる身分証をお持ちください）",未発表,2026年12月1日時点で発売中（発売開始日は記載なし）,カンフェティ（ウェブ）,英語対応の記載なし。詞章と現代語の注を載せた冊子を配布し、上演前に落語家が日本語で作品を解説します。,未発表
 BUN-2027-02-02,Bunraku,令和9年2・3月文楽公演（KAAT神奈川芸術劇場〈ホール〉）,"National Theatre Bunraku, February and March 2027 (KAAT Yokohama)","No, unofficial",国立劇場／人形浄瑠璃文楽座,National Theatre / Ningyo Joruri Bunraku-za,KAAT神奈川芸術劇場〈ホール〉,KAAT Kanagawa Arts Theatre (Hall),"Yokohama, Kanagawa",Nihon-odori,2027-02-20,2027-03-06,"Part 1 11:30 (ends 14:35)
 Part 2 15:15 (ends 18:05)
 Part 3 18:45 (ends 19:55)
@@ -39,20 +51,29 @@ Part 2:
 REP-BUN-0003 鎌倉三代記（局使者の段／米洗いの段／三浦之助母別れの段／高綱物語の段）
 REP-BUN-0004 龍虎
 Part 3:
-REP-BUN-0005 傾城反魂香 土佐将監閑居の段",https://www.kaat.jp/public_kanagawa-arts.or.jp/event_pdf/r9-2-bunraku_flyer.pdf,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0011,Yes,"Organiser, venue or official ticketing page (the Source link)",,,6000,9000,4200
+REP-BUN-0005 傾城反魂香 土佐将監閑居の段",https://www.kaat.jp/public_kanagawa-arts.or.jp/event_pdf/r9-2-bunraku_flyer.pdf,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0011,Yes,"Organiser, venue or official ticketing page (the Source link)",,,6000,9000,4200,神奈川県横浜市,日本大通り,"第1部 11:30（終演 14:35）
+第2部 15:15（終演 18:05）
+第3部 18:45（終演 19:55）
+休演日：2月25日",第1部 約3時間5分、第2部 約2時間50分、第3部 約1時間10分,"第1部 9,000円
+第2部 9,000円
+第3部 6,000円
+全席指定、1階席のみ","学生：第1部 6,300円、第2部 6,300円、第3部 4,200円",10名以上の団体は一般発売に先立って予約可,2027年1月14日 10:00（電話・インターネット）,国立劇場チケットセンター（ウェブ）、電話 050-3641-2810,"自分のスマートフォンのEG-Gアプリで英語字幕（舞台上の字幕表示なし）。英語イヤホンガイド（有料）。日英2か国語のプログラム 1,000円。",あり（10名以上）。一般発売に先立って予約可。国立劇場の団体観劇ページを参照。
 BUN-2027-03-01,Bunraku,伝統芸能鑑賞シリーズ 人形浄瑠璃 文楽（2027年3月地方公演）,Traditional Performing Arts Series: Bunraku (March 2027 regional tour),"No, unofficial",人形浄瑠璃文楽座／太夫：豊竹藤太夫、竹本織太夫　三味線：竹澤團七、豊澤富助、野澤錦糸、鶴澤燕三　人形：吉田和生、吉田玉男 ほか,"Ningyo Joruri Bunraku-za / chanters Toyotake Todayu, Takemoto Oritayu; shamisen Takezawa Danshichi, Toyozawa Tomisuke, Nozawa Kinshi, Tsuruzawa Enza; puppeteers Yoshida Kazuo, Yoshida Tamao and others",宇都宮市文化会館 小ホール,"Utsunomiya City Cultural Hall, Small Hall","Utsunomiya, Tochigi",to confirm (Tobu-Utsunomiya or bus from JR Utsunomiya),2027-03-12,2027-03-12,"Matinee 13:30 (doors 13:00)
 Evening 18:30 (doors 18:00)
 Free lecture 16:00 to 16:50 (apply by 31 Jan 2027, 80 places, lottery)",not announced,"¥2,500 per show, all seats reserved",None published,not announced,2026-12-05,"Utsunomiya City Cultural Hall Playguide 028-634-6244, Tochigi Prefectural Culture Centre, FKD Utsunomiya, CN Playguide (web and 0570-08-9999)",https://www.cnplayguide.com/evt/evtdtl.aspx?ecd=CNB00845,Japanese subtitles at the side of the stage and a spoken synopsis by a chanter at the start. No English support stated.,not announced,General,On sale,https://www.bunkakaikan.com/organized/270312/index.html,2026-12-19,"A stop on the Bunraku troupe's March tour, with a different programme in the afternoon and evening and two Living National Treasure puppeteers in the company. At ¥2,500 it is by far the cheapest full Bunraku in the region this season, though it is a day trip from Tokyo.",文楽座の三月地方公演の宇都宮公演です。昼と夜で演目が異なり、人間国宝の人形遣い二人も出演します。全席二千五百円と、今季の関東圏では最も手頃な本公演です。,Lecture applications need the QR code that comes with tickets bought at the hall's own playguide.,"Matinee:
 REP-BUN-0006 摂州合邦辻 合邦住家の段
 REP-BUN-0007 五条橋
 Evening:
-REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.bunkakaikan.com/organized/270312/images/270312-2.jpg,宇都宮市文化会館（うつのみや文化創造財団）/ Utsunomiya City Cultural Hall,VEN-0045,Yes,"Organiser, venue or official ticketing page (the Source link)",,,2500,2500,
+REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.bunkakaikan.com/organized/270312/images/270312-2.jpg,宇都宮市文化会館（うつのみや文化創造財団）/ Utsunomiya City Cultural Hall,VEN-0045,Yes,"Organiser, venue or official ticketing page (the Source link)",,,2500,2500,,栃木県宇都宮市,確認中（東武宇都宮、またはJR宇都宮からバス）,"昼の部 13:30（開場 13:00）
+夜の部 18:30（開場 18:00）
+無料レクチャー 16:00〜16:50（2027年1月31日までに申込、定員80名、抽選）",未発表,"1公演 2,500円、全席指定",記載なし,未発表,2026年12月5日,宇都宮市文化会館プレイガイド 028-634-6244、栃木県総合文化センター、FKD宇都宮、CNプレイガイド（ウェブ・0570-08-9999）,舞台脇に日本語字幕、冒頭に太夫によるあらすじ解説あり。英語対応の記載なし。,未発表
 BUN-2027-03-02,Bunraku,人形浄瑠璃 文楽 ～解説・字幕付き～ 昼夜2回公演（2027年3月地方公演）,"Bunraku with commentary and subtitles, two shows (March 2027 regional tour)","No, unofficial",人形浄瑠璃文楽座技芸員,Members of the Ningyo Joruri Bunraku-za,府中の森芸術劇場 ふるさとホール,"Fuchu no Mori Art Theatre, Furusato Hall","Fuchu, Tokyo",Higashi-Fuchu,2027-03-13,2027-03-13,"Matinee 13:00
 Evening 17:00",not announced,"¥5,500 per show, all seats reserved",None published,Fivo Plus members from 4 Dec 2026; Fivo Free members (web only) from 9 Dec 2026,2026-12-11,"Fivo (theatre's web membership service), Ticket Fuchu 042-333-9999 (10:00 to 17:00), theatre ticket centre",https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008202.html,Japanese subtitles and a spoken synopsis before each play. No English support stated.,not announced,General,On sale,https://www.fuchu-cpf.or.jp/theater/1000331/recommend/1008202.html,2026-12-19,"The only stop of the March tour inside Tokyo, in the western suburbs. The afternoon pairs a dark family tragedy with a short, lively dance piece; the evening is one love-suicide story told across three scenes.",三月地方公演で唯一の都内公演で、府中の森のふるさとホールで行われます。昼は重厚な悲劇と短く華やかな景事、夜は一つの心中物を三場で上演します。,The Pia page for this event (lp.p.pia.jp/event/stage/515065) shows the same date and price.,"Matinee:
 REP-BUN-0006 摂州合邦辻 合邦住家の段
 REP-BUN-0007 五条橋
 Evening:
-REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.fuchu-cpf.or.jp/_res/projects/default_project/_page_/001/008/202/27.bunraku.pdf,Flyer: 府中文化振興財団 / 文楽協会. Stage photos on the page: © 青木信二,VEN-0012,Yes,"Organiser, venue or official ticketing page (the Source link)",2026-12-04,,5500,5500,
+REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.fuchu-cpf.or.jp/_res/projects/default_project/_page_/001/008/202/27.bunraku.pdf,Flyer: 府中文化振興財団 / 文楽協会. Stage photos on the page: © 青木信二,VEN-0012,Yes,"Organiser, venue or official ticketing page (the Source link)",2026-12-04,,5500,5500,,東京都府中市,東府中,"昼の部 13:00
+夜の部 17:00",未発表,"1公演 5,500円、全席指定",記載なし,Fivo Plus会員 2026年12月4日から、Fivo Free会員（ウェブのみ）2026年12月9日から,2026年12月11日,Fivo（劇場のウェブ会員サービス）、チケットふちゅう 042-333-9999（10:00〜17:00）、劇場チケットセンター,日本語字幕と、各演目の前のあらすじ解説あり。英語対応の記載なし。,未発表
 BUN-2027-03-03,Bunraku,人形浄瑠璃 文楽（2027年3月地方公演）,Bunraku (March 2027 regional tour),"No, unofficial",人形浄瑠璃文楽座／太夫：豊竹藤太夫、竹本織太夫　三味線：竹澤團七、豊澤富助、野澤錦糸、鶴澤燕三　人形：吉田和生、吉田玉男 ほか,"Ningyo Joruri Bunraku-za / chanters Toyotake Todayu, Takemoto Oritayu; shamisen Takezawa Danshichi, Toyozawa Tomisuke, Nozawa Kinshi, Tsuruzawa Enza; puppeteers Yoshida Kazuo, Yoshida Tamao and others",高崎芸術劇場 スタジオシアター,"Takasaki City Theatre, Studio Theatre","Takasaki, Gunma",Takasaki,2027-03-14,2027-03-14,"Matinee 14:00 (doors 13:30)
 Evening 18:00 (doors 17:30)",not announced,"S ¥6,000
 A ¥4,500
@@ -61,7 +82,11 @@ Day-and-evening pass: S ¥10,000, A ¥8,000, B ¥5,000 (sold out)","U-25: ¥1,50
 REP-BUN-0006 摂州合邦辻 合邦住家の段
 REP-BUN-0007 五条橋
 Evening:
-REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.takasaki-foundation.or.jp/theatre/upload/concert/2308/17951496483f69e35e21953ad91efd3.jpg,高崎芸術劇場（高崎財団）/ Takasaki City Theatre,VEN-0014,Yes,"Organiser, venue or official ticketing page (the Source link)",2026-11-27,,3000,10000,1500
+REP-BUN-0008 桂川連理柵（六角堂の段／帯屋の段／道行朧の桂川）",https://www.takasaki-foundation.or.jp/theatre/upload/concert/2308/17951496483f69e35e21953ad91efd3.jpg,高崎芸術劇場（高崎財団）/ Takasaki City Theatre,VEN-0014,Yes,"Organiser, venue or official ticketing page (the Source link)",2026-11-27,,3000,10000,1500,群馬県高崎市,高崎,"昼の部 14:00（開場 13:30）
+夜の部 18:00（開場 17:30）",未発表,"S席 6,000円
+A席 4,500円
+B席 3,000円
+昼夜通し券：S席 10,000円、A席 8,000円、B席 5,000円（完売）","U-25：1公演 1,500円（公演当日25歳以下、身分証をお持ちください）。通し券 2,000円（完売）",劇場会員（入会無料）向けウェブ先行 2026年11月27日から,2026年12月1日,高崎芸術劇場ウェブチケット、チケットセンター 027-321-3900（10:00〜18:00）、劇場窓口,舞台下手（客席から見て左）に日本語字幕、あらすじ解説あり。英語対応の記載なし。,未発表
 BUN-2027-05-01,Bunraku,令和9年5月文楽公演,"National Theatre Bunraku, May 2027","No, unofficial",国立劇場／人形浄瑠璃文楽座,National Theatre / Ningyo Joruri Bunraku-za,シアター1010,Theatre 1010,"Adachi-ku, Tokyo",Kita-Senju,2027-05-11,2027-05-30,"Part 1 11:00 (ends 13:50)
 Part 2 14:30 (ends 16:30)
 Part 3 17:15 (ends 19:30)
@@ -71,4 +96,8 @@ REP-BUN-0009 奥州安達原（吉田社頭の段／環の宮明御殿の段）
 Part 2:
 REP-BUN-0009 奥州安達原（道行千里の岩田帯／一つ家の段／谷底の段）
 Part 3:
-REP-BUN-0011 夏祭浪花鑑（住吉鳥居前の段／釣船三婦内の段／長町裏の段）",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2027/bunraku_05/0905bunraku_sokuhou.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0032,Yes,"Organiser, venue or official ticketing page (the Source link)",,,9000,9000,6300
+REP-BUN-0011 夏祭浪花鑑（住吉鳥居前の段／釣船三婦内の段／長町裏の段）",https://www.ntj.jac.go.jp/assets/images/kokuritsu/2027/bunraku_05/0905bunraku_sokuhou.jpg,日本芸術文化振興会（国立劇場）/ Japan Arts Council,VEN-0032,Yes,"Organiser, venue or official ticketing page (the Source link)",,,9000,9000,6300,東京都足立区,北千住,"第1部 11:00（終演 13:50）
+第2部 14:30（終演 16:30）
+第3部 17:15（終演 19:30）
+休演日：5月19日",第1部 約2時間50分、第2部 約2時間、第3部 約2時間15分,"各部 9,000円
+全席指定、1階席のみ","学生：各部 6,300円",10名以上の団体は一般発売に先立って予約可,2027年4月14日 10:00（電話・インターネット）,国立劇場チケットセンター（ウェブ）、電話 050-3641-2810,"自分のスマートフォンのEG-Gアプリで英語字幕（舞台上の字幕表示なし）。英語イヤホンガイド（有料）。日英2か国語のプログラム 1,000円。",あり（10名以上）。一般発売に先立って予約可。国立劇場の団体観劇ページを参照。
