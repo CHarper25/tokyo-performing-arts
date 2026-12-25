@@ -15,7 +15,7 @@ This repository holds a **copy** of the public part of that Sheet, plus the webs
 | `data/` | One CSV file per Sheet tab. Private note columns are removed before the copy is made. |
 | `docs/` | The website (GitHub Pages serves this folder). |
 | `scripts/export_csv.py` | Makes `data/` from a dump of the Sheet and applies the privacy rules. |
-| `build/` | Scripts that turn the Sheet data into `docs/data.json`, the file the website reads. |
+| `build/` | Scripts that turn the Sheet data into the files the website reads: `docs/data.json` (listings, venues and art forms, loaded first so the first page appears quickly) and `docs/data-more.json` (plays, performers, glossary and the rest, loaded straight after). `build/split.py` does the split. |
 
 Do not edit the files in `data/` by hand. They are overwritten at every copy; change the Sheet instead.
 

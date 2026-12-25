@@ -6,6 +6,7 @@ Public settings (the preview keeps its own):
   1. Unverified listings are hidden unless the visitor ticks the box.
   2. Only art-form pictures listed in scripts/cleared_images.json are shown, each with its credit and
      licence. The preview's own img/ folder is never copied; cleared files live in docs/img/.
+     Cards and tiles use the small copies in docs/img/thumb/ (scripts/make_thumbs.py makes them).
   3. The "Look" design switch is removed; the site uses the chosen look.
 Each change must match the source exactly once, otherwise the script stops, so a change in
 the preview code can never silently skip a public setting.
@@ -17,7 +18,7 @@ from cleared_images import form_img_js
 src, repo = sys.argv[1], sys.argv[2]
 for name in ("style.css", "index.html", "data.json", "placeholder-noh-mask.svg"):
     shutil.copy(os.path.join(src, "site", name), os.path.join(repo, "docs", name))
-for name in ("build.py", "saledates.py", "ics.py"):  # build.py imports saledates.py; ics.py writes the calendar feed
+for name in ("build.py", "saledates.py", "ics.py", "split.py"):  # build.py imports saledates.py and split.py; ics.py writes the calendar feed
     shutil.copy(os.path.join(src, "build", name), os.path.join(repo, "build", name))
 
 js = open(os.path.join(src, "site", "app.js"), encoding="utf-8").read()
@@ -37,3 +38,5 @@ js = swap(r"S\.look = localStorage\.getItem\('tsg-look2'\) \|\| 'print';", "S.lo
 js = swap(r"if \(q\) S\.look = q;", "", js)
 open(os.path.join(repo, "docs", "app.js"), "w", encoding="utf-8").write(js)
 print("docs/ updated with public settings.")
+print("Now run build/build.py: it writes docs/data.json and docs/data-more.json together. The data.json just copied")
+print("from the preview is a single unsplit file and must not be published beside an older data-more.json.")
