@@ -460,7 +460,8 @@ data = {"enMap": en_map, "learn": learn, "picks": picks, "links": links, "author
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 for word in ("Minerva notes", "Personal notes"):
     assert word not in blob
-open(OUT, "w", encoding="utf-8").write(blob)
+from split import write_split  # data.json for the first pages, data-more.json for the rest
+write_split(data, OUT)
 
 # ---------- report ----------
 c = collections.Counter

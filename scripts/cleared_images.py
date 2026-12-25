@@ -33,6 +33,10 @@ def form_img_js():
             sys.exit(f"Stopped: {e['file']} is listed as cleared but is not in docs/")
         table[e["key"]] = {"src": e["file"], "pos": e["pos"], "alt": [e["alt_en"], e["alt_ja"]],
                            "credit": [_credit(e, "en"), _credit(e, "ja")]}
+        # Small copy for cards and tiles, made by scripts/make_thumbs.py. Without one the full-size file is used.
+        thumb = "img/thumb/" + os.path.splitext(os.path.basename(e["file"]))[0] + ".jpg"
+        if os.path.exists(os.path.join(HERE, "..", "docs", thumb)):
+            table[e["key"]]["thumb"] = thumb
     return "const FORM_IMG = " + json.dumps(table, ensure_ascii=False) + ";"
 
 
