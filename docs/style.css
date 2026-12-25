@@ -715,3 +715,26 @@ img.avatar { object-fit: cover; padding: 0; }
 .media b { display: block; font-family: var(--display); font-size: 1.02rem; line-height: 1.4; }
 .media small { color: var(--muted); font-size: .84rem; }
 [data-look="print"] .media .play { background: var(--shu); color: #fff; }
+
+/* ---- Phone browsing (Dec 2026): listings on the first screen, shorter pages ---- */
+.fold > summary, .runs > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+.fold > summary::-webkit-details-marker, .runs > summary::-webkit-details-marker { display: none; }
+.fold > summary { padding: 6px 16px; border: 1px solid var(--pine); border-radius: 2px; background: var(--surface); color: var(--ink); font-weight: 500; }
+.fold > summary::after, .runs > summary::after { content: "\25BE"; font-size: .8em; }
+.fold[open] > summary::after, .runs[open] > summary::after { content: "\25B4"; }
+.fold[open] > summary { margin-bottom: 10px; }
+.fold .subscribe { margin-top: 0; } .fold .subscribe > b:first-child { display: none; }
+.fold + .fold, .fold + .following, .lead + .fold { margin-top: 8px; }
+.runs > summary { color: var(--muted); font-size: .92rem; text-decoration: underline; text-underline-offset: 3px; }
+.runs[open] { display: grid; gap: 10px; }
+.showall { align-self: flex-start; margin-top: 12px; min-height: 44px; }
+.agenda + .showall, .showall + .agenda { margin-top: 0; }
+@media (max-width: 720px) {
+  /* The confirmed-listings strip moves from under the header to the end of the page. */
+  body { display: flex; flex-direction: column; }
+  main, .foot { width: 100%; }
+  .cal-bar .filters { flex-wrap: nowrap; justify-content: space-between; width: 100%; }
+  .showall.earlier { border: 0; background: none; padding: 0; margin: 0; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  main[data-view="home"] .lead { display: none; }
+  main { order: 1; } .proto, [data-look="print"] .proto { order: 2; margin: 0 0 14px; border-top: 1px solid var(--line); padding-top: 12px; } .foot { order: 3; }
+}
