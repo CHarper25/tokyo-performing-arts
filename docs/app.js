@@ -86,7 +86,28 @@ const THEMES = {
 
 // ---------- data access ----------
 const pool = () => D.listings.filter(l => S.preview || shown(l));
-const upcoming = l => l.end >= TODAY;
+// A run with no closing date announced (open) stays current after the last date we know of, until a recheck moves that date on.
+const upcoming = l => l.end >= TODAY || !!l.open;
+// Does the run play on this day? true or false when the days are on record; null when a run of two days or more has no
+// day-by-day schedule on record, so the day cannot be confirmed. One-day listings always play on their day.
+function playsOn(l, d) {
+  if (d < l.start || d > l.end) return false;
+  if (l.start === l.end) return true;
+  if (l.days === 'all') return !(l.off || []).includes(d);
+  if (Array.isArray(l.days)) return l.days.includes(d);
+  return l.days === 'none' ? false : null;
+}
+const daysKnown = l => l.start === l.end || l.days === 'all' || Array.isArray(l.days);
+// What the listing page says about performance days. Empty for one-day listings.
+function daysText(l) {
+  if (l.start === l.end) return '';
+  const list = a => a.map(d => fmt(d)).join(T(', ', '、'));
+  if (l.days === 'all') return (l.off || []).length ? T(`Every day of the run except ${list(l.off)}`, `期間中毎日（休演日：${list(l.off)}）`) : T('Every day of the run', '期間中毎日');
+  if (Array.isArray(l.days)) return list(l.days);
+  if (l.days === 'none') return T('No fixed days. See Times.', '決まった公演日はありません。「時間」をご覧ください。');
+  return T('Not confirmed. We have not read the day-by-day schedule for this run, so it may not play every day. Check the official calendar before you go.', '未確認です。日ごとの公演スケジュールを確認できていないため、休演日がある可能性があります。お出かけ前に公式カレンダーをご確認ください。');
+}
+const openText = l => (l.open ? T(`No closing date has been announced. Dates are known up to ${fmt(l.end, true)}.`, `終了日は未発表です。${fmt(l.end, true)}までの日程が発表されています。`) : '');
 // Freshness. Every listing carries the date it was last checked against its source. An upcoming listing that has
 // gone too long without a recheck first gets a "Please confirm" label, then drops out of the lists. Nothing is
 // deleted: the row stays in the data, its own page still opens (with a warning), and it comes back by itself as
@@ -123,7 +144,7 @@ function passes(l, o = {}) {
   return true;
 }
 const visible = () => pool().filter(l => passes(l));
-const statusOf = l => (l.end < TODAY ? 'Ended' : l.status);
+const statusOf = l => (l.end < TODAY && !l.open ? 'Ended' : l.status);
 const STATUS = { 'Announced': ['b-ann', 'Announced', '発表済'], 'On sale': ['b-on', 'On sale', '発売中'], 'Limited availability': ['b-lim', 'Limited', '残りわずか'],
   'Sold out': ['b-sold', 'Sold out', '完売'], 'Ended': ['b-end', 'Ended', '終了'], 'Running': ['b-on', 'Running now', '上演中'], 'Cancelled': ['b-can', 'Cancelled', '中止'] };
 function badge(l) { const s = STATUS[statusOf(l)] || ['b-ann', statusOf(l), statusOf(l)]; return `<span class="badge ${s[0]}">${esc(T(s[1], s[2]))}</span>` + staleBadge(l); }
@@ -243,12 +264,12 @@ function card(l) {
   return `<a class="card f-${f}" href="#listing-${l.id}">
     ${thumb(f)}
     <div class="body">
-      <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span></div>
+      <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(l.open ? T(`Open run · dates to ${fmt(l.end)}`, `ロングラン・${fmt(l.end)}まで発表`) : fmtRange(l))}</span></div>
       <h3>${esc(title(l))}</h3>
       ${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
       <div class="where">${esc(venueName(v))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}</div>
       <div class="facts"><span>${esc(price)}</span>${l.hasStudent ? `<span>· ${T('student price', '学生料金あり')}</span>` : ''}${badge(l)}${farTag(l)}
-        ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
+        ${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}${daysKnown(l) || l.days === 'none' ? '' : `<span class="badge b-days">${T('Days not confirmed', '公演日未確認')}</span>`}</div>
       ${s ? `<div class="sale">${esc(T(KIND[s.kind][0], KIND[s.kind][1]))} ${esc(s.date < TODAY ? T('open now', '受付中') : s.n === 0 ? T('opens today', '本日開始') : T('opens ', '') + inDays(s.n))}${s.date >= TODAY && s.time ? ' · ' + esc(saleTime(s)) : ''}</div>` : ''}
     </div></a>`;
 }
@@ -468,7 +489,7 @@ V.home = () => {
   const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
   const wkStart = dow(TODAY) === 6 ? TODAY : sat, wkEnd = dow(TODAY) === 6 ? TODAY : sun;
   // One-off events first, months-long runs last: a visitor asking about this weekend wants what is only on this weekend.
-  const weekend = list.filter(l => l.start <= wkEnd && l.end >= wkStart).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start));
+  const weekend = list.filter(l => playsOn(l, wkStart) !== false || playsOn(l, wkEnd) !== false).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start));
   const two = addDays(TODAY, 14);
   const soon = list.filter(l => l.start <= two);
   const picks = weekPicks();
@@ -493,18 +514,21 @@ V.calendar = () => {
   const first = c.cursor, last = addDays(addDays(first, 31).slice(0, 8) + '01', -1);
   let from = first, to = last;
   if (c.view === 'week') { const base = c.sel && c.sel >= first && c.sel <= last ? c.sel : (TODAY >= first && TODAY <= last ? TODAY : first); from = addDays(base, -dow(base)); to = addDays(from, 6); }
-  const on = d => list.filter(l => l.start <= d && l.end >= d);
+  // A run shows on the days it plays. Runs whose days are not on record are kept apart and marked "not confirmed".
+  const on = d => list.filter(l => playsOn(l, d) === true), unsure = d => list.filter(l => playsOn(l, d) === null);
+  const runrow = (l, q) => `<a class="runrow f-${l.forms[0]}${q ? ' q' : ''}" href="#listing-${l.id}"><b>${esc(title(l))}</b><small>${esc([venueName(D.venueBy[l.venue]), l.open ? T('open run', 'ロングラン') : T('until ', '') + fmt(l.end) + T('', 'まで')].filter(Boolean).join(' · '))}</small></a>`;
   const salesOn = d => (c.sales ? list.flatMap(l => l.sales.filter(s => s.date === d).map(s => ({ l, s }))) : []);
   const tabs = [['month', T('Month', '月')], ['week', T('Week', '週')], ['list', T('List', 'リスト')]];
   const agenda = (a, b, showEmpty, full) => {
     let out = '';
     for (let d = a; d <= b; d = addDays(d, 1)) {
-      const all = on(d), sl = salesOn(d);
-      // A run of a week or more is listed in full on its first and last day; in between it is folded away on phones.
+      const all = on(d), sl = salesOn(d), qs = unsure(d);
+      // A run of a week or more is listed in full on its first and last day; in between, phones show it as one short line.
       const runs = full || !PHONE() ? [] : all.filter(l => diffDays(l.start, l.end) >= 7 && l.start !== d && l.end !== d);
       const ev = runs.length ? all.filter(l => !runs.includes(l)) : all;
-      if (!all.length && !sl.length && !showEmpty) continue;
-      const more = runs.length ? `<details class="runs"><summary>${T(`${runs.length} longer ${runs.length > 1 ? 'runs' : 'run'} also on this day`, `この日も上演中のロングラン公演 ${runs.length}件`)}</summary>${runs.map(card).join('')}</details>` : '';
+      if (!all.length && !sl.length && !qs.length && !showEmpty) continue;
+      const more = (runs.length ? `<div class="runrows"><span class="runhead">${T('Long runs also playing today', 'この日も上演中のロングラン公演')}</span>${runs.map(l => runrow(l)).join('')}</div>` : '')
+        + (qs.length ? `<div class="runrows"><span class="runhead">${T('Running in this period, but we have not confirmed that it plays on this day', '期間中の公演（この日の上演は未確認）')}</span>${qs.map(l => runrow(l, true)).join('')}</div>` : '');
       out += `<div class="agenda-day" id="d-${d}"><div class="agenda-date">${esc(fmt(d))}${d === TODAY ? `<small>${T('Today', '本日')}</small>` : ''}</div><div class="agenda-items">
         ${sl.map(x => `<a class="salerow" href="#listing-${x.l.id}"><b>◆ ${esc(T(KIND[x.s.kind][0], KIND[x.s.kind][1]))}</b><span>${esc(title(x.l))} (${esc(fmtRange(x.l))})</span>${saleTimeHtml(x.s, x.l)}</a>`).join('')}
         ${ev.map(card).join('') || (sl.length || more ? '' : `<span class="empty">${T('No listings', '掲載なし')}</span>`)}${more}</div></div>`;
@@ -517,17 +541,32 @@ V.calendar = () => {
     let cells = DOW[S.lang].map(x => `<div class="dow">${x}</div>`).join('');
     for (let d = gridStart; d <= gridEnd; d = addDays(d, 1)) {
       if (d < first || d > last) { cells += `<div class="day out"><span class="num">${+d.slice(8)}</span></div>`; continue; }
-      const ev = on(d), sl = salesOn(d);
-      cells += `<button type="button" class="day${d === TODAY ? ' today' : ''}${d === c.sel ? ' sel' : ''}" data-act="day" data-d="${d}" aria-label="${esc(fmt(d))}: ${ev.length} ${T('listings', '件')}">
+      const ev = on(d), sl = salesOn(d), qn = unsure(d).length;
+      cells += `<button type="button" class="day${d === TODAY ? ' today' : ''}${d === c.sel ? ' sel' : ''}" data-act="day" data-d="${d}" aria-label="${esc(fmt(d))}: ${ev.length} ${T('listings', '件')}${qn ? T(`, ${qn} more not confirmed for this day`, `、ほか未確認${qn}件`) : ''}">
         <span class="num">${+d.slice(8)}</span>
         ${ev.slice().sort((x, y) => diffDays(x.start, x.end) - diffDays(y.start, y.end)).slice(0, 3).map(l => `<span class="pill f-${l.forms[0]}">${esc(title(l))}</span>`).join('')}
-        ${ev.length > 3 ? `<span class="morepill">+${ev.length - 3}</span>` : ''}
+        ${ev.length > 3 || qn ? `<span class="morepill">${ev.length > 3 ? '+' + (ev.length - 3) : ''}${qn ? ` <span class="qmark">?${qn}</span>` : ''}</span>` : ''}
         ${sl.length ? `<span class="salemark">◆ ${sl.length} ${T(sl.length > 1 ? 'sales' : 'sale', '発売')}</span>` : ''}</button>`;
     }
     const sel = c.sel && c.sel >= first && c.sel <= last ? c.sel : '';
+    // Long runs this month: one line each, with a mark for every day of the month, so days off are plain to see.
+    // An open run stays on the list for two months after the last date we know of.
+    const inMonth = l => l.start <= last && (l.end >= first || (l.open && addDays(l.end, 62) >= first));
+    const nDays = +last.slice(8), dayIso = n => first.slice(0, 8) + String(n).padStart(2, '0');
+    // A run with gaps is left off in a month where it has no performance at all.
+    const anyDay = l => Array.from({ length: nDays }, (_, i) => dayIso(i + 1)).some(d => (l.open && d > l.end) || playsOn(l, d) !== false);
+    const long = list.filter(l => inMonth(l) && l.days !== 'none' && (diffDays(l.start, l.end) >= 7 || l.open) && anyDay(l)).sort((x, y) => x.start.localeCompare(y.start) || x.id.localeCompare(y.id));
+    const loose = list.filter(l => inMonth(l) && l.days === 'none');
+    const strip = l => { let h = ''; for (let n = 1; n <= nDays; n++) { const d = dayIso(n), p = playsOn(l, d), k = d < l.start || (d > l.end && !l.open) ? 'x' : d > l.end ? 'q' : p === true ? 'on' : p === null ? 'q' : 'off'; h += `<i class="${k}${d === TODAY ? ' now' : ''}" title="${esc(fmt(d))}"></i>`; } return h; };
+    const some = k => long.some(l => { for (let n = 1; n <= nDays; n++) { const d = dayIso(n); if (k === 'q' ? (d >= l.start && (playsOn(l, d) === null || d > l.end)) : (d >= l.start && d <= l.end && playsOn(l, d) === false)) return true; } return false; });
+    const longBox = long.length || loose.length ? section(T('Long runs this month', '今月のロングラン公演'), (long.length ? `<div class="longruns" style="--n:${nDays}">
+        <div class="lr-head"><span></span><div class="lr-days">${Array.from({ length: nDays }, (_, i) => `<i>${i === 0 || (i + 1) % 5 === 0 ? i + 1 : ''}</i>`).join('')}</div></div>
+        ${long.map(l => `<div class="lr f-${l.forms[0]}"><a href="#listing-${l.id}"><b>${esc(title(l))}</b><small>${esc(l.open ? T(`open run, dates known to ${fmt(l.end)}`, `ロングラン（${fmt(l.end)}まで発表）`) : fmtRange(l))}</small></a><div class="lr-days" role="img" aria-label="${esc(daysText(l) || fmtRange(l))}">${strip(l)}</div></div>`).join('')}</div>
+        <div class="legend lr-legend"><span><i class="on"></i>${T('plays', '公演あり')}</span>${some('off') ? `<span><i class="off"></i>${T('no performance', '休演')}</span>` : ''}${some('q') ? `<span><i class="q"></i>${T('running, but days not confirmed: check the official calendar', '上演期間中（公演日は未確認：公式カレンダーをご確認ください）')}</span>` : ''}</div>` : '')
+      + (loose.length ? `<p class="note">${T('No fixed days (by appointment, or a schedule that changes): ', '決まった公演日なし（予約制など）：')}${loose.map(l => `<a href="#listing-${l.id}">${esc(title(l))}</a>`).join(T(', ', '、'))}</p>` : '')) : '';
     body = `<div class="grid">${cells}</div>
-      <div class="legend">${[...new Set(list.flatMap(l => l.forms[0]))].map(k => `<span class="f-${k}"><i></i>${esc(formName(k))}</span>`).join('')}<span>◆ ${T('ticket sale date', '発売日')}</span></div>
-      ${sel ? section(fmt(sel, true), agenda(sel, sel, true, true)) : `<p class="note">${T('Select a day to see its listings.', '日付を選ぶとその日の公演が表示されます。')}</p>`}`;
+      <div class="legend">${[...new Set(list.flatMap(l => l.forms[0]))].map(k => `<span class="f-${k}"><i></i>${esc(formName(k))}</span>`).join('')}<span>◆ ${T('ticket sale date', '発売日')}</span>${list.some(l => !daysKnown(l) && l.days !== 'none' && l.start <= last && l.end >= first) ? `<span><span class="qmark">?</span> ${T('a run in progress whose days are not confirmed', '上演期間中で公演日が未確認の公演')}</span>` : ''}</div>
+      ${sel ? section(fmt(sel, true), agenda(sel, sel, true, true)) : `<p class="note">${T('Select a day to see its listings.', '日付を選ぶとその日の公演が表示されます。')}</p>`}${longBox}`;
   } else if (c.view === 'list' && S.follow && list.length) { allDates = true; body = agenda(list[0].start, list.reduce((m, l) => (l.end > m ? l.end : m), ''), false); }
   else {
     // On phones the list for the current month starts today; a button brings back the earlier days.
@@ -585,7 +624,7 @@ V['this-week'] = () => {
   const picks = weekPicks();
   const opening = list.filter(l => l.start >= TODAY && l.start <= end).sort((a, b) => a.start.localeCompare(b.start));
   const sales = list.flatMap(l => l.sales.filter(s => okDate(s.date) && s.date >= TODAY && s.date <= end).map(s => ({ l, s }))).sort((a, b) => (a.s.date + a.s.time).localeCompare(b.s.date + b.s.time));
-  const last = list.filter(l => l.start < TODAY && l.end <= end).sort((a, b) => a.end.localeCompare(b.end));
+  const last = list.filter(l => l.start < TODAY && l.end <= end && l.end >= TODAY && !l.open).sort((a, b) => a.end.localeCompare(b.end));
   const toDay = d => (d === TODAY ? T('Today', '本日') : fmt(d));
   return `<div class="sec"><h1>${T('This week', '今週のダイジェスト')}</h1>
     <p class="lead">${T(`Week of ${fmt(mon, true)}. A five-minute read on the next 14 days: what opens, which tickets go on sale, and what is about to close.`, `${fmt(mon, true)}の週。今後14日間に初日を迎える公演、チケット発売、まもなく終了する公演を5分でまとめます。`)}</p>
@@ -1084,7 +1123,7 @@ V.listing = id => {
       ${l.bookUrl ? `<div>${bookBtn(l)}</div>` : ''}
     </div></div></div>
   <div class="detail"><div>
-    <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
+    <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.open ? '\n' + openText(l) : '') + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Performance days', '公演日'), daysText(l)], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(J(l, 'city'))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
       [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), J(l, 'student')], [T('Group booking', '団体予約'), J(l, 'group')],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
