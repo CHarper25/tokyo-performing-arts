@@ -70,7 +70,8 @@ FORM_NAMES = {"Ballet": "ballet", "Nihon Buyo": "buyo", "Classical music": "clas
               "Free public-space performances": "free", "Improv comedy": "improv", "Jazz": "jazz", "Kagura": "kagura",
               "Musical theatre": "musical", "Opera": "opera", "Behind the scenes": "backstage", "Puppet theatre": "puppet", "Circus and acrobatics": "circus", "Dance shows": "danceshow",
               "Rakugo": "rakugo", "Taiko": "taiko", "Takarazuka Revue": "takarazuka", "Theatre": "theatre",
-              "University and conservatory concerts": "university", "Yose": "yose"}
+              "University and conservatory concerts": "university", "Yose": "yose",
+              "Wordless shows": "wordless", "Magic and illusion": "magic"}
 
 def form_keys(text):
     base = text.split(" (")[0].strip()
