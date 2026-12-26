@@ -79,6 +79,19 @@ def form_keys(text):
         return [FORM_NAMES[base]]
     return [k for k, word in FORM_KEYS if word.lower() in text.lower()] or ["other"]
 
+# A musical or play whose Language access begins "Performed in English" (a touring cast from abroad, say)
+# is also listed under English-language theatre, so that filter does not miss it. "Performed in English and
+# Japanese" does not count, and neither do other art forms such as stand-up or rakugo.
+STAGE_FORMS = {"musical", "theatre"}
+
+def listing_forms(art_form, lang):
+    keys = form_keys(art_form)
+    low = lang.strip().lower()
+    if (STAGE_FORMS & set(keys) and "english" not in keys
+            and low.startswith("performed in english") and not low.startswith("performed in english and")):
+        keys = keys + ["english"]
+    return keys
+
 # ---------- plays: Repertoire is the catalogue, the Plays tab adds synopses ----------
 plays_by_id = {p["Play ID"]: p for p in plays_raw}
 play_to_rep = {}
@@ -300,7 +313,7 @@ for l in listings_raw:
     col_min = l.get("Lowest full price (¥)", "")
     img = (l.get("Flyer/poster image URL", "").split() or [""])[0]  # a cell can hold "front URL, new line, Flyer back: URL"; the link uses the front
     rec = {
-        "id": l["ID"], "formText": l["Art form"], "forms": form_keys(l["Art form"]),
+        "id": l["ID"], "formText": l["Art form"], "forms": listing_forms(l["Art form"], lang),
         "ja": l["Title (JA)"], "en": l["Title (EN)"], "enOfficial": l["EN title official?"].lower().startswith("yes"),
         "compJa": l["Company / artists (JA)"], "compEn": l["Company / artists (EN)"],
         "venue": venue_for(l), "venueJa": l["Venue (JA)"], "venueEn": l["Venue (EN)"],
