@@ -51,10 +51,11 @@ const FORMS = {
   theatre: ['Theatre (Japanese-language plays)', '演劇'], musical: ['Musical theatre', 'ミュージカル'], takarazuka: ['Takarazuka Revue', '宝塚歌劇'], puppet: ['Puppet theatre', '人形劇'],
   rakugo: ['Rakugo', '落語'], yose: ['Yose (variety hall)', '寄席'], comedy: ['Stand-up comedy (English)', 'スタンダップコメディ（英語）'], improv: ['Improv comedy', '即興コメディ'], drag: ['Drag and cabaret', 'ドラァグ・キャバレー'],
   kagura: ['Kagura', '神楽'], folk: ['Folk performing arts and festivals', '民俗芸能・祭り'], taiko: ['Taiko', '和太鼓'], livehouse: ['Live houses (indie music)', 'ライブハウス'],
-  free: ['Free public-space performances', '無料の公共空間パフォーマンス'], backstage: ['Behind the scenes', '舞台裏'], other: ['Other', 'その他'] };
+  free: ['Free public-space performances', '無料の公共空間パフォーマンス'], backstage: ['Behind the scenes', '舞台裏'],
+  wordless: ['Wordless shows', 'ノンバーバルショー'], magic: ['Magic and illusion', 'マジック・イリュージョン'], other: ['Other', 'その他'] };
 const GLYPH = { noh: '能', kyogen: '狂', bunraku: '文', gagaku: '雅', hogaku: '邦', butoh: '舞', english: '英', kabuki: '歌', other: '他',
   opera: 'オ', classical: '楽', university: '学', jazz: 'ジ', ballet: 'バ', dance: '踊', buyo: '舞', theatre: '劇', musical: 'ミ', takarazuka: '宝', puppet: '人',
-  rakugo: '落', yose: '寄', comedy: '笑', improv: '即', drag: '粧', kagura: '神', folk: '祭', taiko: '鼓', livehouse: '音', free: '無', backstage: '裏' };
+  rakugo: '落', yose: '寄', comedy: '笑', improv: '即', drag: '粧', kagura: '神', folk: '祭', taiko: '鼓', livehouse: '音', free: '無', backstage: '裏', wordless: '黙', magic: '奇' };
 const formName = k => T(FORMS[k][0], FORMS[k][1]);
 const formLabel = l => (S.lang === 'ja' ? l.forms.map(k => FORMS[k][1]).join('・') : l.formText);
 const AREAS = { central: ['Central Tokyo (23 wards)', '東京23区'], tama: ['Tama area', '多摩地域'], kanagawa: ['Kanagawa', '神奈川'],
