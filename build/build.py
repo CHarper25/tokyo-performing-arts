@@ -68,7 +68,7 @@ FORM_KEYS = [("noh", "Noh"), ("kyogen", "Kyogen"), ("bunraku", "Bunraku"), ("gag
 FORM_NAMES = {"Ballet": "ballet", "Nihon Buyo": "buyo", "Classical music": "classical", "Stand-up comedy": "comedy", "Live house": "livehouse",
               "Contemporary dance": "dance", "Drag and cabaret": "drag", "Folk performing arts and festivals": "folk",
               "Free public-space performances": "free", "Improv comedy": "improv", "Jazz": "jazz", "Kagura": "kagura",
-              "Musical theatre": "musical", "Opera": "opera", "Behind the scenes": "backstage", "Puppet theatre": "puppet",
+              "Musical theatre": "musical", "Opera": "opera", "Behind the scenes": "backstage", "Puppet theatre": "puppet", "Circus and acrobatics": "circus", "Dance shows": "danceshow",
               "Rakugo": "rakugo", "Taiko": "taiko", "Takarazuka Revue": "takarazuka", "Theatre": "theatre",
               "University and conservatory concerts": "university", "Yose": "yose",
               "Wordless shows": "wordless", "Magic and illusion": "magic"}
