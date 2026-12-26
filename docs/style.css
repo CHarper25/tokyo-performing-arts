@@ -342,7 +342,7 @@ img.avatar { object-fit: cover; padding: 0; }
 .tips { padding-left: 1.2rem; display: grid; gap: .5rem; max-width: 46rem; }
 
 /* Colours for the art forms added on 21 Dec 2026, grouped by family (music, dance, theatre, spoken and comedy, folk). */
-.f-opera { --fc: #7a2e5c; } .f-classical { --fc: #3b4f8f; } .f-university { --fc: #4a6a8a; } .f-jazz { --fc: #2a3f6e; } .f-ballet { --fc: #a04a6c; } .f-dance { --fc: #6a5a8c; } .f-buyo { --fc: #96503c; } .f-theatre { --fc: #4d5a2e; } .f-musical { --fc: #a0522d; } .f-takarazuka { --fc: #8c3a78; } .f-puppet { --fc: #7a6a2a; } .f-rakugo { --fc: #5c4632; } .f-yose { --fc: #74522a; } .f-comedy { --fc: #b0621a; } .f-improv { --fc: #8a6d12; } .f-drag { --fc: #9c2f6a; } .f-kagura { --fc: #a63a2a; } .f-folk { --fc: #8c5a14; } .f-taiko { --fc: #6e2f24; } .f-free { --fc: #2e7d5b; } .f-backstage { --fc: #4a5560; }
+.f-opera { --fc: #7a2e5c; } .f-classical { --fc: #3b4f8f; } .f-university { --fc: #4a6a8a; } .f-jazz { --fc: #2a3f6e; } .f-ballet { --fc: #a04a6c; } .f-dance { --fc: #6a5a8c; } .f-buyo { --fc: #96503c; } .f-theatre { --fc: #4d5a2e; } .f-musical { --fc: #a0522d; } .f-takarazuka { --fc: #8c3a78; } .f-puppet { --fc: #7a6a2a; } .f-circus { --fc: #b23a3a; } .f-danceshow { --fc: #86457e; } .f-rakugo { --fc: #5c4632; } .f-yose { --fc: #74522a; } .f-comedy { --fc: #b0621a; } .f-improv { --fc: #8a6d12; } .f-drag { --fc: #9c2f6a; } .f-kagura { --fc: #a63a2a; } .f-folk { --fc: #8c5a14; } .f-taiko { --fc: #6e2f24; } .f-free { --fc: #2e7d5b; } .f-backstage { --fc: #4a5560; }
 
 /* ============================================================================================
    Editorial magazine look (chosen by Cole, 21 Dec 2026). Switched on by <html data-look="editorial">.
