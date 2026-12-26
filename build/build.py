@@ -247,6 +247,14 @@ def lead_date(text):
 def date_note(text):
     m = re.match(r"\d{4}-\d{2}-\d{2}\s*\(?(.*?)\)?$", text or "", re.S)
     return m.group(1).strip() if m else ""
+# Which days of a run have a performance (listings columns BC and BD; the Field Guide explains them).
+# "all" = every day from Run start to Run end except the "off" dates; a list = exactly those dates;
+# "none" = no fixed days; "" = not on record, and the site then says the days are not confirmed. Never filled by guessing.
+def iso_list(text):
+    return sorted(set(re.findall(r"\d{4}-\d{2}-\d{2}", text or "")))
+def perf_days(text):
+    t = (text or "").strip().lower()
+    return "all" if t.startswith("every day") else "none" if t.startswith("no fixed") else (iso_list(text) or "")
 # Practical details that have a Japanese twin column in the Sheet: site field name -> English column header.
 JA_DETAIL = {"city": "City / ward", "station": "Nearest station", "times": "Performance times", "runtime": "Running time",
              "prices": "Ticket prices by seat class", "student": "Student / under-25 prices",
@@ -298,6 +306,9 @@ for l in listings_raw:
         "city": l["City / ward"], "station": l["Nearest station"],
         "start": lead_date(l["Run start"]), "end": lead_date(l["Run end"]) or lead_date(l["Run start"]),
         "runNote": " ".join(x for x in (date_note(l["Run start"]), date_note(l["Run end"])) if x), "times": l["Performance times"],
+        "days": perf_days(l.get("Performance days", "")), "off": iso_list(l.get("No performance on", "")),
+        # Yes = Run end is only the last date on sale or seen, not a closing date (open-ended long runs, continuing series).
+        "open": l.get("No closing date announced?", "").strip().lower().startswith("yes"),
         "runtime": l["Running time"], "prices": l["Ticket prices by seat class"], "student": student_text,
         "presale": presale, "general": l["General sale date"], "where": l["Where to book"],
         "bookUrl": l["Official booking link"] if l["Official booking link"].startswith("http") else "",
