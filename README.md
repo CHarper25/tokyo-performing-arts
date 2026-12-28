@@ -64,6 +64,51 @@ stops working, so an old permission can never excuse a new accident. One entry i
 fails (an archived art form can also pull down `listings: all`). Only a person's request is a reason; "the
 check was in the way" is not.
 
+## Safeguards on the live site
+
+Four small things keep the public site steady between publishes.
+
+**Version stamps.** Browsers keep the site's files for a few minutes, so just after a publish a visitor could
+hold code from one publish and data from another. `build/split.py` (which `build/build.py` calls) therefore
+writes a fingerprint of `app.js` and `style.css` into `docs/index.html` (`app.js?v=...`) and into
+`docs/version.json`, together with fingerprints of the two data files. The page fetches `version.json` afresh
+on every visit: old data is fetched again, and old code reloads the page once. After changing `docs/app.js` or
+`docs/style.css` by hand, run `python3 build/split.py docs/data.json` to renew the stamp; the checks fail
+if it is out of date.
+
+**A message instead of a blank page.** If the code for one page fails, the visitor sees "Something went wrong
+on this page" with a way back to the home page, and the rest of the site keeps working. The page test treats
+that message as a failure, so it cannot slip through a publish unnoticed.
+
+**Site watch** (`scripts/watch_site.py`, run daily by `.github/workflows/watch.yml`). Fetches the live site
+and opens an issue, "The site needs attention", assigned to the owner, when a file cannot be fetched or read,
+when code and data come from different publishes, or when the data is seven or more days old (the weekly
+copy from the Sheet did not run). The issue closes itself when the site is well again.
+
+**Link check** (`scripts/check_links.py`, run weekly by `.github/workflows/links.yml`). Tests the booking and
+source links of verified listings still to come, and keeps one issue, "Broken links report", listing those
+that answer "not found" or whose website no longer exists. Sites that merely refuse automatic visitors are
+counted but never reported as broken. Nothing is changed automatically: the links are corrected in the Sheet.
+
+Both can be run by hand from the repository's Actions tab ("Run workflow").
+
+### Undoing a bad publish
+
+The Sheet is the master copy and a publish never changes it, so undoing a publish loses no data.
+
+1. Find the publish on the [commits page](https://github.com/CHarper25/tokyo-performing-arts/commits/main)
+   and note its short code (seven letters and digits, for example `ea47b45`).
+2. Undo it with a *revert*: a new commit that puts every file back as it was before. Nothing is erased from
+   the history, so the undo can itself be undone.
+   - If the change came through a pull request: open that pull request and press **Revert**, then merge the
+     pull request GitHub creates.
+   - If it was a copy from the Sheet: `git revert <code>`, then `python3 scripts/check_site.py`, then `git push`.
+     (Asking Claude in the project to "undo the last publish" does these three steps.)
+3. Wait about a minute and reload the site. The Actions tab should show a green "pages build and deployment".
+4. Correct the cause in the Sheet or the code, and publish again.
+
+Never undo by force-pushing or by deleting commits: that erases the record of what happened.
+
 ## Sale-date calendar feed
 
 `docs/sale-dates.ics` is a calendar anyone can subscribe to, so ticket sale dates show up in their own calendar app:

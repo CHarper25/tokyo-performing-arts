@@ -149,10 +149,42 @@ def check_files_and_data():
             fail(f"{rel} has no header row.")
         elif any(len(r) != len(rows[0]) for r in rows[1:]):
             fail(f"{rel} has rows with a different number of columns from its header.")
+    check_version_stamp(data)
     if len(fails) == before:
         passed.append(f"Files and data: {len(data['listings'])} listings, {len(data['venues'])} venues, "
                       f"{len(more.get('plays') or [])} plays, {len(more.get('performers') or [])} performers, all readable.")
     return data, more
+
+
+def check_version_stamp(data):
+    """The stamp in index.html and version.json must be the fingerprint of the app.js and style.css beside them.
+
+    A stale stamp would let browsers keep old code after a publish, or send visitors round a needless reload."""
+    sys.path.insert(0, path("build"))
+    try:
+        from split import code_stamp, digest
+    except ImportError:
+        return  # a version of the site from before version stamps existed
+    fix = "Run: python3 build/split.py docs/data.json"
+    stamp = code_stamp(path("docs"))
+    try:
+        ver = read_json("docs/version.json")
+    except (OSError, ValueError):
+        fail("docs/version.json is missing or unreadable, so visitors' browsers cannot tell a new publish from an old one. " + fix)
+        return
+    html = open(path("docs/index.html"), encoding="utf-8").read()
+    in_html = set(re.findall(r'(?:style\.css|app\.js)\?v=([0-9a-f]+)"', html))
+    if ver.get("app") != stamp or in_html != {stamp} or len(re.findall(r'(?:style\.css|app\.js)\?v=', html)) != 2:
+        fail("The version stamp is out of date: docs/app.js or docs/style.css changed after docs/index.html and docs/version.json were stamped. " + fix)
+    if ver.get("data") != data.get("dataV") or not data.get("dataV"):
+        fail("docs/version.json does not match docs/data.json: the two were not written together. " + fix)
+    if data.get("more"):
+        try:
+            raw = open(path("docs/" + data["more"]), "rb").read()
+        except OSError:
+            return
+        if ver.get("more") != digest(raw):
+            fail(f"docs/version.json does not match docs/{data['more']}: the two were not written together. " + fix)
 
 
 def valid_date(s):

@@ -5,8 +5,8 @@
    It serves the folder on this computer only, blocks every outside address (so the test does not depend on
    other websites), and visits: every list page the site has, every art form page, and a sample of listing,
    venue, play, performer, stage, author, source work, glossary and introduction pages, in English and Japanese.
-   A page fails when the code throws an error, the page stays empty, shows "Page not found" or the
-   "could not be loaded" message, or prints a programming leftover such as "undefined".
+   A page fails when the code throws an error, the page stays empty, shows "Page not found", the
+   "could not be loaded" message or the "Something went wrong on this page" message, or prints a programming leftover such as "undefined".
    The list of pages is read from the site itself, so a new kind of page is tested without editing this file. */
 'use strict';
 const http = require('http');
@@ -30,7 +30,7 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 
-const BAD_TEXT = [/Page not found/, /ページが見つかりません/, /could not be loaded/, /^\s*Loading…\s*$/, /\bundefined\b/, /\[object Object\]/, /\bNaN\b/];
+const BAD_TEXT = [/Page not found/, /ページが見つかりません/, /could not be loaded/, /Something went wrong on this page/, /このページを表示できませんでした/, /^\s*Loading…\s*$/, /\bundefined\b/, /\[object Object\]/, /\bNaN\b/];
 
 (async () => {
   await new Promise(r => server.listen(0, '127.0.0.1', r));
