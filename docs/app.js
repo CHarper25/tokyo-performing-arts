@@ -21,6 +21,9 @@ const J = (o, k) => (S.lang === 'ja' && o[k + 'Ja']) || o[k];
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const $ = id => document.getElementById(id);
 const PHONE = () => innerWidth < 720; // same width at which the style sheet switches to the phone layout
+// The publish stamps this file's address with a version (app.js?v=...) and writes the same stamp into data.json.
+// If the two differ, a browser is holding files from two different publishes; see loadFirst() at the end.
+const MY_V = (() => { try { return new URL(document.currentScript.src).searchParams.get('v') || ''; } catch (e) { return ''; } })();
 const TODAY = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // Japan time
 const toDate = iso => new Date(iso + 'T00:00:00Z');
 const addDays = (iso, n) => new Date(toDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
@@ -1369,7 +1372,17 @@ const HIST = []; let CUR = location.hash || '#home', BACKING = null;
 const FIRST_VIEWS = ['home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
 let LAST_HTML = '';
 const pageHtml = (view, arg) => (D.partial && !FIRST_VIEWS.includes(view)
-  ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : V[view](arg));
+  ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : drawSafely(view, arg));
+// One page's code failing must not leave a blank screen: say so, and offer a way on.
+function drawSafely(view, arg) {
+  try { return V[view](arg); }
+  catch (e) {
+    console.error(e);
+    return `<div class="sec"><h1>${T('Something went wrong on this page', 'このページを表示できませんでした')}</h1>
+      <p class="empty">${T('The rest of the guide still works. Reload the page to try again, or go to the home page.', 'ほかのページはご覧いただけます。再読み込みするか、ホームへお戻りください。')}</p>
+      <p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a> ${reportLink('', view + (arg ? '-' + arg : ''), T('Tell us about it', '不具合を知らせる'))}</p></div>`;
+  }
+}
 function render(keepScroll) {
   if (!keepScroll) S.fpOpen = '';
   saveFilters();
@@ -1488,8 +1501,27 @@ function loadFilters() {
 }
 loadFilters();
 const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
-getJson('data.json').then(d => {
-  const more = d.more; delete d.more;
+// Browsers keep the site's files for a few minutes, so just after a publish a visitor can hold code from one
+// publish and data from another. version.json is tiny and always fetched afresh; it names the current stamps.
+// Old data: fetch it again. Old code: load the whole page afresh once (the "fresh" mark in the address stops a
+// second try). If version.json cannot be read (offline, or the private preview), carry on with what we have.
+const getVersion = () => (MY_V ? fetch('version.json', { cache: 'no-store' }).then(r => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null));
+const loadFirst = () => Promise.all([getJson('data.json'), getVersion()]).then(([d, ver]) => {
+  if (!ver) return d;
+  d.moreV = ver.more;
+  if (ver.app && ver.app !== MY_V) {
+    const q = new URLSearchParams(location.search);
+    if (q.get('fresh') !== ver.app) {
+      q.set('fresh', ver.app);
+      location.replace(location.pathname + '?' + q + location.hash);
+      return new Promise(() => {}); // the page is being replaced; draw nothing
+    }
+  }
+  if (ver.data && d.dataV !== ver.data) return fetch('data.json', { cache: 'reload' }).then(r => r.json()).then(f => { f.moreV = ver.more; return f; }, () => d);
+  return d;
+});
+loadFirst().then(d => {
+  const more = d.more && d.moreV ? d.more + '?v=' + d.moreV : d.more; delete d.more;
   adopt(d); D.partial = !!more;
   render();
   if (!more) return;

@@ -1,0 +1,47 @@
+# Tests the outside links (booking and source pages) of upcoming listings once a week.
+# The test itself is scripts/check_links.py. Broken links are listed in one issue, "Broken links report",
+# assigned to the owner; it is rewritten each week and closes itself when nothing is broken.
+name: Link check
+
+on:
+  schedule:
+    - cron: "10 18 * * 6"   # Sunday 03:10 in Tokyo, so the report is ready before the Monday refresh
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: link-check
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      OWNER: ${{ github.repository_owner }}
+      TITLE: Broken links report
+      LABEL: link report
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the links
+        id: test
+        run: |
+          set +e
+          python3 scripts/check_links.py --report report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the report
+        env:
+          CODE: ${{ steps.test.outputs.code }}
+        run: |
+          if [ "$CODE" = "2" ]; then echo "The test could not run properly; no report written."; exit 1; fi
+          gh label create "$LABEL" --color D93F0B --description "Written by the weekly link check" --force
+          open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
+          if [ "$CODE" = "1" ]; then
+            if [ -n "$open" ]; then gh issue edit "$open" --body-file report.md
+            else gh issue create --title "$TITLE" --label "$LABEL" --assignee "$OWNER" --body-file report.md; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "$(cat report.md)"
+          fi

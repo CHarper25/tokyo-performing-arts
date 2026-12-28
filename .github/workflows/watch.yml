@@ -1,0 +1,47 @@
+# Watches the live site once a day and tells the owner when it needs attention.
+# The check itself is scripts/watch_site.py. A problem opens an issue assigned to the owner (GitHub emails it);
+# the issue closes itself when the site is well again.
+name: Site watch
+
+on:
+  schedule:
+    - cron: "30 3 * * *"   # 12:30 in Tokyo, after the Monday copy from the Sheet has had time to finish
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: site-watch
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      OWNER: ${{ github.repository_owner }}
+      TITLE: The site needs attention
+      LABEL: site alarm
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look at the live site
+        id: look
+        run: |
+          set +e
+          python3 scripts/watch_site.py --report report.md
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: Open, update or close the alarm
+        env:
+          CODE: ${{ steps.look.outputs.code }}
+        run: |
+          gh label create "$LABEL" --color B60205 --description "Raised by the daily site watch" --force
+          open=$(gh issue list --label "$LABEL" --state open --json number --jq '.[0].number // empty')
+          if [ "$CODE" != "0" ]; then
+            if [ -n "$open" ]; then gh issue edit "$open" --body-file report.md
+            else gh issue create --title "$TITLE" --label "$LABEL" --assignee "$OWNER" --body-file report.md; fi
+            exit 1
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "$(cat report.md)"
+          fi
