@@ -31,7 +31,14 @@ jobs:
         run: |
           set +e
           python3 scripts/watch_site.py --report report.md
-          echo "code=$?" >> "$GITHUB_OUTPUT"
+          code=$?
+          if [ "$code" != "0" ]; then
+            # A publish takes a minute or two to reach every file. Look once more before raising the alarm.
+            sleep 300
+            python3 scripts/watch_site.py --report report.md
+            code=$?
+          fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
       - name: Open, update or close the alarm
         env:
           CODE: ${{ steps.look.outputs.code }}
