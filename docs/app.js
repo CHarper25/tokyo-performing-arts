@@ -318,8 +318,8 @@ function filterBar() {
     <select id="f-price" data-change="band" aria-label="${T('Price point', '価格帯')}">${opt('', T('Any price (cheapest seat)', '価格帯指定なし（最安席）'), S.band)}${Object.entries(BANDS).map(([k, b]) => opt(k, T(b[0], b[1]), S.band)).join('')}</select>
   </div>${lensChips()}`, S.forms.size + (S.area ? 1 : 0) + (S.band ? 1 : 0) + S.lens.size);
 }
-// A whole section that folds away under its heading (closed until the visitor opens it; the choice is kept for the visit).
-const foldSec = (name, head, body) => `<section class="sec"><details class="fold secfold" data-fold="${name}"${S.fold[name] ? ' open' : ''}><summary><h2>${esc(head)}</h2></summary>${body}</details></section>`;
+// An accordion section: the heading itself opens and closes the text (closed until the visitor opens it; the choice is kept for the visit).
+const foldSec = (name, head, body) => `<section class="sec"><details class="acc" data-fold="${name}"${S.fold[name] ? ' open' : ''}><summary class="sec-head"><h2>${esc(head)}</h2><span class="acc-ic" aria-hidden="true"></span></summary>${body}</details></section>`;
 // Shows performed (or taught) in English, going by the art form or by how the Language access text begins.
 // Advice on following a show without Japanese is left off these.
 const inEnglish = l => l.forms.includes('english') || /^(rakugo )?(performed|taught) in english\b/i.test(l.lang || '');
@@ -998,7 +998,7 @@ V.art = key => {
     ${FORM_IMG[key] ? `<figure class="formfig${FORM_IMG[key].contain ? ' icon' : ''}"><img src="${FORM_IMG[key].src}" alt="${esc(T(FORM_IMG[key].alt[0], FORM_IMG[key].alt[1]))}"><figcaption>${T(FORM_IMG[key].credit[0], FORM_IMG[key].credit[1])}</figcaption></figure>` : ''}
     <p class="prose">${gloss(T(f.synEn, f.synJa), key, { ja: f.synJa })}</p>
     ${easyText(f) ? foldSec('easy', T('Enjoying it without Japanese', '言葉が聞き取れなくても楽しむには'), easyBox(f)) : ''}
-    ${f.etqEn ? section(T('Etiquette and dress code', '鑑賞マナーと服装'), etqBox(f)) : ''}
+    ${f.etqEn ? foldSec('etq', T('Etiquette and dress code', '鑑賞マナーと服装'), etqBox(f)) : ''}
     <div class="chips">${hasPlays ? `<button class="chip" type="button" data-act="formplays" data-k="${key}">${T('Browse plays', '演目を見る')}</button>` : ''}${MODS[key] && D.learn.some(c => c.form === key) ? `<a class="chip" href="#learn-${key}">${T(MODS[key][0], MODS[key][1])}</a>` : ''}${D.glossary.some(g => g.form === GLOSS_OF[key]) ? `<a class="chip" href="#glossary-${GLOSS_OF[key]}">${T('Glossary of terms', '用語集')}</a>` : ''}<button class="chip" type="button" data-act="formcal" data-k="${key}">${T('See on the calendar', 'カレンダーで見る')}</button></div></div>
   ${section(T('Coming up', '今後の公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No upcoming listings recorded for this form.', 'この芸能の今後の公演は未登録です。')))}`;
 };
@@ -1038,21 +1038,23 @@ V.students = () => {
   const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.forms.size || l.forms.some(k => f.forms.has(k))));
   const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
-    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
+    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en && l.ja !== title(l) ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
     <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(J(l, 'student'))}</b>` : T('None recorded', '記録なし')}</dd>
       <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(fromPrice(l.minPrice)) : T('not announced', '未発表')}</dd>
       <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(J(l, 'lang')) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
   const seen = new Set(), easy = base.filter(easyFirst).slice().sort((a, b) => a.start.localeCompare(b.start)).filter(l => { const k = l.ja + '|' + l.venue; return seen.has(k) ? false : seen.add(k); });
+  // The six shown first: soonest first, but no more than two from one art form, so one busy club does not fill the row.
+  const perForm = {}, easyTop = easy.filter(l => (perForm[l.forms[0]] = (perForm[l.forms[0]] || 0) + 1) <= 2).slice(0, 6);
   const easyRow = l => { const v = D.venueBy[l.venue], pr = easyPrice(l); return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}</div>
-    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
+    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en && l.ja !== title(l) ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
     <dl><dt>${T('Cheapest seat', '最安の席')}</dt><dd><b>${pr === 0 ? T('Free', '無料') : esc(fromPrice(pr))}</b>${l.studentMin != null && l.studentMin === pr && pr > 0 ? T(' (student or youth price)', '（学生・若者料金）') : ''}</dd>
       <dt>${T('Language', '言語')}</dt><dd>${esc(J(l, 'lang'))}</dd></dl></a>`; };
   const easySec = !easy.length ? '' : `<section class="sec easy"><div class="sec-head"><h2>${T('Easy first shows', 'はじめての方におすすめ')}</h2></div>
-    <p class="note">${T(`New to Tokyo's stages? These ${easy.length} upcoming shows are performed in English or have English support stated by the organiser, have a seat at ${yen(EASY_MAX)} or less, and have been confirmed on an official page. Soonest first.`, `英語で上演される、または主催者が英語サポートを明記している公演のうち、${yen(EASY_MAX)}以下の席があり、公式ページで確認済みの${easy.length}件です。日程の近い順に並べています。`)}</p>
-    <div class="stulist">${(f.easyAll ? easy : easy.slice(0, 6)).map(easyRow).join('')}</div>
+    <p class="note">${T(`New to Tokyo's stages? These ${easy.length} upcoming shows are performed in English or have English support stated by the organiser, have a seat at ${yen(EASY_MAX)} or less, and have been confirmed on an official page. ${f.easyAll ? 'Soonest first.' : 'The first six are the soonest, with no more than two from one art form.'}`, `英語で上演される、または主催者が英語サポートを明記している公演のうち、${yen(EASY_MAX)}以下の席があり、公式ページで確認済みの${easy.length}件です。日程の近い順に並べています。`)}</p>
+    <div class="stulist">${(f.easyAll ? easy : easyTop).map(easyRow).join('')}</div>
     <p>${easy.length > 6 ? `<button class="btn" type="button" data-act="easyall">${f.easyAll ? T('Show fewer', '少なく表示') : T(`Show all ${easy.length}`, `${easy.length}件すべて表示`)}</button> ` : ''}${hasBookGuide() ? `<a class="btn" href="#learn-booking">How to book tickets without Japanese →</a>` : ''}</p></section>
     <div class="sec"><h2>${T('All shows with a student or youth price', '学生・若者料金のある公演')}</h2></div>`;
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
@@ -1403,7 +1405,7 @@ function refreshResults() { if (parse()[0] === 'students') return render(true); 
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
 document.addEventListener('toggle', e => {
   // Remember whether the art form list is open, so it stays open while boxes are being ticked.
-  const d = e.target; if (d.matches && d.matches('details.fold')) { S.fold[d.dataset.fold] = d.open; return; }
+  const d = e.target; if (d.matches && d.matches('details.fold, details.acc')) { S.fold[d.dataset.fold] = d.open; return; }
   if (!d.matches || !d.matches('details.multi')) return;
   if (d.open) S.fpOpen = d.dataset.scope; else if (S.fpOpen === d.dataset.scope) S.fpOpen = '';
 }, true);

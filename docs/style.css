@@ -768,9 +768,16 @@ img.avatar { object-fit: cover; padding: 0; }
 }
 
 /* Sections that fold away under their heading, and the students page shortlist */
-.secfold > summary { border: 0; background: none; padding: 0; min-height: 44px; }
-.secfold > summary h2 { margin: 0; }
-.secfold[open] > summary { margin-bottom: 6px; }
+.acc > summary { cursor: pointer; list-style: none; align-items: center; flex-wrap: nowrap; min-height: 44px; }
+.acc > summary::-webkit-details-marker { display: none; }
+.acc > summary h2 { margin: 0; }
+.acc .acc-ic { flex: none; width: 11px; height: 11px; margin: 0 6px 5px 0; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); transition: transform .15s; }
+.acc[open] .acc-ic { transform: rotate(-135deg); margin-bottom: -5px; }
+.acc[open] > summary { margin-bottom: 12px; }
+[data-look="editorial"] .acc > summary.sec-head { border-top: 1px solid var(--ink); padding-top: 12px; }
+[data-look="print"] .acc > summary.sec-head { padding-bottom: 8px; border-bottom: 2px solid var(--pine); position: relative; }
+[data-look="print"] .acc > summary.sec-head::after { content: ""; position: absolute; left: 0; bottom: -6px; width: 100%; height: 1px; background: var(--pine); }
+[data-look="print"] .acc > summary.sec-head h2::before { content: "◆"; color: var(--shu); font-size: .6em; margin-right: .6em; vertical-align: .25em; }
 .follow-box + details.fold { margin-top: 10px; }
 .sec.easy { border-top: 2px solid var(--pine); padding-top: 4px; }
 .sec.easy .stu dl { grid-template-columns: auto 1fr; }
