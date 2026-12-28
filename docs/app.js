@@ -315,8 +315,8 @@ function filterBar() {
     <select id="f-price" data-change="band" aria-label="${T('Price point', '価格帯')}">${opt('', T('Any price (cheapest seat)', '価格帯指定なし（最安席）'), S.band)}${Object.entries(BANDS).map(([k, b]) => opt(k, T(b[0], b[1]), S.band)).join('')}</select>
   </div>${lensChips()}`, S.forms.size + (S.area ? 1 : 0) + (S.band ? 1 : 0) + S.lens.size);
 }
-// A whole section that folds away under its heading (closed until the visitor opens it; the choice is kept for the visit).
-const foldSec = (name, head, body) => `<section class="sec"><details class="fold secfold" data-fold="${name}"${S.fold[name] ? ' open' : ''}><summary><h2>${esc(head)}</h2></summary>${body}</details></section>`;
+// A section whose text folds away under its ordinary heading (closed until the visitor opens it; the choice is kept for the visit).
+const foldSec = (name, head, body) => `<section class="sec"><div class="sec-head"><h2>${esc(head)}</h2></div><details class="fold" data-fold="${name}"${S.fold[name] ? ' open' : ''}><summary>${T('Show this section', 'この項目を開く')}</summary>${body}</details></section>`;
 // Shows performed (or taught) in English, going by the art form or by how the Language access text begins.
 // Advice on following a show without Japanese is left off these.
 const inEnglish = l => l.forms.includes('english') || /^(rakugo )?(performed|taught) in english\b/i.test(l.lang || '');
@@ -1035,21 +1035,23 @@ V.students = () => {
   const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.forms.size || l.forms.some(k => f.forms.has(k))));
   const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
-    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
+    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en && l.ja !== title(l) ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
     <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(J(l, 'student'))}</b>` : T('None recorded', '記録なし')}</dd>
       <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(fromPrice(l.minPrice)) : T('not announced', '未発表')}</dd>
       <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(J(l, 'lang')) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
   const seen = new Set(), easy = base.filter(easyFirst).slice().sort((a, b) => a.start.localeCompare(b.start)).filter(l => { const k = l.ja + '|' + l.venue; return seen.has(k) ? false : seen.add(k); });
+  // The six shown first: soonest first, but no more than two from one art form, so one busy club does not fill the row.
+  const perForm = {}, easyTop = easy.filter(l => (perForm[l.forms[0]] = (perForm[l.forms[0]] || 0) + 1) <= 2).slice(0, 6);
   const easyRow = l => { const v = D.venueBy[l.venue], pr = easyPrice(l); return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}</div>
-    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
+    <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en && l.ja !== title(l) ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
     <dl><dt>${T('Cheapest seat', '最安の席')}</dt><dd><b>${pr === 0 ? T('Free', '無料') : esc(fromPrice(pr))}</b>${l.studentMin != null && l.studentMin === pr && pr > 0 ? T(' (student or youth price)', '（学生・若者料金）') : ''}</dd>
       <dt>${T('Language', '言語')}</dt><dd>${esc(J(l, 'lang'))}</dd></dl></a>`; };
   const easySec = !easy.length ? '' : `<section class="sec easy"><div class="sec-head"><h2>${T('Easy first shows', 'はじめての方におすすめ')}</h2></div>
-    <p class="note">${T(`New to Tokyo's stages? These ${easy.length} upcoming shows are performed in English or have English support stated by the organiser, have a seat at ${yen(EASY_MAX)} or less, and have been confirmed on an official page. Soonest first.`, `英語で上演される、または主催者が英語サポートを明記している公演のうち、${yen(EASY_MAX)}以下の席があり、公式ページで確認済みの${easy.length}件です。日程の近い順に並べています。`)}</p>
-    <div class="stulist">${(f.easyAll ? easy : easy.slice(0, 6)).map(easyRow).join('')}</div>
+    <p class="note">${T(`New to Tokyo's stages? These ${easy.length} upcoming shows are performed in English or have English support stated by the organiser, have a seat at ${yen(EASY_MAX)} or less, and have been confirmed on an official page. ${f.easyAll ? 'Soonest first.' : 'The first six are the soonest, with no more than two from one art form.'}`, `英語で上演される、または主催者が英語サポートを明記している公演のうち、${yen(EASY_MAX)}以下の席があり、公式ページで確認済みの${easy.length}件です。日程の近い順に並べています。`)}</p>
+    <div class="stulist">${(f.easyAll ? easy : easyTop).map(easyRow).join('')}</div>
     <p>${easy.length > 6 ? `<button class="btn" type="button" data-act="easyall">${f.easyAll ? T('Show fewer', '少なく表示') : T(`Show all ${easy.length}`, `${easy.length}件すべて表示`)}</button> ` : ''}${hasBookGuide() ? `<a class="btn" href="#learn-booking">How to book tickets without Japanese →</a>` : ''}</p></section>
     <div class="sec"><h2>${T('All shows with a student or youth price', '学生・若者料金のある公演')}</h2></div>`;
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
