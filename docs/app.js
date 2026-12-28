@@ -76,9 +76,6 @@ const LENSES = {
   students: { en: 'Student price or under ¥3,000', ja: '学生料金・3,000円以下', test: l => l.hasStudent || (l.minPrice != null && l.minPrice <= 3000),
     whyEn: 'Listings with a published student or under-25 price, or a lowest seat price of ¥3,000 or less.',
     whyJa: '学生・U25料金の記載がある公演、または最安席が3,000円以下の公演です。' },
-  groups: { en: 'Good for groups', ja: '団体向け', test: l => l.groupOk,
-    whyEn: 'Listings where the organiser publishes a group booking route or group rate. Most pages do not say, so this list is short.',
-    whyJa: '団体予約や団体割引の記載がある公演です。記載のない公演が多いため、件数は少なめです。' },
   outdoor: { en: 'Outdoor and seasonal', ja: '野外・季節の催し', test: l => l.outdoor,
     whyEn: 'Firelit takigi Noh, and performances at temples, shrines and museums.',
     whyJa: '薪能や、寺社・美術館で行われる公演です。' } };
@@ -1161,7 +1158,7 @@ V.listing = id => {
   <div class="detail"><div>
     <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.open ? '\n' + openText(l) : '') + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Performance days', '公演日'), daysText(l)], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(J(l, 'city'))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
-      [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), J(l, 'student')], [T('Group booking', '団体予約'), J(l, 'group')],
+      [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), J(l, 'student')],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
     ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0], { ja: l.noteJa })}</p>`) : ''}
     ${followBox(l)}
