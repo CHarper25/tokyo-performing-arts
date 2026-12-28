@@ -9,9 +9,10 @@
 <link rel="preload" href="data.json" as="fetch" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=02a227ee6d">
+<link rel="stylesheet" href="style.css?v=6b6fc88613">
 </head>
 <body>
+<button class="skip" id="skip" type="button" data-act="skip">Skip to the page content</button>
 <header class="top">
   <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">舞</span><span id="brand-text">The Tokyo Stage Guide</span></a>
   <nav class="nav" id="nav" aria-label="Main"></nav>
@@ -20,9 +21,9 @@
   </form>
   <button class="lang" id="lang" type="button" data-act="lang" aria-label="Switch language"></button>
 </header>
-<div class="proto" id="proto"></div>
+<div class="proto" id="proto" role="region" aria-label="About these listings"></div>
 <main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
 <footer class="foot" id="foot"></footer>
-<script src="app.js?v=02a227ee6d"></script>
+<script src="app.js?v=6b6fc88613"></script>
 </body>
 </html>

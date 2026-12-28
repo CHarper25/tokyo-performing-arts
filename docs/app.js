@@ -1198,7 +1198,9 @@ V.search = () => {
   const words = q.split(/\s+/), has = (...xs) => { const t = xs.join(' ').toLowerCase(); return words.every(w => t.includes(w)); }, m = soonByPlay();
   const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' '))).sort((a, b) => upcoming(b) - upcoming(a)); // upcoming first, ended last
   const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city, v.cityJa)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana)), rs = refs().all.filter(r => has(r.ja, r.kana, r.en, r.words.join(' ')));
-  return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1></div>
+  const total = ls.length + ps.length + pe.length + vs.length + gs.length + rs.length;
+  return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1>
+    <p class="meta" role="status">${total ? T(`${total} ${total === 1 ? 'result' : 'results'}`, `${total}件`) : T('Nothing found. Try fewer or shorter words.', '見つかりませんでした。語を減らすか短くしてお試しください。')}</p></div>
     ${section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし')))}
     ${ps.length ? section(T('Plays', '演目') + ` (${ps.length})`, `<div class="rows">${ps.slice(0, 15).map(p => playRow(p, m)).join('')}</div>`) : ''}
     ${rs.length ? section(T('Playwrights and sources', '作者と典拠') + ` (${rs.length})`, `<div class="chips">${rs.map(r => `<a class="chip" href="${r.href}">${esc(refName(r))}</a>`).join('')}</div>`) : ''}
@@ -1325,6 +1327,9 @@ function chrome(view) {
   $('lang').textContent = S.lang === 'ja' ? 'English' : '日本語';
   $('brand-text').textContent = T('The Tokyo Stage Guide', '東京舞台案内');
   $('q').placeholder = T('Search', '検索');
+  $('q').setAttribute('aria-label', T('Search shows, plays, performers and venues', '公演・演目・演者・会場を検索'));
+  $('skip').textContent = T('Skip to the page content', '本文へ移動');
+  $('proto').setAttribute('aria-label', T('About these listings', '掲載情報について'));
   document.documentElement.lang = S.lang;
   document.documentElement.dataset.look = S.look; $('app').dataset.view = view;
   const ver = D.listings.filter(l => l.verified).length, un = D.listings.length - ver;
@@ -1385,6 +1390,7 @@ function drawSafely(view, arg) {
       <p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a> ${reportLink('', view + (arg ? '-' + arg : ''), T('Tell us about it', '不具合を知らせる'))}</p></div>`;
   }
 }
+let MOVED = false; // true when the next draw is a move to another page
 function render(keepScroll) {
   if (!keepScroll) S.fpOpen = '';
   saveFilters();
@@ -1394,6 +1400,13 @@ function render(keepScroll) {
   $('app').innerHTML = back + (LAST_HTML = pageHtml(view, arg));
   linkRefs($('app'));
   tagJapanese();
+  // The browser tab, bookmarks and history show the page's own heading, e.g. "Calendar · The Tokyo Stage Guide".
+  const h1 = $('app').querySelector('h1'), site = T('The Tokyo Stage Guide', '東京舞台案内');
+  document.title = h1 && view !== 'home' ? h1.textContent.trim() + ' · ' + site : T('The Tokyo Stage Guide 東京舞台案内', '東京舞台案内 The Tokyo Stage Guide');
+  // After moving to another page, focus goes to its heading, so a screen reader reads it and Tab continues from there.
+  // Not while someone is typing in the search box, and not on the first page of a visit.
+  if (MOVED && h1 && document.activeElement !== $('q')) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }
+  MOVED = false;
   if (!keepScroll) scrollTo(0, 0);
   if (BACKING) { const y = BACKING.y; BACKING = null; scrollTo(0, y); return; }
   const jump = view === 'term' ? $('t-' + arg) : view === 'glossary' && /^\d+$/.test(arg) ? $('cat-' + arg) : view === 'glossary' && arg ? $('gf-' + arg) : null;
@@ -1413,8 +1426,9 @@ document.addEventListener('click', e => {
   if (S.fpOpen && !e.target.closest('details.multi')) { S.fpOpen = ''; document.querySelectorAll('details.multi[open]').forEach(d => { d.open = false; }); }
   const el = e.target.closest('[data-act]'); if (!el) return;
   const a = el.dataset.act, c = S.cal;
+  if (a === 'skip') { const t = $('app').querySelector('h1') || $('app'); t.tabIndex = -1; t.focus(); return; }
   if (a === 'ics') { downloadSaleIcs(el.dataset.id, +el.dataset.i); return; }
-  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; if (h === location.hash) { CUR = h; render(); } else location.hash = h; return; }
+  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; MOVED = true; if (h === location.hash) { CUR = h; render(); } else location.hash = h; return; }
   if (a === 'lang') { S.lang = S.lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('tsg-lang', S.lang); } catch (x) {} }
   else if (a === 'lens') { S.lens.has(el.dataset.k) ? S.lens.delete(el.dataset.k) : S.lens.add(el.dataset.k); }
   else if (a === 'day') c.sel = c.sel === el.dataset.d ? '' : el.dataset.d;
@@ -1459,8 +1473,18 @@ document.addEventListener('change', e => {
   if (k.includes('.')) refreshResults(); else render(true);
 });
 document.addEventListener('input', e => { const k = e.target.dataset.input; if (k) { setPath(k, e.target.value); refreshResults(); } });
-$('search-form').addEventListener('submit', e => { e.preventDefault(); S.q = $('q').value; if (location.hash === '#search') render(); else location.hash = 'search'; });
-addEventListener('hashchange', () => { const h = location.hash || '#home'; if (!BACKING && h !== CUR) { HIST.push({ hash: CUR, y: scrollY }); if (HIST.length > 50) HIST.shift(); } CUR = h; render(); });
+// Results appear while typing: a short pause after the last key, then the search page is drawn. Focus stays in the box.
+let TYPING = 0;
+$('q').addEventListener('input', () => {
+  clearTimeout(TYPING);
+  TYPING = setTimeout(() => {
+    const q = $('q').value; if (q === S.q) return;
+    S.q = q;
+    if (location.hash === '#search') render(); else if (q.trim().length >= 2) location.hash = 'search';
+  }, 200);
+});
+$('search-form').addEventListener('submit', e => { e.preventDefault(); clearTimeout(TYPING); S.q = $('q').value; if (location.hash === '#search') render(); else location.hash = 'search'; });
+addEventListener('hashchange', () => { const h = location.hash || '#home'; if (!BACKING && h !== CUR) { HIST.push({ hash: CUR, y: scrollY }); if (HIST.length > 50) HIST.shift(); } CUR = h; MOVED = true; render(); });
 
 // Put a data file into D. Called once for a single data.json, twice when build/split.py has split it in two.
 const LATER = ['plays', 'performers', 'glossary', 'learn', 'links', 'authors', 'works', 'stages'];

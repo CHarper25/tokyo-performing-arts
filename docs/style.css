@@ -781,3 +781,22 @@ img.avatar { object-fit: cover; padding: 0; }
 .follow-box + details.fold { margin-top: 10px; }
 .sec.easy { border-top: 2px solid var(--pine); padding-top: 4px; }
 .sec.easy .stu dl { grid-template-columns: auto 1fr; }
+
+/* ---- Accessibility basics (Dec 2026) ---- */
+/* Skip link: hidden until reached with the Tab key. */
+.skip { position: absolute; left: 8px; top: -60px; z-index: 100; padding: 10px 16px; background: var(--pine); color: var(--on-pine); border: 0; border-radius: 2px; font: inherit; font-weight: 700; cursor: pointer; }
+.skip:focus { top: 8px; }
+/* A heading that receives focus after a page change shows no ring: it is a place marker, not a control. */
+h1[tabindex="-1"]:focus, main:focus { outline: none; }
+/* Art form labels: the form's colour mixed with black, so every label reaches a contrast of 4.5 to 1 on the paper. */
+[data-look="print"] .tag { color: color-mix(in srgb, var(--fc, var(--f-other)) 70%, #000); }
+/* The same for the white text on the calendar's coloured bars. */
+[data-look="print"] .pill { background: color-mix(in srgb, var(--fc, var(--f-other)) 78%, #000); }
+/* Tap targets of at least 44 px on phones and other touch screens. */
+@media (max-width: 720px), (pointer: coarse) {
+  .chip, .btn, .backbtn, .lang, .filters select, .tabs button, .multi > summary, label.check, .proto label, .more { min-height: 44px; }
+  .chip, .btn, .backbtn, .lang, .tabs button, label.check, .proto label, .more { display: inline-flex; align-items: center; }
+  input[type="checkbox"] { width: 20px; height: 20px; }
+  .search input, .filters input[type="search"] { min-height: 44px; }
+  .addcal > summary { min-height: 44px; display: inline-flex; align-items: center; }
+}
