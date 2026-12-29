@@ -150,6 +150,7 @@ def check_files_and_data():
         elif any(len(r) != len(rows[0]) for r in rows[1:]):
             fail(f"{rel} has rows with a different number of columns from its header.")
     check_version_stamp(data)
+    check_own_pages(data)
     if len(fails) == before:
         passed.append(f"Files and data: {len(data['listings'])} listings, {len(data['venues'])} venues, "
                       f"{len(more.get('plays') or [])} plays, {len(more.get('performers') or [])} performers, all readable.")
@@ -187,6 +188,31 @@ def check_version_stamp(data):
             fail(f"docs/version.json does not match docs/{data['more']}: the two were not written together. " + fix)
 
 
+def check_own_pages(data):
+    """Each show, play, venue and so on has a small page of its own (build/pages.py). They must match the data."""
+    sys.path.insert(0, path("build"))
+    try:
+        from pages import expected, KINDS
+    except ImportError:
+        return  # a version of the site from before these pages existed
+    full = dict(data)
+    if data.get("more"):
+        try:
+            full.update(read_json("docs/" + data["more"]))
+        except (OSError, ValueError):
+            return
+    want = expected(path("docs"), full)
+    have = set()
+    for kind in KINDS:
+        for root, _, files in os.walk(path("docs", kind)):
+            have |= {os.path.relpath(os.path.join(root, f), path("docs")).replace(os.sep, "/") for f in files}
+    stale = [rel for rel, text in want.items() if not os.path.isfile(path("docs", rel)) or open(path("docs", rel), encoding="utf-8").read() != text]
+    extra = sorted(have - set(want))
+    if stale or extra:
+        fail(f"The pages with their own address do not match the data ({len(stale)} missing or out of date, {len(extra)} left over"
+             f"{', for example ' + (stale + extra)[0] if stale or extra else ''}). Run: python3 build/split.py docs/data.json")
+
+
 def valid_date(s):
     try:
         datetime.date.fromisoformat(s)
@@ -211,6 +237,9 @@ def check_privacy(dump_path):
     cleared = {"docs/" + e["file"] for e in read_json("scripts/cleared_images.json")}
     cleared |= {os.path.dirname(c) + "/thumb/" + os.path.basename(c) for c in cleared}
     cleared.add("docs/placeholder-noh-mask.svg")
+    # our own drawings (scripts/make_share_images.py): the site icon and the cards shown in link previews
+    cleared |= {f"docs/img/icon-{n}.png" for n in (32, 180, 192)}
+    own_drawings = "docs/img/share/"
     public_text = {}
     for rel, full in walk_repo():
         if rel in ignored or any(rel.startswith(i) for i in ignored if i.endswith("/")):
@@ -218,7 +247,7 @@ def check_privacy(dump_path):
         low = rel.lower()
         if rel.startswith("data/") and rel not in allowed_csv:
             fail(f"{rel} is not on the list of public tabs in scripts/export_csv.py, so it must not be in data/.")
-        if low.endswith(IMAGE_EXT) and rel not in cleared:
+        if low.endswith(IMAGE_EXT) and rel not in cleared and not (rel.startswith(own_drawings) and low.endswith(".png")):
             fail(f"Picture {rel} is not listed in scripts/cleared_images.json, so it is not cleared for the public site.")
         if low.endswith(".csv"):
             with open(full, encoding="utf-8", newline="") as f:
