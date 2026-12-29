@@ -109,6 +109,46 @@ The Sheet is the master copy and a publish never changes it, so undoing a publis
 
 Never undo by force-pushing or by deleting commits: that erases the record of what happened.
 
+## Page addresses and link previews
+
+Every confirmed show, and every play, art form, venue, performer and famous stage, has an address of its own:
+
+| What | Address |
+|---|---|
+| A show | `show/NOH-2027-01-05/` |
+| A play | `play/REP-NOH-0004/` |
+| An art form | `art/noh/` |
+| A venue | `venue/VEN-0051/` |
+| A performer | `performer/PER-0004/` |
+| A famous stage | `stage/STG-0001/` |
+
+**Why.** The site is one page that draws everything in the browser, and until now a show's address was the front
+page plus a `#` part (`#listing-NOH-2027-01-05`). A chat app or search engine that fetches a link never sees the
+`#` part and does not run the site's code, so every shared link looked like the front page. Each address above is
+now a real small file holding that page's title, a one-line description and a preview picture (the Open Graph
+lines that chat apps read), a few plain lines of text, and then the same site code as the front page.
+
+**How it stays up to date.** `build/pages.py` writes the files (and `docs/sitemap.xml`, a list of all addresses
+for search engines). `build/split.py` calls it every time the data is written, so the normal build and
+`python3 build/split.py docs/data.json` both refresh them. The checks fail if a page does not match the data.
+Do not edit files under `docs/show/`, `docs/play/` and the other four folders by hand: they are rewritten.
+
+**Older links keep working.** `#listing-ID` and the other `#` addresses still open the right page; the address
+bar then changes to the new form. List pages such as the calendar keep their `#` address. An address with no
+file (a show that is no longer listed) lands on `docs/404.html`, which hands it to the guide.
+
+**Preview pictures.** `scripts/make_share_images.py` draws one card per art form and one for the site in
+`docs/img/share/`, plus the site icon. They are our own drawings. The art form photographs are not used in
+previews, because their licences ask for a credit line and a chat preview has no room for one. Run the script
+again when an art form is added.
+
+**Merging two changes to the site code.** The generated pages do not carry the code's version stamp (they ask
+`version.json` for it through `docs/page.js`), so they only change when the data or `docs/index.html` changes.
+If a merge does conflict inside those folders, take either side and run `python3 build/split.py docs/data.json`.
+
+**The private preview** has no `tsg-pages` line in its `index.html`, so it stays on `#` addresses.
+`scripts/sync_site.py` adds that line for the public site.
+
 ## Sale-date calendar feed
 
 `docs/sale-dates.ics` is a calendar anyone can subscribe to, so ticket sale dates show up in their own calendar app:

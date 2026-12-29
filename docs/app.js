@@ -1310,7 +1310,7 @@ const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カ
 const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
 const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
 function parse() {
-  const h = decodeURIComponent(location.hash.replace(/^#/, '')) || 'home';
+  const h = route();
   if (h === 'glossary' || h === 'learn') return [h, ''];
   if (V[h] && !PREFIX.includes(h)) return [h, ''];
   const p = PREFIX.find(x => h.startsWith(x + '-'));
@@ -1333,7 +1333,7 @@ function chrome(view) {
   $('proto').innerHTML = `<span>${T(`<b>${ver} listings</b> confirmed on official pages`, `公式ページで確認済みの公演 <b>${ver}件</b>`)}</span>
     <label><input type="checkbox" id="preview" data-change="preview"${S.preview ? ' checked' : ''}> ${T(`Also show ${D.listings.filter(l => !shown(l)).length} not yet confirmed or waiting for a recheck`, `未確認・再確認待ちの${D.listings.filter(l => !shown(l)).length}件も表示`)}</label>
     <a href="#about">${T('About this guide', 'このサイトについて')}</a>`;
-  const here = (location.hash.match(/^#listing-(.+)$/) || [])[1], hl = here && D.listings.find(l => l.id === decodeURIComponent(here));
+  const here = (route().match(/^listing-(.+)$/) || [])[1], hl = here && D.listings.find(l => l.id === here);
   $('foot').innerHTML = T(`Data snapshot ${D.built}. Always confirm details on the official booking page.`, `データ取得日 ${D.built}。詳細は必ず公式ページでご確認ください。`)
     + `<br>${T('Spotted something wrong on this page? ', 'このページに誤りを見つけたら ')}${reportLink(hl ? hl.id : '', hl ? hl.ja : '', T('Report a mistake', '誤りを報告'))}`
     + `<br>${T('Know a show we are missing? ', '掲載されていない公演をご存じですか？ ')}${suggestLink(T('Suggest a show', '公演を提案'))}`;
@@ -1370,7 +1370,69 @@ function linkRefs(root) {
 }
 // Back button: the app keeps its own list of pages visited (and how far down each was scrolled),
 // so Back works the same wherever the site is embedded.
-const HIST = []; let CUR = location.hash || '#home', BACKING = null;
+const HIST = []; let CUR = '', BACKING = null;
+// Real page addresses. On the public site each show, play, art form, venue, performer and famous stage has a
+// page of its own (show/ID/, play/ID/ and so on, written by build/pages.py), so a link pasted into a chat
+// shows a preview and search engines can find it. Older "#listing-ID" links keep working: a # in the address
+// wins, and the address bar is then tidied to the real address. Where those pages do not exist (the private
+// preview, which has no "tsg-pages" line in index.html), everything stays on # links exactly as before.
+const PAGED = { listing: 'show', play: 'play', art: 'art', venue: 'venue', performer: 'performer', stage: 'stage' };
+let PAGES = !!document.querySelector('meta[name="tsg-pages"]');
+const ROOT = new URL('.', document.baseURI).href;
+// Pictures and data files are named from the site's top folder; this keeps that true on show/ID/ pages too.
+if (PAGES && !document.querySelector('base')) { const b = document.createElement('base'); b.href = ROOT; document.head.prepend(b); }
+const pagedKind = r => (!V[r] && Object.keys(PAGED).find(k => r.startsWith(k + '-') && r.length > k.length + 1)) || '';
+function pathRoute(href) {
+  if (!PAGES || !href.startsWith(ROOT)) return '';
+  const m = href.slice(ROOT.length).split(/[?#]/)[0].match(/^([a-z]+)\/([^/]+)\/?(?:index\.html)?$/);
+  const k = m && Object.keys(PAGED).find(x => PAGED[x] === m[1]);
+  try { return k ? k + '-' + decodeURIComponent(m[2]) : ''; } catch (e) { return ''; }
+}
+function routeOf(u) { let h = u.hash.replace(/^#/, ''); try { h = decodeURIComponent(h); } catch (e) {} return h || pathRoute(u.href) || 'home'; }
+const route = () => routeOf(location);
+function urlFor(r) {
+  const k = PAGES && pagedKind(r);
+  return ROOT + (k ? PAGED[k] + '/' + encodeURIComponent(r.slice(k.length + 1)) + '/' : r === 'home' ? '' : '#' + r);
+}
+// Chosen filters ride in the address of the list pages only; a show's own address stays clean for sharing.
+function addr(r) {
+  const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
+  const q = pagedKind(r) ? '' : filterQuery(), all = rest.concat(q ? [q] : []).join('&');
+  const u = urlFor(r), i = u.indexOf('#');
+  return (i < 0 ? u : u.slice(0, i)) + (all ? '?' + all : '') + (i < 0 ? '' : u.slice(i));
+}
+// Move to another page of the guide.
+function go(r) {
+  if (!PAGES) { location.hash = r; return; }
+  if (r === route() && !BACKING) return;
+  try { history.pushState(null, '', addr(r)); } catch (e) { PAGES = false; location.hash = r; return; }
+  moved();
+}
+// The address changed (a link, the browser's Back button, or an older # link): tidy it and draw the page.
+function moved() {
+  const r = route(), h = '#' + r;
+  if (PAGES && addr(r) !== location.href) { try { history.replaceState(history.state, '', addr(r)); } catch (e) { PAGES = false; } }
+  if (h === CUR && !BACKING) return;
+  if (!BACKING) { HIST.push({ hash: CUR, y: scrollY }); if (HIST.length > 50) HIST.shift(); }
+  CUR = h; MOVED = true; render();
+}
+// Links inside the page are written as "#listing-ID"; give them their real address, so "copy link" and
+// "open in a new tab" hand out the address that has a preview.
+function realLinks(root) {
+  if (!PAGES) return;
+  root.querySelectorAll('a[href^="#"]').forEach(a => { let r = a.getAttribute('href').slice(1); try { r = decodeURIComponent(r); } catch (e) {} if (pagedKind(r)) a.setAttribute('href', urlFor(r)); });
+}
+document.addEventListener('click', e => {
+  if (!PAGES || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+  let u; try { u = new URL(a.href); } catch (x) { return; }
+  if (!u.href.startsWith(ROOT)) return;
+  const file = u.href.slice(ROOT.length).split(/[?#]/)[0];
+  if (file && file !== 'index.html' && !pathRoute(u.href)) return; // a file of its own, such as the calendar feed
+  e.preventDefault(); go(routeOf(u));
+});
+addEventListener('popstate', () => moved());
+CUR = '#' + route();
 // The data arrives in two files. Pages built from listings alone are drawn as soon as the first file is in;
 // the others (plays, performers, glossary and so on) show a short wait message until the second file arrives.
 const FIRST_VIEWS = ['home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
@@ -1396,6 +1458,7 @@ function render(keepScroll) {
   const back = view === 'home' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
   $('app').innerHTML = back + (LAST_HTML = pageHtml(view, arg));
   linkRefs($('app'));
+  realLinks($('app'));
   tagJapanese();
   // The browser tab, bookmarks and history show the page's own heading, e.g. "Calendar · The Tokyo Stage Guide".
   const h1 = $('app').querySelector('h1'), site = T('The Tokyo Stage Guide', '東京舞台案内');
@@ -1409,7 +1472,7 @@ function render(keepScroll) {
   const jump = view === 'term' ? $('t-' + arg) : view === 'glossary' && /^\d+$/.test(arg) ? $('cat-' + arg) : view === 'glossary' && arg ? $('gf-' + arg) : null;
   if (jump) jump.scrollIntoView({ block: view === 'term' ? 'center' : 'start' });
 }
-function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); linkRefs(r); tagJapanese(); } }
+function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); linkRefs(r); realLinks(r); tagJapanese(); } }
 
 // ---------- events ----------
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
@@ -1425,7 +1488,7 @@ document.addEventListener('click', e => {
   const a = el.dataset.act, c = S.cal;
   if (a === 'skip') { const t = $('app').querySelector('h1') || $('app'); t.tabIndex = -1; t.focus(); return; }
   if (a === 'ics') { downloadSaleIcs(el.dataset.id, +el.dataset.i); return; }
-  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; MOVED = true; if (h === location.hash) { CUR = h; render(); } else location.hash = h; return; }
+  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; MOVED = true; if (h === '#' + route()) { CUR = h; render(); } else go(h.slice(1)); return; }
   if (a === 'lang') { S.lang = S.lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('tsg-lang', S.lang); } catch (x) {} }
   else if (a === 'lens') { S.lens.has(el.dataset.k) ? S.lens.delete(el.dataset.k) : S.lens.add(el.dataset.k); }
   else if (a === 'day') c.sel = c.sel === el.dataset.d ? '' : el.dataset.d;
@@ -1437,8 +1500,8 @@ document.addEventListener('click', e => {
   else if (a === 'showall') S.more[el.dataset.k] = true;
   else if (a === 'easyall') { S.stu.easyAll = !S.stu.easyAll; render(true); return; }
   else if (a === 'more') { S[el.dataset.k].limit += 120; refreshResults(); return; }
-  else if (a === 'formplays') { S.plays.form = el.dataset.k; S.plays.limit = 60; location.hash = 'plays'; return; }
-  else if (a === 'follow') { S.follow = { type: el.dataset.type, id: el.dataset.id }; c.cursor = ''; c.sel = ''; c.view = 'list'; location.hash = 'calendar'; return; }
+  else if (a === 'formplays') { S.plays.form = el.dataset.k; S.plays.limit = 60; go('plays'); return; }
+  else if (a === 'follow') { S.follow = { type: el.dataset.type, id: el.dataset.id }; c.cursor = ''; c.sel = ''; c.view = 'list'; go('calendar'); return; }
   else if (a === 'today') {
     // Jump to this month, select today, then scroll to today's listings (or the next day that has any).
     c.cursor = TODAY.slice(0, 8) + '01'; c.sel = TODAY; render(true);
@@ -1449,7 +1512,7 @@ document.addEventListener('click', e => {
   else if (a === 'formclear') { formSet(el.dataset.scope).clear(); if (el.dataset.scope === 'stu') S.stu.limit = 40; }
   else if (a === 'formdone') S.fpOpen = '';
   else if (a === 'unfollow') { S.follow = null; c.cursor = ''; }
-  else if (a === 'formcal') { S.forms = new Set([el.dataset.k]); location.hash = 'calendar'; return; }
+  else if (a === 'formcal') { S.forms = new Set([el.dataset.k]); go('calendar'); return; }
   render(true);
 });
 document.addEventListener('change', e => {
@@ -1477,11 +1540,11 @@ $('q').addEventListener('input', () => {
   TYPING = setTimeout(() => {
     const q = $('q').value; if (q === S.q) return;
     S.q = q;
-    if (location.hash === '#search') render(); else if (q.trim().length >= 2) location.hash = 'search';
+    if (route() === 'search') render(); else if (q.trim().length >= 2) go('search');
   }, 200);
 });
-$('search-form').addEventListener('submit', e => { e.preventDefault(); clearTimeout(TYPING); S.q = $('q').value; if (location.hash === '#search') render(); else location.hash = 'search'; });
-addEventListener('hashchange', () => { const h = location.hash || '#home'; if (!BACKING && h !== CUR) { HIST.push({ hash: CUR, y: scrollY }); if (HIST.length > 50) HIST.shift(); } CUR = h; MOVED = true; render(); });
+$('search-form').addEventListener('submit', e => { e.preventDefault(); clearTimeout(TYPING); S.q = $('q').value; if (route() === 'search') render(); else go('search'); });
+addEventListener('hashchange', () => moved());
 
 // Put a data file into D. Called once for a single data.json, twice when build/split.py has split it in two.
 const LATER = ['plays', 'performers', 'glossary', 'learn', 'links', 'authors', 'works', 'stages'];
@@ -1505,7 +1568,9 @@ function filterQuery() {
   return q.join('&');
 }
 function saveFilters() {
-  const q = filterQuery(); if (q === LAST_Q) return; LAST_Q = q;
+  const q = filterQuery();
+  if (PAGES) { try { sessionStorage.setItem('tsg-filters', q); if (addr(route()) !== location.href) history.replaceState(history.state, '', addr(route())); } catch (e) {} return; }
+  if (q === LAST_Q) return; LAST_Q = q;
   try { sessionStorage.setItem('tsg-filters', q); } catch (e) {}
   try {
     const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
@@ -1523,6 +1588,8 @@ function loadFilters() {
   if (BANDS[q.get('price')]) S.band = q.get('price');
 }
 loadFilters();
+// An older # link, once its filters are read, is tidied to the real address.
+if (PAGES && addr(route()) !== location.href) { try { history.replaceState(history.state, '', addr(route())); } catch (e) { PAGES = false; } }
 const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); });
 // Browsers keep the site's files for a few minutes, so just after a publish a visitor can hold code from one
 // publish and data from another. version.json is tiny and always fetched afresh; it names the current stamps.
