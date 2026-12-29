@@ -4,7 +4,7 @@
 'use strict';
 
 // ---------- state ----------
-const S = { fpOpen: '', forms: new Set(), stu: { forms: new Set(), eng: false, all: false, max: '', limit: 40 }, lang: 'en', look: 'print', preview: false, area: '', band: '', lens: new Set(),
+const S = { fpOpen: '', forms: new Set(), stu: { forms: new Set(), eng: false, all: false, max: '', who: '', limit: 40 }, lang: 'en', look: 'print', preview: false, area: '', band: '', lens: new Set(),
   cal: { view: innerWidth < 720 ? 'list' : 'month', cursor: '', sales: true, sel: '' },
   plays: { q: '', form: '', theme: '', season: '', school: '', soon: false, dive: false, limit: 60 },
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
@@ -137,6 +137,22 @@ function bookTarget(l) {
   return { url: l.bookUrl, label: T('Official site (front page)', '公式サイト（トップページ）'), frontOnly: true };
 }
 const bookBtn = l => { const b = bookTarget(l); return b ? `<a class="btn primary" href="${esc(b.url)}" rel="noopener">${b.label} ↗</a>` : ''; };
+// Who a reduced price is for, read from the organiser's wording in the Student / under-25 text (English).
+// age: an age limit of 20 or over (U25, under 30, "age 25 and under"); stu: a ticket for students;
+// school: only for school pupils or under-20s; all: free for everyone. A listing can be both age and stu:
+// some tickets need both, others are two separate tickets, so the price text has the last word.
+const STU_KIND = { age: ['By age', '年齢で決まる'], stu: ['For students', '学生対象'], school: ['School age only', '高校生以下など'], all: ['Free for everyone', 'どなたも無料'] };
+function stuKinds(l) {
+  if (!l.hasStudent) return [];
+  const t = (l.student || '').replace(/[^.;]*\bno (separate |other )?(student|discount)[^.;]*/gi, '');
+  if (/^\s*free( for everyone)?\.?\s*$/i.test(t)) return ['all'];
+  const ages = [...t.matchAll(/\bU-?(\d\d)\b|\bunder[- ](\d\d)|\bages? (\d\d) (?:and|or) (?:under|younger)|\baged (\d\d) or under|\b(\d\d) (?:and|or) (?:under|younger)|\bto age (\d\d)|\bnot for age (\d\d)/gi)].map(m => +m.slice(1).find(Boolean));
+  const out = [];
+  if (ages.some(a => a >= 20) || /\byouth\b/i.test(t)) out.push('age');
+  if (/\bstudents?\b|\buniversity\b/i.test(t.replace(/(elementary|primary|junior high|high school)( and junior high| school)? (students|pupils)/gi, ''))) out.push('stu');
+  return out.length ? out : ['school'];
+}
+const stuBadges = l => stuKinds(l).map(k => `<span class="badge b-who b-${k}">${T(STU_KIND[k][0], STU_KIND[k][1])}</span>`).join(' ');
 const isFree = l => /\bfree\b|無料/i.test(l.student || '') || l.studentMin === 0;
 function passes(l, o = {}) {
   if (S.follow && (S.follow.type === 'person' ? !l.people.includes(S.follow.id) : !l.prog.some(p => p.play === S.follow.id))) return false;
@@ -1032,12 +1048,12 @@ V.students = () => {
   const opt = (v, l, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(l)}</option>`;
   const f = S.stu, stated = t => t && !/^not (stated|announced)/i.test(t);
   const base = pool().filter(upcoming), formsIn = [...new Set(base.filter(l => l.hasStudent).flatMap(l => l.forms))];
-  const list = base.filter(l => (f.all || l.hasStudent) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.forms.size || l.forms.some(k => f.forms.has(k))));
+  const list = base.filter(l => (f.all || l.hasStudent) && (!f.who || stuKinds(l).includes(f.who)) && (!f.max || (f.max === 'free' ? isFree(l) : isFree(l) || (l.studentMin != null && l.studentMin <= +f.max))) && (!f.eng || LENSES.english.test(l)) && (!f.forms.size || l.forms.some(k => f.forms.has(k))));
   const row = l => { const v = D.venueBy[l.venue]; return `<a class="stu f-${l.forms[0]}" href="#listing-${l.id}">
     <div class="meta"><span class="tag">${esc(formLabel(l))}</span><span>${esc(fmtRange(l))}</span>${badge(l)}${l.verified ? '' : `<span class="badge b-unv">${T('Unverified', '未確認')}</span>`}</div>
     <h3>${esc(title(l))}</h3>${S.lang === 'en' && l.en && l.ja !== title(l) ? `<div class="sub ja" lang="ja">${esc(l.ja)}</div>` : ''}
     <div class="where">${esc(venueName(v))}${l.station && !/^not /.test(l.station) ? ' · ' + esc(J(l, 'station')) : ''}</div>
-    <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `<b>${esc(J(l, 'student'))}</b>` : T('None recorded', '記録なし')}</dd>
+    <dl><dt>${T('Student or youth price', '学生・若者料金')}</dt><dd>${l.hasStudent ? `${stuBadges(l)} <b>${esc(J(l, 'student'))}</b>` : T('None recorded', '記録なし')}</dd>
       <dt>${T('Full price', '一般料金')}</dt><dd>${l.minPrice != null ? esc(fromPrice(l.minPrice)) : T('not announced', '未発表')}</dd>
       <dt>${T('Language access', '言語サポート')}</dt><dd>${stated(l.lang) ? esc(J(l, 'lang')) : T('Not stated by the organiser', '主催者の記載なし')}</dd></dl></a>`; };
   const seen = new Set(), easy = base.filter(easyFirst).slice().sort((a, b) => a.start.localeCompare(b.start)).filter(l => { const k = l.ja + '|' + l.venue; return seen.has(k) ? false : seen.add(k); });
@@ -1061,12 +1077,14 @@ V.students = () => {
     <div class="filters">
       ${formPicker('stu', formsIn, f.forms)}
       <select id="s-max" data-change="stu.max" aria-label="${T('Student price', '学生料金')}">${opt('', T('Any student price', '学生料金の指定なし'), f.max)}${opt('free', T('Free for students', '学生無料'), f.max)}${['1000', '2000', '3000'].map(n => opt(n, T(`Student price ${yen(+n)} or less`, `学生料金${yen(+n)}以下`), f.max)).join('')}</select>
+      <select id="s-who" data-change="stu.who" aria-label="${T('Who qualifies', '対象')}">${opt('', T('Any reduced price', '対象の指定なし'), f.who)}${opt('age', T('By age (U25, under 30 and so on)', '年齢で決まる（U25など）'), f.who)}${opt('stu', T('For students', '学生対象'), f.who)}</select>
       <label class="check"><input type="checkbox" id="s-eng" data-change="stu.eng"${f.eng ? ' checked' : ''}> ${T('English support only', '英語サポートありのみ')}</label>
       <label class="check"><input type="checkbox" id="s-all" data-change="stu.all"${f.all ? ' checked' : ''}> ${T('Also show listings with no student price', '学生料金のない公演も表示')}</label></div>
     <p class="note">${T(`${list.length} upcoming ${list.length === 1 ? 'listing' : 'listings'}. Prices are shown as the organiser wrote them.${f.max ? ' The price filter uses the lowest student or youth figure read from that text, so listings whose text has no clear figure are left out.' : ''}`, `今後の公演 ${list.length}件。料金は主催者の表記のままです。${f.max ? '絞り込みは表記から読み取った最安の学生・若者料金によるため、金額が読み取れない公演は表示されません。' : ''}`)}</p></div>
   ${list.length ? `<div class="stulist">${list.slice(0, f.limit).map(row).join('')}</div>${list.length > f.limit ? `<button class="btn" type="button" data-act="more" data-k="stu">${T('Show more', 'もっと見る')}</button>` : ''}` : `<p class="empty">${T('No upcoming listings match.', '該当する今後の公演はありません。')}</p>`}
   ${section(T('Before you book', '予約の前に'), `<ul class="tips">
-    <li>${T('<b>Who counts as a student differs by organiser.</b> Some reduced tickets go by age (for example U25) and some by school level. Our data does not record whether an exchange student ID or an overseas student card is accepted, so check the official page or ask the box office.', '<b>対象は主催者によって異なります。</b>年齢（U25など）で決まる券と、在学区分で決まる券があります。留学生の学生証や海外の学生証が使えるかどうかは当サイトのデータにないため、公式ページか窓口でご確認ください。')}</li>
+    <li>${T('<b>"By age" or "For students"?</b> Each reduced price carries a label read from the organiser’s wording. "By age" tickets (U25, under 30 and so on) go by your age on the day, so the organiser asks for proof of age. "For students" tickets are for students, and the price text says where an ID is asked for. When a listing shows both labels, read the price text: some tickets need both, and some listings have one ticket of each kind.', '<b>「年齢で決まる」と「学生対象」</b> 割引料金には、主催者の表記から読み取ったラベルを付けています。「年齢で決まる」券（U25など）は公演日の年齢が基準で、年齢のわかる身分証を求められます。「学生対象」の券は学生向けで、学生証が必要な場合は料金の説明に書かれています。両方のラベルがある場合は料金の説明をご確認ください。両方の条件が必要な券と、別々の券がある公演があります。')}</li>
+    <li>${T('<b>Overseas and exchange student cards.</b> Our data does not record whether an exchange student ID or an overseas student card is accepted for a student ticket, so check the official page or ask the box office.', '<b>留学生の学生証・海外の学生証</b> 学生券で使えるかどうかは当サイトのデータにないため、公式ページか窓口でご確認ください。')}</li>
     <li>${T('<b>Carry your student ID.</b> As a general rule, organisers ask to see it when you collect or use a student ticket.', '<b>学生証をお持ちください。</b>一般に、学生券の受け取りや入場の際に提示を求められます。')}</li>
     <li>${T('<b>"Not stated" does not mean "none".</b> It means the page we checked said nothing about language support.', '<b>「記載なし」は「サポートなし」という意味ではありません。</b>確認したページに言語サポートの記載がなかったという意味です。')}</li>
     ${hasBookGuide() ? `<li><b>Booking pages only in Japanese?</b> Read <a href="#learn-booking">How to book tickets without Japanese</a>: which theatres sell in English, what the big ticket agencies ask for, and how collecting a ticket at a convenience store works.</li>` : ''}
@@ -1158,7 +1176,7 @@ V.listing = id => {
   <div class="detail"><div>
     <div class="facts-box">${kv([[T('Dates', '日程'), T(fmtRange(l) + ' ' + l.start.slice(0, 4), l.start.slice(0, 4) + '年' + fmtRange(l)) + (l.open ? '\n' + openText(l) : '') + (l.runNote ? '\n' + T('Note on dates: ', '日程の注記：') + l.runNote : '')], [T('Performance days', '公演日'), daysText(l)], [T('Times', '時間'), J(l, 'times')], [T('Running time', '上演時間'), J(l, 'runtime')],
       [T('Venue', '会場'), `<a href="#venue-${v.slug}">${esc(T(l.venueEn, l.venueJa))}</a>${S.lang === 'en' ? ' <span lang="ja">' + esc(l.venueJa) + '</span>' : ''}<br>${esc(J(l, 'city'))}${l.station ? ' · ' + esc(J(l, 'station')) : ''}<br>${mapLink(l.venueJa.split(/[（(〈]/)[0], l.city)}`, true],
-      [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), J(l, 'student')],
+      [T('Prices', '料金'), J(l, 'prices')], [T('Student and under-25', '学生・U25'), l.hasStudent ? `${stuBadges(l)} ${esc(J(l, 'student')).replace(/\n/g, '<br>')}` : J(l, 'student'), l.hasStudent],
       [T('Company and artists', '出演・主催'), T(l.compEn, l.compJa) + (S.lang === 'en' && l.compJa ? '\n' + l.compJa : '')]])}</div>
     ${T(l.noteEn, l.noteJa) ? section(T('Our note', 'ひとこと'), `<p class="prose">${gloss(T(l.noteEn, l.noteJa), l.forms[0], { ja: l.noteJa })}</p>`) : ''}
     ${followBox(l)}

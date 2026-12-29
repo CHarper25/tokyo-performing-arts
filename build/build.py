@@ -281,7 +281,7 @@ for l in listings_raw:
     sales = sales_for(presale, l["General sale date"])  # see saledates.py
     prices = yen(l["Ticket prices by seat class"])
     student_text = l["Student / under-25 prices"]
-    has_student = bool(student_text) and not re.match(r"(none|no student|not )", student_text.lower())
+    has_student = bool(student_text) and not re.match(r"(none|no (separate |other )?student|not )", student_text.lower())
     student = yen(student_text) if has_student else []
     lang = l["Language access"]
     low = lang.lower()

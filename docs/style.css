@@ -800,3 +800,7 @@ h1[tabindex="-1"]:focus, main:focus { outline: none; }
   .search input, .filters input[type="search"] { min-height: 44px; }
   .addcal > summary { min-height: 44px; display: inline-flex; align-items: center; }
 }
+
+/* Who a reduced price is for (students page and listing pages) */
+.badge.b-who { background: var(--surface); border-color: var(--pine); color: var(--ink); font-weight: 600; white-space: nowrap; }
+.badge.b-who.b-school { border-style: dashed; color: var(--muted); }
