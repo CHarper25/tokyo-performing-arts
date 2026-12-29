@@ -8,6 +8,8 @@ Public settings (the preview keeps its own):
      licence. The preview's own img/ folder is never copied; cleared files live in docs/img/.
      Cards and tiles use the small copies in docs/img/thumb/ (scripts/make_thumbs.py makes them).
   3. The "Look" design switch is removed; the site uses the chosen look.
+  4. Real page addresses are switched on (a "tsg-pages" line in index.html): each show, play, venue and so on
+     gets a page of its own, written by build/pages.py. The preview stays on # links.
 Each change must match the source exactly once, otherwise the script stops, so a change in
 the preview code can never silently skip a public setting.
 """
@@ -18,8 +20,16 @@ from cleared_images import form_img_js
 src, repo = sys.argv[1], sys.argv[2]
 for name in ("style.css", "index.html", "data.json", "placeholder-noh-mask.svg"):
     shutil.copy(os.path.join(src, "site", name), os.path.join(repo, "docs", name))
-for name in ("build.py", "saledates.py", "ics.py", "split.py"):  # build.py imports saledates.py and split.py; ics.py writes the calendar feed
+for name in ("build.py", "saledates.py", "ics.py", "split.py", "pages.py"):  # build.py imports saledates.py and split.py (which uses pages.py); ics.py writes the calendar feed
     shutil.copy(os.path.join(src, "build", name), os.path.join(repo, "build", name))
+
+page = os.path.join(repo, "docs", "index.html")
+html = open(page, encoding="utf-8").read()
+mark = '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+if html.count(mark) != 1:
+    sys.exit("Stopped: index.html no longer has the viewport line that the real-addresses switch is placed after.")
+if 'name="tsg-pages"' not in html:
+    open(page, "w", encoding="utf-8").write(html.replace(mark, mark + '<meta name="tsg-pages" content="on">\n'))
 
 js = open(os.path.join(src, "site", "app.js"), encoding="utf-8").read()
 

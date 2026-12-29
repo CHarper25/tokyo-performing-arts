@@ -70,6 +70,15 @@ def write_split(data, out_path):
         open(path, "w", encoding="utf-8").write(blob)
         sizes.append(f"{os.path.basename(path)} {len(blob.encode()) // 1024} KB")
     print("data written in two files:", ", ".join(sizes), "| version stamp", version["app"] or "none (no app.js beside the data)")
+    # One small page per show, play, venue and so on, for link previews and search engines (see pages.py).
+    try:
+        from pages import write_pages
+    except ImportError:
+        write_pages = None
+    if write_pages:
+        n = write_pages(folder, data)
+        if n:
+            print(f"{n} pages with their own address written (show/, play/, art/, venue/, performer/, stage/) and sitemap.xml")
 
 
 if __name__ == "__main__":
