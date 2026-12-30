@@ -8,6 +8,7 @@ const S = { fpOpen: '', forms: new Set(), stu: { forms: new Set(), eng: false, a
   cal: { view: innerWidth < 720 ? 'list' : 'month', cursor: '', sales: true, sel: '' },
   plays: { q: '', form: '', theme: '', season: '', school: '', soon: false, dive: false, limit: 60 },
   people: { q: '', form: '', role: '', school: '', lnt: false, soon: false, limit: 60 },
+  mus: { area: '', kind: '', theme: '', price: '', limit: 60 }, exh: { area: '', kind: '', theme: '', price: '', limit: 60 },
   follow: null, q: '', fold: {}, more: {} };
 let D = null;
 try { S.lang = localStorage.getItem('tsg-lang') || 'en'; S.preview = localStorage.getItem('tsg-preview') === '1'; S.look = 'print'; } catch (e) {}
@@ -573,7 +574,7 @@ const SITE_KIND = { Temple: '寺院', Shrine: '神社', Castle: '城', 'Palace o
 const SITE_LEFT = { 'Original structures': ['Originals survive', '当初のものが残る'], 'Originals and reconstructions': ['Some originals, some rebuilt', '当初の建物と再建が混在'], Reconstructions: ['Rebuilt', '再建'], 'Earthworks or foundations': ['Earthworks and foundations', '土塁・石垣・基礎が残る'], 'Marker only': ['Only a marker is left', '碑のみ'] };
 const SITE_OPEN = { 'Grounds and interiors': ['Grounds and interiors', '境内・敷地と建物内部'], 'Grounds only': ['Grounds only', '敷地のみ'], 'Seen from outside only': ['Seen from outside only', '外観のみ'], 'By booking only': ['By booking only', '要予約'], 'Temporarily closed': ['Temporarily closed', '一時閉鎖中'] };
 const siteName = x => T(x.en || x.ja, x.ja || x.en);
-const siteTile = x => `<a class="tile mus-tile" href="#site-${x.id}"><span class="mus-kind">${esc(T(x.kind, SITE_KIND[x.kind] || x.kind))}</span><b>${esc(siteName(x))}</b><span>${esc(x.city || '')}${J(x, 'built') ? ' · ' + esc(J(x, 'built')) : ''}</span>${x.adult != null ? `<span>${x.adult === 0 ? T('Free entry', '無料') : (x.freeGrounds ? (/Temple|Shrine/.test(x.kind) ? T('Grounds and main hall free · paid areas from ', '境内・本堂は無料 · 有料エリア 一般 ') : T('Grounds free · paid areas from ', '敷地は無料 · 有料エリア 一般 ')) : T('Adult from ', '一般 ')) + yen(x.adult)}${x.student != null && x.student !== x.adult ? T(' · university student ', ' · 大学生 ') + (x.student === 0 ? T('free', '無料') : yen(x.student)) : ''}</span>` : ''}</a>`;
+const siteTile = x => `<a class="tile mus-tile" href="#site-${x.id}"><span class="mus-kind">${esc(T(x.kind, SITE_KIND[x.kind] || x.kind))}</span><b>${esc(siteName(x))}</b><span>${esc(x.city || '')}${J(x, 'built') ? ' · ' + esc(J(x, 'built')) : ''}</span>${x.adult != null ? `<span>${x.adult === 0 ? T('Free entry', '無料') : (x.freeGrounds ? (/Temple|Shrine/.test(x.kind) ? T('Grounds and main hall free · paid areas from ', '境内・本堂は無料 · 有料エリア 一般 ') : T('Grounds free · paid areas from ', '敷地は無料 · 有料エリア 一般 ')) : T('Adult from ', '一般 ')) + yen(x.adult)}${stuBit(x, true)}</span>` : ''}</a>`;
 V.sites = () => {
   if (!siteLoad()) return musWait();
   const d = DOORS.sites, areas = [...new Set(D.sit.sites.map(x => x.area))];
@@ -596,7 +597,7 @@ V.site = id => {
   ${J(x, 'legend') ? section(T('Legend and tradition', '伝承'), `<p class="lead">${esc(J(x, 'legend'))}</p>`) : ''}
   ${section(T('What you can see today', 'いま見られるもの'), `<div class="facts-box">${kv([[T('What is left', '現存状況'), pair(SITE_LEFT, 'survives')], [T('On the spot', '見どころ'), J(x, 'see')], [T('Founded or built', '創建・築造'), J(x, 'built')], [T('Designations', '指定'), J(x, 'desig')], [T('Open to visitors', '公開範囲'), pair(SITE_OPEN, 'open')]])}</div>`)}
   ${section(T('Plan your visit', '訪問の計画'), `<div class="facts-box">${kv([[T('Grounds', '境内・敷地'), J(x, 'grounds')], [T('Opening hours', '拝観・開館時間'), J(x, 'hours')], [T('Last entry', '最終入場'), J(x, 'last')], [T('Closed', '休み'), J(x, 'closed')], [T('Seasonal limits', '季節による制限'), J(x, 'season')],
-    [T('Admission', '料金'), J(x, 'price')], [T('Free entry', '無料になる場合'), J(x, 'free')], [T('Booking', '予約'), J(x, 'bookHow')],
+    [T('Admission', '料金'), J(x, 'price')], stuRow(x, true), [T('Free entry', '無料になる場合'), J(x, 'free')], [T('Booking', '予約'), J(x, 'bookHow')],
     [T('Nearest station', '最寄り駅'), J(x, 'station')], [T('From central Tokyo', '都心から'), J(x, 'travel')], [T('Address', '住所'), [x.postal ? '〒' + x.postal : '', T(x.addrEn || x.addrJa, x.addrJa || x.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && x.addrJa && x.addrEn ? '\n' + x.addrJa : '')],
     [T('Map', '地図'), /^https?:/.test(x.maps || '') ? `<a href="${esc(x.maps)}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : '', true],
     [T('On foot', '歩きやすさ'), J(x, 'terrain')], [T('Wheelchair access', '車椅子'), J(x, 'wheel')], [T('Toilets', 'トイレ'), x.toilets === 'Yes' ? T('Yes', 'あり') : ''], [T('Language', '言語サポート'), J(x, 'lang')], [T('Tours', 'ガイド'), J(x, 'tours')],
@@ -624,9 +625,13 @@ const musName = m => T(m.en || m.ja, m.ja || m.en);
 const exOn = e => e.start <= TODAY && e.end >= TODAY, exNext = e => e.start > TODAY;
 const exLast = e => exOn(e) && e.end <= addDays(TODAY, 14);
 const exBadge = e => (e.end < TODAY ? `<span class="badge b-end">${T('Ended', '終了')}</span>` : exLast(e) ? `<span class="badge b-lim">${T('Closing soon', 'まもなく終了')}</span>` : exOn(e) ? `<span class="badge b-on">${T('On now', '開催中')}</span>` : `<span class="badge b-ann">${T('Opens ', '開幕 ')}${fmt(e.start)}</span>`);
-const exPrice = e => (e.adult === 0 ? T('Free', '無料') : e.adult ? T('Adult from ', '一般 ') + yen(e.adult) + (e.student != null && e.student !== e.adult ? T(' · student ', ' · 学生 ') + (e.student === 0 ? T('free', '無料') : yen(e.student)) : '') : '');
+// The student part of a price line. A museum or exhibition that charges adults but publishes no student price says so,
+// so that a blank is never read as "students pay nothing".
+const stuBit = (x, uni) => (x.student != null ? (x.student !== x.adult ? (uni ? T(' · university student ', ' · 大学生 ') : T(' · student ', ' · 学生 ')) + (x.student === 0 ? T('free', '無料') : yen(x.student)) : '') : x.adult > 0 ? T(' · no student price listed', ' · 学生料金の記載なし') : '');
+const stuRow = (x, uni) => [uni ? T('University student price', '大学生料金') : T('Student price', '学生料金'), x.student != null ? (x.student === 0 ? T('Free', '無料') : T('From ', '') + yen(x.student) + (x.student === x.adult ? T(' (same as adults)', '（一般と同額）') : '')) : x.adult > 0 ? T('No student price listed', '学生料金の記載なし') : ''];
+const exPrice = e => (e.adult === 0 ? T('Free', '無料') : e.adult ? T('Adult from ', '一般 ') + yen(e.adult) + stuBit(e) : '');
 const exTile = e => { const m = D.mus.by[e.ins]; return `<a class="tile mus-tile" href="#exhibition-${e.id}"><span class="mus-kind">${T('Exhibition', '展覧会')} ${exBadge(e)}</span><b>${esc(T(e.en || e.ja, e.ja || e.en))}</b><span>${esc(m ? musName(m) : '')}</span><span>${fmt(e.start)} – ${fmt(e.end, true)}${exPrice(e) ? ' · ' + esc(exPrice(e)) : ''}</span></a>`; };
-const musTile = m => `<a class="tile mus-tile" href="#museum-${m.id}"><span class="mus-kind">${esc(T(m.kind, MUS_KIND[m.kind] || m.kind))}</span><b>${esc(musName(m))}</b><span>${esc(T(m.city, m.city))} · ${esc(J(m, 'station') || '')}</span>${m.adult != null ? `<span>${m.adult === 0 ? T('Free entry', '入館無料') : T('Adult from ', '一般 ') + yen(m.adult)}${m.student != null && m.student !== m.adult ? T(' · student ', ' · 学生 ') + (m.student === 0 ? T('free', '無料') : yen(m.student)) : ''}</span>` : ''}</a>`;
+const musTile = m => `<a class="tile mus-tile" href="#museum-${m.id}"><span class="mus-kind">${esc(T(m.kind, MUS_KIND[m.kind] || m.kind))}</span><b>${esc(musName(m))}</b><span>${esc(T(m.city, m.city))} · ${esc(J(m, 'station') || '')}</span>${m.adult != null ? `<span>${m.adult === 0 ? T('Free entry', '入館無料') : T('Adult from ', '一般 ') + yen(m.adult)}${stuBit(m)}</span>` : ''}</a>`;
 const MUS_KIND = { 'Art museum': '美術館', 'History museum': '歴史博物館', 'Historic house or garden': '歴史的建造物・庭園', 'Science museum': '科学館', 'Industry or technology museum': '産業・技術博物館', 'Craft or design museum': '工芸・デザイン', 'University museum': '大学博物館', 'Photography museum': '写真美術館', 'Architecture museum': '建築', 'Department store gallery': '百貨店ギャラリー', 'Temple or shrine museum': '寺社の宝物館', 'Sculpture park': '彫刻庭園' };
 const MUS_AREA = { 'Tokyo 23 wards': '東京23区', Tama: '多摩', Kanagawa: '神奈川', Chiba: '千葉', Saitama: '埼玉', Ibaraki: '茨城', Tochigi: '栃木', Gunma: '群馬', Yamanashi: '山梨', 'Shizuoka (Atami)': '静岡（熱海）', 'Shizuoka (Mishima)': '静岡（三島）' };
 const tiles = (list, empty) => (list.length ? `<div class="tiles">${list.join('')}</div>` : `<p class="empty">${empty}</p>`);
@@ -641,25 +646,44 @@ const guideChips = e => { if (!D.gd) { gdLoad(); return ''; } const a = (e.types
 const onNowFor = (k, id) => { if (!musLoad()) return ''; const ex = D.mus.exhibitions.filter(e => (e[k] || []).includes(id) && e.end >= TODAY && e.start <= addDays(TODAY, 30)); return ex.length ? section(T('Exhibitions on now and soon', '開催中・まもなく開幕の展覧会') + ` (${ex.length})`, tiles(ex.slice(0, 8).map(exTile), ''), ex.length > 8 ? `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>` : '') : ''; };
 const checkedLine = o => `<p class="note">${T('Checked against the official page on ', '公式ページで確認：')}${fmt(o.checked, true)}. ${/^https?:/.test(o.source || '') ? `<a href="${esc(o.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</p>`;
 
+// Filters shared by the museum list and the exhibition list. `key` is 'mus' or 'exh'; `kinds` are the kinds present.
+const MUS_PRICE = { free: ['Free entry', '無料'], student: ['Has a student price', '学生料金あり'], u1000: ['¥1,000 or less', '1,000円以下'] };
+const EXH_KIND = { 'Special exhibition': '特別展・企画展', 'Collection rotation': 'コレクション展', Festival: '芸術祭', 'Gallery show': 'ギャラリー展' };
+const musFilter = (key, kinds, kindJa, areas) => { const f = S[key], opt = (v, l, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(l)}</option>`;
+  return `<div class="filters">
+    <select id="${key}-area" data-change="${key}.area" aria-label="${T('Area', 'エリア')}">${opt('', T('All areas', 'すべてのエリア'), f.area)}${areas.map(a => opt(a, T(a, MUS_AREA[a] || a), f.area)).join('')}</select>
+    <select id="${key}-kind" data-change="${key}.kind" aria-label="${T('Kind', '種類')}">${opt('', T('All kinds', 'すべての種類'), f.kind)}${kinds.map(k => opt(k, T(k, kindJa[k] || k), f.kind)).join('')}</select>
+    <select id="${key}-theme" data-change="${key}.theme" aria-label="${T('Theme', 'テーマ')}">${opt('', T('Any theme', 'テーマ指定なし'), f.theme)}${CURIO.map(t => opt(t[0], T(t[1], t[2]), f.theme)).join('')}</select>
+    <select id="${key}-price" data-change="${key}.price" aria-label="${T('Price', '料金')}">${opt('', T('Any price', '料金指定なし'), f.price)}${Object.entries(MUS_PRICE).map(([k, v]) => opt(k, T(v[0], v[1]), f.price)).join('')}</select>
+    ${f.area || f.kind || f.theme || f.price ? `<button class="btn" type="button" data-act="musclear" data-k="${key}">${T('Clear filters', '絞り込みを解除')}</button>` : ''}</div>`; };
+// The lowest price a student pays: the student price where one is published, otherwise the adult price.
+const stuPays = x => (x.student != null ? x.student : x.adult);
+const musPass = (f, x, area) => (!f.area || area === f.area) && (!f.kind || x.kind === f.kind) && (!f.theme || x.themes.includes(f.theme)) &&
+  (!f.price || (f.price === 'free' ? x.adult === 0 || x.student === 0 : f.price === 'student' ? x.student != null && (x.student < x.adult || x.adult == null) : stuPays(x) != null && stuPays(x) <= 1000));
 V.museums = () => {
   const head = `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Museums and exhibitions', '美術館・博物館と展覧会')])}<h1>${T('Museums and exhibitions', '美術館・博物館と展覧会')}</h1>
     <p class="lead">${T('What is on now, what closes soon, and a page for every museum, each checked against its official page.', '開催中の展覧会、まもなく終了する展示、各館の案内。いずれも公式ページで確認しています。')}</p></div>`;
   if (!musLoad()) return head + musWait();
   const ex = D.mus.exhibitions, last = ex.filter(exLast), on = ex.filter(e => exOn(e) && !exLast(e)), next = ex.filter(e => exNext(e) && e.start <= addDays(TODAY, 30)).sort((a, b) => a.start.localeCompare(b.start));
-  const areas = Object.keys(MUS_AREA).filter(a => D.mus.museums.some(m => m.area === a));
+  const f = S.mus, picked = f.area || f.kind || f.theme || f.price, allAreas = Object.keys(MUS_AREA).filter(a => D.mus.museums.some(m => m.area === a));
+  const shown = D.mus.museums.filter(m => musPass(f, m, m.area)), areas = allAreas.filter(a => shown.some(m => m.area === a));
+  const kinds = Object.keys(MUS_KIND).filter(k => D.mus.museums.some(m => m.kind === k));
   const all = `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>`;
   return head + musFail() + `
   <p class="sec"><a class="more" href="#guides">${T('New to Japanese art or history? Start with the guides', '日本の美術や歴史がはじめての方は、ガイドからどうぞ')} →</a></p>
   ${last.length ? section(T('Closing in the next two weeks', '2週間以内に終了') + ` (${last.length})`, tiles(last.slice(0, 9).map(exTile), ''), last.length > 9 ? all : '') : ''}
   ${section(T('On now', '開催中') + ` (${on.length + last.length})`, tiles(on.slice(0, 9).map(exTile), T('No exhibitions on record are open today.', '本日開催中の展覧会は登録されていません。')), all)}
   ${next.length ? section(T('Opening in the next 30 days', '30日以内に開幕') + ` (${next.length})`, tiles(next.slice(0, 6).map(exTile), ''), all) : ''}
-  ${section(T('Museums by area', 'エリア別の美術館・博物館') + ` (${D.mus.museums.length})`, areas.map(a => { const ms = D.mus.museums.filter(m => m.area === a); return `<details class="acc"${a === 'Tokyo 23 wards' ? ' open' : ''}><summary class="sec-head"><h3>${T(a, MUS_AREA[a])} (${ms.length})</h3><span class="acc-ic" aria-hidden="true"></span></summary>${tiles(ms.map(musTile), '')}</details>`; }).join(''))}`;
+  ${section(T('Museums by area', 'エリア別の美術館・博物館') + ` (${picked ? shown.length + T(' of ', ' / ') : ''}${D.mus.museums.length})`, musFilter('mus', kinds, MUS_KIND, allAreas) + (shown.length ? '' : `<p class="empty">${T('No museums match. Try clearing a filter.', '該当する館がありません。絞り込みを解除してお試しください。')}</p>`) + areas.map(a => { const ms = shown.filter(m => m.area === a); return `<details class="acc"${picked || a === 'Tokyo 23 wards' ? ' open' : ''}><summary class="sec-head"><h3>${T(a, MUS_AREA[a])} (${ms.length})</h3><span class="acc-ic" aria-hidden="true"></span></summary>${tiles(ms.map(musTile), '')}</details>`; }).join(''))}`;
 };
 V.exhibitions = () => {
   const head = `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Museums and exhibitions', '美術館・博物館と展覧会'), 'museums'], [T('All exhibitions', '展覧会一覧')])}<h1>${T('All exhibitions', '展覧会一覧')}</h1></div>`;
   if (!musLoad()) return head + musWait();
-  const ex = D.mus.exhibitions, on = ex.filter(exOn), next = ex.filter(exNext).sort((a, b) => a.start.localeCompare(b.start));
-  return head + musFail() + section(T('On now, soonest to close first', '開催中（終了日の近い順）') + ` (${on.length})`, tiles(on.map(exTile), T('None on record.', '登録なし。'))) + section(T('Coming up', '今後の展覧会') + ` (${next.length})`, tiles(next.map(exTile), T('None on record.', '登録なし。')));
+  const f = S.exh, areaOf = e => (D.mus.by[e.ins] || {}).area, all = D.mus.exhibitions.filter(e => exOn(e) || exNext(e)), ex = all.filter(e => musPass(f, e, areaOf(e)));
+  const on = ex.filter(exOn), next = ex.filter(exNext).sort((a, b) => a.start.localeCompare(b.start));
+  const bar = `<div class="sec">${musFilter('exh', Object.keys(EXH_KIND).filter(k => all.some(e => e.kind === k)), EXH_KIND, Object.keys(MUS_AREA).filter(a => all.some(e => areaOf(e) === a)))}
+    <p class="meta" role="status">${T(`${ex.length} of ${all.length} exhibitions`, `${all.length}件中 ${ex.length}件`)}</p></div>`;
+  return head + musFail() + bar + section(T('On now, soonest to close first', '開催中（終了日の近い順）') + ` (${on.length})`, tiles(on.map(exTile), T('None on record.', '登録なし。'))) + section(T('Coming up', '今後の展覧会') + ` (${next.length})`, tiles(next.map(exTile), T('None on record.', '登録なし。')));
 };
 V.museum = id => {
   if (!musLoad()) return musWait();
@@ -671,7 +695,7 @@ V.museum = id => {
   return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Museums and exhibitions', '美術館・博物館と展覧会'), 'museums'], [musName(m)])}<h1>${esc(musName(m))}</h1>${S.lang === 'en' && m.ja ? `<p class="jatitle ja" lang="ja">${esc(m.ja)}</p>` : ''}
     <p class="lead">${esc(J(m, 'about') || '')}</p>${shut ? `<p><span class="badge b-lim">${/^\d{4}-/.test(m.closedUntil) ? T('Closed until ', '休館中：') + fmt(m.closedUntil, true) + T('', 'まで') : T('Closed for now', '休館中')}</span></p>` : ''}${notice}${themeChips(m.themes)}</div>
   <div class="facts-box">${kv([[T('Kind', '種別'), T(m.kind, MUS_KIND[m.kind] || m.kind)], [T('Opening hours', '開館時間'), J(m, 'hours')], [T('Closed', '休館日'), J(m, 'closed')], [T('Late opening', '夜間開館'), J(m, 'late')],
-    [T('Admission', '観覧料'), J(m, 'price')], [T('Free entry', '無料になる場合'), J(m, 'free')], [T('Timed tickets', '日時指定'), m.timed === 'Yes' ? T('Usually needed: book a time slot before you go', '通常は必要（事前に日時指定予約）') : m.timed === 'Sometimes' ? T('Needed for some exhibitions', '展覧会により必要') : ''],
+    [T('Admission', '観覧料'), J(m, 'price')], stuRow(m), [T('Free entry', '無料になる場合'), J(m, 'free')], [T('Timed tickets', '日時指定'), m.timed === 'Yes' ? T('Usually needed: book a time slot before you go', '通常は必要（事前に日時指定予約）') : m.timed === 'Sometimes' ? T('Needed for some exhibitions', '展覧会により必要') : ''],
     [T('Nearest station', '最寄り駅'), J(m, 'station')], [T('Address', '住所'), [m.postal ? '〒' + m.postal : '', T(m.addrEn || m.addrJa, m.addrJa || m.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && m.addrJa && m.addrEn ? '\n' + m.addrJa : '')],
     [T('Map', '地図'), /^https?:/.test(m.maps || '') ? `<a href="${esc(m.maps)}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : '', true],
     [T('Language', '言語サポート'), J(m, 'lang')], [T('Accessibility', 'バリアフリー'), J(m, 'accessib')], [T('Photography', '写真撮影'), J(m, 'photo')], [T('Facilities', '施設'), J(m, 'facil')],
@@ -689,7 +713,7 @@ V.exhibition = id => {
     ${S.lang === 'en' && e.en && !e.enOfficial ? `<p class="note">${T('The English title is our translation, not an official one.', '')}</p>` : ''}
     <p class="lead">${esc(J(e, 'note') || '')}</p>${notice}${themeChips(e.themes)}</div>
   <div class="facts-box">${kv([[T('Where', '会場'), `<a href="#museum-${m.id}">${esc(musName(m))}</a>${J(e, 'room') ? ' · ' + esc(J(e, 'room')) : ''}`, true], [T('Dates', '会期'), `${fmt(e.start, true)} – ${fmt(e.end, true)}`], [T('About', '内容'), J(e, 'about')], [T('Artists', '出品作家'), e.artists],
-    [T('Hours', '開館時間'), J(e, 'hours')], [T('Closed', '休館日'), J(e, 'closed')], [T('Display changes', '展示替え'), J(e, 'rotation')], [T('Admission', '観覧料'), J(e, 'price')],
+    [T('Hours', '開館時間'), J(e, 'hours')], [T('Closed', '休館日'), J(e, 'closed')], [T('Display changes', '展示替え'), J(e, 'rotation')], [T('Admission', '観覧料'), J(e, 'price')], stuRow(e),
     [T('Timed tickets', '日時指定'), e.timed === 'Yes' ? T('Needed: book a time slot before you go', '必要（事前に日時指定予約）') : e.timed === 'Some days' ? T('Needed on some days', '一部の日は必要') : e.timed === 'Not announced' ? T('Not announced yet', '未発表') : T('Not needed', '不要')],
     [T('Tickets on sale from', '発売開始'), e.saleOpens ? fmt(e.saleOpens, true) : ''], [T('How to book', '購入方法'), J(e, 'booking')],
     [T('Booking', '予約'), /^https?:/.test(e.bookUrl || '') ? `<a href="${esc(e.bookUrl)}" rel="noopener">${T('Official booking page', '公式予約ページ')} ↗</a>` : '', true], [T('Language', '言語サポート'), J(e, 'lang')]])}</div>
@@ -1337,6 +1361,18 @@ const EASY_MAX = 4000;
 const easyPrice = l => (isFree(l) || l.minPrice === 0 ? 0 : Math.min(...[l.studentMin, l.minPrice].filter(x => x != null)));
 const easyFirst = l => l.verified && (inEnglish(l) || LENSES.english.test(l)) && easyPrice(l) <= EASY_MAX;
 const hasBookGuide = () => S.lang === 'en' && (D.partial || (D.learn || []).some(c => c.form === 'booking'));
+// Museums, exhibitions and historic places on the students page: what a student pays, cheapest first.
+const stuMuseums = () => {
+  const mOk = musLoad(), sOk = siteLoad(); if (!mOk || !sOk) return `<section class="sec"><div class="sec-head"><h2>${T('Museums, exhibitions and historic places', '美術館・展覧会・史跡')}</h2></div>${musWait()}</section>`;
+  const cheap = x => x.student != null && (x.adult == null || x.student < x.adult), byPay = (a, b) => a.student - b.student;
+  const ex = D.mus.exhibitions.filter(e => exOn(e) && cheap(e)).sort((a, b) => byPay(a, b) || a.end.localeCompare(b.end)), ms = D.mus.museums.filter(cheap), free = D.mus.museums.filter(m => m.adult === 0), hs = D.sit.sites.filter(cheap).sort(byPay);
+  const none = D.mus.museums.filter(m => m.adult > 0 && m.student == null).length;
+  return `<section class="sec"><div class="sec-head"><h2>${T('Museums, exhibitions and historic places', '美術館・展覧会・史跡')}</h2></div>
+    <p class="note">${T(`${ms.length} museums publish a student price lower than the adult price and ${free.length} are free for everyone. ${none} charge adults and list no student price, and their pages say so. Prices are for university students unless the page says otherwise. Carry your student ID.`, `学生料金が一般料金より安い館は${ms.length}館、どなたでも無料の館は${free.length}館です。一般料金があり学生料金の記載がない館は${none}館で、各ページにその旨を記しています。特記のない限り大学生の料金です。学生証をお持ちください。`)}</p>
+    ${ex.length ? `<h3>${T('On now with a student price', '開催中・学生料金あり')} (${ex.length})</h3>${tiles(ex.slice(0, 6).map(exTile), '')}` : ''}
+    ${hs.length ? `<h3>${T('Historic places with a university student price', '大学生料金のある史跡')} (${hs.length})</h3>${tiles(hs.slice(0, 3).map(siteTile), '')}` : ''}
+    <p><a class="btn" href="#exhibitions" data-act="stupick" data-k="exh">${T('All exhibitions with a student price', '学生料金のある展覧会をすべて見る')}</a> <a class="btn" href="#museums" data-act="stupick" data-k="mus">${T('All museums with a student price', '学生料金のある館をすべて見る')}</a></p></section>`;
+};
 V.students = () => {
   const opt = (v, l, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(l)}</option>`;
   const f = S.stu, stated = t => t && !/^not (stated|announced)/i.test(t);
@@ -1366,7 +1402,7 @@ V.students = () => {
   return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('For students in Japan', '留学生・学生の方へ')])}
     <h1>${T('For students in Japan', '留学生・学生の方へ')}</h1>
     <p class="lead">${T('Studying abroad in Japan, or a student here? These upcoming performances list a student or youth price. Each one shows the reduced price next to the full price, and what the organiser says about English or other language support.', '日本に留学中の方、学生の方へ。学生料金・若者向け料金のある今後の公演を集めました。一般料金と並べて表示し、英語などの言語サポートについて主催者の記載も載せています。')}</p></div>
-    ${easySec}<div class="sec">
+    ${stuMuseums()}${easySec}<div class="sec">
     <div class="filters">
       ${formPicker('stu', formsIn, f.forms)}
       <select id="s-max" data-change="stu.max" aria-label="${T('Student price', '学生料金')}">${opt('', T('Any student price', '学生料金の指定なし'), f.max)}${opt('free', T('Free for students', '学生無料'), f.max)}${['1000', '2000', '3000'].map(n => opt(n, T(`Student price ${yen(+n)} or less`, `学生料金${yen(+n)}以下`), f.max)).join('')}</select>
@@ -1501,20 +1537,29 @@ V.listing = id => {
 };
 
 V.search = () => {
-  const q = S.q.trim().toLowerCase(); if (!q) return `<div class="sec"><h1>${T('Search', '検索')}</h1><p class="empty">${T('Type a title, play, performer or venue in the search box.', '検索欄に公演名・演目・演者・会場を入力してください。')}</p></div>`;
+  const q = S.q.trim().toLowerCase(); if (!q) return `<div class="sec"><h1>${T('Search', '検索')}</h1><p class="empty">${T('Type a show, play, performer, venue, museum, exhibition or historic place in the search box.', '検索欄に公演名・演目・演者・会場・美術館・展覧会・史跡を入力してください。')}</p></div>`;
   // Every word typed must appear somewhere in the text, in any order (so "noh shibuya" works).
   const words = q.split(/\s+/), has = (...xs) => { const t = xs.join(' ').toLowerCase(); return words.every(w => t.includes(w)); }, m = soonByPlay();
   const ls = pool().filter(l => has(l.ja, l.en, l.compJa, l.compEn, l.venueJa, l.venueEn, l.prog.map(p => p.text).join(' '))).sort((a, b) => upcoming(b) - upcoming(a)); // upcoming first, ended last
   const ps = D.plays.filter(p => has(p.ja, p.kana, p.romaji, p.en, p.alt)), pe = D.performers.filter(p => has(p.ja, p.ja.replace(/\s/g, ''), p.kana, p.romaji)), vs = D.venues.filter(v => has(v.en, v.ja, v.city, v.cityJa)), gs = D.glossary.filter(g => has(g.term, g.ja, g.kana)), rs = refs().all.filter(r => has(r.ja, r.kana, r.en, r.words.join(' ')));
-  const total = ls.length + ps.length + pe.length + vs.length + gs.length + rs.length;
+  // Museums, exhibitions and historic places are loaded on demand; the page draws again when they arrive.
+  const mOk = musLoad(), sOk = siteLoad(), nm = id => { const x = D.mus.by[id]; return x ? [x.ja, x.en] : []; };
+  const ms = mOk ? D.mus.museums.filter(x => has(x.ja, x.en, x.city, x.station, x.stationJa, x.kind, MUS_KIND[x.kind])) : [];
+  const es = mOk ? D.mus.exhibitions.filter(x => (exOn(x) || exNext(x)) && has(x.ja, x.en, x.enOfficial, JSON.stringify(x.artists || ''), ...nm(x.ins))).sort((a, b) => a.end.localeCompare(b.end)) : [];
+  const hs = sOk ? D.sit.sites.filter(x => has(x.ja, x.en, x.kana, x.city, x.kind, SITE_KIND[x.kind])) : [];
+  const total = ls.length + ps.length + pe.length + vs.length + gs.length + rs.length + ms.length + es.length + hs.length;
   return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1>
     <p class="meta" role="status">${total ? T(`${total} ${total === 1 ? 'result' : 'results'}`, `${total}件`) : T('Nothing found. Try fewer or shorter words.', '見つかりませんでした。語を減らすか短くしてお試しください。')}</p></div>
-    ${section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし')))}
+    ${ls.length || !total ? section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし'))) : ''}
     ${ps.length ? section(T('Plays', '演目') + ` (${ps.length})`, `<div class="rows">${ps.slice(0, 15).map(p => playRow(p, m)).join('')}</div>`) : ''}
     ${rs.length ? section(T('Playwrights and sources', '作者と典拠') + ` (${rs.length})`, `<div class="chips">${rs.map(r => `<a class="chip" href="${r.href}">${esc(refName(r))}</a>`).join('')}</div>`) : ''}
     ${pe.length ? section(T('Performers', '演者') + ` (${pe.length})`, `<div class="chips">${pe.slice(0, 30).map(p => `<a class="chip" href="#performer-${p.id}">${esc(personName(p))}</a>`).join('')}</div>`) : ''}
     ${gs.length ? section(T('Glossary', '用語集') + ` (${gs.length})`, `<div class="chips">${gs.map(g => `<a class="chip" href="#term-${g.id}">${esc(S.lang === 'ja' ? g.ja : g.term)}</a>`).join('')}</div>`) : ''}
-    ${vs.length ? section(T('Venues', '会場') + ` (${vs.length})`, `<div class="chips">${vs.map(v => `<a class="chip" href="#venue-${v.slug}">${esc(venueName(v))}</a>`).join('')}</div>`) : ''}`;
+    ${vs.length ? section(T('Venues', '会場') + ` (${vs.length})`, `<div class="chips">${vs.map(v => `<a class="chip" href="#venue-${v.slug}">${esc(venueName(v))}</a>`).join('')}</div>`) : ''}
+    ${es.length ? section(T('Exhibitions', '展覧会') + ` (${es.length})`, tiles(es.slice(0, 12).map(exTile), '')) : ''}
+    ${ms.length ? section(T('Museums', '美術館・博物館') + ` (${ms.length})`, tiles(ms.slice(0, 12).map(musTile), '')) : ''}
+    ${hs.length ? section(T('Historic places', '寺社と史跡') + ` (${hs.length})`, tiles(hs.slice(0, 12).map(siteTile), '')) : ''}
+    ${mOk && sOk ? '' : musWait()}`;
 };
 
 V.glossary = sel => {
@@ -1636,7 +1681,7 @@ function chrome(view) {
   $('brand-text').textContent = T('Tokyo by Curiosity', '好奇心でめぐる東京');
   $('proto').hidden = (GROUP[view] || view) === 'start';
   $('q').placeholder = T('Search', '検索');
-  $('q').setAttribute('aria-label', T('Search shows, plays, performers and venues', '公演・演目・演者・会場を検索'));
+  $('q').setAttribute('aria-label', T('Search shows, museums, exhibitions and historic places', '公演・美術館・展覧会・史跡を検索'));
   $('skip').textContent = T('Skip to the page content', '本文へ移動');
   $('proto').setAttribute('aria-label', T('About these listings', '掲載情報について'));
   document.documentElement.lang = S.lang;
@@ -1789,7 +1834,7 @@ function render(keepScroll) {
   const jump = view === 'term' ? $('t-' + arg) : view === 'glossary' && /^\d+$/.test(arg) ? $('cat-' + arg) : view === 'glossary' && arg ? $('gf-' + arg) : null;
   if (jump) jump.scrollIntoView({ block: view === 'term' ? 'center' : 'start' });
 }
-function refreshResults() { if (parse()[0] === 'students') return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); linkRefs(r); realLinks(r); tagJapanese(); } }
+function refreshResults() { if (['students', 'museums', 'exhibitions'].includes(parse()[0])) return render(true); const r = $('results'); if (r) { r.innerHTML = parse()[0] === 'plays' ? playResults() : peopleResults(); linkRefs(r); realLinks(r); tagJapanese(); } }
 
 // ---------- events ----------
 function setPath(path, value) { const [a, b] = path.split('.'); if (b) { S[a][b] = value; S[a].limit = 60; } else S[a] = value; }
@@ -1815,6 +1860,8 @@ document.addEventListener('click', e => {
     else { c.cursor = addDays(c.cursor, +el.dataset.n > 0 ? 32 : -1).slice(0, 8) + '01'; c.sel = ''; }
   }
   else if (a === 'showall') S.more[el.dataset.k] = true;
+  else if (a === 'stupick') { Object.assign(S[el.dataset.k], { area: '', kind: '', theme: '', price: 'student' }); if (route() === (el.dataset.k === 'exh' ? 'exhibitions' : 'museums')) render(true); return; } // the link itself opens the list; draw again if it already has
+  else if (a === 'musclear') { Object.assign(S[el.dataset.k], { area: '', kind: '', theme: '', price: '' }); render(true); return; }
   else if (a === 'easyall') { S.stu.easyAll = !S.stu.easyAll; render(true); return; }
   else if (a === 'more') { S[el.dataset.k].limit += 120; refreshResults(); return; }
   else if (a === 'formplays') { S.plays.form = el.dataset.k; S.plays.limit = 60; go('plays'); return; }
