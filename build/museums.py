@@ -45,6 +45,9 @@ EVT = {  # talks, tours and workshops tied to an exhibition (the museums Sheet's
     "id": "Event ID", "exh": "Exhibition ID", "ins": "Institution ID", "ja": "Title (JA)", "en": "Title (EN)", "kind": "Event type",
     "start": "Start date", "end": "End date", "times": "Times", "timesJa": "Times (JA)", "price": "Price", "priceJa": "Price (JA)",
     "booking": "Booking details", "bookingJa": "Booking details (JA)", "bookUrl": "Official booking link", "source": "Source link", "checked": "Last checked",
+    # Fairs and tournaments have no museum: they carry their own venue, area, prices and themes.
+    "venue": "Venue (EN)", "venueJa": "Venue (JA)", "area": "Area", "note": "Note (EN)", "noteJa": "Note (JA)",
+    "adult": "Lowest adult price (¥)", "student": "Lowest student price (¥)", "themes": "Theme IDs",
 }
 VERIFIED = "Verified on an official page?"
 NUMBERS = ("adult", "student")
@@ -91,7 +94,7 @@ def main(src, dest):
     keep = {i["id"] for i in ins}
     exh = [e for e in table(dump["exh"], EXH) if e.get("ins") in keep and e.get("start") and e.get("end")]
     exh.sort(key=lambda e: (e["end"], e["id"]))
-    evs = [e for e in table(dump["events"], EVT) if e.get("ins") in keep and e.get("start")] if dump.get("events") else []
+    evs = [e for e in table(dump["events"], EVT) if (e.get("ins") in keep or (not e.get("ins") and e.get("venue"))) and e.get("start")] if dump.get("events") else []
     evs.sort(key=lambda e: (e["start"], e["id"]))
     text = json.dumps({"museums": ins, "exhibitions": exh, "events": evs}, ensure_ascii=False, separators=(",", ":"))
     if "private" in text.lower() and "(private)" in text.lower():

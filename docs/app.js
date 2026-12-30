@@ -632,15 +632,17 @@ const stuRow = (x, uni) => [uni ? T('University student price', '大学生料金
 const exPrice = e => (e.adult === 0 ? T('Free', '無料') : e.adult ? T('Adult from ', '一般 ') + yen(e.adult) + stuBit(e) : '');
 const exTile = e => { const m = D.mus.by[e.ins]; return `<a class="tile mus-tile" href="#exhibition-${e.id}"><span class="mus-kind">${T('Exhibition', '展覧会')} ${exBadge(e)}</span><b>${esc(T(e.en || e.ja, e.ja || e.en))}</b><span>${esc(m ? musName(m) : '')}</span><span>${fmt(e.start)} – ${fmt(e.end, true)}${exPrice(e) ? ' · ' + esc(exPrice(e)) : ''}</span></a>`; };
 const musTile = m => `<a class="tile mus-tile" href="#museum-${m.id}"><span class="mus-kind">${esc(T(m.kind, MUS_KIND[m.kind] || m.kind))}</span><b>${esc(musName(m))}</b><span>${esc(T(m.city, m.city))} · ${esc(J(m, 'station') || '')}</span>${m.adult != null ? `<span>${m.adult === 0 ? T('Free entry', '入館無料') : T('Adult from ', '一般 ') + yen(m.adult)}${stuBit(m)}</span>` : ''}</a>`;
-const MUS_KIND = { 'Art museum': '美術館', 'History museum': '歴史博物館', 'Historic house or garden': '歴史的建造物・庭園', 'Science museum': '科学館', 'Industry or technology museum': '産業・技術博物館', 'Craft or design museum': '工芸・デザイン', 'University museum': '大学博物館', 'Photography museum': '写真美術館', 'Architecture museum': '建築', 'Department store gallery': '百貨店ギャラリー', 'Temple or shrine museum': '寺社の宝物館', 'Sculpture park': '彫刻庭園' };
+const MUS_KIND = { 'Art museum': '美術館', 'History museum': '歴史博物館', 'Historic house or garden': '歴史的建造物・庭園', 'Science museum': '科学館', 'Industry or technology museum': '産業・技術博物館', 'Craft or design museum': '工芸・デザイン', 'University museum': '大学博物館', 'Photography museum': '写真美術館', 'Architecture museum': '建築', 'Department store gallery': '百貨店ギャラリー', 'Temple or shrine museum': '寺社の宝物館', 'Sculpture park': '彫刻庭園', 'Event hall': 'イベントホール' };
 const MUS_AREA = { 'Tokyo 23 wards': '東京23区', Tama: '多摩', Kanagawa: '神奈川', Chiba: '千葉', Saitama: '埼玉', Ibaraki: '茨城', Tochigi: '栃木', Gunma: '群馬', Yamanashi: '山梨', 'Shizuoka (Atami)': '静岡（熱海）', 'Shizuoka (Mishima)': '静岡（三島）' };
 const tiles = (list, empty) => (list.length ? `<div class="tiles">${list.join('')}</div>` : `<p class="empty">${empty}</p>`);
 const themeChips = ids => (ids && ids.length ? `<div class="chips">${ids.map(id => CURIO.find(x => x[0] === id)).filter(Boolean).map(x => `<a class="chip" href="#topic-${x[0]}">${T(x[1], x[2])}</a>`).join('')}</div>` : '');
-const EV_KIND = { Talk: 'トーク', 'Guided tour': 'ギャラリーツアー', Workshop: 'ワークショップ', 'Late opening': '夜間開館', Other: 'イベント' };
+const EV_KIND = { Talk: 'トーク', 'Guided tour': 'ギャラリーツアー', Workshop: 'ワークショップ', 'Late opening': '夜間開館', Fair: 'フェア・即売会', Tournament: '大会', Other: 'イベント' };
 const evList = evs => (evs.length ? `<div class="gd-list">${evs.map(v => `<div class="gd-item"><b>${esc(T(v.en || v.ja, v.ja || v.en))}</b> <span class="badge b-ann">${esc(T(v.kind, EV_KIND[v.kind] || v.kind))}</span>
     <span class="gd-meta">${fmt(v.start, true)}${v.end && v.end !== v.start ? ' – ' + fmt(v.end, true) : ''}${J(v, 'times') ? ' · ' + esc(J(v, 'times')) : ''}</span>
+    ${v.venue ? `<span class="gd-meta">${esc(J(v, 'venue'))}</span>` : ''}${v.note ? `<span class="gd-meta">${esc(J(v, 'note'))}</span>` : ''}
     <span class="gd-meta">${esc([J(v, 'price'), J(v, 'booking')].filter(x => x && !/^not (stated|on the page)/i.test(x) && x !== '記載なし').join(' · '))}</span>
     ${/^https?:/.test(v.bookUrl || v.source || '') ? `<a href="${esc(v.bookUrl || v.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</div>`).join('')}</div>` : '');
+const evOpen = v => (v.end || v.start) >= TODAY;
 const evsFor = (k, id) => (D.mus.events || []).filter(v => v[k] === id && (v.end || v.start) >= TODAY);
 const guideChips = e => { if (!D.gd) { gdLoad(); return ''; } const a = (e.types || []).map(i => D.gd.typeBy[i]).filter(Boolean).map(t => `<a class="chip" href="#artguide-${t.id}">${esc(T(t.en, t.ja))}</a>`), b = (e.periods || []).filter(i => D.gd.eraBy[i]).map(i => `<a class="chip" href="#era-${i}">${esc(T(D.gd.perBy[i].en, D.gd.perBy[i].ja))}</a>`); return a.length + b.length ? section(T('Read before you go', '行く前に読む'), `<div class="chips">${a.concat(b).join('')}</div>`) : ''; };
 const onNowFor = (k, id) => { if (!musLoad()) return ''; const ex = D.mus.exhibitions.filter(e => (e[k] || []).includes(id) && e.end >= TODAY && e.start <= addDays(TODAY, 30)); return ex.length ? section(T('Exhibitions on now and soon', '開催中・まもなく開幕の展覧会') + ` (${ex.length})`, tiles(ex.slice(0, 8).map(exTile), ''), ex.length > 8 ? `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>` : '') : ''; };
@@ -812,10 +814,12 @@ V.topic = id => {
   const has = o => o.themes.includes(id), main = o => (o.themes[0] === id ? 0 : 1);
   const ex = ready ? D.mus.exhibitions.filter(e => has(e) && e.end >= TODAY && e.start <= addDays(TODAY, 30)).sort((x, y) => main(x) - main(y) || x.end.localeCompare(y.end)) : [];
   const places = ready ? D.mus.museums.filter(has).sort((x, y) => main(x) - main(y)) : [];
+  const evs = ready ? (D.mus.events || []).filter(v => (v.themes || []).includes(id) && evOpen(v)) : [];
   const spots = siteLoad() ? D.sit.sites.filter(has).sort((x, y) => main(x) - main(y)) : [];
   const showsTile = id === 'THM-02' ? `<a class="tile mus-tile" href="#home"><span class="mus-kind">${T('Shows', '公演')}</span><b>${n} ${T('upcoming shows', '件の公演予定')}</b><span>${T('Noh, Kabuki, music, dance and theatre, with sale dates and booking links.', '能・歌舞伎・音楽・舞踊・演劇。発売日と予約リンクつき。')}</span></a>` : '';
   const guides = id === 'THM-02' ? `<p><a href="#plays">${T('Repertoire', '演目')}</a> · <a href="#art-forms">${T('Art forms guide', '芸能ガイド')}</a></p>` : '';
   const body = !ready ? musWait() : musFail() + section(T('Happening now and soon', '開催中・まもなく') + ` (${ex.length + (showsTile ? 1 : 0)})`, tiles([showsTile, ...ex.slice(0, 12).map(exTile)].filter(Boolean), T('Nothing on record for this theme right now.', 'このテーマで現在登録されているものはありません。')) + guides, ex.length > 12 ? `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>` : '')
+    + (evs.length ? section(T('Fairs, tournaments and talks', 'フェア・大会・トーク') + ` (${evs.length})`, evList(evs)) : '')
     + section(T('Places to visit', '訪れる場所') + ` (${places.length + spots.length})`, tiles(spots.map(siteTile).concat(places.map(musTile)), T('No places on record for this theme yet.', 'このテーマの場所はまだ登録されていません。')))
     + `<p class="note">${T('More temples, shrines and historic sites, and talks that fit this theme, will join the same lists as they are added.', 'このテーマに合う寺社、史跡、トークも、追加され次第おなじ一覧に並びます。')}</p>`;
   return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Themes', 'テーマ')], [T(t[1], t[2])])}<h1>${T(t[1], t[2])}</h1>
@@ -1546,8 +1550,9 @@ V.search = () => {
   const mOk = musLoad(), sOk = siteLoad(), nm = id => { const x = D.mus.by[id]; return x ? [x.ja, x.en] : []; };
   const ms = mOk ? D.mus.museums.filter(x => has(x.ja, x.en, x.city, x.station, x.stationJa, x.kind, MUS_KIND[x.kind])) : [];
   const es = mOk ? D.mus.exhibitions.filter(x => (exOn(x) || exNext(x)) && has(x.ja, x.en, x.enOfficial, JSON.stringify(x.artists || ''), ...nm(x.ins))).sort((a, b) => a.end.localeCompare(b.end)) : [];
+  const vts = mOk ? (D.mus.events || []).filter(v => evOpen(v) && has(v.ja, v.en, v.venue, v.venueJa, v.kind, EV_KIND[v.kind], ...nm(v.ins))) : [];
   const hs = sOk ? D.sit.sites.filter(x => has(x.ja, x.en, x.kana, x.city, x.kind, SITE_KIND[x.kind])) : [];
-  const total = ls.length + ps.length + pe.length + vs.length + gs.length + rs.length + ms.length + es.length + hs.length;
+  const total = ls.length + ps.length + pe.length + vs.length + gs.length + rs.length + ms.length + es.length + hs.length + vts.length;
   return `<div class="sec"><h1>${T('Search', '検索')}: ${esc(S.q)}</h1>
     <p class="meta" role="status">${total ? T(`${total} ${total === 1 ? 'result' : 'results'}`, `${total}件`) : T('Nothing found. Try fewer or shorter words.', '見つかりませんでした。語を減らすか短くしてお試しください。')}</p></div>
     ${ls.length || !total ? section(T('Listings', '公演') + ` (${ls.length})`, cards(ls.slice(0, 12), T('No listings.', '該当なし'))) : ''}
@@ -1558,6 +1563,7 @@ V.search = () => {
     ${vs.length ? section(T('Venues', '会場') + ` (${vs.length})`, `<div class="chips">${vs.map(v => `<a class="chip" href="#venue-${v.slug}">${esc(venueName(v))}</a>`).join('')}</div>`) : ''}
     ${es.length ? section(T('Exhibitions', '展覧会') + ` (${es.length})`, tiles(es.slice(0, 12).map(exTile), '')) : ''}
     ${ms.length ? section(T('Museums', '美術館・博物館') + ` (${ms.length})`, tiles(ms.slice(0, 12).map(musTile), '')) : ''}
+    ${vts.length ? section(T('Talks, fairs and tournaments', 'トーク・フェア・大会') + ` (${vts.length})`, evList(vts.slice(0, 12))) : ''}
     ${hs.length ? section(T('Historic places', '寺社と史跡') + ` (${hs.length})`, tiles(hs.slice(0, 12).map(siteTile), '')) : ''}
     ${mOk && sOk ? '' : musWait()}`;
 };
