@@ -509,16 +509,18 @@ V.work = id => refPage(refs().by[id] && refs().by[id].kind === 'work' ? refs().b
 
 
 // ---------- the shared front door: Tokyo by Curiosity ----------
-// The eight themes are kept in the museums Sheet's Themes tab (THM-01 to THM-08); this copy must follow that tab.
+// The themes are kept in the museums Sheet's Themes tab (THM-01 to THM-08); this copy must follow that tab.
+// THM-09 Games and Gaming was added here first (Cole's card choice, 30 Dec 2026) and is owed to that tab.
 const CURIO = [
   ['THM-01', 'Art and Design', '美術とデザイン', 'Arts and Humanities', '芸術・人文学', 'Painting, craft, photography, architecture and gardens.', '絵画、工芸、写真、建築、庭園。', '美'],
-  ['THM-02', 'Stage and Stories', '舞台と物語', 'Arts and Humanities', '芸術・人文学', 'Theatre, literature, manga, animation, film and games.', '演劇、文学、漫画、アニメ、映画、ゲーム。', '舞'],
+  ['THM-02', 'Stage and Stories', '舞台と物語', 'Arts and Humanities', '芸術・人文学', 'Theatre, literature, manga, animation and film.', '演劇、文学、漫画、アニメ、映画。', '舞'],
   ['THM-03', 'History and Memory', '歴史と記憶', 'Arts and Humanities', '芸術・人文学', 'Archaeology, castles, old Tokyo, and the memory of war and peace.', '考古、城、昔の東京、戦争と平和の記憶。', '史'],
   ['THM-04', 'Faith and Ideas', '祈りと思想', 'Arts and Humanities', '芸術・人文学', 'Buddhist art, shrines, Zen and schools of thought.', '仏教美術、神社、禅、さまざまな思想。', '祈'],
   ['THM-05', 'Politics, Policy, and Society', '政治・政策・社会', 'Social Sciences', '社会科学', 'Everyday life, migration, the press and public services.', '暮らし、移民、報道、公共のしごと。', '社'],
   ['THM-06', 'Business, Marketing, and Finance', 'ビジネス・マーケティング・金融', 'Business', 'ビジネス', 'Money, trade, logistics and the history of companies.', 'お金、貿易、物流、企業のあゆみ。', '商'],
   ['THM-07', 'Technology and Computing', '技術と計算科学', 'Computational Sciences', '計算科学', 'Trains, machines, engineering, maps and cameras.', '鉄道、機械、土木、地図、カメラ。', '技'],
   ['THM-08', 'Natural Sciences', '自然科学', 'Natural Sciences', '自然科学', 'Fossils, volcanoes, medicine, plants and animals.', '化石、火山、医学、植物、動物。', '理'],
+  ['THM-09', 'Games and Gaming', 'ゲームと遊び', 'Arts and Humanities · Computational Sciences', '芸術・人文学 · 計算科学', 'Video games, arcades, esports, and board and card games.', 'ビデオゲーム、ゲームセンター、eスポーツ、ボードゲームやカードゲーム。', '遊'],
 ];
 // The four subjects. Only shows are in the guide today; the other three open a page that says what is coming.
 const DOORS = {
@@ -548,7 +550,7 @@ V.start = () => {
     <p class="hero-sub" lang="${S.lang === 'ja' ? 'en' : 'ja'}">${T('好奇心でめぐる東京', 'Tokyo by Curiosity')}</p>
     <p class="lead">${T('Start from what you are curious about. Shows, museums, talks and historic places in and around Tokyo, each checked against its official page.', '気になることから始めましょう。東京とその近郊の公演、美術館・博物館、トークイベント、史跡を、公式ページで確認してご案内します。')}</p></div>
   ${section(T('Choose what to explore', 'さがしたいものを選ぶ'), `<div class="doors">${Object.keys(DOORS).map(doorTile).join('')}</div>`)}
-  ${section(T('Or follow a theme', 'テーマからたどる'), `<p class="lead">${T('Eight themes cut across every section, so one interest can lead you to a play, an exhibition and a temple.', '8つのテーマはすべての分野にまたがります。ひとつの関心から、舞台にも展覧会にも寺社にもたどりつけます。')}</p>
+  ${section(T('Or follow a theme', 'テーマからたどる'), `<p class="lead">${T('Nine themes cut across every section, so one interest can lead you to a play, an exhibition and a temple.', '9つのテーマはすべての分野にまたがります。ひとつの関心から、舞台にも展覧会にも寺社にもたどりつけます。')}</p>
     <div class="tiles curio">${CURIO.map(t => `<a class="tile" href="#topic-${t[0]}"><b><span class="curio-glyph" aria-hidden="true">${t[7]}</span>${T(t[1], t[2])}</b><span>${T(t[5], t[6])}</span></a>`).join('')}</div>`)}
   ${weekend.length ? section(T('On stage this weekend', '今週末の舞台') + ` (${fmt(wkStart)}${wkEnd !== wkStart ? ' – ' + fmt(wkEnd) : ''})`, `<div class="cards">${weekend.map(card).join('')}</div>`, `<a class="more" href="#home">${T('All shows', '公演をすべて見る')}</a>`) : ''}
   ${closing.length ? section(T('Exhibitions closing soon', 'まもなく終了する展覧会'), tiles(closing.map(exTile), ''), `<a class="more" href="#museums">${T('All museums and exhibitions', '美術館・博物館と展覧会')}</a>`) : ''}
