@@ -846,3 +846,9 @@ main[data-view="start"] .lead { display: block; }
   .curio-glyph { display: none; }
   .door { min-height: 0; }
 }
+
+/* Museums and exhibitions */
+.mus-tile .mus-kind { font-size: .74rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mus-tile .mus-kind .badge { text-transform: none; letter-spacing: 0; }
+.mus-notice { border-left-color: var(--warn); color: var(--ink); }
+details.acc > .tiles { margin: 10px 0 18px; }
