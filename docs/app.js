@@ -593,6 +593,7 @@ V.museums = () => {
   const areas = Object.keys(MUS_AREA).filter(a => D.mus.museums.some(m => m.area === a));
   const all = `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>`;
   return head + musFail() + `
+  <p class="sec"><a class="more" href="#guides">${T('New to Japanese art or history? Start with the guides', '日本の美術や歴史がはじめての方は、ガイドからどうぞ')} →</a></p>
   ${last.length ? section(T('Closing in the next two weeks', '2週間以内に終了') + ` (${last.length})`, tiles(last.slice(0, 9).map(exTile), ''), last.length > 9 ? all : '') : ''}
   ${section(T('On now', '開催中') + ` (${on.length + last.length})`, tiles(on.slice(0, 9).map(exTile), T('No exhibitions on record are open today.', '本日開催中の展覧会は登録されていません。')), all)}
   ${next.length ? section(T('Opening in the next 30 days', '30日以内に開幕') + ` (${next.length})`, tiles(next.slice(0, 6).map(exTile), ''), all) : ''}
@@ -636,6 +637,86 @@ V.exhibition = id => {
     [T('Tickets on sale from', '発売開始'), e.saleOpens ? fmt(e.saleOpens, true) : ''], [T('How to book', '購入方法'), J(e, 'booking')],
     [T('Booking', '予約'), /^https?:/.test(e.bookUrl || '') ? `<a href="${esc(e.bookUrl)}" rel="noopener">${T('Official booking page', '公式予約ページ')} ↗</a>` : '', true], [T('Language', '言語サポート'), J(e, 'lang')]])}</div>
   ${checkedLine(e)}`;
+};
+
+// ---- Learning guides: art types, periods of history, glossary ------------------------------------------------
+// From the museums Sheet through build/museums.py into guides.json. A guide Cole has not yet read and approved
+// is marked "Draft" in the Sheet and carries a draft label here.
+const gdLoad = () => {
+  if (D.gd) return true;
+  if (!D.gdAsk) D.gdAsk = getJson('guides.json' + (MY_V ? '?v=' + MY_V : '')).then(g => {
+    g.typeBy = {}; g.types.forEach(x => { g.typeBy[x.id] = x; });
+    g.perBy = {}; g.periods.forEach(x => { g.perBy[x.id] = x; });
+    g.eraBy = {}; g.eras.forEach(x => { g.eraBy[x.id] = x; });
+    g.eras.sort((a, b) => Number((g.perBy[a.id] || {}).from || 0) - Number((g.perBy[b.id] || {}).from || 0));
+    g.types.sort((a, b) => Number(a.order || 99) - Number(b.order || 99));
+    D.gd = g; render(true);
+  }, e => { console.error(e); D.gd = { failed: true, types: [], periods: [], eras: [], people: [], works: [], glossary: [], links: [], typeBy: {}, perBy: {}, eraBy: {} }; render(true); });
+  return false;
+};
+const isDraft = g => g.status !== 'Reviewed';
+const draftBadge = g => (isDraft(g) ? `<span class="badge b-unv">${T('Draft', '下書き')}</span>` : '');
+const draftNote = g => (isDraft(g) ? `<p class="note mus-notice">${T('Draft: this guide has not had its final read-through yet, so details may change.', '下書き：この解説は最終確認前のため、内容が変わることがあります。')}</p>` : '');
+const proseSec = (head, text) => (text ? section(head, text.split(/\n\s*\n/).map(x => `<p class="prose">${esc(x.trim())}</p>`).join('')) : '');
+const GD_GROUP = { 'Painting and prints': '絵画・版画', Craft: '工芸', Sculpture: '彫刻', 'Modern and contemporary': '近現代', 'Architecture and gardens': '建築・庭園' };
+const GD_CAT = { 'History and society': '歴史と社会', Technique: '技法', Format: '形式', 'People and roles': '人と役割', Subject: '画題', Material: '素材', 'Museum visiting': '鑑賞の手引き', 'Period or style': '時代・様式' };
+const GD_RANK = { 'National Treasure': '国宝', 'Important Cultural Property': '重要文化財', 'Historic Site': '史跡', 'Special Historic Site': '特別史跡', 'Special Place of Scenic Beauty': '特別名勝', 'Place of Scenic Beauty': '名勝' };
+const gdTile = (href, kind, name, sub, g) => `<a class="tile mus-tile" href="#${href}"><span class="mus-kind">${esc(kind)} ${g ? draftBadge(g) : ''}</span><b>${esc(name)}</b><span>${esc(sub || '')}</span></a>`;
+const firstLine = t => { const x = (t || '').split(/(?<=[.。])\s*/)[0]; return x.length > 130 ? x.slice(0, 128) + '…' : x; };
+const whereSee = ids => { if (!ids || !ids.length) return ''; if (!musLoad()) return section(T('Where to see it', '見られる場所'), musWait()); const ms = ids.map(i => D.mus.by[i]).filter(Boolean); return ms.length ? section(T('Where to see it', '見られる場所') + ` (${ms.length})`, tiles(ms.map(musTile), '')) : ''; };
+const workList = ws => (ws.length ? `<div class="gd-list">${ws.map(w => { const m = D.mus && D.mus.by[w.ins], rank = GD_RANK[w.rank]; return `<div class="gd-item"><b>${esc(T(w.en || w.ja, w.ja || w.en))}</b>${S.lang === 'en' && w.ja ? ` <span class="ja" lang="ja">${esc(w.ja)}</span>` : ''}${rank ? ` <span class="badge b-far">${T(w.rank, rank)}</span>` : ''}
+    <span class="gd-meta">${[T(w.artistEn || w.artistJa, w.artistJa || w.artistEn), w.date, m ? `<a href="#museum-${m.id}">${esc(musName(m))}</a>` : esc(w.holder || '')].filter(Boolean).map((x, i) => (i === 2 ? x : esc(x))).join(' · ')}</span>
+    <p>${esc(J(w, 'why') || '')}</p>${w.shown && S.lang === 'en' ? `<span class="gd-meta">${T('On show: ', '')}${esc(w.shown)}</span>` : ''}</div>`; }).join('')}</div>` : '');
+const linkList = ls => (ls.length ? `<ul class="gd-links">${ls.map(l => `<li>${l.url ? `<a href="${esc(l.url)}" rel="noopener">${esc(l.title)} ↗</a>` : `<b>${esc(l.title)}</b>`} <span class="gd-meta">${esc([l.by, T(l.kind, l.kind), T(l.lang, { English: '英語', Japanese: '日本語', Both: '日英' }[l.lang] || l.lang)].filter(Boolean).join(' · '))}</span>${J(l, 'why') ? `<br>${esc(J(l, 'why'))}` : ''}</li>`).join('')}</ul>` : '');
+const termList = ts => (ts.length ? `<dl class="gd-terms">${ts.map(t => `<dt id="t-${t.id}">${esc(T(t.en || t.ja, t.ja || t.en))}${S.lang === 'en' && t.ja ? ` <span class="ja" lang="ja">${esc(t.ja)}</span>` : ''}${t.kana && S.lang === 'ja' ? ` <span class="gd-meta">${esc(t.kana)}</span>` : ''}</dt><dd>${esc(J(t, 'def') || '')}</dd>`).join('')}</dl>` : '');
+const gdCrumb = (...rest) => crumb([T('Home', 'ホーム'), 'start'], [T('Museums and exhibitions', '美術館・博物館と展覧会'), 'museums'], ...rest);
+
+V.guides = () => {
+  const head = `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド')])}<h1>${T('Art and history guides', '美術と歴史のガイド')}</h1>
+    <p class="lead">${T('Short guides for first-time visitors: what each kind of Japanese art is, how to look at it, the periods of Japanese history, and the words on the labels.', 'はじめての方のための短いガイド。日本美術の種類と見かた、日本史の時代、解説パネルに出てくる言葉をまとめました。')}</p></div>`;
+  if (!gdLoad()) return head + musWait();
+  const g = D.gd, groups = Object.keys(GD_GROUP).filter(k => g.types.some(t => t.group === k));
+  const drafts = g.types.filter(isDraft).length + g.eras.filter(isDraft).length;
+  return head + (drafts ? `<p class="note mus-notice">${T(`${drafts} of these ${g.types.length + g.eras.length} guides are drafts that have not had their final read-through. Each one is labelled.`, `全${g.types.length + g.eras.length}本のうち${drafts}本は最終確認前の下書きです。それぞれに表示があります。`)}</p>` : '')
+  + section(T('Kinds of Japanese art', '日本美術の種類') + ` (${g.types.length})`, groups.map(k => `<h3 class="gd-h3">${T(k, GD_GROUP[k])}</h3>` + tiles(g.types.filter(t => t.group === k).map(t => gdTile('artguide-' + t.id, T('Art guide', '美術ガイド'), T(t.en, t.ja), firstLine(J(t, 'intro')), t)), '')).join(''))
+  + section(T('Periods of Japanese history', '日本史の時代') + ` (${g.eras.length})`, tiles(g.eras.map(e => { const p = g.perBy[e.id] || {}; return gdTile('era-' + e.id, p.dates || '', T(p.en, p.ja), firstLine(J(e, 'intro')), e); }), ''))
+  + section(T('Words on the labels', '解説に出てくる言葉'), `<div class="tiles">${gdTile('labelwords', T('Glossary', '用語集'), T(`${g.glossary.length} terms explained`, `${g.glossary.length}語を解説`), T('Techniques, formats, materials, people and museum words.', '技法、形式、素材、人と役割、鑑賞の言葉。'))}</div>`);
+};
+V.artguide = id => {
+  if (!gdLoad()) return musWait();
+  const g = D.gd, t = g.typeBy[id]; if (!t) return V.missing();
+  const works = g.works.filter(w => w.type === id), schools = g.periods.filter(p => p.kind === 'School' && (p.types || []).includes(id)), terms = g.glossary.filter(x => (x.types || []).includes(id)), links = g.links.filter(l => l.about === id);
+  return `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド'), 'guides'], [T(t.en, t.ja)])}<p>${draftBadge(t)}</p><h1>${esc(T(t.en, t.ja))}</h1>${S.lang === 'en' ? `<p class="jatitle ja" lang="ja">${esc(t.ja)}${t.kana ? '（' + esc(t.kana) + '）' : ''}</p>` : ''}${draftNote(t)}
+    ${(J(t, 'intro') || '').split(/\n\s*\n/).map(x => `<p class="prose">${esc(x)}</p>`).join('')}</div>
+  ${proseSec(T('History in brief', '歴史のあらまし'), J(t, 'history'))}${proseSec(T('Materials and making', '素材と作り方'), J(t, 'making'))}${proseSec(T('How to look', '見かた'), J(t, 'look'))}${proseSec(T('What to notice in a gallery', '展示室で注目したいところ'), J(t, 'notice'))}
+  ${whereSee(t.where)}
+  ${works.length ? foldSec('gd-works', T('Key works', '代表的な作品') + ` (${works.length})`, workList(works)) : ''}
+  ${schools.length ? foldSec('gd-schools', T('Schools and movements', '流派と運動') + ` (${schools.length})`, `<dl class="gd-terms">${schools.map(p => `<dt>${esc(T(p.en, p.ja))}${S.lang === 'en' && p.ja ? ` <span class="ja" lang="ja">${esc(p.ja)}</span>` : ''} <span class="gd-meta">${esc(p.dates || '')}</span></dt><dd>${esc(J(p, 'traits') || '')}</dd>`).join('')}</dl>`) : ''}
+  ${terms.length ? foldSec('gd-terms', T('Words to know', '知っておきたい言葉') + ` (${terms.length})`, termList(terms)) : ''}
+  ${links.length ? foldSec('gd-links', T('Learn more', 'もっと知る') + ` (${links.length})`, linkList(links)) : ''}`;
+};
+V.era = id => {
+  if (!gdLoad()) return musWait();
+  const g = D.gd, e = g.eraBy[id], p = g.perBy[id]; if (!e || !p) return V.missing();
+  const people = g.people.filter(x => (x.periods || []).includes(id)), works = g.works.filter(w => w.period === id), terms = g.glossary.filter(x => (x.periods || []).includes(id)), links = g.links.filter(l => l.about === id);
+  const i = g.eras.indexOf(e), prev = g.eras[i - 1], next = g.eras[i + 1], nm = x => T(g.perBy[x.id].en, g.perBy[x.id].ja);
+  return `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド'), 'guides'], [T(p.en, p.ja)])}<p>${draftBadge(e)}</p><h1>${esc(T(p.en, p.ja))}</h1><p class="jatitle">${S.lang === 'en' ? `<span class="ja" lang="ja">${esc(p.ja)}</span> · ` : ''}${esc(p.dates || '')}</p>${draftNote(e)}
+    ${(J(e, 'intro') || '').split(/\n\s*\n/).map(x => `<p class="prose">${esc(x)}</p>`).join('')}</div>
+  ${proseSec(T('History in brief', '歴史のあらまし'), J(e, 'history'))}${proseSec(T('How people lived', '人びとの暮らし'), J(e, 'lived'))}${proseSec(T('How to look', '見かた'), J(e, 'look'))}${proseSec(T('What to notice in a history museum', '歴史博物館で注目したいところ'), J(e, 'notice'))}
+  ${whereSee(e.where)}
+  ${people.length ? foldSec('gd-people', T('People to know', '知っておきたい人物') + ` (${people.length})`, `<dl class="gd-terms">${people.map(x => `<dt>${esc(T(x.en || x.ja, x.ja || x.en))}${S.lang === 'en' && x.ja ? ` <span class="ja" lang="ja">${esc(x.ja)}</span>` : ''} <span class="gd-meta">${esc([x.born, x.died].filter(Boolean).join('–'))} · ${esc(J(x, 'role') || '')}</span></dt><dd>${esc(J(x, 'profile') || '')}</dd>`).join('')}</dl>`) : ''}
+  ${works.length ? foldSec('gd-works', T('Key works and places', '代表的な作品と場所') + ` (${works.length})`, workList(works)) : ''}
+  ${terms.length ? foldSec('gd-terms', T('Words to know', '知っておきたい言葉') + ` (${terms.length})`, termList(terms)) : ''}
+  ${links.length ? foldSec('gd-links', T('Learn more', 'もっと知る') + ` (${links.length})`, linkList(links)) : ''}
+  <p class="sec gd-nav">${prev ? `<a class="more" href="#era-${prev.id}">← ${esc(nm(prev))}</a>` : '<span></span>'}${next ? `<a class="more" href="#era-${next.id}">${esc(nm(next))} →</a>` : ''}</p>`;
+};
+V.labelwords = () => {
+  const head = `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド'), 'guides'], [T('Glossary', '用語集')])}<h1>${T('Museum glossary', '美術館・博物館の用語集')}</h1>
+    <p class="lead">${T('The words you meet on museum labels, in plain language.', '解説パネルで出会う言葉を、やさしく説明します。')}</p></div>`;
+  if (!gdLoad()) return head + musWait();
+  const g = D.gd, cats = Object.keys(GD_CAT).filter(c => g.glossary.some(t => t.cat === c));
+  const key = t => (S.lang === 'ja' ? t.kana || t.ja || '' : (t.en || '').toLowerCase());
+  return head + cats.map(c => { const ts = g.glossary.filter(t => t.cat === c).sort((a, b) => key(a).localeCompare(key(b), S.lang)); return foldSec('gl-' + c, T(c, GD_CAT[c]) + ` (${ts.length})`, termList(ts)); }).join('');
 };
 V.topic = id => {
   const t = CURIO.find(x => x[0] === id); if (!t) return V.missing();
@@ -1475,8 +1556,8 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 
 // ---------- router ----------
 const NAV = [['home', 'Shows', '公演', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
-const PREFIX = ['topic', 'museum', 'exhibition', 'learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
-const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home', topic: 'start', museum: 'start', exhibition: 'start', exhibitions: 'start', museums: 'start', events: 'start', sites: 'start' };
+const PREFIX = ['topic', 'museum', 'exhibition', 'artguide', 'era', 'learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
+const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home', topic: 'start', artguide: 'start', era: 'start', 'guides': 'start', 'labelwords': 'start', museum: 'start', exhibition: 'start', exhibitions: 'start', museums: 'start', events: 'start', sites: 'start' };
 function parse() {
   const h = route();
   if (h === 'glossary' || h === 'learn') return [h, ''];
@@ -1567,7 +1648,7 @@ function urlFor(r) {
 }
 // The shared pages (home, themes, the sections still to come) carry no show filters in their address,
 // so that reloading the home page stays on the home page.
-const SHARED = ['start', 'topic', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites'];
+const SHARED = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites'];
 // Chosen filters ride in the address of the list pages only; a show's own address stays clean for sharing.
 function addr(r) {
   const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
@@ -1609,7 +1690,7 @@ addEventListener('popstate', () => moved());
 CUR = '#' + route();
 // The data arrives in two files. Pages built from listings alone are drawn as soon as the first file is in;
 // the others (plays, performers, glossary and so on) show a short wait message until the second file arrives.
-const FIRST_VIEWS = ['start', 'topic', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites', 'home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
+const FIRST_VIEWS = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites', 'home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
 let LAST_HTML = '';
 const pageHtml = (view, arg) => (D.partial && !FIRST_VIEWS.includes(view)
   ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : drawSafely(view, arg));

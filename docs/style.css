@@ -852,3 +852,16 @@ main[data-view="start"] .lead { display: block; }
 .mus-tile .mus-kind .badge { text-transform: none; letter-spacing: 0; }
 .mus-notice { border-left-color: var(--warn); color: var(--ink); }
 details.acc > .tiles { margin: 10px 0 18px; }
+
+/* Art and history guides */
+.gd-h3 { font-family: var(--display); font-size: 1.05rem; margin: 18px 0 8px; }
+.gd-list { display: grid; gap: 14px; max-width: 75ch; }
+.gd-item p { margin: 4px 0; }
+.gd-meta { font-size: .84rem; color: var(--muted); font-weight: 400; }
+.gd-item .gd-meta { display: block; }
+.gd-terms { max-width: 75ch; }
+.gd-terms dt { font-weight: 700; margin-top: 12px; }
+.gd-terms dd { margin: 2px 0 0; }
+.gd-terms .ja, .gd-item .ja { font-weight: 400; color: var(--muted); }
+.gd-links { max-width: 75ch; padding-left: 18px; display: grid; gap: 10px; }
+.gd-nav { display: flex; justify-content: space-between; gap: 12px; }
