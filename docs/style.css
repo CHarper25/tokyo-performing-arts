@@ -865,3 +865,12 @@ details.acc > .tiles { margin: 10px 0 18px; }
 .gd-terms .ja, .gd-item .ja { font-weight: 400; color: var(--muted); }
 .gd-links { max-width: 75ch; padding-left: 18px; display: grid; gap: 10px; }
 .gd-nav { display: flex; justify-content: space-between; gap: 12px; }
+
+/* Talks and events in English: one card per event, facts in two columns */
+.gd-item.talk { padding: 12px 14px; border: 1px solid var(--line, #d9cfb8); background: rgba(255, 255, 255, .35); }
+.gd-item.talk > span { display: block; margin-top: 4px; }
+.gd-item.talk > span.badge { display: inline-block; margin-top: 0; }
+.talk-facts { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 8px 0 6px; font-size: .9rem; }
+.talk-facts dt { color: var(--muted); }
+.talk-facts dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 520px) { .talk-facts { grid-template-columns: 1fr; } .talk-facts dd { margin-bottom: 4px; } }
