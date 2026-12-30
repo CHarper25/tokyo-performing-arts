@@ -560,14 +560,15 @@ V.museums = comingPage('museums'); V.events = comingPage('events'); V.sites = co
 V.topic = id => {
   const t = CURIO.find(x => x[0] === id); if (!t) return V.missing();
   const n = pool().filter(upcoming).length;
-  const row = (k, body) => `<div class="topic-row"><b><span class="door-glyph" aria-hidden="true">${DOORS[k].glyph}</span>${T(DOORS[k].en, DOORS[k].ja)}</b><span>${body}</span></div>`;
   const soon = `<span class="badge b-ann">${T('Coming soon', '準備中')}</span>`;
+  // One mixed list per theme: shows, museums, talks and places sit together, not under a heading for each kind.
+  const body = id === 'THM-02'
+    ? `<p><a href="#home">${n} ${T('upcoming shows', '件の公演予定')}</a> · <a href="#plays">${T('Repertoire', '演目')}</a> · <a href="#art-forms">${T('Art forms guide', '芸能ガイド')}</a></p><p class="muted">${T('Museums, talks and historic places that fit this theme will appear here in the same list.', 'このテーマに合う美術館・博物館、トーク、史跡も、同じ一覧に加わります。')} ${soon}</p>`
+    : `<p class="muted">${T('Nothing has been sorted into this theme yet. Shows, exhibitions, talks and places that fit it will appear here together, in one list.', 'このテーマにはまだ何も分類されていません。合う公演、展覧会、トーク、場所が、ひとつの一覧にまとめて並びます。')} ${soon}</p><p><a href="#home">${T('Browse all shows', '公演をすべて見る')}</a></p>`;
   return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Themes', 'テーマ')], [T(t[1], t[2])])}<h1>${T(t[1], t[2])}</h1>
     <p class="lead">${T(t[5], t[6])}</p>
     <p class="topic-major">${T('Fits students of: ', '関連する専攻：')}${T(t[3], t[4])}</p></div>
-  ${section(T('In this theme', 'このテーマで見つかるもの'), `<div class="topic-rows">
-    ${row('home', id === 'THM-02' ? `<a href="#home">${n} ${T('upcoming shows', '件の公演予定')}</a> · <a href="#plays">${T('Repertoire', '演目')}</a> · <a href="#art-forms">${T('Art forms guide', '芸能ガイド')}</a>` : T('Shows have not been sorted into this theme yet. ', '公演はまだこのテーマに分類していません。') + `<a href="#home">${T('Browse all shows', '公演をすべて見る')}</a>`)}
-    ${row('museums', soon)}${row('events', soon)}${row('sites', soon)}</div>`)}
+  ${section(T('In this theme', 'このテーマで見つかるもの'), body)}
   ${section(T('Other themes', 'ほかのテーマ'), `<div class="chips">${CURIO.filter(x => x !== t).map(x => `<a class="chip" href="#topic-${x[0]}">${T(x[1], x[2])}</a>`).join('')}</div>`)}`;
 };
 
