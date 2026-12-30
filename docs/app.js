@@ -540,6 +540,9 @@ V.start = () => {
   const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
   const wkStart = dow(TODAY) === 6 ? TODAY : sat, wkEnd = dow(TODAY) === 6 ? TODAY : sun;
   const weekend = list.filter(l => playsOn(l, wkStart) !== false || playsOn(l, wkEnd) !== false).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start)).slice(0, 3);
+  // The museums file is fetched after the first paint, so the home page never waits for it.
+  if (!D.mus && !D.musAsk) setTimeout(musLoad, 0);
+  const closing = D.mus ? D.mus.exhibitions.filter(exLast).slice(0, 4) : [];
   return `<div class="sec hero"><p class="hero-kicker">${T('A student guide to exploring Tokyo', '学生のための東京探訪ガイド')}</p>
     <h1>${T('Tokyo by Curiosity', '好奇心でめぐる東京')}</h1>
     <p class="hero-sub" lang="${S.lang === 'ja' ? 'en' : 'ja'}">${T('好奇心でめぐる東京', 'Tokyo by Curiosity')}</p>
@@ -548,6 +551,7 @@ V.start = () => {
   ${section(T('Or follow a theme', 'テーマからたどる'), `<p class="lead">${T('Eight themes cut across every section, so one interest can lead you to a play, an exhibition and a temple.', '8つのテーマはすべての分野にまたがります。ひとつの関心から、舞台にも展覧会にも寺社にもたどりつけます。')}</p>
     <div class="tiles curio">${CURIO.map(t => `<a class="tile" href="#topic-${t[0]}"><b><span class="curio-glyph" aria-hidden="true">${t[7]}</span>${T(t[1], t[2])}</b><span>${T(t[5], t[6])}</span></a>`).join('')}</div>`)}
   ${weekend.length ? section(T('On stage this weekend', '今週末の舞台') + ` (${fmt(wkStart)}${wkEnd !== wkStart ? ' – ' + fmt(wkEnd) : ''})`, `<div class="cards">${weekend.map(card).join('')}</div>`, `<a class="more" href="#home">${T('All shows', '公演をすべて見る')}</a>`) : ''}
+  ${closing.length ? section(T('Exhibitions closing soon', 'まもなく終了する展覧会'), tiles(closing.map(exTile), ''), `<a class="more" href="#museums">${T('All museums and exhibitions', '美術館・博物館と展覧会')}</a>`) : ''}
   ${section(T('Students', '学生の方へ'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${list.filter(l => l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a>${S.lang === 'ja' ? '' : `<a class="tile" href="#learn-booking"><b>Booking tickets without Japanese</b><span>A step-by-step guide to the main ticket sites.</span></a>`}</div>`)}`;
 };
 const comingPage = k => () => { const d = DOORS[k]; return `<div class="sec coming">${crumb([T('Home', 'ホーム'), 'start'], [T(d.en, d.ja)])}<h1>${T(d.en, d.ja)}</h1>
@@ -583,6 +587,14 @@ const MUS_KIND = { 'Art museum': '美術館', 'History museum': '歴史博物館
 const MUS_AREA = { 'Tokyo 23 wards': '東京23区', Tama: '多摩', Kanagawa: '神奈川', Chiba: '千葉', Saitama: '埼玉', Ibaraki: '茨城', Tochigi: '栃木', Gunma: '群馬', Yamanashi: '山梨', 'Shizuoka (Atami)': '静岡（熱海）', 'Shizuoka (Mishima)': '静岡（三島）' };
 const tiles = (list, empty) => (list.length ? `<div class="tiles">${list.join('')}</div>` : `<p class="empty">${empty}</p>`);
 const themeChips = ids => (ids && ids.length ? `<div class="chips">${ids.map(id => CURIO.find(x => x[0] === id)).filter(Boolean).map(x => `<a class="chip" href="#topic-${x[0]}">${T(x[1], x[2])}</a>`).join('')}</div>` : '');
+const EV_KIND = { Talk: 'トーク', 'Guided tour': 'ギャラリーツアー', Workshop: 'ワークショップ', 'Late opening': '夜間開館', Other: 'イベント' };
+const evList = evs => (evs.length ? `<div class="gd-list">${evs.map(v => `<div class="gd-item"><b>${esc(T(v.en || v.ja, v.ja || v.en))}</b> <span class="badge b-ann">${esc(T(v.kind, EV_KIND[v.kind] || v.kind))}</span>
+    <span class="gd-meta">${fmt(v.start, true)}${v.end && v.end !== v.start ? ' – ' + fmt(v.end, true) : ''}${J(v, 'times') ? ' · ' + esc(J(v, 'times')) : ''}</span>
+    <span class="gd-meta">${esc([J(v, 'price'), J(v, 'booking')].filter(x => x && !/^not (stated|on the page)/i.test(x) && x !== '記載なし').join(' · '))}</span>
+    ${/^https?:/.test(v.bookUrl || v.source || '') ? `<a href="${esc(v.bookUrl || v.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</div>`).join('')}</div>` : '');
+const evsFor = (k, id) => (D.mus.events || []).filter(v => v[k] === id && (v.end || v.start) >= TODAY);
+const guideChips = e => { if (!D.gd) { gdLoad(); return ''; } const a = (e.types || []).map(i => D.gd.typeBy[i]).filter(Boolean).map(t => `<a class="chip" href="#artguide-${t.id}">${esc(T(t.en, t.ja))}</a>`), b = (e.periods || []).filter(i => D.gd.eraBy[i]).map(i => `<a class="chip" href="#era-${i}">${esc(T(D.gd.perBy[i].en, D.gd.perBy[i].ja))}</a>`); return a.length + b.length ? section(T('Read before you go', '行く前に読む'), `<div class="chips">${a.concat(b).join('')}</div>`) : ''; };
+const onNowFor = (k, id) => { if (!musLoad()) return ''; const ex = D.mus.exhibitions.filter(e => (e[k] || []).includes(id) && e.end >= TODAY && e.start <= addDays(TODAY, 30)); return ex.length ? section(T('Exhibitions on now and soon', '開催中・まもなく開幕の展覧会') + ` (${ex.length})`, tiles(ex.slice(0, 8).map(exTile), ''), ex.length > 8 ? `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>` : '') : ''; };
 const checkedLine = o => `<p class="note">${T('Checked against the official page on ', '公式ページで確認：')}${fmt(o.checked, true)}. ${/^https?:/.test(o.source || '') ? `<a href="${esc(o.source)}" rel="noopener">${T('Official page', '公式ページ')} ↗</a>` : ''}</p>`;
 
 V.museums = () => {
@@ -621,6 +633,7 @@ V.museum = id => {
     [T('Language', '言語サポート'), J(m, 'lang')], [T('Accessibility', 'バリアフリー'), J(m, 'accessib')], [T('Photography', '写真撮影'), J(m, 'photo')], [T('Facilities', '施設'), J(m, 'facil')],
     [T('Links', 'リンク'), links.map(x => `<a href="${esc(x[1])}" rel="noopener">${esc(x[0])} ↗</a>`).join(' · '), true]])}</div>
   ${checkedLine(m)}
+  ${(evs => (evs.length ? section(T('Talks, tours and workshops', 'トーク・ツアー・ワークショップ') + ` (${evs.length})`, evList(evs)) : ''))(evsFor('ins', id))}
   ${section(T('Exhibitions here', 'この館の展覧会') + ` (${ex.length})`, tiles(ex.map(exTile), T('No current or coming exhibitions on record. The collection displays may still be open: see the official site.', '開催中・今後の展覧会は登録されていません。常設展は公式サイトでご確認ください。')))}`;
 };
 V.exhibition = id => {
@@ -636,7 +649,9 @@ V.exhibition = id => {
     [T('Timed tickets', '日時指定'), e.timed === 'Yes' ? T('Needed: book a time slot before you go', '必要（事前に日時指定予約）') : e.timed === 'Some days' ? T('Needed on some days', '一部の日は必要') : e.timed === 'Not announced' ? T('Not announced yet', '未発表') : T('Not needed', '不要')],
     [T('Tickets on sale from', '発売開始'), e.saleOpens ? fmt(e.saleOpens, true) : ''], [T('How to book', '購入方法'), J(e, 'booking')],
     [T('Booking', '予約'), /^https?:/.test(e.bookUrl || '') ? `<a href="${esc(e.bookUrl)}" rel="noopener">${T('Official booking page', '公式予約ページ')} ↗</a>` : '', true], [T('Language', '言語サポート'), J(e, 'lang')]])}</div>
-  ${checkedLine(e)}`;
+  ${checkedLine(e)}
+  ${(evs => (evs.length ? section(T('Talks, tours and workshops', 'トーク・ツアー・ワークショップ') + ` (${evs.length})`, evList(evs)) : ''))(evsFor('exh', id))}
+  ${guideChips(e)}`;
 };
 
 // ---- Learning guides: art types, periods of history, glossary ------------------------------------------------
@@ -689,6 +704,7 @@ V.artguide = id => {
   return `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド'), 'guides'], [T(t.en, t.ja)])}<p>${draftBadge(t)}</p><h1>${esc(T(t.en, t.ja))}</h1>${S.lang === 'en' ? `<p class="jatitle ja" lang="ja">${esc(t.ja)}${t.kana ? '（' + esc(t.kana) + '）' : ''}</p>` : ''}${draftNote(t)}
     ${(J(t, 'intro') || '').split(/\n\s*\n/).map(x => `<p class="prose">${esc(x)}</p>`).join('')}</div>
   ${proseSec(T('History in brief', '歴史のあらまし'), J(t, 'history'))}${proseSec(T('Materials and making', '素材と作り方'), J(t, 'making'))}${proseSec(T('How to look', '見かた'), J(t, 'look'))}${proseSec(T('What to notice in a gallery', '展示室で注目したいところ'), J(t, 'notice'))}
+  ${onNowFor('types', id)}
   ${whereSee(t.where)}
   ${works.length ? foldSec('gd-works', T('Key works', '代表的な作品') + ` (${works.length})`, workList(works)) : ''}
   ${schools.length ? foldSec('gd-schools', T('Schools and movements', '流派と運動') + ` (${schools.length})`, `<dl class="gd-terms">${schools.map(p => `<dt>${esc(T(p.en, p.ja))}${S.lang === 'en' && p.ja ? ` <span class="ja" lang="ja">${esc(p.ja)}</span>` : ''} <span class="gd-meta">${esc(p.dates || '')}</span></dt><dd>${esc(J(p, 'traits') || '')}</dd>`).join('')}</dl>`) : ''}
@@ -703,6 +719,7 @@ V.era = id => {
   return `<div class="sec">${gdCrumb([T('Art and history guides', '美術と歴史のガイド'), 'guides'], [T(p.en, p.ja)])}<p>${draftBadge(e)}</p><h1>${esc(T(p.en, p.ja))}</h1><p class="jatitle">${S.lang === 'en' ? `<span class="ja" lang="ja">${esc(p.ja)}</span> · ` : ''}${esc(p.dates || '')}</p>${draftNote(e)}
     ${(J(e, 'intro') || '').split(/\n\s*\n/).map(x => `<p class="prose">${esc(x)}</p>`).join('')}</div>
   ${proseSec(T('History in brief', '歴史のあらまし'), J(e, 'history'))}${proseSec(T('How people lived', '人びとの暮らし'), J(e, 'lived'))}${proseSec(T('How to look', '見かた'), J(e, 'look'))}${proseSec(T('What to notice in a history museum', '歴史博物館で注目したいところ'), J(e, 'notice'))}
+  ${onNowFor('periods', id)}
   ${whereSee(e.where)}
   ${people.length ? foldSec('gd-people', T('People to know', '知っておきたい人物') + ` (${people.length})`, `<dl class="gd-terms">${people.map(x => `<dt>${esc(T(x.en || x.ja, x.ja || x.en))}${S.lang === 'en' && x.ja ? ` <span class="ja" lang="ja">${esc(x.ja)}</span>` : ''} <span class="gd-meta">${esc([x.born, x.died].filter(Boolean).join('–'))} · ${esc(J(x, 'role') || '')}</span></dt><dd>${esc(J(x, 'profile') || '')}</dd>`).join('')}</dl>`) : ''}
   ${works.length ? foldSec('gd-works', T('Key works and places', '代表的な作品と場所') + ` (${works.length})`, workList(works)) : ''}

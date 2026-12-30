@@ -39,6 +39,12 @@ EXH = {
     "lang": "Language access", "langJa": "Language access (JA)", "note": "Note (EN)", "noteJa": "Note (JA)",
     "notice": "Visitor notice (EN)", "noticeJa": "Visitor notice (JA)", "noticeEnds": "Notice ends",
     "themes": "Theme IDs", "source": "Source link", "checked": "Last checked",
+    "types": "Art type IDs", "periods": "Period IDs",
+}
+EVT = {  # talks, tours and workshops tied to an exhibition (the museums Sheet's Events tab, MEV- IDs)
+    "id": "Event ID", "exh": "Exhibition ID", "ins": "Institution ID", "ja": "Title (JA)", "en": "Title (EN)", "kind": "Event type",
+    "start": "Start date", "end": "End date", "times": "Times", "timesJa": "Times (JA)", "price": "Price", "priceJa": "Price (JA)",
+    "booking": "Booking details", "bookingJa": "Booking details (JA)", "bookUrl": "Official booking link", "source": "Source link", "checked": "Last checked",
 }
 VERIFIED = "Verified on an official page?"
 NUMBERS = ("adult", "student")
@@ -70,6 +76,8 @@ def table(rows, cols):
                     continue
             elif key == "themes":
                 v = [t for t in v.split("|") if t.startswith("THM-")]
+            elif key in ("types", "periods"):
+                v = [t for t in v.split("|") if t]
             elif key == "enOfficial":
                 v = v == "Yes"
             rec[key] = v
@@ -83,11 +91,13 @@ def main(src, dest):
     keep = {i["id"] for i in ins}
     exh = [e for e in table(dump["exh"], EXH) if e.get("ins") in keep and e.get("start") and e.get("end")]
     exh.sort(key=lambda e: (e["end"], e["id"]))
-    text = json.dumps({"museums": ins, "exhibitions": exh}, ensure_ascii=False, separators=(",", ":"))
+    evs = [e for e in table(dump["events"], EVT) if e.get("ins") in keep and e.get("start")] if dump.get("events") else []
+    evs.sort(key=lambda e: (e["start"], e["id"]))
+    text = json.dumps({"museums": ins, "exhibitions": exh, "events": evs}, ensure_ascii=False, separators=(",", ":"))
     if "private" in text.lower() and "(private)" in text.lower():
         sys.exit("The word '(private)' is in the output; stopping.")
     open(dest, "w", encoding="utf-8").write(text)
-    print(f"{len(ins)} museums and {len(exh)} exhibitions written to {dest}")
+    print(f"{len(ins)} museums, {len(exh)} exhibitions and {len(evs)} museum events written to {dest}")
 
 
 GUIDES = {
