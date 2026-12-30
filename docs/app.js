@@ -530,7 +530,7 @@ const DOORS = {
   events: { en: 'Talks and events in English', ja: '英語のトーク・イベント', glyph: '話',
     line: ['Public talks, seminars and meet-ups you can follow in English.', '英語で参加できる公開トーク、セミナー、交流会。'],
     will: [['Public lectures, seminars and conferences held in English or with interpreting', '英語または通訳つきの公開講演、セミナー、会議'], ['Meet-ups and networking events open to students', '学生が参加できる交流会・ネットワーキングイベント'], ['Dates, prices, how to sign up and the organiser\u2019s own page', '日程、料金、申込方法、主催者の公式ページ']] },
-  sites: { en: 'Temples, shrines and historic sites', ja: '寺社と史跡', glyph: '社',
+  sites: { en: 'Temples, shrines and historic sites', ja: '寺社と史跡', glyph: '社', live: true, go: ['Browse historic sites', '寺社と史跡を見る'],
     line: ['Places to walk into history, with what to look for when you get there.', '歴史を歩いて感じる場所と、その見どころ。'],
     will: [['Temples, shrines, castles, gardens and old streets in and around Tokyo', '東京とその近郊の寺院、神社、城、庭園、古い町並み'], ['What to look for, how to visit politely, hours and entry fees', '見どころ、参拝の作法、拝観時間と拝観料'], ['Festivals and special openings through the year', '年中行事と特別公開']] },
 };
@@ -560,7 +560,50 @@ const comingPage = k => () => { const d = DOORS[k]; return `<div class="sec comi
     <h2>${T('What you will find here', 'ここで見られるようになるもの')}</h2><ul class="coming-list">${d.will.map(w => `<li>${T(w[0], w[1])}</li>`).join('')}</ul>
     <p>${T('Every entry will be checked against an official page before it appears, as the shows are.', '公演と同じく、掲載前に公式ページで確認します。')}</p>
     <p><a class="btn primary" href="#home">${T('See shows, which are ready now', '公開中の公演を見る')}</a> <a class="btn" href="#start">${T('Back to the home page', 'ホームへ戻る')}</a></p></div>`; };
-V.events = comingPage('events'); V.sites = comingPage('sites');
+V.events = comingPage('events');
+// ---- Historic sites: verified rows of the historic sites Sheet, built by build/sites.py into sites.json ----
+const siteLoad = () => {
+  if (D.sit) return true;
+  if (!D.sitAsk) D.sitAsk = getJson('sites.json' + (MY_V ? '?v=' + MY_V : '')).then(m => { m.by = {}; m.sites.forEach(x => { m.by[x.id] = x; }); D.sit = m; render(true); },
+    e => { console.error(e); D.sit = { failed: true, sites: [], by: {} }; render(true); });
+  return false;
+};
+const SITE_KIND = { Temple: '寺院', Shrine: '神社', Castle: '城', 'Palace or villa': '宮殿・御用邸', 'Burial mound': '古墳', 'Prehistoric site': '先史時代の遺跡', Ruins: '遺跡', 'Fort or gun battery': '砲台', 'Graveyard or memorial': '墓地・慰霊碑', 'Road or post town': '街道・宿場町', Battlefield: '古戦場', Other: 'その他' };
+const SITE_LEFT = { 'Original structures': ['Originals survive', '当初のものが残る'], 'Originals and reconstructions': ['Some originals, some rebuilt', '当初の建物と再建が混在'], Reconstructions: ['Rebuilt', '再建'], 'Earthworks or foundations': ['Earthworks and foundations', '土塁・石垣・基礎が残る'], 'Marker only': ['Only a marker is left', '碑のみ'] };
+const SITE_OPEN = { 'Grounds and interiors': ['Grounds and interiors', '境内・敷地と建物内部'], 'Grounds only': ['Grounds only', '敷地のみ'], 'Seen from outside only': ['Seen from outside only', '外観のみ'], 'By booking only': ['By booking only', '要予約'], 'Temporarily closed': ['Temporarily closed', '一時閉鎖中'] };
+const siteName = x => T(x.en || x.ja, x.ja || x.en);
+const siteTile = x => `<a class="tile mus-tile" href="#site-${x.id}"><span class="mus-kind">${esc(T(x.kind, SITE_KIND[x.kind] || x.kind))}</span><b>${esc(siteName(x))}</b><span>${esc(x.city || '')}${J(x, 'built') ? ' · ' + esc(J(x, 'built')) : ''}</span>${x.adult != null ? `<span>${x.adult === 0 ? T('Free entry', '無料') : T('Adult from ', '一般 ') + yen(x.adult)}${x.student != null && x.student !== x.adult ? T(' · student ', ' · 学生 ') + (x.student === 0 ? T('free', '無料') : yen(x.student)) : ''}</span>` : ''}</a>`;
+V.sites = () => {
+  if (!siteLoad()) return musWait();
+  const d = DOORS.sites, areas = [...new Set(D.sit.sites.map(x => x.area))];
+  return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T(d.en, d.ja)])}<h1>${T(d.en, d.ja)}</h1>
+    <p class="lead">${T('Temples, shrines, castle sites, palaces and burial mounds you can visit, with what is left to see today, hours, prices and how to get there. Each page is checked against the place\u2019s own official page.', '訪れることのできる寺社、城跡、宮殿、古墳。いま何が見られるか、時間、料金、行き方を、それぞれの公式ページで確認して掲載しています。')}</p>
+    <p class="note">${T(`This section has just begun: ${D.sit.sites.length} places so far, with more being added.`, `このセクションは始まったばかりです。現在${D.sit.sites.length}か所、順次追加します。`)}</p></div>
+  ${D.sit.failed ? `<p class="empty">${T('The list could not be loaded. Reload the page to try again.', '一覧を読み込めませんでした。ページを再読み込みしてください。')}</p>` : ''}
+  ${areas.map(a => section(T(a, MUS_AREA[a] || a), tiles(D.sit.sites.filter(x => x.area === a).map(siteTile), ''))).join('')}`;
+};
+V.site = id => {
+  if (!siteLoad()) return musWait();
+  const x = D.sit.by[id]; if (!x) return V.missing();
+  const d = DOORS.sites, pair = (o, k) => (o[x[k]] ? T(o[x[k]][0], o[x[k]][1]) : '');
+  const notice = J(x, 'notice') && (!x.noticeEnds || x.noticeEnds >= TODAY) ? `<p class="note mus-notice">${esc(J(x, 'notice'))}</p>` : '';
+  const links = [[T('Official site', '公式サイト'), x.site], [T('Getting there', 'アクセス'), x.access]].filter(l => /^https?:/.test(l[1] || ''));
+  const mus = (x.museums || []).map(i => D.mus && D.mus.by[i]).filter(Boolean); if (x.museums && !D.mus) musLoad();
+  return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T(d.en, d.ja), 'sites'], [siteName(x)])}<p><span class="badge b-ann">${esc(T(x.kind, SITE_KIND[x.kind] || x.kind))}</span></p><h1>${esc(siteName(x))}</h1>${S.lang === 'en' && x.ja ? `<p class="jatitle ja" lang="ja">${esc(x.ja)}</p>` : ''}
+    ${notice}${themeChips(x.themes)}</div>
+  ${J(x, 'history') ? section(T('History', '歴史'), `<p class="lead">${esc(J(x, 'history'))}</p>`) : ''}
+  ${J(x, 'legend') ? section(T('Legend and tradition', '伝承'), `<p class="lead">${esc(J(x, 'legend'))}</p>`) : ''}
+  ${section(T('What you can see today', 'いま見られるもの'), `<div class="facts-box">${kv([[T('What is left', '現存状況'), pair(SITE_LEFT, 'survives')], [T('On the spot', '見どころ'), J(x, 'see')], [T('Founded or built', '創建・築造'), J(x, 'built')], [T('Designations', '指定'), J(x, 'desig')], [T('Open to visitors', '公開範囲'), pair(SITE_OPEN, 'open')]])}</div>`)}
+  ${section(T('Plan your visit', '訪問の計画'), `<div class="facts-box">${kv([[T('Grounds', '境内・敷地'), J(x, 'grounds')], [T('Opening hours', '拝観・開館時間'), J(x, 'hours')], [T('Last entry', '最終入場'), J(x, 'last')], [T('Closed', '休み'), J(x, 'closed')], [T('Seasonal limits', '季節による制限'), J(x, 'season')],
+    [T('Admission', '料金'), J(x, 'price')], [T('Free entry', '無料になる場合'), J(x, 'free')], [T('Booking', '予約'), J(x, 'bookHow')],
+    [T('Nearest station', '最寄り駅'), J(x, 'station')], [T('From central Tokyo', '都心から'), J(x, 'travel')], [T('Address', '住所'), [x.postal ? '〒' + x.postal : '', T(x.addrEn || x.addrJa, x.addrJa || x.addrEn)].filter(Boolean).join(' ') + (S.lang === 'en' && x.addrJa && x.addrEn ? '\n' + x.addrJa : '')],
+    [T('Map', '地図'), /^https?:/.test(x.maps || '') ? `<a href="${esc(x.maps)}" rel="noopener">${T('Open in Google Maps', 'Googleマップで開く')} ↗</a>` : '', true],
+    [T('On foot', '歩きやすさ'), J(x, 'terrain')], [T('Wheelchair access', '車椅子'), J(x, 'wheel')], [T('Toilets', 'トイレ'), x.toilets === 'Yes' ? T('Yes', 'あり') : ''], [T('Language', '言語サポート'), J(x, 'lang')], [T('Tours', 'ガイド'), J(x, 'tours')],
+    [T('Photography', '写真撮影'), J(x, 'photo')], [T('Manners', '参拝・見学のマナー'), J(x, 'manners')], [T('Stamp', '御朱印・御城印'), J(x, 'stampHow')],
+    [T('Links', 'リンク'), links.map(l => `<a href="${esc(l[1])}" rel="noopener">${esc(l[0])} ↗</a>`).join(' · '), true]])}</div>`)}
+  ${checkedLine(x)}
+  ${mus.length ? section(T('Museum on the same site', '同じ場所にある博物館'), tiles(mus.map(musTile), '')) : ''}`;
+};
 
 // ---- Museums and exhibitions -------------------------------------------------------------------------------
 // These come from the museums Sheet through build/museums.py into museums.json: only records that Sheet marks
@@ -744,11 +787,12 @@ V.topic = id => {
   const has = o => o.themes.includes(id), main = o => (o.themes[0] === id ? 0 : 1);
   const ex = ready ? D.mus.exhibitions.filter(e => has(e) && e.end >= TODAY && e.start <= addDays(TODAY, 30)).sort((x, y) => main(x) - main(y) || x.end.localeCompare(y.end)) : [];
   const places = ready ? D.mus.museums.filter(has).sort((x, y) => main(x) - main(y)) : [];
+  const spots = siteLoad() ? D.sit.sites.filter(has).sort((x, y) => main(x) - main(y)) : [];
   const showsTile = id === 'THM-02' ? `<a class="tile mus-tile" href="#home"><span class="mus-kind">${T('Shows', '公演')}</span><b>${n} ${T('upcoming shows', '件の公演予定')}</b><span>${T('Noh, Kabuki, music, dance and theatre, with sale dates and booking links.', '能・歌舞伎・音楽・舞踊・演劇。発売日と予約リンクつき。')}</span></a>` : '';
   const guides = id === 'THM-02' ? `<p><a href="#plays">${T('Repertoire', '演目')}</a> · <a href="#art-forms">${T('Art forms guide', '芸能ガイド')}</a></p>` : '';
   const body = !ready ? musWait() : musFail() + section(T('Happening now and soon', '開催中・まもなく') + ` (${ex.length + (showsTile ? 1 : 0)})`, tiles([showsTile, ...ex.slice(0, 12).map(exTile)].filter(Boolean), T('Nothing on record for this theme right now.', 'このテーマで現在登録されているものはありません。')) + guides, ex.length > 12 ? `<a class="more" href="#exhibitions">${T('All exhibitions', '展覧会をすべて見る')}</a>` : '')
-    + section(T('Places to visit', '訪れる場所') + ` (${places.length})`, tiles(places.map(musTile), T('No places on record for this theme yet.', 'このテーマの場所はまだ登録されていません。')))
-    + `<p class="note">${T('Talks, temples, shrines and historic sites that fit this theme will join the same lists as they are added.', 'このテーマに合うトーク、寺社、史跡も、追加され次第おなじ一覧に並びます。')}</p>`;
+    + section(T('Places to visit', '訪れる場所') + ` (${places.length + spots.length})`, tiles(spots.map(siteTile).concat(places.map(musTile)), T('No places on record for this theme yet.', 'このテーマの場所はまだ登録されていません。')))
+    + `<p class="note">${T('More temples, shrines and historic sites, and talks that fit this theme, will join the same lists as they are added.', 'このテーマに合う寺社、史跡、トークも、追加され次第おなじ一覧に並びます。')}</p>`;
   return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Themes', 'テーマ')], [T(t[1], t[2])])}<h1>${T(t[1], t[2])}</h1>
     <p class="lead">${T(t[5], t[6])}</p>
     <p class="topic-major">${T('Fits students of: ', '関連する専攻：')}${T(t[3], t[4])}</p></div>
@@ -1573,8 +1617,8 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 
 // ---------- router ----------
 const NAV = [['home', 'Shows', '公演', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
-const PREFIX = ['topic', 'museum', 'exhibition', 'artguide', 'era', 'learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
-const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home', topic: 'start', artguide: 'start', era: 'start', 'guides': 'start', 'labelwords': 'start', museum: 'start', exhibition: 'start', exhibitions: 'start', museums: 'start', events: 'start', sites: 'start' };
+const PREFIX = ['topic', 'site', 'museum', 'exhibition', 'artguide', 'era', 'learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
+const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home', topic: 'start', artguide: 'start', era: 'start', 'guides': 'start', 'labelwords': 'start', museum: 'start', exhibition: 'start', exhibitions: 'start', museums: 'start', events: 'start', sites: 'start', site: 'start' };
 function parse() {
   const h = route();
   if (h === 'glossary' || h === 'learn') return [h, ''];
@@ -1665,7 +1709,7 @@ function urlFor(r) {
 }
 // The shared pages (home, themes, the sections still to come) carry no show filters in their address,
 // so that reloading the home page stays on the home page.
-const SHARED = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites'];
+const SHARED = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites', 'site'];
 // Chosen filters ride in the address of the list pages only; a show's own address stays clean for sharing.
 function addr(r) {
   const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
@@ -1707,7 +1751,7 @@ addEventListener('popstate', () => moved());
 CUR = '#' + route();
 // The data arrives in two files. Pages built from listings alone are drawn as soon as the first file is in;
 // the others (plays, performers, glossary and so on) show a short wait message until the second file arrives.
-const FIRST_VIEWS = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites', 'home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
+const FIRST_VIEWS = ['start', 'topic', 'artguide', 'era', 'guides', 'labelwords', 'museum', 'exhibition', 'exhibitions', 'museums', 'events', 'sites', 'site', 'home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
 let LAST_HTML = '';
 const pageHtml = (view, arg) => (D.partial && !FIRST_VIEWS.includes(view)
   ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : drawSafely(view, arg));
