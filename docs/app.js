@@ -509,8 +509,7 @@ V.work = id => refPage(refs().by[id] && refs().by[id].kind === 'work' ? refs().b
 
 
 // ---------- the shared front door: Tokyo by Curiosity ----------
-// The themes are kept in the museums Sheet's Themes tab (THM-01 to THM-08); this copy must follow that tab.
-// THM-09 Games and Gaming was added here first (Cole's card choice, 30 Dec 2026) and is owed to that tab.
+// The themes are kept in the museums Sheet's Themes tab (THM-01 to THM-09); this copy must follow that tab.
 const CURIO = [
   ['THM-01', 'Art and Design', '美術とデザイン', 'Arts and Humanities', '芸術・人文学', 'Painting, craft, photography, architecture and gardens.', '絵画、工芸、写真、建築、庭園。', '美'],
   ['THM-02', 'Stage and Stories', '舞台と物語', 'Arts and Humanities', '芸術・人文学', 'Theatre, literature, manga, animation and film.', '演劇、文学、漫画、アニメ、映画。', '舞'],
@@ -520,7 +519,7 @@ const CURIO = [
   ['THM-06', 'Business, Marketing, and Finance', 'ビジネス・マーケティング・金融', 'Business', 'ビジネス', 'Money, trade, logistics and the history of companies.', 'お金、貿易、物流、企業のあゆみ。', '商'],
   ['THM-07', 'Technology and Computing', '技術と計算科学', 'Computational Sciences', '計算科学', 'Trains, machines, engineering, maps and cameras.', '鉄道、機械、土木、地図、カメラ。', '技'],
   ['THM-08', 'Natural Sciences', '自然科学', 'Natural Sciences', '自然科学', 'Fossils, volcanoes, medicine, plants and animals.', '化石、火山、医学、植物、動物。', '理'],
-  ['THM-09', 'Games and Gaming', '遊戯', 'Arts and Humanities · Computational Sciences', '芸術・人文学 · 計算科学', 'Video games, arcades, esports, and board and card games.', 'ビデオゲーム、ゲームセンター、eスポーツ、ボードゲームやカードゲーム。', '遊'],
+  ['THM-09', 'Games and Gaming', '遊戯', 'Arts and Humanities, Computational Sciences', '芸術・人文学、計算科学', 'Video games, arcades, esports, and board and card games.', 'ビデオゲーム、アーケードゲーム、eスポーツ、ボードゲーム、カードゲーム。', '遊'],
 ];
 // The four subjects. Only shows are in the guide today; the other three open a page that says what is coming.
 const DOORS = {
