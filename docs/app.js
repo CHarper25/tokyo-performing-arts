@@ -508,6 +508,69 @@ V.author = id => refPage(refs().by[id] && refs().by[id].kind === 'author' ? refs
 V.work = id => refPage(refs().by[id] && refs().by[id].kind === 'work' ? refs().by[id] : null);
 
 
+// ---------- the shared front door: Tokyo by Curiosity ----------
+// The eight themes are kept in the museums Sheet's Themes tab (THM-01 to THM-08); this copy must follow that tab.
+const CURIO = [
+  ['THM-01', 'Art and Design', '美術とデザイン', 'Arts and Humanities', '芸術・人文学', 'Painting, craft, photography, architecture and gardens.', '絵画、工芸、写真、建築、庭園。', '美'],
+  ['THM-02', 'Stage and Stories', '舞台と物語', 'Arts and Humanities', '芸術・人文学', 'Theatre, literature, manga, animation, film and games.', '演劇、文学、漫画、アニメ、映画、ゲーム。', '舞'],
+  ['THM-03', 'History and Memory', '歴史と記憶', 'Arts and Humanities', '芸術・人文学', 'Archaeology, castles, old Tokyo, and the memory of war and peace.', '考古、城、昔の東京、戦争と平和の記憶。', '史'],
+  ['THM-04', 'Faith and Ideas', '祈りと思想', 'Arts and Humanities', '芸術・人文学', 'Buddhist art, shrines, Zen and schools of thought.', '仏教美術、神社、禅、さまざまな思想。', '祈'],
+  ['THM-05', 'Politics, Policy, and Society', '政治・政策・社会', 'Social Sciences', '社会科学', 'Everyday life, migration, the press and public services.', '暮らし、移民、報道、公共のしごと。', '社'],
+  ['THM-06', 'Business, Marketing, and Finance', 'ビジネス・マーケティング・金融', 'Business', 'ビジネス', 'Money, trade, logistics and the history of companies.', 'お金、貿易、物流、企業のあゆみ。', '商'],
+  ['THM-07', 'Technology and Computing', '技術と計算科学', 'Computational Sciences', '計算科学', 'Trains, machines, engineering, maps and cameras.', '鉄道、機械、土木、地図、カメラ。', '技'],
+  ['THM-08', 'Natural Sciences', '自然科学', 'Natural Sciences', '自然科学', 'Fossils, volcanoes, medicine, plants and animals.', '化石、火山、医学、植物、動物。', '理'],
+];
+// The four subjects. Only shows are in the guide today; the other three open a page that says what is coming.
+const DOORS = {
+  home: { en: 'Shows', ja: '公演', glyph: '舞', live: true,
+    line: ['Noh, Kabuki, music, dance and theatre, with sale dates and official booking links.', '能・歌舞伎・音楽・舞踊・演劇を、発売日と公式予約リンクつきで。'] },
+  museums: { en: 'Museums and exhibitions', ja: '美術館・博物館と展覧会', glyph: '館',
+    line: ['What is on now, what closes soon, and a page for every museum.', '開催中の展覧会、まもなく終了する展示、各館の案内。'],
+    will: [['Exhibitions on now, opening soon and closing soon', '開催中・近日開幕・まもなく終了の展覧会'], ['A page for each museum and gallery: hours, closed days, prices, student prices and how to get there', '各館のページ：開館時間、休館日、料金、学生料金、アクセス'], ['Short guides to Japanese art for first-time visitors', 'はじめての方のための日本美術ガイド']] },
+  events: { en: 'Talks and events in English', ja: '英語のトーク・イベント', glyph: '話',
+    line: ['Public talks, seminars and meet-ups you can follow in English.', '英語で参加できる公開トーク、セミナー、交流会。'],
+    will: [['Public lectures, seminars and conferences held in English or with interpreting', '英語または通訳つきの公開講演、セミナー、会議'], ['Meet-ups and networking events open to students', '学生が参加できる交流会・ネットワーキングイベント'], ['Dates, prices, how to sign up and the organiser\u2019s own page', '日程、料金、申込方法、主催者の公式ページ']] },
+  sites: { en: 'Temples, shrines and historic sites', ja: '寺社と史跡', glyph: '社',
+    line: ['Places to walk into history, with what to look for when you get there.', '歴史を歩いて感じる場所と、その見どころ。'],
+    will: [['Temples, shrines, castles, gardens and old streets in and around Tokyo', '東京とその近郊の寺院、神社、城、庭園、古い町並み'], ['What to look for, how to visit politely, hours and entry fees', '見どころ、参拝の作法、拝観時間と拝観料'], ['Festivals and special openings through the year', '年中行事と特別公開']] },
+};
+const doorTile = k => { const d = DOORS[k]; return `<a class="door${d.live ? ' live' : ''}" href="#${k}"><span class="door-glyph" aria-hidden="true">${d.glyph}</span><b>${T(d.en, d.ja)}</b><span>${T(d.line[0], d.line[1])}</span><span class="door-state">${d.live ? `${pool().filter(upcoming).length} ${T('upcoming shows', '件の公演予定')} ›` : T('Coming soon', '準備中')}</span></a>`; };
+V.start = () => {
+  const list = pool().filter(upcoming);
+  const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
+  const wkStart = dow(TODAY) === 6 ? TODAY : sat, wkEnd = dow(TODAY) === 6 ? TODAY : sun;
+  const weekend = list.filter(l => playsOn(l, wkStart) !== false || playsOn(l, wkEnd) !== false).sort((a, b) => runDays(a) - runDays(b) || a.start.localeCompare(b.start)).slice(0, 3);
+  return `<div class="sec hero"><p class="hero-kicker">${T('A student guide to exploring Tokyo', '学生のための東京探訪ガイド')}</p>
+    <h1>${T('Tokyo by Curiosity', '好奇心でめぐる東京')}</h1>
+    <p class="hero-sub" lang="${S.lang === 'ja' ? 'en' : 'ja'}">${T('好奇心でめぐる東京', 'Tokyo by Curiosity')}</p>
+    <p class="lead">${T('Start from what you are curious about. Shows, museums, talks and historic places in and around Tokyo, each checked against its official page.', '気になることから始めましょう。東京とその近郊の公演、美術館・博物館、トークイベント、史跡を、公式ページで確認してご案内します。')}</p></div>
+  ${section(T('Choose what to explore', 'さがしたいものを選ぶ'), `<div class="doors">${Object.keys(DOORS).map(doorTile).join('')}</div>`)}
+  ${section(T('Or follow a theme', 'テーマからたどる'), `<p class="lead">${T('Eight themes cut across every section, so one interest can lead you to a play, an exhibition and a temple.', '8つのテーマはすべての分野にまたがります。ひとつの関心から、舞台にも展覧会にも寺社にもたどりつけます。')}</p>
+    <div class="tiles curio">${CURIO.map(t => `<a class="tile" href="#topic-${t[0]}"><b><span class="curio-glyph" aria-hidden="true">${t[7]}</span>${T(t[1], t[2])}</b><span>${T(t[5], t[6])}</span></a>`).join('')}</div>`)}
+  ${weekend.length ? section(T('On stage this weekend', '今週末の舞台') + ` (${fmt(wkStart)}${wkEnd !== wkStart ? ' – ' + fmt(wkEnd) : ''})`, `<div class="cards">${weekend.map(card).join('')}</div>`, `<a class="more" href="#home">${T('All shows', '公演をすべて見る')}</a>`) : ''}
+  ${section(T('Students', '学生の方へ'), `<div class="tiles"><a class="tile" href="#students"><b>${T('For students in Japan', '留学生・学生の方へ')}</b><span>${T('Student and youth prices next to full prices, with language support.', '学生・若者料金と一般料金、言語サポートを一覧で。')}</span><span>${list.filter(l => l.hasStudent).length} ${T('upcoming listings', '件の公演')}</span></a>${S.lang === 'ja' ? '' : `<a class="tile" href="#learn-booking"><b>Booking tickets without Japanese</b><span>A step-by-step guide to the main ticket sites.</span></a>`}</div>`)}`;
+};
+const comingPage = k => () => { const d = DOORS[k]; return `<div class="sec coming">${crumb([T('Home', 'ホーム'), 'start'], [T(d.en, d.ja)])}<h1>${T(d.en, d.ja)}</h1>
+    <p class="coming-flag"><span class="badge b-ann">${T('Coming soon', '準備中')}</span> ${T('This section is being prepared. It is not in the guide yet.', 'このセクションは準備中で、まだ公開していません。')}</p>
+    <p class="lead">${T(d.line[0], d.line[1])}</p>
+    <h2>${T('What you will find here', 'ここで見られるようになるもの')}</h2><ul class="coming-list">${d.will.map(w => `<li>${T(w[0], w[1])}</li>`).join('')}</ul>
+    <p>${T('Every entry will be checked against an official page before it appears, as the shows are.', '公演と同じく、掲載前に公式ページで確認します。')}</p>
+    <p><a class="btn primary" href="#home">${T('See shows, which are ready now', '公開中の公演を見る')}</a> <a class="btn" href="#start">${T('Back to the home page', 'ホームへ戻る')}</a></p></div>`; };
+V.museums = comingPage('museums'); V.events = comingPage('events'); V.sites = comingPage('sites');
+V.topic = id => {
+  const t = CURIO.find(x => x[0] === id); if (!t) return V.missing();
+  const n = pool().filter(upcoming).length;
+  const row = (k, body) => `<div class="topic-row"><b><span class="door-glyph" aria-hidden="true">${DOORS[k].glyph}</span>${T(DOORS[k].en, DOORS[k].ja)}</b><span>${body}</span></div>`;
+  const soon = `<span class="badge b-ann">${T('Coming soon', '準備中')}</span>`;
+  return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Themes', 'テーマ')], [T(t[1], t[2])])}<h1>${T(t[1], t[2])}</h1>
+    <p class="lead">${T(t[5], t[6])}</p>
+    <p class="topic-major">${T('Fits students of: ', '関連する専攻：')}${T(t[3], t[4])}</p></div>
+  ${section(T('In this theme', 'このテーマで見つかるもの'), `<div class="topic-rows">
+    ${row('home', id === 'THM-02' ? `<a href="#home">${n} ${T('upcoming shows', '件の公演予定')}</a> · <a href="#plays">${T('Repertoire', '演目')}</a> · <a href="#art-forms">${T('Art forms guide', '芸能ガイド')}</a>` : T('Shows have not been sorted into this theme yet. ', '公演はまだこのテーマに分類していません。') + `<a href="#home">${T('Browse all shows', '公演をすべて見る')}</a>`)}
+    ${row('museums', soon)}${row('events', soon)}${row('sites', soon)}</div>`)}
+  ${section(T('Other themes', 'ほかのテーマ'), `<div class="chips">${CURIO.filter(x => x !== t).map(x => `<a class="chip" href="#topic-${x[0]}">${T(x[1], x[2])}</a>`).join('')}</div>`)}`;
+};
+
 V.home = () => {
   const list = visible().filter(upcoming);
   const sat = addDays(TODAY, (5 - dow(TODAY) + 7) % 7), sun = addDays(sat, 1);
@@ -519,7 +582,7 @@ V.home = () => {
   const picks = weekPicks();
   const sales = list.filter(l => nextSale(l, 14)).sort((a, b) => nextSale(a).date.localeCompare(nextSale(b).date));
   const first = list[0];
-  return `<div class="sec"><h1>${T('What to see soon', '近日の公演')}</h1>
+  return `<div class="sec">${crumb([T('Home', 'ホーム'), 'start'], [T('Shows', '公演')])}<h1>${T('What to see soon', '近日の公演')}</h1>
     <p class="lead">${T('Noh, Kyogen and other live performing arts in and around Tokyo, with sale dates and official booking links.', '東京とその近郊の能・狂言などの公演を、発売日と公式予約リンクつきでご案内します。')}</p>
     ${filterBar()}</div>
   ${PHONE() ? '' : weekBanner() + learnBanner()}
@@ -1321,12 +1384,12 @@ Dates, casts and prices change, and popular performances sell out. Always confir
   </div>`;
 };
 
-V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見つかりません')}</h1><p class="empty">${T('This page does not exist, or the listing has not yet been confirmed on an official page and is hidden.', 'ページが存在しないか、公式ページで未確認の公演のため非表示です。')}</p><p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a></p></div>`;
+V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見つかりません')}</h1><p class="empty">${T('This page does not exist, or the listing has not yet been confirmed on an official page and is hidden.', 'ページが存在しないか、公式ページで未確認の公演のため非表示です。')}</p><p><a class="btn" href="#start">${T('Go to the home page', 'ホームへ')}</a></p></div>`;
 
 // ---------- router ----------
-const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
-const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
-const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
+const NAV = [['home', 'Shows', '公演', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
+const PREFIX = ['topic', 'learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
+const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home', topic: 'start', museums: 'start', events: 'start', sites: 'start' };
 function parse() {
   const h = route();
   if (h === 'glossary' || h === 'learn') return [h, ''];
@@ -1340,7 +1403,8 @@ function chrome(view) {
   const cur = GROUP[view] || view;
   $('nav').innerHTML = NAV.map(n => `<a href="#${n[0]}"${cur === n[0] ? ' aria-current="page"' : ''}><span class="ico" aria-hidden="true">${n[3]}</span>${T(n[1], n[2])}</a>`).join('');
   $('lang').textContent = S.lang === 'ja' ? 'English' : '日本語';
-  $('brand-text').textContent = T('The Tokyo Stage Guide', '東京舞台案内');
+  $('brand-text').textContent = T('Tokyo by Curiosity', '好奇心でめぐる東京');
+  $('proto').hidden = (GROUP[view] || view) === 'start';
   $('q').placeholder = T('Search', '検索');
   $('q').setAttribute('aria-label', T('Search shows, plays, performers and venues', '公演・演目・演者・会場を検索'));
   $('skip').textContent = T('Skip to the page content', '本文へ移動');
@@ -1406,16 +1470,21 @@ function pathRoute(href) {
   const k = m && Object.keys(PAGED).find(x => PAGED[x] === m[1]);
   try { return k ? k + '-' + decodeURIComponent(m[2]) : ''; } catch (e) { return ''; }
 }
-function routeOf(u) { let h = u.hash.replace(/^#/, ''); try { h = decodeURIComponent(h); } catch (e) {} return h || pathRoute(u.href) || 'home'; }
+// Address words that carry the show filters. An old link to the front page with filters in it opens the shows page.
+const FILTER_KEYS = ['art', 'area', 'price', 'show'];
+function routeOf(u) { let h = u.hash.replace(/^#/, ''); try { h = decodeURIComponent(h); } catch (e) {} return h || pathRoute(u.href) || (FILTER_KEYS.some(k => new URLSearchParams(u.search).has(k)) ? 'home' : 'start'); }
 const route = () => routeOf(location);
 function urlFor(r) {
   const k = PAGES && pagedKind(r);
-  return ROOT + (k ? PAGED[k] + '/' + encodeURIComponent(r.slice(k.length + 1)) + '/' : r === 'home' ? '' : '#' + r);
+  return ROOT + (k ? PAGED[k] + '/' + encodeURIComponent(r.slice(k.length + 1)) + '/' : r === 'start' ? '' : '#' + r);
 }
+// The shared pages (home, themes, the sections still to come) carry no show filters in their address,
+// so that reloading the home page stays on the home page.
+const SHARED = ['start', 'topic', 'museums', 'events', 'sites'];
 // Chosen filters ride in the address of the list pages only; a show's own address stays clean for sharing.
 function addr(r) {
   const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
-  const q = pagedKind(r) ? '' : filterQuery(), all = rest.concat(q ? [q] : []).join('&');
+  const q = pagedKind(r) || SHARED.includes(r.split('-')[0]) ? '' : filterQuery(), all = rest.concat(q ? [q] : []).join('&');
   const u = urlFor(r), i = u.indexOf('#');
   return (i < 0 ? u : u.slice(0, i)) + (all ? '?' + all : '') + (i < 0 ? '' : u.slice(i));
 }
@@ -1453,7 +1522,7 @@ addEventListener('popstate', () => moved());
 CUR = '#' + route();
 // The data arrives in two files. Pages built from listings alone are drawn as soon as the first file is in;
 // the others (plays, performers, glossary and so on) show a short wait message until the second file arrives.
-const FIRST_VIEWS = ['home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
+const FIRST_VIEWS = ['start', 'topic', 'museums', 'events', 'sites', 'home', 'calendar', 'book-soon', 'students', 'about', 'missing'];
 let LAST_HTML = '';
 const pageHtml = (view, arg) => (D.partial && !FIRST_VIEWS.includes(view)
   ? `<p class="${D.partial === 'failed' ? 'empty' : 'loading'}" role="status">${D.partial === 'failed' ? T('The rest of the guide could not be loaded. Reload the page to try again.', '残りのデータを読み込めませんでした。ページを再読み込みしてください。') : T('Loading…', '読み込み中…')}</p>` : drawSafely(view, arg));
@@ -1464,7 +1533,7 @@ function drawSafely(view, arg) {
     console.error(e);
     return `<div class="sec"><h1>${T('Something went wrong on this page', 'このページを表示できませんでした')}</h1>
       <p class="empty">${T('The rest of the guide still works. Reload the page to try again, or go to the home page.', 'ほかのページはご覧いただけます。再読み込みするか、ホームへお戻りください。')}</p>
-      <p><a class="btn" href="#home">${T('Go to the home page', 'ホームへ')}</a> ${reportLink('', view + (arg ? '-' + arg : ''), T('Tell us about it', '不具合を知らせる'))}</p></div>`;
+      <p><a class="btn" href="#start">${T('Go to the home page', 'ホームへ')}</a> ${reportLink('', view + (arg ? '-' + arg : ''), T('Tell us about it', '不具合を知らせる'))}</p></div>`;
   }
 }
 let MOVED = false; // true when the next draw is a move to another page
@@ -1473,14 +1542,14 @@ function render(keepScroll) {
   saveFilters();
   const [view, arg] = parse();
   chrome(view);
-  const back = view === 'home' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
+  const back = view === 'start' ? '' : `<button type="button" class="backbtn" data-act="back">‹ ${HIST.length ? T('Back', '戻る') : T('Home', 'ホーム')}</button>`;
   $('app').innerHTML = back + (LAST_HTML = pageHtml(view, arg));
   linkRefs($('app'));
   realLinks($('app'));
   tagJapanese();
   // The browser tab, bookmarks and history show the page's own heading, e.g. "Calendar · The Tokyo Stage Guide".
-  const h1 = $('app').querySelector('h1'), site = T('The Tokyo Stage Guide', '東京舞台案内');
-  document.title = h1 && view !== 'home' ? h1.textContent.trim() + ' · ' + site : T('The Tokyo Stage Guide 東京舞台案内', '東京舞台案内 The Tokyo Stage Guide');
+  const h1 = $('app').querySelector('h1'), site = T('Tokyo by Curiosity', '好奇心でめぐる東京');
+  document.title = h1 && view !== 'start' ? h1.textContent.trim() + ' · ' + site : T('Tokyo by Curiosity 好奇心でめぐる東京', '好奇心でめぐる東京 Tokyo by Curiosity');
   // After moving to another page, focus goes to its heading, so a screen reader reads it and Tab continues from there.
   // Not while someone is typing in the search box, and not on the first page of a visit.
   if (MOVED && h1 && document.activeElement !== $('q')) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }
@@ -1506,7 +1575,7 @@ document.addEventListener('click', e => {
   const a = el.dataset.act, c = S.cal;
   if (a === 'skip') { const t = $('app').querySelector('h1') || $('app'); t.tabIndex = -1; t.focus(); return; }
   if (a === 'ics') { downloadSaleIcs(el.dataset.id, +el.dataset.i); return; }
-  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#home'; MOVED = true; if (h === '#' + route()) { CUR = h; render(); } else go(h.slice(1)); return; }
+  if (a === 'back') { const b = HIST.pop(); BACKING = b || { y: 0 }; const h = b ? b.hash : '#start'; MOVED = true; if (h === '#' + route()) { CUR = h; render(); } else go(h.slice(1)); return; }
   if (a === 'lang') { S.lang = S.lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('tsg-lang', S.lang); } catch (x) {} }
   else if (a === 'lens') { S.lens.has(el.dataset.k) ? S.lens.delete(el.dataset.k) : S.lens.add(el.dataset.k); }
   else if (a === 'day') c.sel = c.sel === el.dataset.d ? '' : el.dataset.d;
@@ -1575,7 +1644,6 @@ function adopt(d) {
 }
 // Chosen filters go into the address (?art=noh,kyogen&area=...&price=...&show=english), so a filtered view can be
 // bookmarked or sent to someone, and into the browser's memory for this visit, so they survive a reload.
-const FILTER_KEYS = ['art', 'area', 'price', 'show'];
 let LAST_Q = null;
 function filterQuery() {
   const q = [];
@@ -1592,7 +1660,7 @@ function saveFilters() {
   try { sessionStorage.setItem('tsg-filters', q); } catch (e) {}
   try {
     const rest = location.search.replace(/^\?/, '').split('&').filter(x => x && !FILTER_KEYS.includes(x.split('=')[0]));
-    const all = rest.concat(q ? [q] : []).join('&');
+    const all = rest.concat(q && !SHARED.includes(route().split('-')[0]) ? [q] : []).join('&');
     history.replaceState(history.state, '', location.pathname + (all ? '?' + all : '') + location.hash);
   } catch (e) {} // some embedded pages may not change their address; the visit memory above still works
 }
