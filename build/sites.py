@@ -61,6 +61,11 @@ def main(src, dest):
                 if key == "museums":
                     v = [x for x in v if x.startswith("INS-")]
             o[key] = v
+        # Cole, 30 Dec 2026: where the grounds and main halls are free and only some parts charge, say so.
+        # The Admission text of such a row begins "Grounds ... free"; the price numbers are then for the paid areas.
+        first = o.get("price", "").split(".")[0].lower()
+        if first.startswith("grounds") and "free" in first:
+            o["freeGrounds"] = True
         o["themes"] = THEMES.get(o.get("kind"), ["THM-03"])
         out.append(o)
     json.dump({"sites": out}, open(dest, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
