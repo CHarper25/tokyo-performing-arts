@@ -520,7 +520,7 @@ const CURIO = [
   ['THM-06', 'Business, Marketing, and Finance', 'ビジネス・マーケティング・金融', 'Business', 'ビジネス', 'Money, trade, logistics and the history of companies.', 'お金、貿易、物流、企業のあゆみ。', '商'],
   ['THM-07', 'Technology and Computing', '技術と計算科学', 'Computational Sciences', '計算科学', 'Trains, machines, engineering, maps and cameras.', '鉄道、機械、土木、地図、カメラ。', '技'],
   ['THM-08', 'Natural Sciences', '自然科学', 'Natural Sciences', '自然科学', 'Fossils, volcanoes, medicine, plants and animals.', '化石、火山、医学、植物、動物。', '理'],
-  ['THM-09', 'Games and Gaming', 'ゲームと遊び', 'Arts and Humanities · Computational Sciences', '芸術・人文学 · 計算科学', 'Video games, arcades, esports, and board and card games.', 'ビデオゲーム、ゲームセンター、eスポーツ、ボードゲームやカードゲーム。', '遊'],
+  ['THM-09', 'Games and Gaming', '遊戯', 'Arts and Humanities · Computational Sciences', '芸術・人文学 · 計算科学', 'Video games, arcades, esports, and board and card games.', 'ビデオゲーム、ゲームセンター、eスポーツ、ボードゲームやカードゲーム。', '遊'],
 ];
 // The four subjects. Only shows are in the guide today; the other three open a page that says what is coming.
 const DOORS = {
