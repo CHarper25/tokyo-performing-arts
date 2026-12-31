@@ -11,332 +11,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:KAB-2027-01-01-general-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:General sale: New Year Grand Kabuki (Kotobuki Shoshun Okabuki) ｜ 
- 一般発売：壽 初春大歌舞伎
-DESCRIPTION:New Year Grand Kabuki (Kotobuki Shoshun Okabuki) / 壽 初春
- 大歌舞伎\nPerformance 公演日: 2027-01-02 to 2027-01-26\nVenue 会
- 場: Kabuki-za / 歌舞伎座\nGeneral sale 一般発売: 2026-12-14\nPric
- es 料金: Special ¥20\,000\; 1st class ¥18\,000\; 2nd class A ¥15\,000
- \; 2nd class B ¥14\,000\; 2nd class C ¥9\,000\; 3rd floor A ¥6\,500\; 3
- rd floor B ¥5\,000\; 1st floor box ¥20\,000 (no tea service)\nWhere to b
- ook 購入先: Ticket Web Shochiku (web)\, Ticket Phone Shochiku 0570-000-
- 489\, also Ticket Pia (P-code 547-101)\, e+\, Lawson Ticket (L-code 35274)
- \, Seven Ticket. Counter sales from 16 Dec.\nOfficial booking page 公式:
-  http://www1.ticket-web-shochiku.com/t/\nFull listing 詳細: https://char
- per25.github.io/tokyo-performing-arts/#listing-KAB-2027-01-01\nDetails las
- t checked 2026-12-28. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-28。発売日は変更されることがあ
- ります。公式ページでご確認ください。
-URL:http://www1.ticket-web-shochiku.com/t/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: New Year Grand Kabuki (Kotobuki Shoshun Okabuki)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:KYO-2027-01-09-general-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:General sale: 117th Nomura Kyogen-za ｜ 一般発売：第117回 
- 野村狂言座
-DESCRIPTION:117th Nomura Kyogen-za / 第117回 野村狂言座\nPerformance
-  公演日: 2027-01-14 to 2027-01-15\nVenue 会場: Kanze Noh Theatre / 
- 観世能楽堂\nGeneral sale 一般発売: 2026-12-14\nPrices 料金: S 
- ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,000\nWhere to book 購入先: 
- Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778 (under-3
- 0 seats and waiting list)\nOfficial booking page 公式: https://www.confe
- tti-web.com/events/19325\nFull listing 詳細: https://charper25.github.io
- /tokyo-performing-arts/#listing-KYO-2027-01-09\nDetails last checked 2026-
- 12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
- 式ページでご確認ください。
-URL:https://www.confetti-web.com/events/19325
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: 117th Nomura Kyogen-za
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-04-04-general-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:General sale: Tessenkai Regular Performance (April) ｜ 一般発
- 売：銕仙会 定期公演〈4月〉
-DESCRIPTION:Tessenkai Regular Performance (April) / 銕仙会 定期公演
- 〈4月〉\nPerformance 公演日: 2027-04-09\nVenue 会場: Kanze Noh The
- atre / 観世能楽堂\nGeneral sale 一般発売: 2026-12-14\nPrices 料
- 金: S ¥7\,000\; A ¥6\,000\; B ¥5\,000\; C ¥4\,500\nWhere to book 購
- 入先: Tessenkai 03-3401-2285\; Gettis (web)\nOfficial booking page 公
- 式: https://www.gettiis.jp/event/detail/100424/Er6xpP1cK\nFull listing 
- 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NOH-202
- 7-04-04\nDetails last checked 2026-12-21. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-21。発売日は変更
- されることがあります。公式ページでご確認ください
- 。
-URL:https://www.gettiis.jp/event/detail/100424/Er6xpP1cK
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Tessenkai Regular Performance (April)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-04-14-general-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:General sale: Aoyama Noh (April) ｜ 一般発売：青山能（4
- 月）
-DESCRIPTION:Aoyama Noh (April) / 青山能（4月）\nPerformance 公演日
- : 2027-04-25\nVenue 会場: Tessenkai Noh Theatre / 銕仙会能楽研修
- 所\nGeneral sale 一般発売: 2026-12-14\nPrices 料金: ¥5\,000 (unres
- erved)\; Bench seat (10 only) ¥5\,500\nWhere to book 購入先: Tessenkai
-  03-3401-2285\nOfficial booking page 公式: https://www.gettiis.jp/event/
- detail/100424/E2k0MR5Ls\nFull listing 詳細: https://charper25.github.io/
- tokyo-performing-arts/#listing-NOH-2027-04-14\nDetails last checked 2026-1
- 2-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
- 式ページでご確認ください。
-URL:https://www.gettiis.jp/event/detail/100424/E2k0MR5Ls
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Aoyama Noh (April)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-05-14-general-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:General sale: 4th Omodaka no Kai ｜ 一般発売：第四回 沢
- 瀉ノ会
-DESCRIPTION:4th Omodaka no Kai / 第四回 沢瀉ノ会\nPerformance 公演
- 日: 2027-05-30\nVenue 会場: Kita Noh Theatre / 十四世喜多六平太
- 記念能楽堂\nGeneral sale 一般発売: 2026-12-14\nPrices 料金: S 
- ¥15\,000\; A ¥13\,000\; B (2nd floor) ¥10\,000\nWhere to book 購入先
- : Email omodakanokai@gmail.com (preferred) or phone 048-482-0068 (10:00 to
-  18:00\, not Sundays or holidays). Sold by MARUNIOMODAKA.\nOfficial bookin
- g page 公式: https://kita-noh.com/schedule/19989/\nFull listing 詳細: 
- https://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-05-14\
- nDetails last checked 2026-12-21. Sale dates can change\, so confirm on th
- e official page. 最終確認日 2026-12-21。発売日は変更される
- ことがあります。公式ページでご確認ください。
-URL:https://kita-noh.com/schedule/19989/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: 4th Omodaka no Kai
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:OPN-2027-02-02-presale-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART:20261214T010000Z
-DTEND:20261214T013000Z
-SUMMARY:Applications open: Johanna related event: lecture by director Shira
- i Akira ｜ 申込受付開始：『ヨハンナ』関連企画 白井晃
- レクチャー
-DESCRIPTION:Johanna related event: lecture by director Shirai Akira / 『
- ヨハンナ』関連企画 白井晃レクチャー\nPerformance 公演
- 日: 2027-02-23\nVenue 会場: Setagaya Culture and Life Information Cente
- r\, Seminar Room A / 世田谷文化生活情報センター セミナー
- ルームA\nPresale and lottery 先行・抽選: Apply 14 Dec 2026 10:00 t
- o 14 Jan 2027 18:00\; lottery if oversubscribed\nGeneral sale 一般発売
- : not applicable\nPrices 料金: Free\nWhere to book 購入先: Applicatio
- n through the production's page\nOfficial booking page 公式: https://set
- agaya-pt.jp/stage/32295/\nFull listing 詳細: https://charper25.github.io
- /tokyo-performing-arts/#listing-OPN-2027-02-02\nDetails last checked 2026-
- 12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
- 式ページでご確認ください。
-URL:https://setagaya-pt.jp/stage/32295/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Applications open: Johanna related event: lecture by director S
- hirai Akira
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:OPN-2027-03-01-presale-2026-12-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART:20261214T010000Z
-DTEND:20261214T013000Z
-SUMMARY:Applications open: Johanna related event: backstage tour ｜ 申込
- 受付開始：『ヨハンナ』関連企画 バックステージツア
- ー
-DESCRIPTION:Johanna related event: backstage tour / 『ヨハンナ』関
- 連企画 バックステージツアー\nPerformance 公演日: 2027-03-0
- 7\nVenue 会場: Theatre Tram / シアタートラム\nPresale and lottery
-  先行・抽選: Apply 14 Dec 2026 10:00 to 14 Jan 2027 18:00\; lottery i
- f oversubscribed\nGeneral sale 一般発売: not applicable\nPrices 料金
- : Free\, but only for people holding a ticket to 'Johanna' (general ¥9\,5
- 00\, bench seat ¥8\,500)\nWhere to book 購入先: Application through th
- e production's page\nOfficial booking page 公式: https://setagaya-pt.jp/
- stage/32295/\nFull listing 詳細: https://charper25.github.io/tokyo-perfo
- rming-arts/#listing-OPN-2027-03-01\nDetails last checked 2026-12-21. Sale 
- dates can change\, so confirm on the official page. 最終確認日 2026-1
- 2-21。発売日は変更されることがあります。公式ページ
- でご確認ください。
-URL:https://setagaya-pt.jp/stage/32295/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Applications open: Johanna related event: backstage tour
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:MUS-2027-05-01-presale-2026-12-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART:20261215T090000Z
-DTEND:20261215T093000Z
-SUMMARY:Presale opens: RENT in Concert ｜ 先行販売開始：RENT in Con
- cert
-DESCRIPTION:RENT in Concert / RENT in Concert\nPerformance 公演日: 2027-
- 05-14 to 2027-05-16\nVenue 会場: Tokyu Theatre Orb / 東急シアター
- オーブ\nPresale and lottery 先行・抽選: e+ first-come presale 15 D
- ec 18:00 to 22 Dec 2026 23:59\nGeneral sale 一般発売: 2026-12-23\nPric
- es 料金: SS ¥35\,000\; S ¥22\,000\; A ¥16\,000\; B ¥10\,000\; Same-d
- ay exchange ticket ¥5\,000 (seat assigned at the venue)\; Angel seat ¥5\
- ,000 by lottery the day before\; Ticket Pia sales use dynamic pricing\nWhe
- re to book 購入先: e+\; Lawson Ticket\nOfficial booking page 公式: ht
- tps://eplus.jp/rentinconcert2027\nFull listing 詳細: https://charper25.g
- ithub.io/tokyo-performing-arts/#listing-MUS-2027-05-01\nDetails last check
- ed 2026-12-21. Sale dates can change\, so confirm on the official page. 
- 最終確認日 2026-12-21。発売日は変更されることがありま
- す。公式ページでご確認ください。
-URL:https://eplus.jp/rentinconcert2027
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: RENT in Concert
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-02-13-general-2026-12-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:General sale: 1st Yoshimaru no Kai ｜ 一般発売：第一回 祥
- 丸之會
-DESCRIPTION:1st Yoshimaru no Kai / 第一回 祥丸之會\nPerformance 公
- 演日: 2027-02-03\nVenue 会場: Kanze Noh Theatre / 観世能楽堂\nGen
- eral sale 一般発売: 2026-12-15\nPrices 料金: S ¥10\,000\; A ¥8\,00
- 0\; B ¥6\,000\; C ¥4\,000\nWhere to book 購入先: Kanze Noh Theatre 03
- -6274-6579\nOfficial booking page 公式: https://kanze.net/pages/35/\nFul
- l listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listi
- ng-NOH-2027-02-13\nDetails last checked 2026-12-22. Sale dates can change\
- , so confirm on the official page. 最終確認日 2026-12-22。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://kanze.net/pages/35/
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: 1st Yoshimaru no Kai
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-02-06-general-2026-12-16@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:General sale: Wakatake Noh\, February ｜ 一般発売：若竹能 
- 2月公演
-DESCRIPTION:Wakatake Noh\, February / 若竹能 2月公演\nPerformance 公
- 演日: 2027-02-27\nVenue 会場: Yarai Noh Theatre / 矢来能楽堂\nGen
- eral sale 一般発売: 2026-12-16\nPrices 料金: Front ¥6\,600\; Side a
- nd corner ¥5\,500\; February and July set: ¥1\,000 off\nWhere to book 
- 購入先: Confetti (web)\, phone 050-3092-0051\nOfficial booking page 公
- 式: https://www.confetti-web.com/events/19319\nFull listing 詳細: https
- ://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-02-06\nDeta
- ils last checked 2026-12-19. Sale dates can change\, so confirm on the off
- icial page. 最終確認日 2026-12-19。発売日は変更されること
- があります。公式ページでご確認ください。
-URL:https://www.confetti-web.com/events/19319
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Wakatake Noh\, February
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:NOH-2027-07-06-general-2026-12-16@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:General sale: Wakatake Noh (July) ｜ 一般発売：若竹能 7月
- 公演
-DESCRIPTION:Wakatake Noh (July) / 若竹能 7月公演\nPerformance 公演
- 日: 2027-07-25\nVenue 会場: Yarai Noh Theatre / 矢来能楽堂\nGenera
- l sale 一般発売: 2026-12-16\nPrices 料金: Front ¥6\,600\; Side and 
- corner ¥5\,500\; February and July set: ¥1\,000 off (until 27 Feb 2027)\
- nWhere to book 購入先: Confetti Ticket Centre (web\, 050-3092-0051)\nOf
- ficial booking page 公式: https://www.confetti-web.com/events/19320\nFul
- l listing 詳細: https://charper25.github.io/tokyo-performing-arts/#listi
- ng-NOH-2027-07-06\nDetails last checked 2026-12-19. Sale dates can change\
- , so confirm on the official page. 最終確認日 2026-12-19。発売日
- は変更されることがあります。公式ページでご確認く
- ださい。
-URL:https://www.confetti-web.com/events/19320
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:General sale: Wakatake Noh (July)
-TRIGGER:-PT15H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:TAI-2027-03-03-presale-2026-12-16@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
-DTSTART:20261216T030000Z
-DTEND:20261216T033000Z
-SUMMARY:Presale opens: Kodo at Billboard Live Yokohama ｜ 先行販売開
- 始：鼓童 ビルボードライブ（横浜）
-DESCRIPTION:Kodo at Billboard Live Yokohama / 鼓童 ビルボードライ
- ブ（横浜）\nPerformance 公演日: 2027-03-28\nVenue 会場: Billboar
- d Live Yokohama / ビルボードライブ横浜\nPresale and lottery 先
- 行・抽選: Kodo no Kai members 22 to 29 Nov 2026\; Billboard Live membe
- rs from 16 Dec 2026 12:00\nGeneral sale 一般発売: 2026-12-23\nPrices 
- 料金: DX Duo (pair) ¥19\,300\; DX counter ¥9\,100\; S ¥9\,100\; R ¥8
- \,000\; Casual centre ¥8\,600 (1 drink)\; Casual side ¥7\,500 (1 drink)\
- nWhere to book 購入先: Billboard Live (web\, free ID registration neede
- d\; phone 0570-05-6565)\; e+\nOfficial booking page 公式: http://www.bil
- lboard-live.com\nFull listing 詳細: https://charper25.github.io/tokyo-pe
- rforming-arts/#listing-TAI-2027-03-03\nDetails last checked 2026-12-21. Sa
- le dates can change\, so confirm on the official page. 最終確認日 202
- 6-12-21。発売日は変更されることがあります。公式ペー
- ジでご確認ください。
-URL:http://www.billboard-live.com
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Presale opens: Kodo at Billboard Live Yokohama
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:BAL-2027-05-02-general-2026-12-17@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:General sale: The Tokyo Ballet: Giselle ｜ 一般発売：東京
@@ -365,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-lottery-2026-12-17@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261217T020000Z
 DTEND:20261217T023000Z
 SUMMARY:Lottery entry opens: 2nd Shoen no Kai (First Performances) ｜ 抽
@@ -380,8 +56,8 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  先: Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778\nOf
  ficial booking page 公式: https://www.mansaku.co.jp/\nFull listing 詳
  細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-0
- 3-02\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
+ 3-02\nDetails last checked 2026-12-31. Sale dates can change\, so confirm 
+ on the official page. 最終確認日 2026-12-31。発売日は変更さ
  れることがあります。公式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
@@ -393,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-25-general-2026-12-18@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:General sale: Shorin Academy 6: New Noh\, The Five-Storey Pagoda 
@@ -407,8 +83,8 @@ DESCRIPTION:Shorin Academy 6: New Noh\, The Five-Storey Pagoda / 書林ア
  ail\, online shop)\, Yarai Noh Theatre\, Confetti\nOfficial booking page 
  公式: https://nohgakushorin.co.jp/shinsaku-noh-gojunotoh/\nFull listing 
  詳細: https://charper25.github.io/tokyo-performing-arts/#listing-NOH-202
- 7-02-25\nDetails last checked 2026-12-19. Sale dates can change\, so confi
- rm on the official page. 最終確認日 2026-12-19。発売日は変更
+ 7-02-25\nDetails last checked 2026-12-31. Sale dates can change\, so confi
+ rm on the official page. 最終確認日 2026-12-31。発売日は変更
  されることがあります。公式ページでご確認ください
  。
 URL:https://nohgakushorin.co.jp/shinsaku-noh-gojunotoh/
@@ -422,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:YOS-2027-01-10-general-2026-12-18@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:General sale: National Engei Hall Yose\, first January run ｜ 一
@@ -449,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-03-02-general-2026-12-20@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:General sale: The National Ballet of Japan: Tales of Hoffmann ｜ 
@@ -477,7 +153,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-close-2026-12-20@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last day to apply: 2nd Shoen no Kai (First Performances) ｜ 申込
@@ -493,8 +169,8 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  -3092-0051\, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: ht
  tps://www.mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io
  /tokyo-performing-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-
- 12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
+ 12-31. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-31。発売日は変更されることがあります。公
  式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
@@ -506,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:TAI-2027-04-01-general-2026-12-20@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:General sale: Wadaiko Group Sai WiNGS Solo Performance: BEYOND ｜ 
@@ -533,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-02-04-presale-2026-12-21@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261221T010000Z
 DTEND:20261221T013000Z
 SUMMARY:Presale opens: New National Theatre Ballet School: The Road to Etoi
@@ -563,7 +239,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MUS-2027-01-01-presale-2026-12-22@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Presale opens: MJ the Musical ｜ 先行販売開始：MJ ザ・マ
@@ -595,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-26-presale-2026-12-22@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261222T010000Z
 DTEND:20261222T013000Z
 SUMMARY:Presale opens: Cerulean Tower Noh Theatre 25th Anniversary: March R
@@ -626,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MUS-2027-05-01-general-2026-12-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:General sale: RENT in Concert ｜ 一般発売：RENT in Concert
@@ -652,7 +328,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-26-general-2026-12-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261223T010000Z
 DTEND:20261223T013000Z
 SUMMARY:General sale: Cerulean Tower Noh Theatre 25th Anniversary: March Re
@@ -682,13 +358,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:TAI-2027-03-03-general-2026-12-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:General sale: Kodo at Billboard Live Yokohama ｜ 一般発売：
  鼓童 ビルボードライブ（横浜）
 DESCRIPTION:Kodo at Billboard Live Yokohama / 鼓童 ビルボードライ
- ブ（横浜）\nPerformance 公演日: 2027-03-28\nVenue 会場: Billboar
+ ブ（横浜）\nPerformance 公演日: 2027-03-27\nVenue 会場: Billboar
  d Live Yokohama / ビルボードライブ横浜\nGeneral sale 一般発
  売: 2026-12-23\nPrices 料金: DX Duo (pair) ¥19\,300\; DX counter ¥9\,
  100\; S ¥9\,100\; R ¥8\,000\; Casual centre ¥8\,600 (1 drink)\; Casual 
@@ -696,8 +372,8 @@ DESCRIPTION:Kodo at Billboard Live Yokohama / 鼓童 ビルボードライ
  ee ID registration needed\; phone 0570-05-6565)\; e+\nOfficial booking pag
  e 公式: http://www.billboard-live.com\nFull listing 詳細: https://char
  per25.github.io/tokyo-performing-arts/#listing-TAI-2027-03-03\nDetails las
- t checked 2026-12-21. Sale dates can change\, so confirm on the official p
- age. 最終確認日 2026-12-21。発売日は変更されることがあ
+ t checked 2026-12-31. Sale dates can change\, so confirm on the official p
+ age. 最終確認日 2026-12-31。発売日は変更されることがあ
  ります。公式ページでご確認ください。
 URL:http://www.billboard-live.com
 TRANSP:TRANSPARENT
@@ -709,7 +385,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:UNI-2027-02-04-general-2026-12-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:General sale: Tokyo University of the Arts presents Sozo no Mori: A
@@ -739,7 +415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-presale-2026-12-24@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261224T010000Z
 DTEND:20261224T013000Z
 SUMMARY:Presale opens: 2nd Shoen no Kai (First Performances) ｜ 先行販
@@ -754,8 +430,8 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  先: Ticket Pia\, Confetti 050-3092-0051\, Mansaku no Kai 03-5981-9778\nOf
  ficial booking page 公式: https://www.mansaku.co.jp/\nFull listing 詳
  細: https://charper25.github.io/tokyo-performing-arts/#listing-KYO-2027-0
- 3-02\nDetails last checked 2026-12-21. Sale dates can change\, so confirm 
- on the official page. 最終確認日 2026-12-21。発売日は変更さ
+ 3-02\nDetails last checked 2026-12-31. Sale dates can change\, so confirm 
+ on the official page. 最終確認日 2026-12-31。発売日は変更さ
  れることがあります。公式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
@@ -767,7 +443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-21-presale-2026-12-24@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Presale opens: Shibuya Noh\, Night 3: Sumidagawa ｜ 先行販売
@@ -781,8 +457,8 @@ DESCRIPTION:Shibuya Noh\, Night 3: Sumidagawa / 渋谷能 第三夜「隅
  \, theatre 03-3477-6412 (student seats)\nOfficial booking page 公式: htt
  ps://my.bunkamura.co.jp/\nFull listing 詳細: https://charper25.github.io
  /tokyo-performing-arts/#listing-NOH-2027-02-21\nDetails last checked 2026-
- 12-19. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-19。発売日は変更されることがあります。公
+ 12-31. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-31。発売日は変更されることがあります。公
  式ページでご確認ください。
 URL:https://my.bunkamura.co.jp/
 TRANSP:TRANSPARENT
@@ -794,7 +470,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-21-general-2026-12-25@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:General sale: Shibuya Noh\, Night 3: Sumidagawa ｜ 一般発売：
@@ -807,8 +483,8 @@ DESCRIPTION:Shibuya Noh\, Night 3: Sumidagawa / 渋谷能 第三夜「隅
  9999\, theatre 03-3477-6412 (student seats)\nOfficial booking page 公式:
   https://my.bunkamura.co.jp/\nFull listing 詳細: https://charper25.githu
  b.io/tokyo-performing-arts/#listing-NOH-2027-02-21\nDetails last checked 2
- 026-12-19. Sale dates can change\, so confirm on the official page. 最終
- 確認日 2026-12-19。発売日は変更されることがあります。
+ 026-12-31. Sale dates can change\, so confirm on the official page. 最終
+ 確認日 2026-12-31。発売日は変更されることがあります。
  公式ページでご確認ください。
 URL:https://my.bunkamura.co.jp/
 TRANSP:TRANSPARENT
@@ -820,7 +496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-presale-2026-12-26@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261226T010000Z
 DTEND:20261226T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Der Rosenkavalier ｜ 
@@ -850,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-presale-2026-12-27@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261227T010000Z
 DTEND:20261227T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Der Rosenkavalier ｜ 
@@ -880,7 +556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-02-04-general-2026-12-28@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20261228T010000Z
 DTEND:20261228T013000Z
 SUMMARY:General sale: New National Theatre Ballet School: The Road to Etoil
@@ -909,7 +585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-close-2027-01-03@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Last day to apply: 2nd Shoen no Kai (First Performances) ｜ 申込
@@ -925,8 +601,8 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  -3092-0051\, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: ht
  tps://www.mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io
  /tokyo-performing-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-
- 12-21. Sale dates can change\, so confirm on the official page. 最終確
- 認日 2026-12-21。発売日は変更されることがあります。公
+ 12-31. Sale dates can change\, so confirm on the official page. 最終確
+ 認日 2026-12-31。発売日は変更されることがあります。公
  式ページでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
@@ -938,7 +614,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-05-presale-2027-01-03@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Presale opens: Kanze-kai Regular Noh (March) ｜ 先行販売開始
@@ -965,7 +641,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-01-17-general-2027-01-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:General sale: GINZA SIX New Year Noh ｜ 一般発売：GINZA SIX
@@ -978,8 +654,8 @@ DESCRIPTION:GINZA SIX New Year Noh / GINZA SIX新春能\nPerformance 公演
  1-3390.\nOfficial booking page 公式: https://ginza6.tokyo/sp/gsix2027/sh
  inshun_noh/assets/pdf/shinshunnoh2026_program.pdf\nFull listing 詳細: ht
  tps://charper25.github.io/tokyo-performing-arts/#listing-NOH-2027-01-17\nD
- etails last checked 2026-12-19. Sale dates can change\, so confirm on the 
- official page. 最終確認日 2026-12-19。発売日は変更されるこ
+ etails last checked 2026-12-28. Sale dates can change\, so confirm on the 
+ official page. 最終確認日 2026-12-28。発売日は変更されるこ
  とがあります。公式ページでご確認ください。
 URL:https://ginza6.tokyo/sp/gsix2027/shinshun_noh/assets/pdf/shinshunnoh202
  6_program.pdf
@@ -992,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:FRE-2027-02-01-presale-2027-01-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Applications open: HAMIDASHI Music Festival 2027: free programmes 
@@ -1023,7 +699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-04-01-presale-2027-01-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270105T010000Z
 DTEND:20270105T013000Z
 SUMMARY:Presale opens: Mansaku Kyogen ｜ 先行販売開始：万作狂言
@@ -1050,7 +726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-05-general-2027-01-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:General sale: Kanze-kai Regular Noh (March) ｜ 一般発売：3月
@@ -1076,7 +752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-04-01-general-2027-01-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270106T010000Z
 DTEND:20270106T013000Z
 SUMMARY:General sale: Mansaku Kyogen ｜ 一般発売：万作狂言会
@@ -1101,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:PUP-2027-02-02-close-2027-01-08@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Last day to apply: 54th Sagami Ningyo Shibai Festival ｜ 申込締
@@ -1132,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-01-general-2027-01-09@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270109T010000Z
 DTEND:20270109T013000Z
 SUMMARY:General sale: Kyogen Performance in Sayama ｜ 一般発売：第31
@@ -1159,7 +835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-01-general-2027-01-09@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270109T010000Z
 DTEND:20270109T013000Z
 SUMMARY:General sale: New National Theatre Opera: Der Rosenkavalier ｜ 一
@@ -1186,8 +862,37 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:YOS-2027-01-13-general-2027-01-09@tokyo-performing-arts
+DTSTAMP:20261231T000000Z
+DTSTART:20270109T040000Z
+DTEND:20270109T043000Z
+SUMMARY:General sale: Suzumoto Yoichikai: Shunputei Ichinosuke Solo Show 
+ ｜ 一般発売：鈴本余一会 春風亭一之輔独演会
+DESCRIPTION:Suzumoto Yoichikai: Shunputei Ichinosuke Solo Show / 鈴本余
+ 一会 春風亭一之輔独演会\nPerformance 公演日: 2027-01-31\nVen
+ ue 会場: Suzumoto Engeijo / 鈴本演芸場\nGeneral sale 一般発売: 
+ Advance sales open 9 Jan 2027 13:00. Day tickets from 17:30 if seats remai
+ n.\nPrices 料金: All seats reserved ¥4\,000 (advance and on the day). I
+ f advance seats sell out\, standing only on the day ¥2\,500. Preschool ch
+ ildren not admitted.\nWhere to book 購入先: 鈴本チケット online (
+ pay and collect at Seven-Eleven within two days)\nOfficial booking page 
+ 公式: https://rakugo.or.jp/\nFull listing 詳細: https://charper25.gith
+ ub.io/tokyo-performing-arts/#listing-YOS-2027-01-13\nDetails last checked 
+ 2026-12-28. Sale dates can change\, so confirm on the official page. 最
+ 終確認日 2026-12-28。発売日は変更されることがあります
+ 。公式ページでご確認ください。
+URL:https://rakugo.or.jp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:General sale: Suzumoto Yoichikai: Shunputei Ichinosuke Solo Sho
+ w
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:NOH-2027-02-01-general-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:General sale: February Regular Performance: Chigiriki\, Hyakuman 
@@ -1214,7 +919,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-08-general-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:General sale: February Regular Performance: Inu Yamabushi\, Ama ｜
@@ -1240,7 +945,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-10-general-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:General sale: 35th Young Noh Performers' Study Group\, Tokyo (Tokyo
@@ -1269,7 +974,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-11-general-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:General sale: February Special Programme: Inabado\, Oeyama ｜ 一
@@ -1295,7 +1000,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-02-12-general-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:General sale: February Introductory Performance: Akutaro\, Zegai 
@@ -1322,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-presale-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T013000Z
 SUMMARY:Presale opens: Nachtland ｜ 先行販売開始：ナハトラン
@@ -1351,7 +1056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:WRK-2027-01-01-close-2027-01-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Last day to apply: Shakuhachi Grand Concert: See\, Touch\, Blow and
@@ -1392,7 +1097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-presale-2027-01-11@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T013000Z
 SUMMARY:Presale opens: Nachtland ｜ 先行販売開始：ナハトラン
@@ -1421,7 +1126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-17-general-2027-01-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T013000Z
 SUMMARY:General sale: Kita School Succession Celebration Noh ｜ 一般発
@@ -1449,7 +1154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-18-presale-2027-01-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270112T030000Z
 DTEND:20270112T033000Z
 SUMMARY:Presale opens: Yokohama Noh Theatre: Barrier-Free Noh ｜ 先行販
@@ -1478,7 +1183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-05-general-2027-01-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (May) ｜ 一般発売
@@ -1503,7 +1208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-13-general-2027-01-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T013000Z
 SUMMARY:General sale: Aoyama Noh (May) ｜ 一般発売：青山能（5月
@@ -1528,7 +1233,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:UNI-2027-03-01-general-2027-01-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270112T010000Z
 DTEND:20270112T013000Z
 SUMMARY:General sale: Kunion Musical 2026: Fiddler on the Roof ｜ 一般
@@ -1557,7 +1262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KYO-2027-03-02-general-2027-01-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270113T010000Z
 DTEND:20270113T013000Z
 SUMMARY:General sale: 2nd Shoen no Kai (First Performances) ｜ 一般発
@@ -1569,9 +1274,9 @@ DESCRIPTION:2nd Shoen no Kai (First Performances) / 第二回 初演の会\
  ; B ¥5\,000\nWhere to book 購入先: Ticket Pia\, Confetti 050-3092-0051
  \, Mansaku no Kai 03-5981-9778\nOfficial booking page 公式: https://www.
  mansaku.co.jp/\nFull listing 詳細: https://charper25.github.io/tokyo-per
- forming-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-12-21. Sal
+ forming-arts/#listing-KYO-2027-03-02\nDetails last checked 2026-12-31. Sal
  e dates can change\, so confirm on the official page. 最終確認日 2026
- -12-21。発売日は変更されることがあります。公式ペー
+ -12-31。発売日は変更されることがあります。公式ペー
  ジでご確認ください。
 URL:https://www.mansaku.co.jp/
 TRANSP:TRANSPARENT
@@ -1583,7 +1288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-02-01-general-2027-01-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, February and March 2027 (C
@@ -1613,7 +1318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-02-02-general-2027-01-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, February and March 2027 (K
@@ -1643,7 +1348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-02-01-general-2027-01-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:General sale: Saruwaka Festival February Grand Kabuki ｜ 一般発
@@ -1672,7 +1377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPN-2027-02-02-close-2027-01-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Last day to apply: Johanna related event: lecture by director Shira
@@ -1703,7 +1408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPN-2027-03-01-close-2027-01-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Last day to apply: Johanna related event: backstage tour ｜ 申込
@@ -1732,7 +1437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-18-general-2027-01-16@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270116T030000Z
 DTEND:20270116T033000Z
 SUMMARY:General sale: Yokohama Noh Theatre: Barrier-Free Noh ｜ 一般発
@@ -1759,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-presale-2027-01-16@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270116T010000Z
 DTEND:20270116T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Falstaff ｜ 先行販
@@ -1789,7 +1494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-03-01-general-2027-01-17@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270117T010000Z
 DTEND:20270117T013000Z
 SUMMARY:General sale: lal banshees / Yokoyama Ayano: Ghost Matter (provisio
@@ -1818,7 +1523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-presale-2027-01-17@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270117T010000Z
 DTEND:20270117T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Falstaff ｜ 先行販
@@ -1848,7 +1553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUY-2027-03-03-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270118T010000Z
 DTEND:20270118T013000Z
 SUMMARY:General sale: The Pleasures of Nihon Buyo: Many Hearts Seen in Cher
@@ -1880,7 +1585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:YOS-2027-02-01-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270118T010000Z
 DTEND:20270118T013000Z
 SUMMARY:General sale: Engei O-nigiwai: Variety Arts from East and West (Feb
@@ -1912,7 +1617,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:YOS-2027-02-02-general-2027-01-18@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270118T010000Z
 DTEND:20270118T013000Z
 SUMMARY:General sale: Hanagata Engeikai No. 575 (rising stars showcase\, Fe
@@ -1942,7 +1647,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:FOL-2027-02-03-presale-2027-01-20@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Applications open: 58th Tokyo Folk Performing Arts Festival in Ota:
@@ -1978,7 +1683,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-22-general-2027-01-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270123T040000Z
 DTEND:20270123T043000Z
 SUMMARY:General sale: Araiso GINZA Noh ｜ 一般発売：荒磯GINZA能
@@ -2003,7 +1708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-03-01-general-2027-01-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270123T010000Z
 DTEND:20270123T013000Z
 SUMMARY:General sale: Nachtland ｜ 一般発売：ナハトラント～ず
@@ -2030,7 +1735,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MUS-2027-05-02-presale-2027-01-24@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270124T010000Z
 DTEND:20270124T013000Z
 SUMMARY:Presale opens: Wicked (Shiki Theatre Company) ｜ 先行販売開
@@ -2057,7 +1762,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-20-presale-2027-01-25@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Presale opens: Shibuya Noh\, Night 4 (Finale) ｜ 先行販売開
@@ -2071,8 +1776,8 @@ DESCRIPTION:Shibuya Noh\, Night 4 (Finale) / 渋谷能 第四夜（千秋
  03-3477-9999\; theatre 03-3477-6412 (student seats only)\nOfficial booking
   page 公式: https://my.bunkamura.co.jp/ticket/ProgramDetail/index/5734\n
  Full listing 詳細: https://charper25.github.io/tokyo-performing-arts/#li
- sting-NOH-2027-03-20\nDetails last checked 2026-12-21. Sale dates can chan
- ge\, so confirm on the official page. 最終確認日 2026-12-21。発売
+ sting-NOH-2027-03-20\nDetails last checked 2026-12-31. Sale dates can chan
+ ge\, so confirm on the official page. 最終確認日 2026-12-31。発売
  日は変更されることがあります。公式ページでご確認
  ください。
 URL:https://my.bunkamura.co.jp/ticket/ProgramDetail/index/5734
@@ -2085,7 +1790,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-13-general-2027-01-25@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270125T010000Z
 DTEND:20270125T013000Z
 SUMMARY:General sale: Kan no Kai 10th Performance: Sotoba Komachi ｜ 一
@@ -2112,7 +1817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-20-general-2027-01-26@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:General sale: Shibuya Noh\, Night 4 (Finale) ｜ 一般発売：渋
@@ -2125,8 +1830,8 @@ DESCRIPTION:Shibuya Noh\, Night 4 (Finale) / 渋谷能 第四夜（千秋
  e 03-3477-9999\; theatre 03-3477-6412 (student seats only)\nOfficial booki
  ng page 公式: https://my.bunkamura.co.jp/ticket/ProgramDetail/index/5734
  \nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/#
- listing-NOH-2027-03-20\nDetails last checked 2026-12-21. Sale dates can ch
- ange\, so confirm on the official page. 最終確認日 2026-12-21。発
+ listing-NOH-2027-03-20\nDetails last checked 2026-12-31. Sale dates can ch
+ ange\, so confirm on the official page. 最終確認日 2026-12-31。発
  売日は変更されることがあります。公式ページでご確
  認ください。
 URL:https://my.bunkamura.co.jp/ticket/ProgramDetail/index/5734
@@ -2139,7 +1844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-04-01-general-2027-01-30@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270130T010000Z
 DTEND:20270130T013000Z
 SUMMARY:General sale: Kuroda Ikuyo\, Saien-tan vol. 4: Nami to Kurashite / 
@@ -2168,7 +1873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:MUS-2027-05-02-general-2027-01-31@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270131T010000Z
 DTEND:20270131T013000Z
 SUMMARY:General sale: Wicked (Shiki Theatre Company) ｜ 一般発売：劇
@@ -2194,7 +1899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-04-04-general-2027-01-31@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270131T010000Z
 DTEND:20270131T013000Z
 SUMMARY:General sale: New National Theatre Opera: Falstaff ｜ 一般発売
@@ -2222,7 +1927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-11-general-2027-02-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:General sale: 2nd Yoshimaru no Kai ｜ 一般発売：第二回 祥
@@ -2247,7 +1952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-08-01-presale-2027-02-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270204T150000Z
 DTEND:20270204T153000Z
 SUMMARY:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
@@ -2279,7 +1984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-09-01-presale-2027-02-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270204T150000Z
 DTEND:20270204T153000Z
 SUMMARY:Presale opens: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
@@ -2311,7 +2016,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-presale-2027-02-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270206T010000Z
 DTEND:20270206T013000Z
 SUMMARY:Presale opens: The Invisible Hand ｜ 先行販売開始：見え
@@ -2339,7 +2044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-01-presale-2027-02-07@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270207T032000Z
 DTEND:20270207T035000Z
 SUMMARY:Presale opens: Kanze Noh Theatre 10th Anniversary Performances\, Sp
@@ -2370,7 +2075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:TAI-2027-06-01-general-2027-02-07@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:General sale: Kodo Asakusa Performance 2027: Kaiki (Return) ｜ 一
@@ -2398,7 +2103,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-presale-2027-02-07@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270207T010000Z
 DTEND:20270207T013000Z
 SUMMARY:Presale opens: The Invisible Hand ｜ 先行販売開始：見え
@@ -2426,7 +2131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-04-01-general-2027-02-09@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270209T010000Z
 DTEND:20270209T013000Z
 SUMMARY:General sale: Kanze Noh Theatre 10th Anniversary Performances\, Spr
@@ -2454,7 +2159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-01-general-2027-02-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270210T010000Z
 DTEND:20270210T013000Z
 SUMMARY:General sale: March Regular Performance: Sado-gitsune\, Saigyo-zaku
@@ -2482,7 +2187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-11-general-2027-02-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270210T010000Z
 DTEND:20270210T013000Z
 SUMMARY:General sale: March Introductory Performance: Kanazu\, Sakuragawa 
@@ -2510,7 +2215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-15-general-2027-02-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270210T010000Z
 DTEND:20270210T013000Z
 SUMMARY:General sale: March Regular Performance: Sohachi\, Arashiyama ｜ 
@@ -2537,7 +2242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-19-general-2027-02-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270210T010000Z
 DTEND:20270210T013000Z
 SUMMARY:General sale: March Special Programme: revived Kyogen Wakana and re
@@ -2567,7 +2272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-presale-2027-02-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270213T010000Z
 DTEND:20270213T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Kenneth MacMillan's Ro
@@ -2599,7 +2304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-presale-2027-02-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270214T010000Z
 DTEND:20270214T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Kenneth MacMillan's Ro
@@ -2630,8 +2335,36 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:KAB-2027-03-01-general-2027-02-14@tokyo-performing-arts
+DTSTAMP:20261231T000000Z
+DTSTART:20270214T010000Z
+DTEND:20270214T013000Z
+SUMMARY:General sale: March Grand Kabuki (Sangatsu Okabuki) ｜ 一般発
+ 売：三月大歌舞伎
+DESCRIPTION:March Grand Kabuki (Sangatsu Okabuki) / 三月大歌舞伎\nPer
+ formance 公演日: 2027-03-05 to 2027-03-22\nVenue 会場: Kabuki-za / 
+ 歌舞伎座\nGeneral sale 一般発売: 2027-02-14 10:00 (web and phone)\
+ nPrices 料金: Special ¥20\,000\; 1st class ¥18\,000\; 2nd class A ¥15
+ \,000\; 2nd class B ¥14\,000\; 2nd class C ¥9\,000\; 3rd floor A ¥6\,50
+ 0\; 3rd floor B ¥5\,000\; 1st floor box ¥20\,000\nWhere to book 購入
+ 先: Ticket Web Shochiku (web)\, Ticket Phone Shochiku 0570-000-489\nOffic
+ ial booking page 公式: http://www1.ticket-web-shochiku.com/t/\nFull list
+ ing 詳細: https://charper25.github.io/tokyo-performing-arts/#listing-KAB
+ -2027-03-01\nDetails last checked 2026-12-31. Sale dates can change\, so c
+ onfirm on the official page. 最終確認日 2026-12-31。発売日は変
+ 更されることがあります。公式ページでご確認くださ
+ い。
+URL:http://www1.ticket-web-shochiku.com/t/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:General sale: March Grand Kabuki (Sangatsu Okabuki)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:NOH-2027-04-19-general-2027-02-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:General sale: 46th Omiya Takigi Noh ｜ 一般発売：第46回大
@@ -2659,7 +2392,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-presale-2027-02-20@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270220T010000Z
 DTEND:20270220T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Eugene Onegin ｜ 先行
@@ -2690,7 +2423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-04-01-general-2027-02-21@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270221T010000Z
 DTEND:20270221T013000Z
 SUMMARY:General sale: Nissay Theatre April Spring Kabuki (Shigatsu Yoshun K
@@ -2704,8 +2437,8 @@ DESCRIPTION:Nissay Theatre April Spring Kabuki (Shigatsu Yoshun Kabuki) /
  iku 0570-000-489. Web and phone from 21 Feb 10:00\; counter sales from 23 
  Feb 10:00.\nOfficial booking page 公式: http://www1.ticket-web-shochiku.
  com/t/\nFull listing 詳細: https://charper25.github.io/tokyo-performing-
- arts/#listing-KAB-2027-04-01\nDetails last checked 2026-12-19. Sale dates 
- can change\, so confirm on the official page. 最終確認日 2026-12-19
+ arts/#listing-KAB-2027-04-01\nDetails last checked 2026-12-31. Sale dates 
+ can change\, so confirm on the official page. 最終確認日 2026-12-31
  。発売日は変更されることがあります。公式ページで
  ご確認ください。
 URL:http://www1.ticket-web-shochiku.com/t/
@@ -2719,7 +2452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-presale-2027-02-21@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270221T010000Z
 DTEND:20270221T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Eugene Onegin ｜ 先行
@@ -2750,7 +2483,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:THE-2027-04-01-general-2027-02-23@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270223T010000Z
 DTEND:20270223T013000Z
 SUMMARY:General sale: The Invisible Hand ｜ 一般発売：見えざる手
@@ -2776,7 +2509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:KAB-2027-03-09-general-2027-02-25@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270225T010000Z
 DTEND:20270225T013000Z
 SUMMARY:General sale: Scramble Kabuki: Cells at Work! (Hataraku Saibo) ｜ 
@@ -2791,8 +2524,8 @@ DESCRIPTION:Scramble Kabuki: Cells at Work! (Hataraku Saibo) / スクラン
  570-000-489. Web and phone from 25 Feb 10:00\; counter sales from 27 Feb 1
  0:00.\nOfficial booking page 公式: http://www1.ticket-web-shochiku.com/t
  /\nFull listing 詳細: https://charper25.github.io/tokyo-performing-arts/
- #listing-KAB-2027-03-09\nDetails last checked 2026-12-19. Sale dates can c
- hange\, so confirm on the official page. 最終確認日 2026-12-19。発
+ #listing-KAB-2027-03-09\nDetails last checked 2026-12-31. Sale dates can c
+ hange\, so confirm on the official page. 最終確認日 2026-12-31。発
  売日は変更されることがあります。公式ページでご確
  認ください。
 URL:http://www1.ticket-web-shochiku.com/t/
@@ -2805,7 +2538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-05-01-general-2027-02-27@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270227T010000Z
 DTEND:20270227T013000Z
 SUMMARY:General sale: The National Ballet of Japan: Kenneth MacMillan's Rom
@@ -2835,7 +2568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-03-04-presale-2027-02-27@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Presale opens: 22nd Wakamono Noh (Noh for Young People) ｜ 先行
@@ -2863,7 +2596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-08-01-general-2027-03-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270304T150000Z
 DTEND:20270304T153000Z
 SUMMARY:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figaro (
@@ -2893,7 +2626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-09-01-general-2027-03-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270304T150000Z
 DTEND:20270304T153000Z
 SUMMARY:General sale: Tokyo Nikikai Opera Theatre: The Marriage of Figaro 
@@ -2924,7 +2657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-05-01-general-2027-03-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270306T010000Z
 DTEND:20270306T013000Z
 SUMMARY:General sale: New National Theatre Opera: Eugene Onegin ｜ 一般
@@ -2952,7 +2685,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-01-presale-2027-03-07@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Presale opens: Kanze-kai Regular Noh (May) ｜ 先行販売開始
@@ -2979,7 +2712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:UNI-2027-03-04-presale-2027-03-08@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:Presale opens: Geidai Morning Concert 2026\, No. 13 ｜ 先行販
@@ -3009,7 +2742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-05-01-general-2027-03-09@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:General sale: Kanze-kai Regular Noh (May) ｜ 一般発売：5月
@@ -3035,7 +2768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:UNI-2027-03-04-close-2027-03-10@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Last day to apply: Geidai Morning Concert 2026\, No. 13 ｜ 申込
@@ -3065,7 +2798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-presale-2027-03-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270313T010000Z
 DTEND:20270313T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Don Quixote ｜ 先行
@@ -3095,7 +2828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-presale-2027-03-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270314T010000Z
 DTEND:20270314T013000Z
 SUMMARY:Presale opens: The National Ballet of Japan: Don Quixote ｜ 先行
@@ -3125,7 +2858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-03-general-2027-03-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270315T010000Z
 DTEND:20270315T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (June) ｜ 一般発売
@@ -3150,7 +2883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-10-general-2027-03-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270315T010000Z
 DTEND:20270315T013000Z
 SUMMARY:General sale: Aoyama Noh (June) ｜ 一般発売：青山能（6月
@@ -3175,7 +2908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-presale-2027-03-21@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270321T010000Z
 DTEND:20270321T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Macbeth (new production)
@@ -3207,7 +2940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-presale-2027-03-22@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270322T010000Z
 DTEND:20270322T013000Z
 SUMMARY:Presale opens: New National Theatre Opera: Macbeth (new production)
@@ -3239,7 +2972,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-08-01-presale-2027-04-01@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Presale opens: 3rd Yoshimaru no Kai ｜ 先行販売開始：第三
@@ -3265,7 +2998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BAL-2027-06-01-general-2027-04-03@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270403T010000Z
 DTEND:20270403T013000Z
 SUMMARY:General sale: The National Ballet of Japan: Don Quixote ｜ 一般
@@ -3293,7 +3026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-01-presale-2027-04-03@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Presale opens: Kanze-kai Regular Noh (June) ｜ 先行販売開始
@@ -3321,7 +3054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-06-08-presale-2027-04-03@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Presale opens: Araiso GINZA Noh (June) ｜ 先行販売開始：荒
@@ -3349,7 +3082,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:OPE-2027-06-01-general-2027-04-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270404T010000Z
 DTEND:20270404T013000Z
 SUMMARY:General sale: New National Theatre Opera: Macbeth (new production) 
@@ -3379,7 +3112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-02-general-2027-04-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270412T010000Z
 DTEND:20270412T013000Z
 SUMMARY:General sale: Tessenkai Regular Performance (September) ｜ 一般
@@ -3404,7 +3137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-08-general-2027-04-12@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270412T010000Z
 DTEND:20270412T013000Z
 SUMMARY:General sale: Aoyama Noh (September) ｜ 一般発売：青山能
@@ -3429,7 +3162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BUN-2027-05-01-general-2027-04-14@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270414T010000Z
 DTEND:20270414T013000Z
 SUMMARY:General sale: National Theatre Bunraku\, May 2027 ｜ 一般発売
@@ -3441,9 +3174,9 @@ DESCRIPTION:National Theatre Bunraku\, May 2027 / 令和9年5月文楽公
  ved\, 1st floor only\nWhere to book 購入先: National Theatre Ticket Cen
  tre (web)\, phone 050-3641-2810\nOfficial booking page 公式: https://tic
  ket.ntj.jac.go.jp/\nFull listing 詳細: https://charper25.github.io/tokyo
- -performing-arts/#listing-BUN-2027-05-01\nDetails last checked 2026-12-19.
+ -performing-arts/#listing-BUN-2027-05-01\nDetails last checked 2026-12-31.
   Sale dates can change\, so confirm on the official page. 最終確認日 
- 2026-12-19。発売日は変更されることがあります。公式ペ
+ 2026-12-31。発売日は変更されることがあります。公式ペ
  ージでご確認ください。
 URL:https://ticket.ntj.jac.go.jp/
 TRANSP:TRANSPARENT
@@ -3455,7 +3188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-07-01-presale-2027-04-15@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Presale opens: Kanze Kyukokai Regular Performance (July) ｜ 先行
@@ -3482,7 +3215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-07-08-presale-2027-05-02@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Presale opens: Kanze-kai Regular Noh (July) ｜ 先行販売開始
@@ -3509,7 +3242,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-07-08-general-2027-05-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:General sale: Kanze-kai Regular Noh (July) ｜ 一般発売：7月
@@ -3535,7 +3268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-07-01-general-2027-05-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:General sale: Kanze Kyukokai Regular Performance (July) ｜ 一般
@@ -3561,7 +3294,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-03-general-2027-05-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:General sale: Kanze Kyukokai Regular Performance (September) ｜ 
@@ -3587,7 +3320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-10-05-general-2027-05-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:General sale: Kanze Kyukokai Regular Performance (October) ｜ 一
@@ -3613,7 +3346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-11-05-general-2027-05-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:General sale: Kanze Kyukokai Regular Performance (November) ｜ 一
@@ -3639,7 +3372,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-12-04-general-2027-05-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:General sale: Kanze Kyukokai Regular Performance (December) ｜ 一
@@ -3665,7 +3398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-08-01-general-2027-05-27@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 SUMMARY:General sale: 3rd Yoshimaru no Kai ｜ 一般発売：第三回 祥
@@ -3690,7 +3423,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-presale-2027-05-29@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270529T010000Z
 DTEND:20270529T013000Z
 SUMMARY:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New National
@@ -3723,7 +3456,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-presale-2027-05-30@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270530T010000Z
 DTEND:20270530T013000Z
 SUMMARY:Presale opens: Ito Kaori: KENKA (Battle to be solved) (New National
@@ -3756,7 +3489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-08-09-presale-2027-06-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Presale opens: Kanze-kai Regular Noh (August) ｜ 先行販売開
@@ -3783,7 +3516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-08-09-general-2027-06-08@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:General sale: Kanze-kai Regular Noh (August) ｜ 一般発売：8
@@ -3809,7 +3542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:DAN-2027-08-01-general-2027-06-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART:20270613T010000Z
 DTEND:20270613T013000Z
 SUMMARY:General sale: Ito Kaori: KENKA (Battle to be solved) (New National 
@@ -3839,7 +3572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-01-presale-2027-07-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Presale opens: Kanze-kai Regular Noh (September) ｜ 先行販売
@@ -3866,7 +3599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-06-presale-2027-07-04@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Presale opens: Araiso GINZA Noh (September) ｜ 先行販売開始
@@ -3893,7 +3626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-10-01-presale-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Presale opens: Japan Philharmonic Orchestra\, 794th Tokyo Subscript
@@ -3923,7 +3656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-11-01-presale-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Presale opens: Japan Philharmonic Orchestra\, 795th Tokyo Subscript
@@ -3955,7 +3688,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-12-01-presale-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Presale opens: Japan Philharmonic Orchestra\, 796th Tokyo Subscript
@@ -3985,7 +3718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-12-02-presale-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Presale opens: Japan Philharmonic Orchestra\, 433rd Yokohama Subscr
@@ -4016,7 +3749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-01-general-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:General sale: Kanze-kai Regular Noh (September) ｜ 一般発売：
@@ -4042,7 +3775,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-09-06-general-2027-07-06@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:General sale: Araiso GINZA Noh (September) ｜ 一般発売：荒
@@ -4068,7 +3801,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-10-01-general-2027-07-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:General sale: Japan Philharmonic Orchestra\, 794th Tokyo Subscripti
@@ -4097,7 +3830,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-11-01-general-2027-07-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:General sale: Japan Philharmonic Orchestra\, 795th Tokyo Subscripti
@@ -4128,7 +3861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-12-01-general-2027-07-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:General sale: Japan Philharmonic Orchestra\, 796th Tokyo Subscripti
@@ -4157,7 +3890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CLA-2027-12-02-general-2027-07-13@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:General sale: Japan Philharmonic Orchestra\, 433rd Yokohama Subscri
@@ -4187,7 +3920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-11-01-presale-2027-09-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Presale opens: Kanze-kai Regular Noh (November) ｜ 先行販売開
@@ -4215,7 +3948,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-11-10-presale-2027-09-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Presale opens: Araiso GINZA Noh (November) ｜ 先行販売開始
@@ -4242,7 +3975,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-11-01-general-2027-09-07@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:General sale: Kanze-kai Regular Noh (November) ｜ 一般発売：1
@@ -4268,7 +4001,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-11-10-general-2027-09-25@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:General sale: Araiso GINZA Noh (November) ｜ 一般発売：荒磯
@@ -4294,7 +4027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-12-01-presale-2027-10-02@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Presale opens: Kanze-kai Regular Noh (December) ｜ 先行販売開
@@ -4322,7 +4055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:NOH-2027-12-01-general-2027-10-05@tokyo-performing-arts
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:General sale: Kanze-kai Regular Noh (December) ｜ 一般発売：1

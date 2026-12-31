@@ -73,7 +73,6 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-01-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/FOL-2027-01-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-01-02/</loc></url>
-<url><loc>https://charper25.github.io/tokyo-performing-arts/show/OPN-2027-01-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/PUP-2027-01-02/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-01-02/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/KAB-2027-01-04/</loc></url>
@@ -121,10 +120,14 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-01-14/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-01-20/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-01-23/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/OPN-2027-01-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-01-06/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/FRE-2027-01-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/COM-2027-01-03/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/CLA-2027-01-04/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/YOS-2027-01-12/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/YOS-2027-01-14/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/YOS-2027-01-15/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/BUT-2027-01-02/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/CLA-2027-01-05/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/KYO-2027-01-07/</loc></url>
@@ -159,6 +162,7 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-01-27/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-01-07/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/WRK-2027-01-01/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/YOS-2027-01-13/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/KAB-2027-02-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/CLA-2027-02-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-02-01/</loc></url>
@@ -300,13 +304,13 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-03-20/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/BAL-2027-03-05/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-03-22/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/TAI-2027-03-03/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-03-05/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/UNI-2027-03-06/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/IMP-2027-03-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-03-23/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-03-24/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-03-26/</loc></url>
-<url><loc>https://charper25.github.io/tokyo-performing-arts/show/TAI-2027-03-03/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/KAB-2027-03-09/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/OPE-2027-04-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/THE-2027-04-01/</loc></url>
@@ -319,6 +323,7 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/OPE-2027-04-03/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-04-04/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-04-19/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-04-21/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/DAN-2027-04-01/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-04-06/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/show/NOH-2027-04-07/</loc></url>
@@ -1240,6 +1245,8 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KAB-0100/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KAB-0101/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KAB-0102/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KAB-0103/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KAB-0104/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-NOH-0004/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-KYO-0003/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/play/PLAY-NOH-0036/</loc></url>
@@ -1315,6 +1322,7 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0623/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0277/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0066/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0531/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0039/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0003/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0314/</loc></url>
@@ -1334,6 +1342,7 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0377/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0002/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0527/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0530/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0027/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0148/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/venue/VEN-0048/</loc></url>
@@ -1850,6 +1859,7 @@
 <url><loc>https://charper25.github.io/tokyo-performing-arts/performer/PER-KAB-0087/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/performer/PER-KAB-0088/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/performer/PER-KAB-0089/</loc></url>
+<url><loc>https://charper25.github.io/tokyo-performing-arts/performer/PER-KAB-0090/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/stage/STG-0001/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/stage/STG-0002/</loc></url>
 <url><loc>https://charper25.github.io/tokyo-performing-arts/stage/STG-0003/</loc></url>
