@@ -427,6 +427,15 @@ works = [{"id": r["Work ID"], "ja": r["Title (JA)"], "kana": r["Reading (kana)"]
           "sumEn": r["Summary (EN)"], "sumJa": r["Summary (JA)"], "learn": r["Learn more link"], "src": r["Source"]}
          for r in tab("Source Works") if r["Work ID"] and r["Summary (EN)"] and r["Summary (JA)"]]
 
+# ---------- outdoor Noh across Japan (Annual Outdoor Noh tab) ----------
+# Recurring takigi, shrine, temple, castle and garden Noh anywhere in Japan, most of them not yet dated for the coming
+# year. The site shows the 2027 date where the tab has one and otherwise the date last held; nothing is worked out here.
+annual = [{"id": r["ID"], "ja": r["Event (JA)"], "en": r["Event (EN)"], "kind": r["Kind"], "venue": r["Venue (JA)"],
+           "place": r["Place (EN)"], "region": r["Region"], "last": r["Last held"],
+           "rule": r["Usual timing (as a source states it)"], "date27": r["2027 date"], "status": r["2027 status"],
+           "listing": r["Listing ID"], "url": r["Where to look for the date"], "note": r["Note"]}
+          for r in tab("Annual Outdoor Noh") if r["ID"] and r["Event (JA)"] and r["Event (EN)"]]
+
 # ---------- famous stages (Famous Stages tab) ----------
 # Profiles of historic stages and theatres anywhere in Japan, not only where we list performances. A row is shown only
 # when both profile texts are written. "Venue ID" ties a stage to one of our venues; an unknown ID is dropped with a warning.
@@ -482,7 +491,7 @@ for g in tab("Visitor Guides"):
 # Freshness limits for the site, in days since "Last checked". Past "label" an upcoming listing shows "Please confirm";
 # past "hide" it is left out of the lists until it is rechecked. Ended listings are never affected. Change them here only.
 STALE_DAYS = {"label": 45, "hide": 60}
-data = {"stale": STALE_DAYS, "enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "stages": stages, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
+data = {"stale": STALE_DAYS, "enMap": en_map, "learn": learn, "picks": picks, "links": links, "authors": authors, "works": works, "stages": stages, "annual": annual, "glossary": glossary, "built": max(l["checked"] for l in listings if ISO.match(l["checked"])),
         "listings": listings, "plays": plays, "performers": performers,
         "venues": sorted(venues.values(), key=lambda v: v["en"]), "forms": forms}
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
@@ -494,7 +503,7 @@ write_split(data, OUT)
 # ---------- report ----------
 c = collections.Counter
 print("play links", len(links))
-print("authors", len(authors), "source works", len(works), "famous stages", len(stages))
+print("authors", len(authors), "source works", len(works), "famous stages", len(stages), "annual outdoor noh", len(annual))
 print("weekly picks", len(picks), "latest week", max((p["week"] for p in picks), default="none"))
 print("listings", len(listings), "verified", sum(l["verified"] for l in listings), "bytes", len(blob.encode()))
 print("prog linked", sum(1 for l in listings for p in l["prog"] if p["play"]), "unlinked", sum(1 for l in listings for p in l["prog"] if not p["play"]))
