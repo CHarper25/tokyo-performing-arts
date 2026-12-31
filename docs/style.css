@@ -249,6 +249,7 @@ a.pcard:hover { border-color: var(--pine); }
 .pcard b { font-family: var(--display); }
 .pcard small { color: var(--muted); font-size: .8rem; }
 .pcard.plain { background: none; border-style: dashed; }
+.pcard.aon small span.badge { display: inline-block; }  /* outdoor Noh page: keep the status label its own width */
 .following { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 8px 12px; border-radius: var(--radius);
   background: var(--pine-soft); border: 1px solid var(--pine); }
 a.gl { color: inherit; text-decoration: underline dotted var(--pine); text-underline-offset: 3px; }

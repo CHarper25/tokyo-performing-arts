@@ -30,7 +30,7 @@ DROP_MIN = 3        # ... and of at least this many items counts as a sudden dro
 PRIVATE_WORDS = ("private", "minerva notes", "personal notes")
 LISTING_FILES = ("listings", "kabuki_listings", "bunraku_listings", "other_forms_listings")
 IMAGE_EXT = (".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif", ".svg", ".bmp", ".tif", ".tiff", ".heic")
-MORE_KEYS = ("plays", "performers", "glossary", "learn", "links", "authors", "works", "stages")
+MORE_KEYS = ("plays", "performers", "glossary", "learn", "links", "authors", "works", "stages", "annual")
 
 fails, notes, passed = [], [], []
 
@@ -340,7 +340,7 @@ def counts_of(get_text):
             out[k] = out.get(k, 0) + 1
     out["plays: with a synopsis"] = sum(1 for p in more.get("plays") or [] if p.get("synEn") or p.get("synopsisEn") or p.get("syn"))
     names = {"glossary": "glossary terms", "learn": "introduction chapters", "links": "play links",
-             "authors": "authors", "works": "source works", "stages": "famous stages"}
+             "authors": "authors", "works": "source works", "stages": "famous stages", "annual": "annual outdoor noh events"}
     for key, label in names.items():
         out[label] = len(more.get(key) or [])
     for name in sorted(set(PUBLIC_TABS.values())):

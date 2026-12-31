@@ -41,6 +41,7 @@ PUBLIC_TABS = {
     "English Lookup": "english_lookup",
     "Visitor Guides": "visitor_guides",
     "Famous Stages": "famous_stages",
+    "Annual Outdoor Noh": "annual_outdoor_noh",
     "Field Guide": "field_guide",
 }
 # Left out on purpose: Changelog, Validation, Refresh Sources, Lookup the-noh,

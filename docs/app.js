@@ -674,6 +674,7 @@ V.explore = () => {
     ${tile('performers', 'Performers', '演者', 'Profiles, schools and where they perform next.', '流儀・経歴と出演予定。', D.performers.length + T(' people', '名'))}
     ${tile('venues', 'Venues', '会場', 'Theatres, temples and halls, with access and booking routes.', '能楽堂・寺社・ホールの情報。', D.venues.length + T(' venues', '会場'))}
     ${tile('stages', 'Famous stages', '名舞台・名劇場', 'Historic stages and theatres across Japan, from the Noh stage over the sea at Itsukushima to the oldest Kabuki playhouse.', '嚴島神社の海上の能舞台から現存最古の芝居小屋まで、全国の名高い舞台と劇場。', (D.stages || []).length + T(' stages', '件'))}
+    ${tile('takigi', 'Outdoor Noh across Japan', '全国の薪能・野外能', 'Torch-lit takigi Noh and Noh at shrines, temples and castles nationwide, with 2027 dates as they are announced.', '全国の薪能と寺社・城での能。2027年の日程は発表され次第掲載します。', (D.annual || []).length ? (D.annual || []).length + T(' events', '件') : '')}
     ${tile('glossary', 'Glossary', '用語集', 'Shite, waki, tayu, kashira and other stage words explained.', 'シテ、ワキ、太夫、かしらなど舞台の言葉。', D.glossary.length + T(' terms', '語'))}
     ${tile('themes', 'Seasons and themes', '季節とテーマ', 'Browse by season or by the kind of story.', '季節や物語の種類からさがす。', '')}
   </div></div>
@@ -681,6 +682,39 @@ V.explore = () => {
   <p><a href="#about">${T('About this guide', 'このサイトについて')}</a></p>`;
 };
 
+// ---------- outdoor Noh across Japan (Annual Outdoor Noh tab) ----------
+// Takigi (firelit) Noh and Noh at shrines, temples, castles and gardens come round once a year, and most dates are only
+// announced two to four months ahead. This page lists every such event we know of, with its 2027 date where one is
+// published and, where not, the date it was last held. It never works a date out from last year's.
+const AON_REGIONS = [['Tokyo area', 'Tokyo area and day trips', '首都圏と日帰り圏'], ['Tohoku', 'Tohoku', '東北'], ['Chubu', 'Chubu and Hokuriku', '中部・北陸'], ['Kansai', 'Kansai', '関西'], ['Chugoku', 'Chugoku', '中国'], ['Shikoku', 'Shikoku', '四国'], ['Kyushu', 'Kyushu', '九州']];
+const AON_KIND = { 'Takigi (firelit)': '薪能', 'Candlelit': '蝋燭能', 'Shrine or temple dedication': '寺社の奉納', 'Castle or park': '城・庭園', 'Shrine stage (outdoor, daytime)': '神社の能舞台（昼）', 'Temple (outdoor stage)': '寺院の特設舞台' };
+const aonSpan = s => { const [a, b] = (s || '').split(' to '); return /^\d{4}-\d\d-\d\d$/.test(a || '') ? [a, /^\d{4}-\d\d-\d\d$/.test(b || '') ? b : a] : null; };
+const aonFmt = s => { const d = aonSpan(s); return d ? (d[0] === d[1] ? fmt(d[0], true) : `${fmt(d[0], true)} – ${fmt(d[1], true)}`) : ''; };
+V.takigi = () => {
+  const all = D.annual || [], reg = S.aonRegion || '';
+  const list = all.filter(a => !reg || a.region === reg);
+  const sure = a => ['Announced', 'In the listings', "From the organiser's rule"].includes(a.status);
+  const month = a => { const d = aonSpan(a.date27) || aonSpan(a.last); return d ? +d[0].slice(5, 7) : 0; };
+  const card = a => {
+    const l = a.listing && D.listingBy[a.listing], when = aonFmt(a.date27), last = aonFmt(a.last);
+    const line = when
+      ? `<b>${esc(when)}</b> ${sure(a) ? '' : `<span class="badge b-far">${T(a.status === 'Tentative' ? 'Provisional' : 'Not yet confirmed by the organiser', a.status === 'Tentative' ? '予定' : '主催者未確認')}</span>`}`
+      : `<span class="badge b-far">${T('2027 date not announced', '2027年の日程は未発表')}</span>${last ? ' ' + esc(T('Last held ', '前回 ') + last) : ''}`;
+    const links = [l && shown(l) ? `<a href="#listing-${l.id}">${T('Full details', '公演の詳細')} →</a>` : '', /^https?:/.test(a.url) ? `<a href="${esc(a.url.split(' ')[0])}" rel="noopener">${T(when ? 'Official or source page' : 'Where the date will appear', when ? '公式・情報ページ' : '日程の発表ページ')} ↗</a>` : ''].filter(Boolean).join(' · ');
+    return `<div class="pcard plain aon"><span><b>${esc(T(a.en, a.ja))}</b><small>${esc([S.lang === 'en' ? a.ja : '', a.place, T(a.kind, AON_KIND[a.kind] || a.kind)].filter(Boolean).join(' · '))}</small>
+      <small>${line}</small>${a.rule ? `<small>${esc(T('Usual timing: ', '例年：') + a.rule)}</small>` : ''}${a.note ? `<small>${esc(a.note)}</small>` : ''}${links ? `<small>${links}</small>` : ''}</span></div>`;
+  };
+  const byMonth = Array.from({ length: 13 }, (_, m) => list.filter(a => month(a) === m).sort((a, b) => ((aonSpan(a.date27) || aonSpan(a.last) || [''])[0].slice(5)).localeCompare((aonSpan(b.date27) || aonSpan(b.last) || [''])[0].slice(5))));
+  const head = m => (m ? (S.lang === 'ja' ? `${m}月` : ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][m - 1]) : T('Month not yet known', '時期未確認'));
+  const dated = list.filter(a => aonSpan(a.date27)).length;
+  return `<div class="sec">${crumb([T('Explore', 'さがす'), 'explore'], [T('Outdoor Noh across Japan', '全国の薪能・野外能')])}<h1>${T('Outdoor Noh across Japan', '全国の薪能・野外能')}</h1>
+    <p class="lead">${T('Torch-lit takigi Noh and Noh at shrines, temples, castles and gardens, all over Japan. Most are held once a year and announce their date only two to four months ahead, so each event is shown in the month it falls: with its 2027 date where one is published, and otherwise with the date it was last held.', '全国の薪能と、神社・寺院・城・庭園で行われる能をまとめました。多くは年に一度で、日程の発表は開催の2〜4か月前です。2027年の日程が出ているものはその日付を、未発表のものは前回の開催日を、開催月ごとに掲載しています。')}</p>
+    <p class="note">${T('We never work a 2027 date out from last year\'s. "Not yet confirmed by the organiser" means the date comes from a schedule site, not the organiser\'s own page. Always check the linked page before you travel.', '前回の日付から2027年の日程を推定することはしていません。「主催者未確認」は、主催者の公式ページではなく公演情報サイトに基づく日付です。お出かけの前に必ずリンク先でご確認ください。')}</p>
+    <div class="filters"><label>${T('Region', '地域')} <select data-change="aonRegion"><option value="">${T('All of Japan', '全国')} (${all.length})</option>${AON_REGIONS.map(([k, en, ja]) => `<option value="${k}"${reg === k ? ' selected' : ''}>${T(en, ja)} (${all.filter(a => a.region === k).length})</option>`).join('')}</select></label>
+    <span class="muted">${T(`${list.length} events, ${dated} with a 2027 date`, `${list.length}件（うち2027年の日程あり ${dated}件）`)}</span></div></div>
+  ${all.length ? '' : `<p class="sec note">${T('This list is being loaded or has not been published yet.', '一覧を読み込み中、または未公開です。')}</p>`}
+  ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 0].map(m => (byMonth[m].length ? section(head(m) + ` (${byMonth[m].length})`, `<div class="proglist">${byMonth[m].map(card).join('')}</div>`) : '')).join('')}`;
+};
 // ---------- famous stages (Famous Stages tab) ----------
 // Profiles of historic stages and theatres anywhere in Japan. A stage that is also one of our venues links both ways.
 const stageName = s => T(s.en, s.ja);
@@ -1326,7 +1360,7 @@ V.missing = () => `<div class="sec"><h1>${T('Page not found', 'ページが見�
 // ---------- router ----------
 const NAV = [['home', 'Home', 'ホーム', '舞'], ['calendar', 'Calendar', 'カレンダー', '暦'], ['book-soon', 'Book soon', '発売日', '券'], ['plays', 'Repertoire', '演目', '曲'], ['explore', 'Explore', 'さがす', '探']];
 const PREFIX = ['learn', 'term', 'glossary', 'listing', 'venue', 'play', 'performer', 'art', 'theme', 'for', 'author', 'work', 'stage'];
-const GROUP = { stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
+const GROUP = { takigi: 'explore', stages: 'explore', stage: 'explore', venues: 'explore', venue: 'explore', learn: 'explore', glossary: 'explore', term: 'explore', play: 'plays', authors: 'plays', author: 'plays', work: 'plays', performers: 'explore', performer: 'explore', 'art-forms': 'explore', art: 'explore', themes: 'explore', theme: 'explore', for: 'explore', students: 'explore', about: 'explore', listing: 'calendar', 'this-week': 'home' };
 function parse() {
   const h = route();
   if (h === 'glossary' || h === 'learn') return [h, ''];
@@ -1565,7 +1599,7 @@ $('search-form').addEventListener('submit', e => { e.preventDefault(); clearTime
 addEventListener('hashchange', () => moved());
 
 // Put a data file into D. Called once for a single data.json, twice when build/split.py has split it in two.
-const LATER = ['plays', 'performers', 'glossary', 'learn', 'links', 'authors', 'works', 'stages'];
+const LATER = ['plays', 'performers', 'glossary', 'learn', 'links', 'authors', 'works', 'stages', 'annual'];
 function adopt(d) {
   if (D) Object.assign(D, d); else { D = d; LATER.forEach(k => { if (!D[k]) D[k] = []; }); }
   const index = (arr, key) => Object.fromEntries(arr.map(x => [x[key], x]));
